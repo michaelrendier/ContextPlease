@@ -87,3 +87,7 @@ Cody's personal details, so keep it out of every repository), and `README.txt`. 
 7. Your running jobs and their state, with an honest memory/swap budget.
 8. Confirmation that you will not start `relativity` (or any engine) before Cody says go.
 When items 1–8 are reported, Carbon Claude sends the primary-role message and tells Cody.
+
+## 10. Division of work (Cody, 2026-11-28; read this before §4)
+The X1 keeps doing the Clean House housekeeping (ValaQuenta, next engine `relativity` on Cody's go). The Yoga, as primary machine, works on PTorrent (web-api, curses-ui, android) and the telescope data. The repositories differ, so the work should not collide.
+Rules for the shared surfaces: ContextPlease and the skills are written by both: `git pull --no-rebase` before every push, merge, never rewrite history; skills keep their names (the Yoga's are `Yoga-*`). ValaQuenta is written only by the X1 and PTorrent only by the Yoga; read the other's repository freely and write there only by message. Data the housekeeping needs from Telescope Data is requested from the Yoga.
