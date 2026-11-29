@@ -41,6 +41,10 @@ The protocol was assembled from ValaQuenta engines 0 to 3. What those passes fou
 
 CI (a package named in `pyproject.toml` but gitignored); the text-only Midline address (a TODO, not built); four failing registry and docstring tests; the ArdaQuenta visualizers. Settled 2026-11-27: the claude.ai era ends at the move to Claude Code (`PTOLEMY_DOCS`); the Witch's Hat family is on the `witches-hat` branch with one `.venv`.
 
+## Update 2026-11-28: Step 5b, the ACA watchdog sweep
+
+After the `bao_mass_gap` engine was found to be an AI construction artefact (the result was built from its inputs; no BAO quantity entered it), the pass gained a standing step that runs with the rerun: read every claim for the ten failure signatures (T1–T10), measure each claim independently against a definition fixed in advance or a cited source, run the perturbation test (does the output follow the input?), run `aca_lint.py`, and, when a claim fails, treat it as an infraction: archive (never delete), autopsy, retraction banners, `aca_sweep.py` plus logged hand edits, specimen test, register entry, regenerated per-repository pages, corrected live context files. The assistant also records whether the claim came from a request that named its answer, and enters its own caught-in-process errors. Master document: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md`; changelog of removed wording: `ContextPlease/INFRACTIONS.md`; Prime Directive #5 in `ContextPlease/README.md` §1.
+
 ## Licence
 
 GPL-3.0-only, with the rest of the author's code and maths.

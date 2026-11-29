@@ -195,3 +195,40 @@ These files are injected into every session, so a retracted claim here was re-fe
                 mass gap = BAO acoustic residual': RETRACTED 2026-11-28, ACA-001;
                 the rounding residue of d*)`
 - `~/.clauderc_canonical_maths` [H] correction note inserted before the calibration block that describes `bao_mass_gap` and the 'mass gap -> string theory' chain (no text removed; inserted at line 1946).
+
+## 2026-11-28 · ACA-001 code comments and docstrings (H)
+
+- `VAPMIP/monad.c:48` [H] comment calls the regulator the Yang-Mills mass gap
+  - original: `#define GAP               0.000707   /* Yang-Mills mass gap; semantic vacuum */`
+  - now: `#define GAP               0.000707   /* onset residue of d* (rounding), an assigned regulator; NOT a mass gap (ACA-001); semantic vacuum */`
+- `VAPMIP/monad.py:81` [H] comment calls it the Yang-Mills mass gap
+  - original: `GAP        = OMEGA_ZS - 0.24600 * math.log(10.0)  # 0.0007073575... Yang-Mills mass gap`
+  - now: `GAP        = OMEGA_ZS - 0.24600 * math.log(10.0)  # 0.0007073575... onset residue of d* (rounding); NOT a mass gap (ACA-001)`
+- `VAPMIP/lshs.py:19` [H] 'mass gap GAP'
+  - original: `The mass gap GAP = 0.000707 is the laminar/turbulent boundary.`
+  - now: `The residue GAP = 0.000707 (the rounding of d*; not a mass gap, ACA-001) is the laminar/turbulent boundary.`
+- `VAPMIP/physics/uft_engine.py:25` [H] claims the mass gap is proven
+  - original: `- Yang-Mills mass gap = ``GAP`` = 0.000707 (ground state, already proven here)`
+  - now: `- GAP = 0.000707 is the onset residue of d* (rounding); NOT a Yang-Mills mass gap and nothing is 'already proven here' (ACA-001)`
+- `VAPMIP/physics/uft_engine.py:153` [H] 'mass gap GAP ... correct constants by construction'
+  - original: `The Yang-Mills mass gap ``GAP`` and the Higgs VEV ``OMEGA_ZS`` are already`
+  - now: `Oops: (ACA-001) 'The Yang-Mills mass gap GAP' is retracted: GAP is the onset residue of d*. The Higgs VEV ``OMEGA_ZS`` and GAP are already`
+- `VAPMIP/physics/uft_engine.py:545` [H] docstring claims a mass gap exists and is verified
+  - original: `The mass gap exists because the sedenion Laplacian Δ_𝕊 has a`
+  - now: `Oops: (ACA-001) no mass gap is verified here; the 'proof' below is constructive arithmetic with assigned constants. The residue exists because the sedenion Laplacian Δ_𝕊 has a`
+- `VAPMIP/physics/uft_engine.py:579` [H] 'proof' text calling GAP the mass gap
+  - original: `'The mass gap = GAP = 0.000707 = 1/√(2000) is the sedenion ' / 'ground-state eigenvalue.  QED (constructive, not existence proof).'`
+  - now: `'Oops: (ACA-001) GAP = 0.000707 is the rounding residue of d*, not a mass gap; the ground-state reading that follows is an assignment.  '
+                'ground-state eigenvalue.  QED (constructive, not existence proof).'`
+- `VAPMIP/skills/study.py:10` [H] 'mass gap scalar'
+  - original: `Below the mass gap scalar (GAP = 0.000707) each dimension is compactified.`
+  - now: `Below the residue scalar (GAP = 0.000707; the rounding of d*, not a mass gap, ACA-001) each dimension is compactified.`
+- `VAPMIP/skills/music.py:84` [H] comment 'BAO ceiling'
+  - original: `OMEGA_ZS   = 0.56714329   # Lambert W(1) — BAO ceiling / tonal centre`
+  - now: `OMEGA_ZS   = 0.56714329   # Lambert W(1) — ceiling / tonal centre (the label 'BAO' was retracted, ACA-001)`
+- `RiemannHypothesisProof/rhp/heartbeat.py:4` [H] docstring cites the retracted engine as authoritative
+  - original: `AUTHORITATIVE SOURCE (author's own code): ValaQuenta/modules/bao_mass_gap/maths.py ('one standing wave per non-trivial zero') and`
+  - now: `AUTHORITATIVE SOURCE (author's own code): ValaQuenta/modules/bao_mass_gap/maths.py (ARCHIVED, ACA-001: its explicit-formula sum is a correct identity but unrelated to its 'gap'; the 'one standing wave per non-trivial zero' reading is the explicit formula, not the gap) and`
+- `GenerationalLineage/engine/valaquenta_calibration.py:217` [H] calibration entry for the retired engine
+  - original: `object='the mass gap Δ = 0.0007073575 = 1/(1000√2)',`
+  - now: `object="the onset residue Δ = 0.0007073575 (called 'the mass gap' in the retired bao_mass_gap engine; ACA-001) = 1/(1000√2) to 3 s.f.",`

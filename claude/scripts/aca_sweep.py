@@ -13,7 +13,8 @@ import argparse, datetime, os, re, sys
 SKIP_DIRS = {"build", "intermediates", "dist", ".git", ".venv", "venv", "node_modules", "__pycache__", "_build", "archive", "Archive", "zips-11-21-26", "hist_wiki", "hist_prime", "hist_todo", "hist_wiki",
              "AgeFirst", "AgeSecond", "AgeThird", "references", "TelescopeArchive", "Build", "addenda", "Philadelphos", "tribute", "outreach", "_worktrees", "AddPapers", "Gemini"}
 SKIP_PREFIX = ("FourthAgePapers_",)
-SKIP_FILES = re.compile(r"(INFRACTIONS|AI_CONSTRUCTION_ARTEFACTS|bao_test|AUDIT_|135_engine_findings_ledger|inductive_onset_residual|NOTES_2026|RESTRUCTURE_CHANGELOG|PROPAGATION_LEDGER|75b_bao_mass_gap|HRB_REFERENCE_CENSUS|aca_sweep|aca_lint|test_aca|CHANGELOG|COMMIT_HISTORY|Tuning-the-Engine|ARCHIVED|\.clauderc|calibration|Calibration)", re.I)
+SKIP_FILES = re.compile(r"(INFRACTIONS|AI_CONSTRUCTION_ARTEFACTS|bao_test|AUDIT_|135_engine_findings_ledger|inductive_onset_residual|NOTES_2026|RESTRUCTURE_CHANGELOG|PROPAGATION_LEDGER|75b_bao_mass_gap|HRB_REFERENCE_CENSUS|CHANGELOG|COMMIT_HISTORY|Tuning-the-Engine|ARCHIVED|\.clauderc|calibration|Calibration)", re.I)
+SKIP_BASE = re.compile(r"^(aca_sweep|aca_lint|aca_repo_page|test_aca_lint|test_aca_001_bao_mass_gap)\.py$")
 EXT = (".py", ".md", ".txt", ".c", ".js")
 ALREADY = re.compile(r"no derivation|renamed subtraction|named subtraction|tautolog|disproven|retract|ACA-001|Oops|not a spectral residue|not a mass gap|null result|FLAGGED|un-derived|audited|stripped|were names for|Replaces|retired", re.I)
 CLAY = re.compile(r"Clay|Millennium|problem asks|statement|asks whether|asks:|Existence and Mass Gap|Hamiltonian[^.]{0,40}(vacuum|lowest)|glueball|the least energy|minimum energy excitation|SU\(2\) gauge theory|lowest excitation", re.I)
@@ -32,8 +33,11 @@ def rewrite(line, comment_hash):
     for rid, test, sub, new in RULES:
         if not test.search(line): continue
         if rid == "A-const":
-            m = re.match(r"^(?P<code>[^#\n]*?GAP\b\s*=\s*[0-9.e\-]+)(?P<pad>\s*)(#.*)?$", line.rstrip("\n"))
-            if m: return rid, m.group("code") + "   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)"
+            m = re.match(r"^(?P<code>[^#\n]*?GAP\b\s*=\s*[0-9.e\-]+)(?P<pad>\s*)(#(?P<c>.*))?$", line.rstrip("\n"))
+            if m:
+                role = re.search(r"(?:mass gap|Yang.Mills mass gap)(?:\s*[;/—-]\s*|\s+)(?P<r>[A-Za-z][^#]*)$", m.group("c") or "")
+                tail = ("; " + role.group("r").strip()) if role and not re.match(r"(candidate|analogue)", role.group("r")) else ""
+                return rid, m.group("code") + "   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)" + tail
             continue
         out = sub.sub(new, line, count=1)
         if out != line: return rid, out
@@ -48,7 +52,7 @@ def main(argv=None):
       for dp, dn, fn in os.walk(root):
         dn[:] = [d for d in dn if d not in SKIP_DIRS and not d.startswith(SKIP_PREFIX) and not os.path.islink(os.path.join(dp, d))]
         for f in fn:
-            if not f.endswith(EXT) or SKIP_FILES.search(os.path.join(dp, f)): continue
+            if not f.endswith(EXT) or SKIP_FILES.search(os.path.join(dp, f)) or SKIP_BASE.search(f): continue
             p = os.path.join(dp, f)
             try:
                 if os.path.getsize(p) > 3_000_000: continue
