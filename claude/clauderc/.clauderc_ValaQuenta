@@ -438,23 +438,24 @@ are aspirational rather than hedged.
 "
 
 export CTX_INVERSION="
-inversion -- Inside-Out Inversion Engine (I|O). v0.111. confidence_floor=
-ESTABLISHED (highest stated floor of any module, despite containing the
-same open d*-gap problem as everywhere else -- read critically).
-Defines J_N: (r,theta)->(1/r,theta+pi/2), claimed to underlie 4 physical
-horizon phenomena. InversionMap class (apply/apply_n/is_involution/
-fixed_points/coordinate_regime: ESTABLISHED, genuinely well-defined
-conformal map, verified). four_horizons(): table of Schwarzschild
-(ESTABLISHED), Hawking pair production (THEORETICAL), Dirac sea
-(ESTABLISHED), J_N/Riemann critical-line correspondence (maths.py says
-ESTABLISHED but tools.py registers code_verified=False, confidence=
-THEORETICAL for this equation -- tools.py MORE cautious than maths.py
-here, unusual direction for the flattening pattern). RecursionAttractor
-(phi-fixed-point recursion; phi_crossing_step claims a numerically-
-'confirmed' relation with formal derivation explicitly OPEN; d_star_gap
-same Open Problem 2, 'highest priority'). GradientFlow (ESTABLISHED,
-straightforward fixed-point iteration). Also defines an _ObserverSingleton
-('the r=0 destination point... cannot accumulate state').
+inversion -- Inside-Out Inversion Engine (I|O). v0.2 (Clean House 2026-11-29,
+ACA-006). confidence_floor=THEORETICAL. J_N: (r,theta)->(1/r,theta+pi/2) =
+z -> i/conj(z). COMPUTED (tests/test_inversion.py, 14): ORDER exactly 4 (J
+composed with J is -z), so NOT an involution; NO fixed point (unit circle is
+INVARIANT, rotated by a quarter turn, min displacement sqrt2). The pointwise-
+fixed circle belongs to the quarter-turn-free inversion z -> 1/conj(z)
+(circle_atlas viewport 'inversion'). RETRACTED (functions kept, labelled):
+derive_horizon_rotation (phi=pi/2 'derived' from Hurwitz+Basel = 2pi/n with n
+the REQUIRED order: an assigned input, T1/T2/T9), phi_crossing_step (identity
+of the definition hbar=H/2pi, true for any H_NN), fixed_points_on_unit_circle
+(they move by sqrt2), GradientFlow (the recursion r->1+1/r: no gradient, no
+potential, no Noether action), coordinate_regime original (2 unreachable
+labels; corrected). four_horizons = a table of CLAIMS: Schwarzschild's t<->r
+swap is standard GR (tested in relativity.schwarzschild_interior); that J_N
+IS that swap is untested; Dirac sea has no code; the Riemann/Wiles row is
+false as stated (no fixed set). d_star_gap = the rounding of d* (ACA-001), not
+an open derivation. TRUE and tested: r->1+1/r converges to phi from any r>0.
+Record: ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md ACA-006, INFRACTIONS.md.
 "
 
 export CTX_JWST="

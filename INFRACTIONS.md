@@ -380,3 +380,89 @@ Why: Cody asked for the weak mappings in `circle_atlas` to be fixed to more exac
 - original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: (a = 0, b) → e^{iπb}; the period 2 in half-turns is the only length in the angular unit. In these units the unit circle has circumference 2 and the unit disc area 1: an identity of the unit choice, not a derivation of π",`
 - now: `_from_cardioid`, `_from_ring`, `_from_polygon` (also used by `roots_of_unity`), `_from_winding`, `_from_field_axis`, `_from_native_units` in `ValaQuenta/modules/circle_atlas/maths.py`; two remain STATED (`berry_keating`, `photon_sphere`).
 - `v_native_units` `independence` text: original `ln 10 / π is transcendental (Baker, after Gelfond: the ratio of two logarithms of algebraic numbers, here ln 10 and ln(−1) = iπ, is rational or transcendental, and it is not rational): …`; now attributed to Gelfond–Schneider with the argument written out (the earlier attribution was loose).
+
+## 2026-11-28 · ACA-006 `inversion` (hand edits, Claude Sonnet 5.5)
+
+Why: the Clean House pass of `inversion` found a retracted derivation, an identity written as a finding, a 'fixed point' that moves, an unreachable classifier and a recursion called a gradient flow. Every replaced line follows (original text, in full). The new text is in `ValaQuenta/modules/inversion/maths.py` and `tools.py`; the functions themselves are kept and labelled.
+
+### `ValaQuenta/modules/inversion/maths.py` (removed or replaced lines)
+
+- original: `Status of claims::`
+- original: `(I|O) map definition and fixed points: ESTABLISHED`
+- original: `Unification of 4 physical horizons: Cases 1,3,4 ESTABLISHED; Case 2 THEORETICAL`
+- original: `d* = 0.24600: THEORETICAL (numerically confirmed)`
+- original: `d* x ln(10) = A_PI: OPEN (gap = 0.00070, highest priority)`
+- original: `phi as recursion attractor: ESTABLISHED (numerically confirmed)`
+- original: `phi crossing step = H/4 = (pi/2) hbar_NN: CORRECTED, proof`
+- original: `closed -- see derive_horizon_rotation() below. Previously this used`
+- original: `pi/2 as a bare, unjustified input (C.PI/2.0, where C.PI = math.pi,`
+- original: `copy-pasted with no derivation) while the docstring claimed "proof`
+- original: `open" -- an honest admission that was never acted on. Fixed: the`
+- original: `rotation angle is now DERIVED, not assumed.`
+- original: `Version: 0.120`
+- original: `def derive_horizon_rotation(n_terms: int = 200000) -> Dict[str, Any]:`
+- original: `Derive the (I\|O) horizon's rotation angle phi = pi/2 from Hurwitz's`
+- original: `proven 4-division-algebra fact plus the Basel-derived value of pi,`
+- original: `rather than assuming phi as a bare input.`
+- original: `:returns: dict with the derived φ = π/2 and its derivation`
+- original: `n_division_algebras = 4          # Hurwitz 1898 -- R, C, H, O, exactly 4`
+- original: `'matches'             : residual < 1e-3,   # n_terms=200000 truncation`
+- original: `'confidence'          : 'ESTABLISHED',`
+- original: `'note'                : 'phi = (Basel-derived 2*pi) / (Hurwitz-forced 4) '`
+- original: `Check that applying J_N twice returns r to its start. θ shifts by π per double application; a full cycle takes four.`
+- original: `The fixed points of J_N satisfy r = 1/r => r = 1.`
+- original: `Return representative points on the unit circle at key angles.`
+- original: `def coordinate_regime(self, r: float) -> str:`
+- original: `"""`
+- original: `Classify which side of the horizon r is on.`
+- original: `:returns: which side of the horizon r is on`
+- original: `The four physical instances of (I\|O) unified by J_N.`
+- original: `Three ESTABLISHED, one THEORETICAL.`
+- original: `'status': 'ESTABLISHED',`
+- original: `'status': 'ESTABLISHED',`
+- original: `'status': 'ESTABLISHED',`
+- original: `Confirmed numerically: step = H/4 = (pi/2) * hbar_NN`
+- original: `Formal derivation from first principles: OPEN`
+- original: `Confirmed: H/4 = (pi/2) \* hbar_NN`
+- original: `Status: ESTABLISHED numerically. Formal proof OPEN.`
+- original: `'status':               'ESTABLISHED numerically — formal derivation OPEN',`
+- original: `The gap between d\* x ln(10) and A_PI.`
+- original: `Gap = 0.00070. HIGHEST PRIORITY OPEN DERIVATION.`
+- original: `'status':          'OPEN — highest priority derivation',`
+- original: `Explicit gradient flow from r=1 (inversion fixed point)`
+- original: `toward phi (recursion attractor).`
+- original: `The flow uses the Noether-conserved action to step along`
+- original: `the gradient of the inversion potential.`
+- original: `Step toward φ by the recursion r → 1 + 1/r.`
+
+### `ValaQuenta/modules/inversion/tools.py`
+
+- original: `Version: 0.111`
+- original: `return "0.111"`
+- original: `"different recursion depths. Fixed point r=1 is the horizon. "`
+- original: `return "ESTABLISHED"`
+- original: `display='Horizon rotation pi/2, derived not assumed',`
+- original: `latex=r'\phi = \frac{2\pi_{\mathrm{Basel}}}{4} = \frac{\pi}{2}',`
+- original: `radian_form='phi = (2 * pi_basel) / n_division_algebras(=4, Hurwitz)',`
+- original: `confidence='ESTABLISHED',`
+- original: `display='(I|O) Involution: J_N applied twice',`
+- original: `latex=r'J_N \circ J_N:\; r \mapsto r \quad (\theta \mapsto \theta + \pi)',`
+- original: `radian_form='J_N(J_N(r, theta)) -> (r, theta + pi)',`
+- original: `display='Gradient flow: r=1 to phi attractor',`
+- original: `latex=r'r_{n+1} = r_n - \hbar_{NN} \cdot \nabla V(r_n)',`
+- original: `radian_form='r_{n+1} = r_n - hbar_NN * (r_n - 1/r_n)',`
+- original: `display='phi-crossing step = H/4 = (pi/2) hbar_NN',`
+- original: `radian_form='step = (pi/2) * hbar_NN  [radian-primary form is exact]',`
+- original: `confidence='ESTABLISHED',`
+- original: `display='d* x ln(10) vs A_PI  [OPEN — gap = 0.00070]',`
+- original: `confidence='OPEN',`
+- original: `display='(I|O) unifies four physical horizons',`
+
+### `ValaQuenta/modules/inversion/manifest.json`: `version` 0.111 -> 0.2; `confidence_floor` ESTABLISHED -> THEORETICAL; `status_label` ESTABLISHED -> THEORETICAL:CALCULATED; the summary and the `origin` quote gain the retraction note (the original quoted claim, 'The map J_N: (r,θ) → (1/r, θ+π/2) is an involution whose fixed point r=1 is simultaneously four physical horizons', is kept in the text).
+
+- `ValaQuenta/wiki/inversion.md`: original `**Confidence floor:** ESTABLISHED  `; now `THEORETICAL (was ESTABLISHED until 2026-11-29)`. Original `**Claim:** The map J_N: (r,θ) → (1/r, θ+π/2) is an involution whose fixed point r=1 is simultaneously four physical horizons.`; kept inside `**Claim as recorded (RETRACTED 2026-11-29, ACA-006): …**` with the computed statement beside it. Retraction banner added at the top of this page and of `Ainulindale/wiki/03_inversion_engine.md` (text below kept as written).
+
+### 2026-11-29 · live context file `~/.clauderc_ValaQuenta` block `CTX_INVERSION` (injected every session; mirrored to `ContextPlease/claude/clauderc/`)
+- original (whole block): `export CTX_INVERSION=" inversion -- Inside-Out Inversion Engine (I|O). v0.111. confidence_floor= ESTABLISHED (highest stated floor of any module, despite containing the same open d*-gap problem as everywhere else -- read critically). Defines J_N: (r,theta)->(1/r,theta+pi/2), claimed to underlie 4 physical horizon phenomena. InversionMap class (apply/apply_n/is_involution/ fixed_points/coordinate_regime: ESTABLISHED, genuinely well-defined conformal map, verified). four_horizons(): table of Schwarzschild (ESTABLISHED), Hawking pair production (THEORETICAL), Dirac sea (ESTABLISHED), J_N/Riemann critical-line correspondence (maths.py says ESTABLISHED but tools.py registers code_verified=False, confidence= THEORETICAL for this equation -- tools.py MORE cautious than maths.py here, unusual direction for the flattening pattern). RecursionAttractor (phi-fixed-point recursion; phi_crossing_step claims a numerically- 'confirmed' relation with formal derivation explicitly OPEN; d_star_gap same Open Problem 2, 'highest priority'). GradientFlow (ESTABLISHED, straightforward fixed-point iteration). Also defines an _ObserverSingleton ('the r=0 destination point... cannot accumulate state'). "`
+- now: the block states the computed facts and the retractions (ACA-006).
+- `PtolemyDesktop/wiki/` (12 pages listed in `ValaQuenta/PROPAGATION_LEDGER.md`): a retraction banner inserted under the title; no text removed or replaced.
