@@ -466,3 +466,358 @@ Why: the Clean House pass of `inversion` found a retracted derivation, an identi
 - original (whole block): `export CTX_INVERSION=" inversion -- Inside-Out Inversion Engine (I|O). v0.111. confidence_floor= ESTABLISHED (highest stated floor of any module, despite containing the same open d*-gap problem as everywhere else -- read critically). Defines J_N: (r,theta)->(1/r,theta+pi/2), claimed to underlie 4 physical horizon phenomena. InversionMap class (apply/apply_n/is_involution/ fixed_points/coordinate_regime: ESTABLISHED, genuinely well-defined conformal map, verified). four_horizons(): table of Schwarzschild (ESTABLISHED), Hawking pair production (THEORETICAL), Dirac sea (ESTABLISHED), J_N/Riemann critical-line correspondence (maths.py says ESTABLISHED but tools.py registers code_verified=False, confidence= THEORETICAL for this equation -- tools.py MORE cautious than maths.py here, unusual direction for the flattening pattern). RecursionAttractor (phi-fixed-point recursion; phi_crossing_step claims a numerically- 'confirmed' relation with formal derivation explicitly OPEN; d_star_gap same Open Problem 2, 'highest priority'). GradientFlow (ESTABLISHED, straightforward fixed-point iteration). Also defines an _ObserverSingleton ('the r=0 destination point... cannot accumulate state'). "`
 - now: the block states the computed facts and the retractions (ACA-006).
 - `PtolemyDesktop/wiki/` (12 pages listed in `ValaQuenta/PROPAGATION_LEDGER.md`): a retraction banner inserted under the title; no text removed or replaced.
+
+## 2026-11-28 · TuringStack disambiguation (UDEO = SHA-1; RSA and families; GPI = LLM): replaced and removed lines (Claude Sonnet 5.5)
+
+Why: the author asked for the three methods to be separated throughout the repository. Files moved with `git mv`; the lines below were removed or rewritten in files that stayed or moved (original text in full, up to 300 characters per line). Code moved by splitting (Part 4 of `udeo_poc.py` to `RSA/rsa_zero_divisor_poc.py`; `demo_rsa_laplacian` of `hypercomplex_laplacian.py` to `RSA/rsa_laplacian_demo.py`; the UDEO subsection of the GPI paper and README to `udeo_crypto/extract_from_GPI_paper_2026-11-29.md`) is preserved verbatim at its new path; the map is `TuringStack/LAYOUT_MAP.md`. Lines containing an e-mail address are omitted here.
+
+### `GPI_LLMVulnerability/GPI_WhiteHat_Paper.md`
+
+- original: `### UDEO (User-Defined Envelope Overload) — TuringStack, 2026`
+- original: `**CVE Status:** Submitted to MITRE via legacy submission form 2026-06-08. Confirmation received. Awaiting MITRE evaluation and assignment decision.`
+- original: `**Embargo:** 180-day NIST coordinated disclosure. **Do not publish UDEO before CVE assignment.**`
+- original: `**TuringStack:** `TuringStack/zero_divisor_attack.md` — public repository, theoretical disclosure only.`
+- original: `UDEO is the author's prior identified attack class: zero-divisor attacks on cryptographic`
+- original: `primitives via the sedenion algebra of the Cayley-Dickson tower.`
+- original: `**Summary:** In the sedenion algebra 𝕊 (16-dimensional), there exist pairs (a,b) with a≠0, b≠0`
+- original: `such that a·b = 0. These zero-divisors are structured — 84 directed pairs, 42 classes —`
+- original: `and form a navigable locus. UDEO crafts cryptographic inputs (the "user-defined envelope")`
+- original: `to drive the system's algebraic state toward this locus, causing the invertibility assumptions`
+- original: `of ECC, hash functions, and potentially post-quantum primitives to fail.`
+- original: `**This is a classical attack — no quantum computer required.**`
+- original: `**Affected algorithms (current analysis):**`
+- original: `````
+- original: `Algorithm / System          Status              Notes`
+- original: `─────────────────────────────────────────────────────────────────────`
+- original: `RSA                         INDIRECT            modular arithmetic; boundary exposure`
+- original: `ECDSA / ECDH                DIRECT              ECC relies on division algebra property`
+- original: `P-256, P-384, P-521       UNDER ANALYSIS      Reachability of ZD locus: open question`
+- original: `Curve25519                UNDER ANALYSIS      Montgomery form; ZD adjacency unknown`
+- original: `secp256k1                 HIGH PRIORITY       Bitcoin/Ethereum; efficiency parameters`
+- original: `SHA-1                       POST-HOC EXPLAINED  SHAttered = unknowing ZD event`
+- original: `SHA-256 / SHA-3             UNDER ANALYSIS      Compression state ZD mapping: open`
+- original: `CRYSTALS-Kyber / ML-KEM     OPEN INVESTIGATION  n=256 = T_256 level; NTT ring structure`
+- original: `(FIPS 203, post-quantum)                      Dimensional coincidence warrants formal study`
+- original: `CRYSTALS-Dilithium          OPEN INVESTIGATION  Same ring structure as Kyber`
+- original: `FALCON                      OPEN INVESTIGATION  NTRU lattice; different algebraic profile`
+- original: `Kubernetes (k8s)            INFRASTRUCTURE      All ECDSA P-256 control-plane surfaces`
+- original: `Control plane TLS         DIRECT (via ECC)    kubeadm default = ECDSA P-256`
+- original: `etcd TLS                  DIRECT (via ECC)    Cluster secrets in transit`
+- original: `Service account tokens    INDIRECT (via RSA)  Pre-1.24: no-expiry tokens`
+- original: `Ingress/cert-manager      DIRECT (via ECC)    Let's Encrypt ECDSA by default`
+- original: `````
+- original: `GPI and UDEO are conceptually related (both exploit structural boundaries invisible to`
+- original: `current monitoring) but technically independent. UDEO targets algebraic structure in`
+- original: `cryptographic primitives. GPI targets the representational boundary in LLM safety systems.`
+- original: `The common thread is the sedenion Cayley-Dickson framework — the same mathematical`
+- original: `structure that identifies both attack classes.`
+### `GPI_LLMVulnerability/README.md`
+
+- original: `## Relation to UDEO`
+- original: `UDEO (User-Defined Envelope Overload) in the parent TuringStack directory targets`
+- original: `algebraic structure in cryptographic primitives (ECC, SHA-1) via sedenion zero-divisors.`
+- original: `GPI targets representational space boundaries in LLM safety systems via geometric priors.`
+- original: `Different attack class. Same white-hat principle. Same underlying mathematical framework`
+- original: `(Ainulindale / sedenion Cayley-Dickson tower).`
+### `README.md`
+
+- original: `# UDEO — the Unified Dimensional Entropy Oracle`
+- original: `## The named constants of SHA-1 lie exactly on the zero-divisor boundary of T₃₂`
+- original: `**ORCID:** https://orcid.org/0009-0007-7239-6760`
+- original: `**Disclosure posture:** White hat. SHA-1 is already publicly broken (SHAttered, Stevens et al. 2017); nothing here re-breaks it.`
+- original: `**Nature of this document:** a white paper on one exact algebraic fact — **not** a research paper, and it keeps no history of superseded results.`
+- original: `## The one fact`
+- original: `In the Cayley–Dickson algebra **T₃₂ over GF(2)**, the trace-Laplacian`
+- original: `````
+- original: `Δ(w) = w · 𝟏₃₂        (𝟏₃₂ = 0xFFFFFFFF, the all-ones vector)`
+- original: `````
+- original: `is zero **iff** `w` is nilpotent (`w² = 0`), iff `w` lies on the zero-divisor`
+- original: `nodal line — machine-verified exhaustively at low dimension and over 20 000 random`
+- original: `elements at dim 32. This is exact: it holds for an element or it does not, no`
+- original: `statistics. (Note: `𝟏₃₂` is **not** a global annihilator — for involutory `w`,`
+- original: `including the round constants and `e₀` itself, `w · 𝟏₃₂ = 𝟏₃₂ ≠ 0`. It annihilates`
+- original: `exactly the nilpotents. An earlier write-up's "global annihilator" lemma is`
+- original: `retracted; the theorem stands.)`
+- original: `Feed SHA-1's own constants through it. The **five initialization constants**`
+- original: `(the fractional parts of √2, √3, √5, √7, √11) all land on the boundary; the`
+- original: `**four round constants** land as far from it as the 32-dimensional space allows.`
+- original: `````
+- original: `IV constant   value        Δ(w)         spectral distance   on the locus?`
+- original: `H₀ frac√2   0x67452301   0x00000000   0                   ✓ nilpotent`
+- original: `H₁ frac√3   0xEFCDAB89   0x00000000   0                   ✓ nilpotent`
+- original: `H₂ frac√5   0x98BADCFE   0x00000000   0                   ✓ nilpotent`
+- original: `H₃ frac√7   0x10325476   0x00000000   0                   ✓ nilpotent`
+- original: `H₄ frac√11  0xC3D2E1F0   0x00000000   0                   ✓ nilpotent`
+- original: `round const   value        spectral distance   on the locus?`
+- original: `K₀          0x5A827999   32                  ✗ maximally far`
+- original: `K₁          0x6ED9EBA1   32                  ✗ maximally far`
+- original: `K₂          0x8F1BBCDC   32                  ✗ maximally far`
+- original: `K₃          0xCA62C1D6   32                  ✗ maximally far`
+- original: `````
+- original: `A clean bimodal split, with nothing in between: **the constants that name the`
+- original: `hash's initial state collide onto the zero-divisor locus; the constants that do`
+- original: `its arithmetic sit at the opposite extreme.** This is the name collision. It is`
+- original: `exact and it is reproducible in seconds — `python3 hypercomplex_laplacian.py`.`
+- original: `Reproduce the table directly:`
+- original: ````python`
+- original: `from hypercomplex_laplacian import trace_laplacian`
+- original: `for w in (0x67452301, 0xEFCDAB89, 0x98BADCFE, 0x10325476, 0xC3D2E1F0):`
+- original: `assert trace_laplacian(w)['spectral_dist'] == 0     # every IV nilpotent`
+- original: `for w in (0x5A827999, 0x6ED9EBA1, 0x8F1BBCDC, 0xCA62C1D6):`
+- original: `assert trace_laplacian(w)['spectral_dist'] == 32    # every round const maximal`
+- original: `````
+- original: `## Why it is more than a curiosity`
+- original: `The five IVs are not just individually nilpotent — they span a **null subalgebra**`
+- original: `of T₃₂/GF(2): every self-product `Hᵢ²` and every cross-product `Hᵢ·Hⱼ` annihilates.`
+- original: `Two design choices make this happen and are visible in the constants themselves:`
+- original: `````
+- original: `H₀ ⊕ H₂ = 0xFFFFFFFF = 𝟏₃₂`
+- original: `H₁ ⊕ H₃ = 0xFFFFFFFF = 𝟏₃₂`
+- original: `````
+- original: `so `H₂ = H₀ + 𝟏₃₂` and `H₃ = H₁ + 𝟏₃₂` in GF(2). Then, *because H₀ is itself on the`
+- original: `nodal line* (`H₀·𝟏₃₂ = Δ(H₀) = 0`, since H₀ is nilpotent — not because 𝟏₃₂`
+- original: `annihilates everything),`
+- original: `````
+- original: `H₀·H₂ = H₀·(H₀ + 𝟏₃₂) = H₀² + H₀·𝟏₃₂ = 0 + 0 = 0`
+- original: `````
+- original: `and the remaining cross-products are machine-verified. ("Null subalgebra," not`
+- … and 41 more removed lines (in `git show` of the commit)
+### `RSA/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md`
+
+- original: `in `udeo_poc.py`) revealed the 5-pair sample was a biased minority class.`
+### `RSA/RSA_DEMO.py`
+
+- original: `ainulindale_engine.modules.udeo_crypto.RSA_DEMO`
+- original: `udeo_poc.py) show anything at toy`
+- original: `Simplified Hyperwebster mapping, generalised from udeo_poc.py's`
+- original: `map_prime_to_sedenion() to arbitrary CD dimension.`
+- original: `(e_i+e_j) pairs udeo_poc.py's own zero-divisor search uses), but now`
+- original: `Reproduces udeo_poc.py's private_key_degeneration_demo() mechanism —`
+- original: `'note': 'This reproduces the already-published udeo_poc.py mechanism at toy scale. '`
+### `RSA/fermat_sedenion_test.py`
+
+- original: `Uses the CayleyDickson class from udeo_poc if available,`
+- original: `from udeo_poc import CayleyDickson`
+### `RSA/pqc_nshape_engine.py`
+
+- original: `Addresses Section 7.3 of the UDEO paper:`
+### `TODO.md`
+
+- original: `# TuringStack — TODO`
+- original: `**Repository:** https://github.com/michaelrendier/TuringStack`
+- original: `**Purpose:** UDEO crypto vulnerability, exploit development, and the Noether-Wiles`
+- original: `theoretical mathematics (D15 scope — same sedenion zero-divisor algebraic structure).`
+- original: `## 1. UDEO CVE / Embargo`
+- original: `- [x] CVE submitted 2026-06-08 via MITRE CVE submission portal`
+- original: `- [ ] Watch for CVE ID assignment email. On receipt:`
+- original: `- Update UDEO paper with CVE ID in §1 and acknowledgements`
+- original: `- Submit to arXiv (cs.CR + math.NT cross-list)`
+- original: `- Notify IACR for Crypto 2027 submission window (180-day NIST embargo from CVE submission)`
+- original: `- [ ] GPI-1 (Geometric Prior Injection) 90-day embargo expires 2026-09-17`
+- original: `Review GPI_LLMVulnerability/ for publication readiness before embargo lift.`
+- original: `## 2. D15 — Noether-Wiles Theoretical Scope`
+- original: `*The D15 theoretical mathematics belongs here because the algebraic structure (sedenion*`
+- original: `*zero-divisors, Noether currents, Modularity) is the same structure as the UDEO exploit.*`
+- original: `### 2.1 Core Identity`
+- original: `- [ ] Formal identity table: Noether notation → Wiles notation → H_hat_RB notation`
+- original: `Three columns, same equations. The Noether current ∂_μJ^μ = 0 ↔ modularity condition`
+- original: `↔ J_red × J_blue = e^{-E} (CONSERVED for all σ — NR5, 2026-06-17 engine result).`
+- original: `- [ ] FLT as one-line Noether corollary`
+- original: `If xⁿ+yⁿ=zⁿ (n>2): Frey curve → Galois representation with no modular form`
+- original: `= symmetry with no conserved current = Noether's theorem forbids. QED.`
+- original: `Verify this is logically complete without additional machinery.`
+- original: `### 2.2 Fermat-Riemann Duality`
+- original: `- [ ] State Fermat-Riemann duality as a formal theorem`
+- original: `Fermat negative space (prime incompressibility, ∇·u=0) = Riemann negative space`
+- original: `(zero geometry, spectral side). Same holes. Same primes. Dual descriptions.`
+- original: `- [ ] Derive σ=½ as conserved Noether charge`
+- original: `Symmetry: Fermat-Riemann duality transformation`
+- original: `Conserved charge: σ=½ (the critical line IS the conserved charge)`
+- original: `Wiles proved the symmetry exists. D15 identifies the charge.`
+- original: `- [ ] Hecke = Noether algebraic identity`
+- original: `Show Hecke algebra T is a Noetherian ring.`
+- original: `Show Hecke operators T_p correspond to prime terms p^{-σ} in H_hat_RB.`
+- original: `Hecke eigenvalues = Euler product coefficients = explicit H_hat_RB → Wiles bridge.`
+- original: `### 2.3 Spectral Residue of BAO — Null Result (stays in data)`
+- original: `- [x] D15 DESI BAO prediction FAILED: residuals O(1-5%), not O(24%).`
+- original: `d* is NOT a ~24% offset in BAO distance measurements.`
+- original: `d* governs sedenion algebra threshold — not cosmological BAO scale. Overreach.`
+- original: `Failed prediction stays in data. Integrity rule: full stop.`
+- original: `- [ ] Investigate where Noether-Wiles coupling manifests astrophysically`
+- original: `σ=½ fraction conserved at 22% from z=1100 (WMAP) to z=0 (Gaia) — this IS the coupling.`
+- original: `The conservation is real. It appears as a count fraction, not a distance-scale offset.`
+- original: `- [ ] Check CMB bispectrum / non-Gaussianity for d* signature`
+- original: `BAO scale test was wrong. Higher-order CMB statistics may still carry the d* signal.`
+- original: `### 2.4 Monster Group and Yang-Mills`
+- original: `- [ ] Monster group action on σ=½ surface`
+- original: `Pre-Bang state = Monster-symmetric. σ=½ breaking → 20 Happy Family subgroups survive.`
+- original: `Standard Model = Monster after σ=½ symmetry breaking.`
+- original: `Golay [24,12,8] → M24 → Leech → Monster → Moonshine chain: verify each link.`
+- original: `- [ ] GAP > 0 → Yang-Mills mass gap: formal proof`
+- original: `Non-associativity of 𝕆 → d* < 1/4 (established) → GAP = OMEGA_ZS − d*·ln10 > 0 (proven).`
+- original: `Write as a formal derivation chain. Clay Millennium Prize answer.`
+- original: `- [ ] Group structure of the 12 all-odd ZD constellations (prime-sector zero-divisor pairs)`
+- original: `NR1 (2026-06-17): 84 ZD pairs = 72 bridge pairs + 12 all-odd constellations.`
+- original: `The 12 constellations couple two prime pairs in ZD tension. What group do they generate?`
+- original: `## 3. UDEO Technical Targets`
+- original: `- [ ] Verify {4, 8, 4} invariant subspace split across all 42 canonical ZD classes`
+- original: `Not just canonical (e₁+e₁₀)/√2 — run `ValaQuenta/zero_lattice_operator.py` across all 42.`
+- original: `Singular values: [0×4, 1×8, √2×4]. Confirm √2 is exact (matches GAP = 1/(1000√2)).`
+- … and 8 more removed lines (in `git show` of the commit)
+### `references/rsa/logistic_bifurcation_RSA.md`
+
+- original: `Surfaced by `udeo_crypto/RSA_DEMO.py`: every multi-scale / spectral`
+### `udeo_crypto/hypercomplex_laplacian.py`
+
+- original: `# ─────────────────────────────────────────────────────────────────────────────`
+- original: `# DEMO: RSA FACTOR PAIRS — MOTION CORRELATION`
+- original: `# ─────────────────────────────────────────────────────────────────────────────`
+- original: `def demo_rsa_laplacian():`
+- original: `print()`
+- original: `print("═"*70)`
+- original: `print("  RSA FACTOR PAIRS — MOTION CORRELATION IN ZD SPACE")`
+- original: `print("═"*70)`
+- original: `print()`
+- original: `print("  Hypothesis: factor pairs (p, q) of N=p*q have HIGHER ZD correlation")`
+- original: `print("  than random non-factor pairs at the same scale.")`
+- original: `print("  The hypercomplex Laplacian reveals this motion — invisible otherwise.")`
+- original: `print()`
+- original: `import random`
+- original: `random.seed(42)`
+- original: `rsa_pairs = [`
+- original: `(7, 11, 'N=77'),`
+- original: `(53, 61, 'N=3233'),`
+- original: `(101, 151, 'N=15251'),`
+- original: `(257, 263, 'N=67591'),`
+- original: `(1009, 1013, 'N=1022117'),`
+- original: `]`
+- original: `print(f"  FACTOR PAIRS:")`
+- original: `print(f"  {'p':>6}  {'q':>6}  {'corr':>8}  {'match':>6}  Note")`
+- original: `print("  " + "─"*55)`
+- original: `factor_corrs = []`
+- original: `for p, q, note in rsa_pairs:`
+- original: `c = zd_correlation(p, q)`
+- original: `factor_corrs.append(c['correlation'])`
+- original: `print(f"  {p:>6}  {q:>6}  {c['correlation']:>+8.4f}  "`
+- original: `f"{str(c['motion_match']):>6}  {note}")`
+- original: `# BUG FIX (2026-07-21): the old baseline was r1=p+2*randint, r2=q+2*randint --`
+- original: `# a small perturbation of the SAME p,q under test, not an independent null.`
+- original: `# For these tiny primes that near-duplicate leaks the real pair's structure`
+- original: `# into the "random" control, which is why the old signal came out negative/`
+- original: `# wrong-direction. Draw genuinely independent primes instead.`
+- original: `def _sieve(n):`
+- original: `s = [True] * (n + 1); s[0] = s[1] = False`
+- original: `for i in range(2, int(n**0.5) + 1):`
+- original: `if s[i]:`
+- original: `for j in range(i*i, n+1, i):`
+- original: `s[j] = False`
+- original: `return [i for i, v in enumerate(s) if v]`
+- original: `_test_primes = set(p for p, q, _ in rsa_pairs) | set(q for p, q, _ in rsa_pairs)`
+- original: `_pool = [p for p in _sieve(2000) if p not in _test_primes]`
+- original: `print()`
+- original: `print(f"  RANDOM NON-FACTOR PAIRS (baseline, independent primes):")`
+- original: `print(f"  {'r1':>6}  {'r2':>6}  {'corr':>8}  {'match':>6}")`
+- original: `print("  " + "─"*40)`
+- original: `rand_corrs = []`
+- original: `for _ in rsa_pairs:`
+- original: `r1, r2 = random.sample(_pool, 2)`
+- original: `c = zd_correlation(r1, r2)`
+- original: `rand_corrs.append(c['correlation'])`
+- original: `print(f"  {r1:>6}  {r2:>6}  {c['correlation']:>+8.4f}  {str(c['motion_match']):>6}")`
+- original: `mean_factor = sum(factor_corrs) / len(factor_corrs)`
+- original: `mean_random = sum(rand_corrs) / len(rand_corrs)`
+- original: `print()`
+- original: `print(f"  Mean factor-pair correlation:  {mean_factor:+.4f}")`
+- original: `print(f"  Mean random-pair correlation:  {mean_random:+.4f}")`
+- … and 10 more removed lines (in `git show` of the commit)
+### `udeo_crypto/sha1_demonstration.md`
+
+- original: `# RSA private key degeneration (Section 4)`
+### `udeo_crypto/sha1_zero_divisor_demo.py`
+
+- original: `sha1_zero_divisor_demo.py — the RSA demo's methodology, reframed onto SHA-1.`
+- original: `RSA_DEMO.py's discipline: given only public information, does a`
+- original: `zero-divisor/geometric mechanism single out the true hidden value against`
+- original: `a control population of equally-plausible wrong ones, scored by percentile`
+- original: `rank, verified on an independent sample, checked for artifact-ness? Every`
+- original: `RSA method that got this treatment came back at chance except one identity`
+- original: `unrelated to sedenions (see udeo_crypto/RSA_DEMO.py).`
+- original: `This file applies the SAME discipline to SHA-1 instead of RSA, per Cody's`
+- original: `direction: "reframe the goal to SHA-1 not RSA."`
+- original: `TOY SCALE, SAME PHILOSOPHY AS THE RSA DEMO'S TOY KEYS:`
+- original: `here (that's the whole reason SHAttered took 9.2e18 evaluations). Toy RSA`
+- original: `used small real primes instead of RSA-2048; this uses the REAL, FULL`
+- original: `print("  SHA-1 ZERO-DIVISOR DEMO — RSA demo's control-scoring methodology,")`
+- original: `print("  reframed onto SHA-1 (Cody's direction, 2026-07-17)")`
+- original: `print(f"  brute-force tractability, same role as small p,q in the RSA demo's toy keys)")`
+### `udeo_crypto/sha1_zero_divisor_engine.py`
+
+- original: `not (same shape of miss as RSA_DEMO.py's Method 1). The`
+### `udeo_crypto/udeo_poc.py`
+
+- original: `User-Defined Envelope Overload: SHA-1 and RSA via Sedenion / Trigintaduonion`
+- original: `Three demonstrations:`
+- original: `3. RSA private key removal via zero-divisor degeneration`
+- original: `The RSA degeneration mechanism is real. A polynomial-time attack implementation`
+- original: `# ============================================================================`
+- original: `# PART 4 — RSA PRIVATE KEY REMOVAL VIA ZERO-DIVISORS`
+- original: `# ============================================================================`
+- original: `def rsa_keygen(p: int, q: int, e: int) -> dict:`
+- original: `"""Generate RSA key components."""`
+- original: `n       = p * q`
+- original: `phi_n   = (p-1) * (q-1)`
+- original: `assert math.gcd(e, phi_n) == 1, "e must be coprime to φ(n)"`
+- original: `d       = pow(e, -1, phi_n)`
+- original: `return {'p': p, 'q': q, 'n': n, 'phi_n': phi_n, 'e': e, 'd': d}`
+- original: `def map_prime_to_sedenion(p: int, s16: CayleyDickson) -> list:`
+- original: `"""`
+- original: `Map prime p to a sedenion element via the Hyperwebster prime hash.`
+- original: `The Hyperwebster assigns each word (including integers) to a Riemann`
+- original: `zero address. Primes map to their natural sedenion basis positions`
+- original: `via their index in the prime sequence.`
+- original: `For demonstration: use p's residues mod 16 to determine sedenion coordinates.`
+- original: `This is a simplified version of the full Horner bijection mapping.`
+- original: `The full mapping uses: E = hash(str(p)) → Riemann zero index.`
+- original: `"""`
+- original: `# Simplified Hyperwebster mapping: p → sedenion element`
+- original: `# Full implementation would use the Horner bijection from hyperwebster.py`
+- original: `coords = [0.0] * 16`
+- original: `# Place weight at position (p mod 16) with amplitude related to prime index`
+- original: `prime_idx = p % 16`
+- original: `coords[prime_idx] = 1.0`
+- original: `# Secondary weight from p's residue pattern`
+- original: `secondary = (p * 7 + 3) % 16`
+- original: `coords[secondary] += 0.5`
+- original: `# Normalise`
+- original: `norm = math.sqrt(sum(c*c for c in coords))`
+- original: `if norm > 0:`
+- original: `coords = [c/norm for c in coords]`
+- original: `return coords`
+- original: `def private_key_degeneration_demo(key: dict, s16: CayleyDickson) -> dict:`
+- original: `"""`
+- original: `Show how the RSA private key equation degenerates at zero-divisor boundaries.`
+- original: `RSA private key equation: e · d ≡ 1 (mod φ(n))`
+- original: `In sedenion coordinates: e_s · d_s must NOT be a zero-divisor pair.`
+- original: `If the sedenion embeddings of e and d accidentally fall near the`
+- original: `zero-divisor locus, the private key equation becomes:`
+- original: `e_s · d_s ≈ 0  (near zero-divisor)`
+- original: `which would mean the 'inverse' d is not unique — multiple values of d`
+- original: `produce the same algebraic effect. The private key is not uniquely`
+- original: `determined by the public key in this degenerate regime.`
+- original: `This is the 'removal of the private key from the equation':`
+- original: `the algebraic structure that should determine d uniquely has`
+- original: `collapsed at the zero-divisor boundary.`
+- original: `"""`
+- original: `p_s = map_prime_to_sedenion(key['p'], s16)`
+- original: `q_s = map_prime_to_sedenion(key['q'], s16)`
+- original: `e_s = map_prime_to_sedenion(key['e'], s16)`
+- original: `d_s = map_prime_to_sedenion(key['d'], s16)`
+- original: `n_s = s16.multiply(p_s, q_s)   # n = p·q in sedenion algebra`
+- original: `# Check: is p_s · q_s = 0? (would mean n degenerates in 𝕊)`
+- original: `pq_is_zd  = s16.is_zero(n_s)`
+- … and 118 more removed lines (in `git show` of the commit)
+### `wiki/udeo/SHA1-Real-Collision-Geometry-2026-07-17.md`
+
+- original: `commands — reproducible from `shattered_data/`).`
+- original: `**Data:** `shattered_data/shattered-1.pdf`, `shattered_data/shattered-2.pdf``
+- original: `phenomenon (§3) — same shape of miss as `RSA_DEMO.py`'s Method 1.`
