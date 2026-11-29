@@ -855,3 +855,13 @@ Now: the same text is kept in the source under RETRACTED banners; the live conte
 - manifest / wiki: `Four are ESTABLISHED; Navier-Stokes and Langlands are THEORETICAL and say so.` and `A dropout is a result that falls out of the chain without being inserted: onset residual, H=xp, Noether conservation, BSD.`
 Now: the same text is kept in the source under RETRACTED banners except the lines corrected live (the tower's closest hypothesis, the decade line, the gap signal, the BSD typed row, the T_Planck formula) whose originals are above.
 
+### 2026-11-29 · `ValaQuenta/modules/oblique_gear` (ACA-009), original wording as it stood
+- `full_report`: `'black_hole_side': {... 'status': 'ESTABLISHED — 2026-06-17'}`; `'galaxy_side': {... 'sparc_confirmation': 'mean d_ratio 0.249 vs prediction 0.246, p=0.794, 175 galaxies', 'status': 'ESTABLISHED — confirmed against SPARC'}`.
+- module docstring: `Galaxy side: v(r) = v_flat * (2/pi) * arctan(r/r_t), r_t = d* * R_max, confirmed against 175 SPARC galaxies (galactic_cavity.py, mean 0.249 vs prediction 0.246, p=0.794).` and `Version: 0.1 -- first build, one honest negative result.`; `RESULT (computed, sympy-verified): REFUTED as stated.`
+- `crank_vs_galaxy_tangent_check`: `'verdict': 'REFUTED AS STATED — real ~3.836 deg gap, not a rounding artifact'` (now `DATA POINT: …`; the old text is the key `verdict_before_2026_11_29`).
+- tools / manifest: `h_rb_hat's Witches Hat half-angle, ESTABLISHED 2026-06-17`; `(galactic_cavity.py, SPARC-confirmed p=0.794)`; `REFUTED as stated -- a real ~3.84 degree gap`; display `17.657 deg vs 13.820 deg — REFUTED, real ~3.84 deg gap`.
+- `ValaQuenta/galactic_cavity.py`: `Both confirmed against SPARC 97-galaxy high-quality sample.` and `Confirmed against SPARC data: mean 0.249 vs prediction 0.246, p=0.794.` (kept in place under RETRACTED labels).
+- wiki: `P1 (r_t = d* × r_max_bar) confirmed against SPARC 97-galaxy sample` (`galactic_cavity.md`, `results_at_a_glance.md`; kept, labelled); `Ainulindale/wiki/CS_SIGMA_EVALUATION.md`: `p=0.794 means FAIL TO REJECT H₀ — the data is consistent with d*. High p is confirmation here, not weakness.` (kept, labelled, note added).
+- `~/.clauderc_ValaQuenta` CTX_OBLIQUE_GEAR: `REFUTED as stated: 3.8364 deg gap … 6 equations.`
+Now: the same text is kept in the source under RETRACTED banners (the verdict wording changed to DATA POINT); the live context block says what is computed.
+

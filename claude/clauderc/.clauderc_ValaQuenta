@@ -1558,11 +1558,16 @@ what is measurable.
 
 # ── Added 2026-09-28 (ValaQuenta public-release pass). Facts below were read from the manifests/wiki/code and run.
 export CTX_OBLIQUE_GEAR="
-oblique_gear -- The Oblique Gear across scale (black hole / galaxy). v0.1. confidence_floor=OPEN, label
-OPEN:CALCULATED. Tests whether the crank angle arctan(d*)=13.8203 deg (h_rb_hat) equals the tangent angle of the galaxy
-Stokes-drift curve (2/pi)atan(r/r_t) at r=r_t (17.6568 deg). REFUTED as stated: 3.8364 deg gap. Matching radius
-x=sqrt(2/(pi d*)-1)=1.26011 (nearest cbrt(2)=1.25992, not significant). Survives: shared d*, shared arctan kinship.
-6 equations. Wiki page created 2026-09-28. Born 2026-09-26 from FourthAgePapers/ChiralityBlackHole (claim 2).
+oblique_gear -- The Oblique Gear across scale (black hole / galaxy). v0.2 (Clean House 2026-11-29, ACA-009). confidence_floor=OPEN, label OPEN:CALCULATED.
+Tests whether the crank angle arctan(d*)=13.8203 deg (h_rb_hat; arithmetic on the typed d*, the Witches Hat half-angle reading is a CLAIM) equals the tangent
+angle of the galaxy Stokes-drift curve (2/pi)atan(r/r_t) at r=r_t (17.6568 deg): a DATA POINT, 3.8364 deg apart = 142 x the angle that the rounding of d* gives
+(was worded REFUTED). Matching radius x=sqrt(2/(pi d*)-1)=1.26011; the cbrt(2) near match (1.9e-4) is inside the movement of x under the rounding of d* (2.1e-3).
+RETRACTED (kept, labelled; originals in ContextPlease/INFRACTIONS.md): 'galaxy side ESTABLISHED, confirmed against SPARC, mean 0.249 vs 0.246, p=0.794, 175
+galaxies': the number reproduces (N=97, Q=1, baryonic fraction v_bar^2/v^2 over the outer 3 points, M/L 0.5) but follows the assumed stellar M/L (0.154 at 0.2,
+0.407 at 1.0; 0.246 at M/L=0.4905), its 95% interval [0.226, 0.272] holds 1/4 and 1/phi^3, Q=2 gives 0.299, and the prediction's form was changed after the
+data. The arctan profile itself fits SPARC (BIC beats NFW in 153 of 175; witches-hat DM_GalacticCavity). Real-world example in the engine: a Wankel gear (ring
+radius 3E on a pinion 2E: 1 rotor turn per 3 shaft turns, checked by moving the mechanism) and a helix angle measured from lead against a design angle inside a
+tolerance (gauge_check). 13 equations; 18 tests (SPARC tests skip without the data; set SPARC_DIR).
 "
 export CTX_SPECTRAL_PRIMES="
 spectral_primes -- Spin / wobble decomposition of the Riemann-Siegel theta-spiral. v0.1. confidence_floor=OPEN.
