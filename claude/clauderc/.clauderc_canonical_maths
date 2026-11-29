@@ -1821,7 +1821,7 @@ under the matching @RCVQ_<NAME>. Reference here; history there.
 #   * Engine: SedenionFactoralRelativity/engine/lineage.py, relations G1-G6
 #     (20/20). Owner's-manual writeup: Ainulindale/README.md section 20 and
 #     wiki/92_ring_theory_spine.md. History/refutation of the annihilator lemma:
-#     TuringStack/UDEO_Cryptographic_Vulnerability.md section 4.2 (retraction).
+#     TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md section 4.2 (retraction).
 # ----------------------------------------------------------------------------
 #
 # FRACTAL BLOCK BUILT 2026-08-22 (SedenionFactoralRelativity/engine/lineage.py,

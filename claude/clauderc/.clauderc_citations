@@ -344,7 +344,7 @@ QUEUED | R. de Marrais, "The 42 Assessors and the Box-Kites They Fly On" (2000, 
 QUEUED | M. Stevens, E. Bursztein, P. Karpman, A. Albertini, Y. Markov, "The first collision for full SHA-1" (CRYPTO 2017) ; shattered.io
   | real collision files used for the schedule differential
   | wiki 81
-  | files are in TuringStack/shattered_data (hash 38762cf7...); paper not downloaded
+  | files are in TuringStack/udeo_crypto/shattered_data (hash 38762cf7...); paper not downloaded
 QUEUED | Nick Lucid (The Science Asylum), "Quantum Superposition, Explained Without Woo Woo" (Nov 2021)
   | the two-positive-axes vector picture behind the sigma-expansion question
   | wiki 76

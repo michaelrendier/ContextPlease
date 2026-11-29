@@ -75,7 +75,7 @@ in the canonical file itself.
 
 **The Laplacian/Zero-Tree conflation, caught by Cody not by Claude
 checking first (see [[project_udeo_translator_vs_exploit]] for the fuller
-memory entry):** `TuringStack/hypercomplex_laplacian.py` (trace-Laplacian,
+memory entry):** `TuringStack/udeo_crypto/hypercomplex_laplacian.py` (trace-Laplacian,
 Chladni nodal-line visualization, exact per-element GF(2) bitwise product
 test `t32_mul(w,w)==0`) and `AbrikosovTree/engine/telperion_engine.py`
 (the Zero Tree, continuous float/n-ball-volume CD tower, `is_zd` = a

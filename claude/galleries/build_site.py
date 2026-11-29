@@ -10,7 +10,7 @@ HEAD = {"Ainulindale": f"{SG}/Gemini_Generated_Image_Ainulindale_Conjecture_1mb.
         "RiemannHypothesisProof": f"{SG}/Gemini_Generated_Image_Riemann_Proof_1mb.png", "SedenionSpectralRelativity": f"{SG}/Gemini_Generated_Image_Sedenion_1mb.png",
         "ValaQuenta": f"{SG}/Gemini_Generated_Image_SMMIP_1mb.png", "UniversalSynth": f"{SG}/Gemini_Generated_Image_UniversalSynth_1mb.png",
         "VAPMIP": f"{SG}/Gemini_Generated_Image_VAPMIP_corrected.png", "BulletCluster": f"{ROOT}/BulletCluster/Gemini_Generated_Image_Bulletcluster_social.png",
-        "TuringStack": f"{ROOT}/TuringStack/Gemini_Generated_Image_Breaking_Enigma.png", "AbrikosovTree": f"{SG}/Gemini_Generated_Image_zero-tree-images.png"}
+        "TuringStack": f"{ROOT}/TuringStack/udeo_crypto/Gemini_Generated_Image_Breaking_Enigma.png", "AbrikosovTree": f"{SG}/Gemini_Generated_Image_zero-tree-images.png"}
 GAL = {"AbrikosovTree": [("Abrikosov Atlas Gallery", "image_gallery/Abrikosov_Atlas_Gallery.html")], "Ainulindale": [("Ainulindalë Gallery", "image_gallery/Ainulindale_Gallery.html")],
        "RiemannHypothesisProof": [("Riemann–Fermat Atlas Gallery", "image_gallery/Riemann_Fermat_Atlas_Gallery.html")], "GenerationalLineage": [("Generational Lineage Gallery", "image_gallery/Generational_Lineage_Gallery.html")],
        "SedenionSpectralRelativity": [("Sedenion Spectral Relativity Gallery", "image_gallery/Sedenion_Spectral_Relativity_Gallery.html"), ("Equation Space Gallery", "EquationSpace/gallery/equation_space_gallery.html")],

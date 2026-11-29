@@ -806,7 +806,7 @@ just reported as 'working'. One proven ESTABLISHED-tier classical result
 (d = e mod 4, elementary number theory, unrelated to sedenions) plus
 several OPEN/CONJECTURE-tier sedenion/zero-divisor mechanisms, NONE of
 which recover d from (n,e) alone. See TuringStack/wiki/RSA-Key-Recovery-
-Attempts-2026-07-09.md and TuringStack/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md
+Attempts-2026-07-09.md and TuringStack/RSA/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md
 for full detail. Files: maths.py (renamed from UDEO_RSA_DEMO.py 2026-09-28), tools.py, __init__.py.
 "
 
@@ -1233,7 +1233,7 @@ Routes with orbit/path/none inputs: oscillator_period, jacobi_conjugate_point (L
 export CTX_EMERGER="
 emerger -- The Emerger (Sedenion Bracketing & Firing Order). v0.1 (2026-09-01).
 confidence_floor=THEORETICAL. Pure Python 3, Fraction throughout. First-pass
-prototype: TuringStack/the_emerger.py.
+prototype: TuringStack/references/the_emerger.py.
 
 WHAT: a dynamic permutative bracketer. e_0 (real) is the FIXED ANCHOR -- the
 tilt to the i axis -- never bracketed; every imaginary group is paired against

@@ -821,3 +821,6 @@ Why: the author asked for the three methods to be separated throughout the repos
 - original: `commands — reproducible from `shattered_data/`).`
 - original: `**Data:** `shattered_data/shattered-1.pdf`, `shattered_data/shattered-2.pdf``
 - original: `phenomenon (§3) — same shape of miss as `RSA_DEMO.py`'s Method 1.`
+
+### 2026-11-29 · path pointers rewritten after the TuringStack reorganisation
+Only the path part of strings `TuringStack/<old path>` changed (old → new: `TuringStack/LAYOUT_MAP.md`); no claim text was altered. Files: see `ValaQuenta/PROPAGATION_LEDGER.md`, section "TuringStack reorganised". Live context files changed: `~/.clauderc_context`, `~/.clauderc_context_2`, `~/.clauderc_citations`, `~/.clauderc_canonical_maths`, `~/.clauderc_ValaQuenta` (mirrored to `ContextPlease/claude/clauderc/`).
