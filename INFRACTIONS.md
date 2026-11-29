@@ -865,3 +865,13 @@ Now: the same text is kept in the source under RETRACTED banners except the line
 - `~/.clauderc_ValaQuenta` CTX_OBLIQUE_GEAR: `REFUTED as stated: 3.8364 deg gap … 6 equations.`
 Now: the same text is kept in the source under RETRACTED banners (the verdict wording changed to DATA POINT); the live context block says what is computed.
 
+
+### 2026-11-29 · `ValaQuenta/modules/angular_rank` (ACA-010), original wording as it stood
+- module docstring, `__init__`, wiki, notebook, tools description: `Question 3 is the internal/external discriminator, and question 1 is the cetacean stress test. THEY ARE THE SAME MEASUREMENT. One instrument, two applications` (also `THEY ARE ONE MEASUREMENT.`, `with ONE measurement.`, `Same measurement both times.`).
+- `null_occupancy`, `null_occupancy_baseline`, wiki, notebook, tools: `A raw fraction near 0.25 is therefore EVIDENCE OF NOTHING. Report the excess over this baseline, never the raw fraction -- the same rule as "read the z-score, never the raw r".`
+- `null_occupancy`: `'reportable': frac > base` (now `reportable_before_2026_11_29`; `reportable` is p < 0.05 under Beta(2n, 6n)); docstring `A result near zero is AMBIGUOUS: either there is no external signal, or the ear is wired *through* L_a`.
+- `CALIBRATION['phonetic_face']['note_']`: `the only existing construction with real angular content`; notebook and wiki: `The phonetic face is the only existing construction with real angular content: 0.402 (Phase 27.2).`
+- `datum` docstring: `a single changed element is visible`.
+- tools description and manifest summary: `THEY ARE ONE MEASUREMENT`, `a raw fraction near 0.25 is evidence of NOTHING and only the excess is reportable`; `confidence_floor` ESTABLISHED, statuses ESTABLISHED on `embed_log_bands`, `bearing`, `null_space` and others.
+- `~/.clauderc_ValaQuenta` CTX_ANGULAR_RANK: `ONE measurement`, `EVIDENCE OF NOTHING`, `confidence_floor=ESTABLISHED for the instrument`, `Calibration is EMBEDDING-SPECIFIC` (kept).
+Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.

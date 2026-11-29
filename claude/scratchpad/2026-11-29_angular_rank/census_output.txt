@@ -1,0 +1,20 @@
+C1 own-CD vs box_kite L_a max diff 0.0 (same matrix => same table; sign convention may differ)
+C1 own-CD singular values rounded [1.414214, 1.414214, 1.414214, 1.414214, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0]
+C1 own-CD counts sqrt2/1/0: 4 8 4
+C1 is it a ZD? a*b=0 for some b in kernel: 5.551115123125783e-17
+C1 nullity census over all e_i +/- e_j (i<j, imaginary): {0: 126, 4: 84}
+C2 antisymmetry |L + L^T|max: 0.0  energy of L_a x in ker(L_a) / total: 1.7841499366389176e-32
+C3 identical vectors in kernel: residual, excess = (0.0, 0.7500000000000002)
+C3 isotropic outside kernel:    residual, excess = (0.9308354432085075, -0.25)
+C3 isotropic:                   residual, excess = (0.9484520552535749, -0.004012569434345886)
+C4 false-positive rate of reportable on isotropic noise: [(5, 0.0435), (20, 0.0485), (100, 0.061)]
+C4 with the Beta(2n,6n) null at alpha=0.05: [(5, 0.051), (20, 0.056), (100, 0.0495)]
+C5 n=3: mean 0.24814 (0.25), sd 0.08556, Beta sd 0.08660
+C5 n=20: mean 0.24976 (0.25), sd 0.03378, Beta sd 0.03413
+C5 n=200: mean 0.24972 (0.25), sd 0.01087, Beta sd 0.01082
+C6 phonetic residual: 23 words 0.3852 (page 0.4020), all 123455 entries 0.3104
+C6 nulls at n=23, dim 16: isotropic 0.9478, uniform[0,1] 0.4770, column-shuffled phonetic 0.3852 (sd 0.0038)
+C6 phoneme features per word: dim used 16 of 16
+C7 stamp after +1e-13 on one element equal? False | +1e-9: False
+C8 exponential-power spectra via embed_log_bands: residual 0.026756224861609182  kernel fraction 0.48597695863151313 (isotropic 0.25)
+C8 all entries nonnegative: True min cos between two embedded vectors 0.9956666421456142

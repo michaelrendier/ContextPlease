@@ -85,70 +85,53 @@
 # ============================================================================
 
 export CTX_ANGULAR_RANK="
-angular_rank -- The 16D Oscilloscope (Angular Rank). v0.1 (2026-08-15).
-confidence_floor=ESTABLISHED for the instrument; THEORETICAL for the
-provenance application (the wiring it depends on is unverified).
+angular_rank -- The 16D Oscilloscope (Angular Rank). v0.2 (Clean House 2026-11-29, ACA-010; v0.1 2026-08-15).
+confidence_floor=THEORETICAL. ESTABLISHED:CALCULATED for the algebra (the {4,8,4} split, antisymmetry of L_a, the exact
+isotropic baseline); THEORETICAL:CALCULATED for the readings, the calibration and the provenance application.
 
-WHAT IT IS: one measurement answering two questions about any signal embedded
-in the 16 sedenion dimensions, without knowing its language, meaning, or author.
-  1. ANGULAR CONTENT  how much direction survives once the common mode is
-     removed. Scalar address 0.0000 / char encoder 0.0002 / phonetic face
-     0.4020 (Phase 27.2). A scalar is magnitude with no direction -- text
-     entering 0_RB as one scalar lands on e0 and scores exactly 0.
-  2. NULL OCCUPANCY   energy landing in ker(L_a), the 4 dimensions a zero
-     divisor annihilates. The internal channel is a functional of its own
-     state and CANNOT emit there. This is the internal/external provenance
-     test. Same measurement as (1).
+WHAT IT IS: three numbers read from one frozen datum of a signal embedded in the 16 sedenion dimensions, without knowing
+its language, meaning or author:
+  1. ANGULAR RESIDUAL   direction left after the common mode. Scalar address 0.0000 (by construction), char encoder
+     0.0002, phonetic face 0.4020 as quoted (re-measured 2026-11-29: 0.3852 on the page's 23 words, 0.3104 over 123,455
+     CMUdict entries).
+  2. OCCUPANCY / RANK   which of the 16 dimensions are populated.
+  3. KERNEL OCCUPANCY   energy landing in ker(L_a), the 4 dimensions a zero divisor annihilates.
+!! RETRACTED 2026-11-29: 'questions 1 and 3 are the same measurement'. They are independent (identical vectors in the
+kernel: residual 0, excess +0.75; isotropic field outside the kernel: residual 0.93, excess -0.25).
 
-!! WHY IT EXISTS -- THE HALTING STRUCTURE. From inside the monad the function
-scope and the equation being processed are the SAME OBJECT; it is code all the
-way down. A decider D(x) -> internal|external can be diagonalised. Provenance
-is UNDECIDABLE from the signal, so it must be CARRIED from the port, never
-re-derived. The scope is not a display -- it is a RANK TEST, and it does not
-diagonalise because the machine is never asked to decide anything.
+!! TWO NULLS FOR TWO QUESTIONS (measured). 'Is it purely internal?' null = 0: L_a is antisymmetric, so an internal output
+L_a x has kernel energy 1.5e-32; a fraction of 0.25 REFUTES 'purely internal'. 'Is the external signal concentrated in
+the kernel?' null = 4/16 = 0.25 (exact for isotropic Gaussian rows: the fraction is Beta(2n, 6n); null_occupancy gives
+p_value_isotropic). RETRACTED: 'a raw kernel fraction near 0.25 is evidence of nothing' as a provenance statement, and
+the old reportable = fraction > 0.25 (fired on noise 48-52%; kept as reportable_before_2026_11_29; reportable now means
+p < 0.05). The test is one-sided: an external signal inside image(L_a) reads 0, like an internal one.
 
-!! THE DATUM DISCIPLINE. Cody, 2026-08-15: reading the internal span while the
-thinking threads GROW it is iterate-while-modify one level up. It does not
-raise -- it DRIFTS until the span covers the kernel and the instrument reports
-all-quiet forever. Fix is not a lock, it is an EPOCH: datum() freezes the
-field with a sha256 stamp and is the ONLY way in; every other entry point
-raises TypeError on a live sequence; bearing() DATES mutation between two
-epochs instead of straddling it. NO MEASUREMENT IS REPORTABLE WITHOUT ITS
-DATUM. Bounded reference is Phase 27.3: net winding +0.0000, non-accumulating,
-held by the gearing not computed.
+!! THE CALIBRATION HAS A NULL NOW. A column-shuffled copy of the phonetic vectors (same per-feature values, no row
+structure) gives 0.385 +- 0.004 = the residual itself: it is the geometry of nonnegative features sharing one direction,
+not evidence of row structure. Verdict thresholds 0.01 / 0.20 / 0.60 are ASSIGNED by hand; an isotropic field scores
+'HIGHLY ANGULAR' (about 0.95). embed_log_bands output is nonnegative: white noise reads kernel fraction 0.486 and residual
+0.027; use null_occupancy_matched and angular_residual_null (read the excess over the null, not z). The calibration does
+not transfer between embeddings; the embedding is an INPUT.
 
-!! TWO MANDATORY NULLS.
-  1. Isotropic kernel baseline is EXACTLY nullity/dim = 4/16 = 0.25 (measured
-     0.250968, 20k draws). A raw fraction near 0.25 is EVIDENCE OF NOTHING.
-     Report the EXCESS. Same rule as read-the-z-score-never-the-raw-r.
-  2. Calibration is EMBEDDING-SPECIFIC (phonetic face). It does NOT transfer
-     to embed_log_bands or any other embedding. The embedding is an INPUT,
-     not a property of the signal. Report it with every number.
+!! THE DATUM DISCIPLINE (holds). datum() freezes a field with a sha256 stamp (13 significant digits: about 1e-12 of the
+leading digit) and is the only way in; sight() is the cheap binary re-stamp; bearing() dates mutation between two datums.
+NO MEASUREMENT IS REPORTABLE WITHOUT ITS DATUM. Phase 27.3 'net winding 0' is e < R, not the gear ratio (0 for every
+e < R, -4 at e = 1.3).
 
-!! SILENT FAILURE. null_occupancy() ~0 is AMBIGUOUS: either no external signal
-OR the ear is wired THROUGH L_a instead of summed downstream of it, in which
-case the external component is annihilated identically and the instrument is
-blind with NO ERROR RAISED. Demonstrated in the notebook: the same external
-signal reads 0.276 summed downstream and 0.000000 routed through L_a.
+HONEST CHECK (holds, independent route): verify_null_space() = nullity 4, rank 12, {sqrt2 x4, 1 x8, 0 x4}; an
+independent Cayley-Dickson doubling product gives the same matrix, and 84 of the 210 vectors (e_i +- e_j)/sqrt2 are zero
+divisors, each nullity 4 (the other 126 nullity 0).
 
-HONEST CHECK: verify_null_space() reproduces nullity 4, rank 12, singular
-values sqrt2 x4 / 1 x8 / 0 x4 -- the published {4,8,4} split -- as a CHECK not
-an input. L_a is built from box_kite basis_mul (one CD table in the repo) and
-cross-checked against box_kite multiply().
+CLAIM, NO MACHINERY: the provenance argument ('undecidable from the signal, so carry it from the port'; page 86 labels it
+an informal diagonal argument). OPEN: does a real ear injection land in ker(L_a) at all (no ear); is the ear summed
+downstream of L_a (measured: downstream reads about 0.25, through L_a reads 0); VAPMIP monad.c one G under one mutex
+(provenance destroyed at write); no cetacean corpus; no embedding-independent angular statistic.
 
-OPEN: does a real ear injection land in ker(L_a) at all (untested, the whole
-test depends on it); is the ear summed downstream of L_a (wiring unverified);
-VAPMIP monad.c has one G under one pthread_mutex_t G.lock so provenance is
-destroyed at write (BLOCKER); no cetacean corpus in repo; no
-embedding-independent angular statistic exists.
+CANNOT SUPPORT: any claim about what a signal MEANS.
 
-CANNOT SUPPORT: any claim about what a signal MEANS. That is a beta, it needs
-a source position, and no instrument on this bench supplies one.
-
-FILES: ValaQuenta/modules/angular_rank/{__init__,maths,tools}.py;
-notebooks/engines/16_angular_rank.ipynb (15/15 cells clean);
-wiki/angular_rank.md; Ainulindale/wiki/86_the_16d_oscilloscope.md;
-VAPMIP/docs/wiki/Operating-L-IO.md section 4.
+FILES: ValaQuenta/modules/angular_rank/{__init__,maths,tools}.py (15 equations); tests/test_angular_rank.py (15);
+notebooks/engines/16_angular_rank.ipynb (37 cells, executed); wiki/angular_rank.md; Ainulindale/wiki/86_the_16d_oscilloscope.md;
+census ContextPlease/claude/scratchpad/2026-11-29_angular_rank/.
 "
 
 export CTX_DESITTER_CAVITATION="
