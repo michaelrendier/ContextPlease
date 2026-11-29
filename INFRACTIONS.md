@@ -824,3 +824,6 @@ Why: the author asked for the three methods to be separated throughout the repos
 
 ### 2026-11-29 · path pointers rewritten after the TuringStack reorganisation
 Only the path part of strings `TuringStack/<old path>` changed (old → new: `TuringStack/LAYOUT_MAP.md`); no claim text was altered. Files: see `ValaQuenta/PROPAGATION_LEDGER.md`, section "TuringStack reorganised". Live context files changed: `~/.clauderc_context`, `~/.clauderc_context_2`, `~/.clauderc_citations`, `~/.clauderc_canonical_maths`, `~/.clauderc_ValaQuenta` (mirrored to `ContextPlease/claude/clauderc/`).
+
+### 2026-11-29 · `ValaQuenta/gallery/inversion` About-panel numbers (my own, caught before commit)
+- original (first draft of `build_pages.py`): `d = 2: image radius 0.5·…; d = 1: a line; at d = 1.05 the image radius is 10.25 and its curvature 0.098`; `z = 1.4 − 0.8j gives Γ = 0.0725 − 0.2…`; `minimum displacement 1.4143`. Now: radius 1/|d² − 1| (0.3333, 2.2727, 9.7561), Γ = 0.25 − 0.25j, minimum 1.4146 on the page's 90 × 90 grid (√2 = 1.41421). ACA-005 pattern: numbers written into a page before they were computed; caught by looking at the first screenshot (radius 0.3333 beside "0.5") and then computing each quoted value.
