@@ -232,3 +232,46 @@ These files are injected into every session, so a retracted claim here was re-fe
 - `GenerationalLineage/engine/valaquenta_calibration.py:217` [H] calibration entry for the retired engine
   - original: `object='the mass gap Δ = 0.0007073575 = 1/(1000√2)',`
   - now: `object="the onset residue Δ = 0.0007073575 (called 'the mass gap' in the retired bao_mass_gap engine; ACA-001) = 1/(1000√2) to 3 s.f.",`
+## 2026-11-28 · ACA-001 sweep (`aca_sweep.py`)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `PTorrent/android/PtolemySeeder/app/src/main/python/monad.py:79` [A-const]
+  - original: `GAP        = 0.000707   # Yang-Mills mass gap; semantic vacuum floor`
+  - now: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/skills/study.py:50` [A-const]
+  - original: `GAP        = 0.000707   # Yang-Mills mass gap; compactification radius`
+  - now: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `PTorrent/android/PtolemySeeder/app/src/main/assets/foundations.txt:648` [B-equals]
+  - original: `# GAP = 0.000707 in monad.py IS the Yang-Mills mass gap.`
+  - now: `# GAP = 0.000707 in monad.py IS the onset residue Δ of d* (not a mass gap; ACA-001).`
+
+## 2026-11-28 · ACA-001 hand edits (H), PTorrent (Yoga Claude)
+
+- `PTorrent/android/PtolemySeeder/app/src/main/python/monad.py:79` [H] restores the code-role phrase the sweep's rule A dropped ('semantic vacuum floor'); keeps the ACA-001 wording
+  - original: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+  - now: `GAP        = 0.000707   # semantic vacuum floor (its role in this code); the value is the onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/skills/study.py:50` [H] restores the code-role phrase the sweep's rule A dropped ('compactification radius'); keeps the ACA-001 wording
+  - original: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+  - now: `GAP        = 0.000707   # compactification radius (its role in this code); the value is the onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `PTorrent/android/PtolemySeeder/app/src/main/assets/foundations.txt:653` [H] identification of GAP with the Yang-Mills mass gap (reversed wording, not caught by rule B)
+  - original: `# Yang-Mills IS the mass gap constant that governs condensation.`
+  - now: `# Oops (ACA-001): this line said 'Yang-Mills IS the mass gap constant that governs condensation'. No mass-gap derivation exists in this project; GAP is an assigned constant (the onset residue Δ of d*).`
+- `PTorrent/android/PtolemySeeder/app/src/main/assets/foundations.txt:706` [H] mass gap = GAP in an equation (reversed order, not caught by rule B)
+  - original: `# Yang-Mills (mass gap = GAP = 0.000707, 1954) →`
+  - now: `# Yang-Mills (1954) →   [GAP = 0.000707 is NOT a mass gap: the onset residue Δ of d*, ACA-001]`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/skills/study.py:10` [H] GAP called the mass gap scalar in a docstring
+  - original: `Below the mass gap scalar (GAP = 0.000707) each dimension is compactified.`
+  - now: `Below the scalar GAP = 0.000707 (an assigned constant, the onset residue Δ of d*; not a mass gap, ACA-001) each dimension is compactified.`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/skills/study.py:74` [H] a stated target (the answer named in advance: Directive #5) that GAP equals the Yang-Mills mass gap; kept, labelled
+  - original: `#   ground state from the first excited state equals the Yang-Mills mass gap`
+  - now: `#   ground state from the first excited state equals the Yang-Mills mass gap   [Oops (ACA-001): retracted target; GAP is the onset residue Δ of d*, and no mass-gap derivation exists]`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/skills/study.py:479` [H] GAP called the mass gap in a numbered list
+  - original: `4. **J_cross** — above mass gap = M-Theory dimension opening (S-duality).`
+  - now: `4. **J_cross** — above GAP (an assigned constant, not a mass gap: ACA-001) = M-Theory dimension opening (S-duality).`
+- `PTorrent/android/PtolemySeeder/app/src/main/assets/physics_corpus.txt:105` [H] a BAO-to-mass-gap link (the ACA-001 construction)
+  - original: `# The observational context for D2 and D6 (BAO → mass gap).`
+  - now: `# The observational context for D2 and D6 (BAO; the earlier link 'BAO → mass gap' is retracted, ACA-001).`
+- `PTorrent/android/PtolemySeeder/app/src/main/python/monad.py:2954` [H] labels the uft_mass_gap message type / mass_gap_proof() call; code kept
+  - original: `(new line inserted above `if mtype == 'uft_mass_gap':`)`
+  - now: `# Oops (ACA-001): 'uft_mass_gap' returns UFTEngine.mass_gap_proof() (VAPMIP physics/uft_engine.py; that package is not shipped in this app, so this branch raises ImportError here). No mass-gap derivation exists; the returned 'proof' is the rounding residue Δ of d*. Kept and labelled (Directive #2), not deleted.`
