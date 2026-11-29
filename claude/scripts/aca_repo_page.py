@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); INF = os.path.join(HERE, ".."
 ENTRIES = {
  "ValaQuenta": ["**ACA-001** `bao_mass_gap`: archived in `archive/ACA-001_bao_mass_gap/` with its autopsy and specimen tests (`tests/test_aca_001_bao_mass_gap.py`); the Clay, tier-6/7/8 and constants wording is corrected (see the list below).",
                 "**ACA-002** `tier8_sedenion`: seven of fourteen D-CS claims fail when measured; `claim_census()`, wiki `tier8_sedenion.md`, findings X-74 to X-77.",
-                "**ACA-003** `constants.derive_pi`: 'two independent derivations, no circle' runs on `math.pi`; to be corrected in the `pi_derivations` pass.",
+                "**ACA-003** `constants.derive_pi`: 'two independent derivations, no circle' ran on `math.pi`; CORRECTED 2026-11-28 in the `pi_derivations` pass (the identity is labelled as one, the emergent π is computed; original wording in `INFRACTIONS.md`).",
                 "**ACA-004** `relativity` binary-pulsar note: numbers from memory, corrected and pinned (X-72).",
                 "**ACA-005** caught in process (2026-11-28): numbers in gallery About panels that had not been computed, and a wrong constant in the zeta law, found by running the code before publication."],
  "Ainulindale": ["**ACA-001**: wiki 75b and 123 (the audit and the calibration of the retired engine) carry retraction banners; the index, overview and README rows that stated a derived mass gap are rewritten; the engine is archived in ValaQuenta.",

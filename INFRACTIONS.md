@@ -275,3 +275,89 @@ Every row: file, line, rule, original text (kept here in full), replacement.
 - `PTorrent/android/PtolemySeeder/app/src/main/python/monad.py:2954` [H] labels the uft_mass_gap message type / mass_gap_proof() call; code kept
   - original: `(new line inserted above `if mtype == 'uft_mass_gap':`)`
   - now: `# Oops (ACA-001): 'uft_mass_gap' returns UFTEngine.mass_gap_proof() (VAPMIP physics/uft_engine.py; that package is not shipped in this app, so this branch raises ImportError here). No mass-gap derivation exists; the returned 'proof' is the rounding residue Δ of d*. Kept and labelled (Directive #2), not deleted.`
+
+## 2026-11-28 · ACA-003 (`constants.derive_pi`) and `circle_atlas` 0.2: hand edits (Claude Sonnet 5.5)
+
+Why: Cody asked for the weak mappings in `circle_atlas` to be fixed to more exacting rigour and for code that cannot give a wrong answer to be found. Nothing was deleted from the record: the original text of every replaced statement is below. Commit: the ValaQuenta commit that carries `modules/circle_atlas` 0.2 and `modules/pi_derivations` 0.2.
+
+### ACA-003 · `ValaQuenta/modules/constants/maths.py` `derive_pi` (and `tools.py`)
+
+- [docstring head]
+  - original: `Derivation of π — the circle constant. TWO independent derivations from the prime distribution. No circle is drawn. No circumference is measured.`
+  - now: `Derivation of π — the circle constant. [corrected 2026-11-28, ACA-003; the original wording is in ContextPlease/INFRACTIONS.md] What this function does: it runs on ``_PI = math.pi`` throughout. The U(1) normalisation (2/π)·π = 2 is an IDENTITY (it holds for any value of π) and derives nothing. The Basel partial sum is computed without π (π_from_Basel = √(6 Σ n⁻²)), compared with ``_PI`` only as a reference; its kind is ``dual`` (the integers as the dual of the circle group). The emergent π (``pi_derivations.cos_zero``: twice the first zero of the cosine series) is computed below as ``emergent_pi``. Every route, with its kind (emergent / constructed) and error, is in ``modules/pi_derivations``
+
+- [I head]
+  - original: `Derivation I — U(1) gauge normalisation::`
+  - now: `Derivation I — U(1) gauge normalisation (an identity, not a derivation)::`
+
+- [II head]
+  - original: `Derivation II — Basel problem from prime sum at σ=2::`
+  - now: `Derivation II — Basel problem from prime sum at σ=2 (kind: dual)::`
+
+- [II body]
+  - original: `The prime distribution at the GR facet (σ=2) sums to π²/6. π appears because the prime sum at curvature-facet equals the circular constant squared divided by 6. No circle. The primes encode π.`
+  - now: `The prime distribution at the GR facet (σ=2) sums to π²/6. π appears because the prime sum at curvature-facet equals the circular constant squared divided by 6. No circle is drawn in the sum itself; the integers are the dual of the circle group.`
+
+- [chain 4-5]
+  - original: `'4. The prime product at σ=2 (GR facet) encodes π²/6. No circle drawn.', '5. Two independent derivations — same π. Not coincidence: same σ-facet.',`
+  - now: `'4. The prime product at σ=2 (GR facet) equals π²/6 (Euler); the sum is computed without π; kind: dual.', '5. Step 2 is an identity (holds for any π). The Basel sum and the emergent π (below) are computed without math.pi; the other routes are in modules/pi_derivations.',`
+
+- [chain 1-2]
+  - original: `'1. SMMIP Lagrangian: (2/π)∮ ... dθ. Full 2π period → binary 2.', '2. Condition: (2/π)·π = 2. π is the period that closes the binary mark.',`
+  - now: `'1. SMMIP Lagrangian: (2/π)∮ ... dθ. Full 2π period → binary 2.', '2. Condition: (2/π)·π = 2. An identity for any value of π: it does not derive π.',`
+
+- [u1 status]
+  - original: `'u1_closure' : {`
+  - now: `'u1_closure' : { 'status' : 'IDENTITY: true for any value of π (the check compares a number with itself); not a derivation (ACA-003)',`
+
+- [rot status]
+  - original: `'full_rotation' : {`
+  - now: `'full_rotation' : { 'status' : 'IDENTITY: e^{2πi} = 1 is checked with the same _PI that built it; not a derivation (ACA-003)',`
+
+- [basel kind]
+  - original: `'basel' : {`
+  - now: `'emergent_pi' : _emergent_pi_record(), 'basel' : { 'kind' : 'dual (computed without π; compared with _PI only as a reference)',`
+
+- [origin]
+  - original: `'algebraic_origin' : 'U(1) normalisation (2/π)·π=2 AND Basel ζ(2)=π²/6 from primes',`
+  - now: `'algebraic_origin' : 'U(1) normalisation (2/π)·π=2 (an identity) AND Basel ζ(2)=π²/6 from the integers (dual kind); the emergent π is in modules/pi_derivations',`
+
+- [conf]
+  - original: `'confidence' : 'ESTABLISHED (Basel / Euler product / U(1) identities); THEORETICAL (that they derive π from the primes)',`
+  - now: `'confidence' : 'ESTABLISHED (Basel / Euler product / U(1) identities); THEORETICAL (that they derive π from the primes); ACA-003: this function does not derive π, see pi_derivations',`
+
+- [helper]
+  - original: `def derive_pi() -> Dict[str, Any]:`
+  - now: `def _emergent_pi_record() -> Dict[str, Any]: from ..pi_derivations import maths as _PIM d = _PIM.emergent_pi() return {'value': d['value'], 'error_vs_reference': d['error'], 'kind': d['kind'], 'inputs': d['inputs']} def derive_pi() -> Dict[str, Any]:`
+
+- `ValaQuenta/modules/constants/tools.py` radian_form
+  - original: `Two independent derivations from prime distribution. No circle drawn.`
+  - now: `(2/π)·π=2 is an identity; Basel (kind: dual) and the emergent π (pi_derivations) are the computed routes. Corrected 2026-11-28, ACA-003.`
+
+### `ValaQuenta/modules/circle_atlas/maths.py`: FROM results that were written as success (T4, hard-coded success)
+
+14 FROM results of the form `"from": {"ok": True, "residual": 0.0, "fibre": …}` (no computation behind `ok`). Each was either replaced by a computed result (apollonian, inversion, hopf, sphere, hypersphere, bao_ring) or kept as text and marked `"ok": None, "checked": False` with the fibre text starting `STATED, not computed` (berry_keating, cardioid, roots_of_unity, ring, polygon, winding, field_axis, native_units, photon_sphere). Original lines (first 220 characters each):
+
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "needs the rotation t → it and the complexified phase space; the real hyperbola is the real slice"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the 2-term Fourier curve μ/2 − μ²/4 (two epicycles, ratio −½); one parameter ε turns a circle into the limaçon family r = 1 + ε cos θ, ε = 1 the cardioid"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the gasket is the orbit of the first four circles under the inversion group; every circle in it is a Möbius image of one"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "any inversion radius R fixes its own circle: the circle is chosen by R (1 parameter), the map is an involution"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a point of S² gives a circle up to the choice of starting point (a section): U(1)-torsor"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "constructible_n_le_64": cons, "fibre": "a circle yields the n-gon by ruler and compass only for the listed n; otherwise a different construction (neusis, origami) is the choice"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the pair (cos mθ, sin mθ) per m: the circle returns as the 2-fold degenerate eigenspace; orbital rings / de Broglie condition 2πr = nλ is the same statement"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a polygon is a choice of n and of a starting vertex; ruler-and-compass reaches only the Gauss–Wantzel n"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "any loop of the same class; the circle is the canonical representative (π enters as the residue of dz/z, route residue_square)"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circle gives S² by revolving it about an axis in R³ (choice: the axis, a point of S²) or by Hopf fibration (viewport hopf); sweeping a circle's radius through sin gives t`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circle in R^{n+1} is a 2-plane through the origin plus a start point: the Grassmannian Gr(2, n+1) has dimension 2(n−1); for the sedenion (n = 15) that is 28, and the poin`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the axis is a point of S^14: a circle in the sedenion's imaginary part needs a choice from a 14-dimensional field of axes; 15 axes are the discrete basis picked out of it"}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "(a = 0, b) → e^{iπb}; the period 2 in half-turns is the only length in the angular unit. In these units the unit circle has circumference 2 and the unit disc area 1: an ide`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circular photon orbit is a choice of orbital plane through the centre (a point of S²) and a starting angle; unstable, so it is a boundary between inward and outward rays,`
+
+### Other replaced statements
+
+- `v_photon_sphere` TO: original test integrated from u = 1/3, an equilibrium of u'' + u = 3u², so `drift` was zero for any end angle (it could not fail). Replaced by: measured critical impact parameter by bisection (5.196152423), measured turning radius (3.001), instability against the linearisation cosh φ at φ = 0.5, 1, 2, and a negative control (orbit at 4M). The first version of the bisection in this edit had its branch direction reversed and converged to the end of the search interval (7.0); caught by running it, fixed, recorded here and as part of ACA-005's pattern (a number written before it was checked).
+- `v_bao_ring` TO: original was a Gaussian ring chosen by the code (r_s = 105, width 12) and a check that its own contour was round (`spread < 0.02`): the constructed answer checked against itself (T1, T2). Replaced by CAMB 2.0.5 numbers at Planck 2018 parameters: r_drag 147.059 Mpc and the r²ξ peak 150.5 Mpc (data/bao_camb.json, regenerated by data/make_bao_camb.py). The constructed Alcock–Paczyński stretch stays as FROM and is labelled constructed.
+- `v_apollonian` TO: original compared the Descartes construction with tangency of the same construction (T2); first rewrite of the new count was 1436 circles because the replacement of the outer circle of a quadruple (the central-gap circle, bend 15) was skipped; the area plateau at 0.943 exposed it; corrected to 5628 inner circles (5629 with the outer), which equals the cited caption count; the first version is recorded here.
+- `tests/test_circle_atlas.py::test_gaps_are_reported_not_hidden`: original asserted `"apollonian" in g["no_pi_route"]`; now asserts the set {apollonian, bao_ring, retraction} with reasons (inversion and photon_sphere have routes).
+- `pi_derivations/maths.py` docstring: original `Version: 0.1`; now `Version: 0.2`, with the `kind`/`face`/`NON_ROUTES` description added.
+- `ValaQuenta/tests/test_circle_atlas.py::test_photon_sphere_is_an_unstable_circle`: original asserted `abs(e["perturbation_growth_per_turn"] / e["linear_prediction_cosh_2pi"] - 1) < 1e-3` (a growth over one full turn of 2π, the 2π supplied by the integration range); now asserts the growth over cosh φ at φ = 0.5, 1, 2 within 1e-4 (no turn of 2π). The ratio-to-shell assertion is unchanged.
