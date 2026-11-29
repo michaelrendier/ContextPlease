@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""aca_repo_page.py -- write the standard per-repository page `wiki/AI_Construction_Artefacts.md` (or docs/wiki/ where that is the wiki directory).
+
+The page is short and public: what an AI construction artefact is, the rule (Prime Directive #5), the entries that affect THIS repository (from the register in the
+master document and from the removed-wording log INFRACTIONS.md), and how to report one.  Re-running regenerates only the generated block between the markers.
+
+  python3 aca_repo_page.py REPO_DIR [REPO_DIR ...]
+"""
+import os, re, sys, datetime
+MASTER = "https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md"
+LOGURL = "https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md"
+HERE = os.path.dirname(os.path.abspath(__file__)); INF = os.path.join(HERE, "..", "..", "INFRACTIONS.md")
+ENTRIES = {
+ "ValaQuenta": ["**ACA-001** `bao_mass_gap`: archived in `archive/ACA-001_bao_mass_gap/` with its autopsy and specimen tests (`tests/test_aca_001_bao_mass_gap.py`); the Clay, tier-6/7/8 and constants wording is corrected (see the list below).",
+                "**ACA-002** `tier8_sedenion`: seven of fourteen D-CS claims fail when measured; `claim_census()`, wiki `tier8_sedenion.md`, findings X-74 to X-77.",
+                "**ACA-003** `constants.derive_pi`: 'two independent derivations, no circle' runs on `math.pi`; to be corrected in the `pi_derivations` pass.",
+                "**ACA-004** `relativity` binary-pulsar note: numbers from memory, corrected and pinned (X-72).",
+                "**ACA-005** caught in process (2026-11-28): numbers in gallery About panels that had not been computed, and a wrong constant in the zeta law, found by running the code before publication."],
+ "Ainulindale": ["**ACA-001**: wiki 75b and 123 (the audit and the calibration of the retired engine) carry retraction banners; the index, overview and README rows that stated a derived mass gap are rewritten; the engine is archived in ValaQuenta.",
+                 "**ACA-002**: `AgeThird/D-CS_Paper.md` and wiki 27 carry banners; findings X-74 to X-77 in the ledger (wiki 135)."],
+ "FourthAgePapers": ["**ACA-001**: Addenda IV, VI, VIII and IX carry retraction banners (the text is kept as written); README rows that said the mass gap was derived without fitting are rewritten. `DStar/bao_test.py` is the pre-registered test that first found no relation."],
+ "VAPMIP": ["**ACA-001**: the `GAP = 0.000707  # Yang-Mills mass gap` comments in the Monad, skill and corpus files are replaced (the value is unchanged: it is an assigned regulator, not a mass gap)."],
+ "RiemannHypothesisProof": ["**ACA-001**: `rhp/heartbeat.py` and two documents cite `bao_mass_gap` as 'authoritative source' for the one-standing-wave-per-zero reading; the engine is archived and the explicit-formula part of that module was a correct but unrelated identity."],
+ "GenerationalLineage": ["**ACA-001**: `engine/valaquenta_calibration.py` and the wiki list the engine as FLAGGED (the 10^3 factor un-derived); the calibration stands as a record of the artefact."],
+ "PtolemyDesktop": ["**ACA-001**: `MONAD.md` and wiki pages state the 0.000707 constant as the Yang-Mills mass gap; to be corrected by the repository's own session."],
+ "SemanticWordEngine": ["**ACA-001**: `docs/revised_navier_stokes.md` calls GAP the Yang-Mills mass gap."],
+ "TuringStack": ["**ACA-001**: the GPI paper lists GAP as a 'Yang-Mills mass gap candidate'; `TODO.md` records the BAO spectral-residue test as a null result."],
+ "PTorrent": ["**ACA-001**: the Monad constants and the physics corpora the Android build learns from carry the retracted 'Yang-Mills mass gap' wording (monad.py, skills/study.py, foundations.txt, physics_corpus.txt); to be corrected by the repository's own session (`aca_sweep.py`)."],
+}
+def changed_files(repo):
+    out = {}
+    try: text = open(INF, encoding="utf-8").read()
+    except OSError: return out
+    for m in re.finditer(r"^- `(" + re.escape(repo) + r"/[^`:]+)(?::\d+)?`", text, re.M): out[m.group(1)] = out.get(m.group(1), 0) + 1
+    return out
+START, END = "<!-- aca-generated:start -->", "<!-- aca-generated:end -->"
+def page(repo):
+    ents = ENTRIES.get(repo, [])
+    ch = changed_files(repo)
+    g = [START, "", "## Entries that affect this repository", ""]
+    g += [f"- {e}" for e in ents] or ["- None recorded as of " + str(datetime.date.today()) + ". The rule below applies to all new work."]
+    if ch:
+        g += ["", f"## Statements changed here ({sum(ch.values())} lines in {len(ch)} files)", "", "The original text of every line is kept in the [changelog](" + LOGURL + ").", ""]
+        g += [f"- `{f}` ({n})" for f, n in sorted(ch.items())]
+    g += ["", END]
+    return f"""# AI Construction Artefacts in {repo}
+
+**Status:** standard page, generated {datetime.date.today()}; written by Claude Code (Claude Sonnet 5.5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`]({MASTER}).
+
+**What this is.** This project is built by a human and AI systems working together. An *AI construction artefact* is a result that an AI system reported as found when its inputs, labels, checks or the request itself had already fixed the answer. The code can be correct and run; the failure is that the result does not answer the question that was asked. Several early results in this work were of this kind; none was published on their strength, and each is recorded here and in the master document instead of deleted.
+
+**The rule (Prime Directive #5, No target in the inputs).** A result is not a finding if its answer was supplied, directly or by a label, to the computation that produced it. Write down what the computation returns if the hypothesis is false; mark any input that equals or was chosen after the target as INPUT; every check compares two independently computed quantities; every number is *computed*, *cited* (read from the source) or *assigned*; when the user states the expected answer, compute to the definition and say the answer was stated; if the named quantity cannot enter, stop and say so.
+
+{chr(10).join(g)}
+
+## If you find one
+
+Do not delete it. Add an entry to the register (a pull request or an issue naming the files), restore anything deleted from git into `archive/ACA-NNN_<name>/`, write the autopsy, add a retraction banner above the retracted text, log each replaced line in the changelog, and add a test that demonstrates the construction. The checker `claude/scripts/aca_lint.py` in ContextPlease flags the written signatures (numbers from memory, literal success flags, unsupported claim phrases, self-comparisons).
+"""
+def main(argv):
+    for d in argv:
+        repo = os.path.basename(os.path.abspath(d))
+        sub = "wiki" if os.path.isdir(os.path.join(d, "wiki")) else ("docs/wiki" if os.path.isdir(os.path.join(d, "docs", "wiki")) else "wiki")
+        os.makedirs(os.path.join(d, sub), exist_ok=True)
+        p = os.path.join(d, sub, "AI_Construction_Artefacts.md")
+        open(p, "w", encoding="utf-8").write(page(repo)); print("wrote", os.path.relpath(p, os.path.dirname(os.path.abspath(d))))
+if __name__ == "__main__": main(sys.argv[1:])

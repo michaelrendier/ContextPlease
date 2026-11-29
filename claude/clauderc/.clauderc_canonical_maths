@@ -47,10 +47,12 @@ d* = Omega_ZS / ln(10) = 0.24631...
   faces above, the empirically-observed value the GAP (below) compares
   the derived d*_taut against.
 
-GAP = Omega_ZS - d*_spec x ln(10) ~ 1/(1000 sqrt(2)) ~ 7.07e-4
-  The Yang-Mills mass gap analogue in the semantic field. 1/sqrt(2) factor
-  = sigma=1/2 symmetry. The 10^3 factor is UNRESOLVED -- no first-
-  principles derivation yet. State this as open when it comes up.
+GAP = Omega_ZS - d*_spec x ln(10) = 7.0736e-4 = ln(10) x (d*_Boundary - 0.246)
+  The rounding of d* to three digits (0.246 is the Higgs VEV in TeV). NOT a
+  mass gap and NOT a BAO residue (ACA-001, retracted 2026-11-28): there is no
+  derivation of the Yang-Mills mass gap in this project and no BAO quantity
+  enters GAP. 1/(1000 sqrt(2)) agrees to 3 significant figures only (400 forms
+  tried, about 1 hit expected by chance); the 10^3 is not derived.
 
 V(n) = pi^(n/2) / Gamma(n/2 + 1)          [n-ball volume]
   Peaks at n* ~ 5.257 (BAO acoustic scale). V(16) ~ d* (approximates, not
@@ -1941,6 +1943,8 @@ under the matching @RCVQ_<NAME>. Reference here; history there.
 # .record() (the immutable (a,s,g) log), ~ reverses & inverts the record —
 # forward / backward / the Long Path, one type.
 
+# [ACA-001 correction 2026-11-28: the block below describes the RETRACTED bao_mass_gap engine and the "mass gap -> string theory / compactification scale" chain
+#  that came from it. GAP is the rounding residue of d*; no mass gap, BAO quantity or compactification scale was computed. Kept as the record of what was claimed.]
 # ============================================================
 # THREE SIGMAS — do not conflate them (2026-09-23)
 # Wiki: Ainulindale/wiki/123_sigma_rb_mass_gap_calibration.md

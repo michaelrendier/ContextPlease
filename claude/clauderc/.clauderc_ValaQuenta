@@ -259,8 +259,9 @@ CROSS-MODULE PATTERNS (read this one first -- applies everywhere below).
    module's own 'key constants' line below to avoid repetition):
      OMEGA_ZS = 0.5671432904097838   (Lambert W(1) fixed point)
      D_STAR   = 0.24600              (Berry-Keating spectral floor)
-     GAP      = OMEGA_ZS - D_STAR*ln(10) = 0.000707   (claimed Yang-Mills
-                mass gap = BAO acoustic residual)
+     GAP      = OMEGA_ZS - D_STAR*ln(10) = 0.000707   (was 'claimed Yang-Mills
+                mass gap = BAO acoustic residual': RETRACTED 2026-11-28, ACA-001;
+                the rounding residue of d*)
      R_H = 1/sqrt(2), PHI = 1.618..., ALPHA = 1/137.035999084
      RIEMANN_ZEROS: 20 real LMFDB/Odlyzko values, correctly cited throughout.
 

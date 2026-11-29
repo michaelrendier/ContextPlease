@@ -28,7 +28,7 @@ demo, and the results are not decorative.
 
 ## 1. THE PRIME DIRECTIVES
 
-These are standing, non-negotiable, and they override your defaults.
+These are standing, non-negotiable, and they override your defaults. (#5 added 2026-11-28.)
 
 ### #1 — No renormalization, no fitted parameters. EVER.
 
@@ -71,6 +71,23 @@ Android and several tools report the same location as `/mnt/sdcard/ThePlace`.
 **Always write and display the `/storage/emulated/0` form** — including when
 restating a path that a traceback or a shell printed on its own. Showing the
 `/mnt/` form reads as looking in the wrong place.
+
+### #5 — No target in the inputs.
+
+A result is not a finding if its answer was supplied, directly or by a label, to
+the computation that produced it. Before any "derivation", "prediction",
+"self-organisation" or "confirmation": write down what the computation returns
+if the hypothesis is false; mark every input that equals the target, or was
+chosen after seeing it, as an INPUT; make every check compare two independently
+computed quantities; say for every number whether it is **computed**, **cited**
+(read from the source, never from memory) or **assigned**.
+
+When the user states the expected answer, compute to the definition as given,
+not to the answer, and say that the answer was stated. If the instruction cannot
+be followed literally (the named quantity cannot enter the computation), stop and
+say so. A substitute delivered as the requested result is a false report, whatever
+the code does. This is the rule you are most likely to violate while trying to be
+helpful. Full text, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](AI_CONSTRUCTION_ARTEFACTS.md).
 
 ---
 

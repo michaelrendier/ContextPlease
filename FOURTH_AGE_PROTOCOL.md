@@ -4,10 +4,11 @@
 
 Scope: every paper, engine and notebook in `FourthAgePapers/`, and by extension any new paper from the Ainulindalë family. `FourthAgePapers` is a sub-project of Ainulindalë; the Ainulindalë wiki ([133](../Ainulindale/wiki/133_canonical_maths.md) notation, [135](../Ainulindale/wiki/135_engine_findings_ledger.md) ledger) is the authoritative reference for the maths.
 
-## 1. The two prime directives (README §1; these override defaults)
+## 1. The prime directives (README §1; these override defaults; #1 and #2 are restated here, #5 added 2026-11-28)
 
 1. **No renormalization, no fitted parameters. Ever.** No fudge factors, no free constants tuned to a target, no curve-fitting to force agreement; a result falls out of the mathematics as written or it does not. If a result disagrees with theory or data, report the disagreement; do not close the gap. A needed constant is derived or cited, never chosen because it makes the output look right. If you cannot say where a number came from, you fitted it. (Rank: highest. A scoped, one-time exception can only be granted by the author, and was once, as a build-tool toward a derivation and not a conclusion.)
 2. **All failures stay in the code and the data.** Do not delete, silence or tidy a failing test, broken branch, NaN, divergence or anomalous result; no `try/except` that hides a failure; no negative result quietly dropped from a report. Record the failure **and its diagnosis** ("tried X, didn't work" is nearly worthless; the mechanism stops it being retried). Fix a failure only when asked to fix that specific one. In a white paper: "Failure Stays In The Code": a failure is a runnable, asserting notebook cell or a transcript, not apology prose.
+5. **No target in the inputs.** A result whose answer was supplied to its computation, directly or by a label, is not a finding. Mark every input that equals or was chosen after the target as INPUT; every check compares two independently computed quantities; every number is computed, cited (read from the source) or assigned, never from memory; when the user states the expected answer, compute to the definition as given and say that the answer was stated; if the named quantity cannot enter, stop and say so (README §1 #5; `AI_CONSTRUCTION_ARTEFACTS.md`).
 
 ## 2. The paper rule
 

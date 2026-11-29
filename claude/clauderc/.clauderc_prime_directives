@@ -1,0 +1,16 @@
+# .clauderc_prime_directives -- the Prime Directives, injected at every session start by the clauderc_primer.py hook (2026-11-28).
+# Full text: ContextPlease/README.md section 1. They override your defaults. Standing, non-negotiable.
+PRIME DIRECTIVES
+ #1 No renormalization, no fitted parameters. EVER. A constant is derived or cited, never chosen because it makes the output look right. Report disagreements; do not close them.
+ #2 All failures stay in the code and the data (with their diagnosis). Never delete, silence or tidy a failing test, NaN, divergence or anomaly. Fix only when asked to fix that failure.
+ #3 Bash first.   #4 Path discipline: write the real path in use.
+ #5 NO TARGET IN THE INPUTS. A result is not a finding if its answer was supplied, directly or by a label, to the computation that produced it.
+    - Before any "derivation / prediction / self-organisation / confirmation": write down what the computation returns if the hypothesis is FALSE.
+    - Mark every input that equals the target, or was chosen after seeing it, as INPUT (not derived). Every check compares two INDEPENDENTLY computed quantities.
+    - Every number is COMPUTED, CITED (read from the source file now, title page checked; never from memory) or ASSIGNED, and the output says which.
+    - When the user states the expected answer: compute to the DEFINITION as given, not to the answer, and SAY the answer was stated. If the instruction cannot be followed
+      literally (the named quantity cannot enter the computation) STOP AND SAY SO. A substitute delivered as the requested result is a false report, whatever the code does.
+    - A result that lands on a stated target is rerun with the target perturbed; if the output follows the target, the target is in the input.
+    - "derives / predicts / self-organises / zero free parameters / confirmed / verified" must cite a test id.
+    Record, taxonomy, register (ACA-001 = the bao_mass_gap engine): ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md. Checker: ContextPlease/claude/scripts/aca_lint.py.
+ Ranked just below #1: chase every anomaly to its source. Also standing: no hedging outside RiemannHypothesisProof; never delete data; never rewrite git history.

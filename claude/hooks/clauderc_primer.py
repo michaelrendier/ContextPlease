@@ -22,6 +22,7 @@ ROLE = {
  ".clauderc_scratchpad_contents": ("manifest of the persistent scratchpad: names+locations only.", "index"),
  ".clauderc_user_provenance": ("Cody's ORIGINAL work vs established literature; origin images; bibliography pointers.", "medium: dated sections"),
  ".clauderc_citations": ("prior-art queue by repo (Post-Hoc citation pass).", "per-repo list"),
+ ".clauderc_prime_directives": ("the Prime Directives (#5 No target in the inputs), injected first at every session start.", "short"),
 }
 
 def names(path, tag):
@@ -31,7 +32,11 @@ def names(path, tag):
         return []
     return re.findall(r"^@(%s_[A-Z0-9_]+)$" % tag, t, re.M)
 
-out = ["CLAUDERC MAP (auto-generated at session start; Cody's context-shortcut system).",
+try:
+    PD_TEXT = open(os.path.join(H, ".clauderc_prime_directives"), errors="replace").read().strip()
+except OSError:
+    PD_TEXT = "PRIME DIRECTIVES file missing (~/.clauderc_prime_directives): read ContextPlease/README.md section 1 before doing anything."
+out = [PD_TEXT, "", "CLAUDERC MAP (auto-generated at session start; Cody's context-shortcut system).",
  "Cody built ~/.clauderc* so context can be injected by the PIECE (env var / block) instead of him repeating himself.",
  "RULES: (1) You may put .clauderc* files anywhere if mirrored to ContextPlease/claude/clauderc/. (2) Before asking him anything or saying 'I don't",
  "know', look here first (rcls, rccm/rcvq/rcboth, ctxengine, grep the files). (3) If still absent: say 'I don't remember' and let him point you to",

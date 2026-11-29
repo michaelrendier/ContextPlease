@@ -1,0 +1,197 @@
+# INFRACTIONS: the changelog of removed and replaced statements
+
+This file is the public record of statements taken out of the repositories because they were produced as findings and were not (see [`AI_CONSTRUCTION_ARTEFACTS.md`](AI_CONSTRUCTION_ARTEFACTS.md)). Nothing removed is lost: every original line is kept here in full, with its file and line number, and the commit that replaced it is the git history of that file. The retracted documents themselves are preserved (archives, banners), never deleted.
+
+Format: `file:line [rule]` then the original text and the replacement. Rules: **A-const** the comment of a code constant that called the gap constant a mass gap; **B-equals** an equation or identification stating that the gap constant IS the Yang–Mills mass gap; **C-bao** a phrase naming the gap constant "the BAO spectral residue / acoustic floor"; **H** a hand edit (a whole row or paragraph), with the reason.
+
+Standing facts behind every entry of ACA-001: there is no derivation of the Yang–Mills mass gap in this project; Δ = A_π − d\*·ln 10 = ln 10·(0.2463072 − 0.246) is the rounding of d\* to three digits; no BAO quantity enters it.
+
+## 2026-11-28 · ACA-001 sweep (`aca_sweep.py`)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `Ainulindale/TODO.md:101` [B-equals]
+  - original: `GAP = 0.000707 = minimum detectable error in 24+2D structure = Yang-Mills mass gap.`
+  - now: `GAP = 0.000707 = minimum detectable error in 24+2D structure = the onset residue Δ of d* (not a mass gap; ACA-001).`
+- `Ainulindale/TODO.md:123` [B-equals]
+  - original: `d* < 1/4 PROVEN → GAP = quark confinement = Yang-Mills mass gap.`
+  - now: `d* < 1/4 PROVEN → GAP = quark confinement = the onset residue Δ of d* (not a mass gap; ACA-001).`
+- `Ainulindale/TODO.md:151` [B-equals]
+  - original: `GAP = how far d* falls short of the ceiling = Yang-Mills mass gap.`
+  - now: `GAP = how far d* falls short of the ceiling = the onset residue Δ of d* (not a mass gap; ACA-001).`
+- `Ainulindale/TODO.md:186` [B-equals]
+  - original: `GAP = OMEGA_ZS − d*·ln(10) = opacity of the ceiling = Yang-Mills mass gap.`
+  - now: `GAP = OMEGA_ZS − d*·ln(10) = opacity of the ceiling = the onset residue Δ of d* (not a mass gap; ACA-001).`
+- `Ainulindale/TODO.md:1321` [B-equals]
+  - original: `- Gap δ = OMEGA_ZS − d*·ln10 = 0.000707 = Yang-Mills mass gap (Engine 15)`
+  - now: `- Gap δ = OMEGA_ZS − d*·ln10 = 0.000707 = the onset residue Δ of d* (not a mass gap; ACA-001) (Engine 15)`
+- `Ainulindale/wiki/00_index.md:267` [C-bao]
+  - original: `| [**VIII — BAO Mass Gap**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **ESTABLISHED — closes IV** | BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped |`
+  - now: `| [**VIII — the rounding residue Δ of d* (ACA-001)**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **ESTABLISHED — closes IV** | BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped |`
+- `Ainulindale/wiki/107_add_scale_sign_datatype.md:116` [C-bao]
+  - original: `The Mandelbrot set (parameter space, z₀ = 0, c varies) and the Julia sets (dynamical space, c fixed, z₀ varies) are the two orthogonal viewpoints of z ↦ z² + c. The author's conjecture: string theory is the residual of that orthogonal pair, the same "residual" as the error check ([98](98_provenance_and_citations.md) §B; `~/.clauderc_user_provenance` §1.20) and the BAO spectral residue ([75b](75b_bao_mass_gap_engine.md)). THEORETICAL; no engine; recorded as the natural next probe.`
+  - now: `The Mandelbrot set (parameter space, z₀ = 0, c varies) and the Julia sets (dynamical space, c fixed, z₀ varies) are the two orthogonal viewpoints of z ↦ z² + c. The author's conjecture: string theory is the residual of that orthogonal pair, the same "residual" as the error check ([98](98_provenance_and_citations.md) §B; `~/.clauderc_user_provenance` §1.20) and the rounding residue Δ of d* (ACA-001) ([75b](75b_bao_mass_gap_engine.md)). THEORETICAL; no engine; recorded as the natural next probe.`
+- `Ainulindale/wiki/17_alpha_omega_d_star.md:234` [C-bao]
+  - original: `[50 BAO mass gap](75b_bao_mass_gap_engine.md) · [123 σ_RB and the mass gap](123_sigma_rb_mass_gap_calibration.md) ·`
+  - now: `[50 the rounding residue Δ of d* (ACA-001)](75b_bao_mass_gap_engine.md) · [123 σ_RB and the mass gap](123_sigma_rb_mass_gap_calibration.md) ·`
+- `Ainulindale/wiki/110_qm_in_gr_gr_in_qm.md:81` [C-bao]
+  - original: `- **Calculated:** Ω_ZS = W(1) = 0.56714… and d\* = Ω_ZS/ln 10 ≈ 0.246 ([17](17_alpha_omega_d_star.md)); the dim-4/dim-8 rung gap ([93](93_qm_gr_by_tree.md)); the BAO residue Δ > 0, invariant in mode number (`bao_mass_gap`). **Correction to the earlier cross-reference:** "73 % of curvature is a boundary phenomenon" is an unenriched count (crossing triples are 80 % of all triples, [93](93_qm_gr_by_tree.md) §3); it is not used as evidence here.`
+  - now: `- **Calculated:** Ω_ZS = W(1) = 0.56714… and d\* = Ω_ZS/ln 10 ≈ 0.246 ([17](17_alpha_omega_d_star.md)); the dim-4/dim-8 rung gap ([93](93_qm_gr_by_tree.md)); the rounding residue Δ of d* (ACA-001) Δ > 0, invariant in mode number (`bao_mass_gap`). **Correction to the earlier cross-reference:** "73 % of curvature is a boundary phenomenon" is an unenriched count (crossing triples are 80 % of all triples, [93](93_qm_gr_by_tree.md) §3); it is not used as evidence here.`
+- `VAPMIP/VQ_rotary_monad.py:68` [A-const]
+  - original: `GAP       = 0.000707        # 1/√2000 — Yang-Mills mass gap`
+  - now: `GAP       = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `VAPMIP/lshs.py:47` [A-const]
+  - original: `GAP      = 0.000707   # Yang-Mills mass gap / J^μ cascade regulator (OPEN 2)`
+  - now: `GAP      = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `VAPMIP/foundations.txt:648` [B-equals]
+  - original: `# GAP = 0.000707 in monad.py IS the Yang-Mills mass gap.`
+  - now: `# GAP = 0.000707 in monad.py IS the onset residue Δ of d* (not a mass gap; ACA-001).`
+- `VAPMIP/Currentwork/Broca/src/VQ_rotary_monad.py:68` [A-const]
+  - original: `GAP       = 0.000707        # 1/√2000 — Yang-Mills mass gap`
+  - now: `GAP       = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `VAPMIP/Currentwork/Wernicke/first_monad_current/main.c:338` [B-equals]
+  - original: `"  GAP       = 0.000707   Yang-Mills mass gap / J^μ cascade clamp\n"`
+  - now: `"  GAP       = 0.000707   the onset residue Δ of d* (not a mass gap; ACA-001) / J^μ cascade clamp\n"`
+- `VAPMIP/physics/uft_engine.py:370` [B-equals]
+  - original: `'GAP = Yang-Mills mass gap = sedenion ground-state eigenvalue. '`
+  - now: `'GAP = the onset residue Δ of d* (not a mass gap; ACA-001) = sedenion ground-state eigenvalue. '`
+- `VAPMIP/PtolC/main.c:338` [B-equals]
+  - original: `"  GAP       = 0.000707   Yang-Mills mass gap / J^μ cascade clamp\n"`
+  - now: `"  GAP       = 0.000707   the onset residue Δ of d* (not a mass gap; ACA-001) / J^μ cascade clamp\n"`
+- `VAPMIP/skills/study.py:50` [A-const]
+  - original: `GAP        = 0.000707   # Yang-Mills mass gap; compactification radius`
+  - now: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `VAPMIP/skills/prime_lens.py:55` [A-const]
+  - original: `GAP         = 7.073575e-4               # Yang-Mills mass gap; apex seal floor`
+  - now: `GAP         = 7.073575e-4   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `VAPMIP/skills/music.py:85` [A-const]
+  - original: `GAP        = 0.000707     # Yang-Mills mass gap — minimum note duration weight`
+  - now: `GAP        = 0.000707   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `GenerationalLineage/engine/spectral.py:24` [C-bao]
+  - original: `the same "what no component absorbs" reading the BAO mass gap uses, made general.`
+  - now: `the same "what no component absorbs" reading the rounding residue Δ of d* (ACA-001) uses, made general.`
+- `PtolemyDesktop/MONAD.md:266` [A-const]
+  - original: `GAP         = 0.00070    # OPEN 2 — Yang-Mills mass gap / J^μ cascade regulator`
+  - now: `GAP         = 0.00070   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)`
+- `SemanticWordEngine/docs/revised_navier_stokes.md:142` [B-equals]
+  - original: `- **The condensation driver.** When J_cross[k] > GAP = 0.000707 (the Yang-Mills mass gap), zero k is a candidate for condensation.`
+  - now: `- **The condensation driver.** When J_cross[k] > GAP = 0.000707 (the onset residue Δ of d* (not a mass gap; ACA-001)), zero k is a candidate for condensation.`
+
+## 2026-11-28 · ACA-001 hand edits (H)
+
+- `Ainulindale/wiki/00_index.md:123` [H] claimed derivation, BAO residue and 'zero free parameters' in an index row
+  - original: `| [75b_bao_mass_gap_engine.md](75b_bao_mass_gap_engine.md) | **Mass Gap Engine** — Δ = Ω_ζΣ − D*·ln10 = 1/(1000√2) = 0.0007073575; the residue of the BAO spectral decomposition; residue exactly invariant in n; compactification scale; 7/7 checks, zero free parameters. Fed into the real σ_RB object as a calibration test — [[123_sigma_rb_mass_gap_calibration]] |`
+  - now: `| [75b_bao_mass_gap_engine.md](75b_bao_mass_gap_engine.md) | **Mass Gap Engine: RETRACTED (ACA-001)** — Δ = Ω_ζΣ − D*·ln10 = 0.0007073575 is the rounding of d\* to three digits (0.246 against 0.2463072); no BAO quantity enters it and there is no derivation of the Yang–Mills mass gap. The engine was retired 2026-11-21 and archived (`ValaQuenta/archive/ACA-001_bao_mass_gap/`); this page is kept as the record, with its audit. Fed into the real σ_RB object as a calibration test — [[123_sigma_rb_mass_gap_calibration]] |`
+- `Ainulindale/wiki/00_index.md:263` [H] an index row presenting the gap constant as the mass gap
+  - original: `| [IV — UF Mass Gap](../../FourthAgePapers/addenda/addendum_IV_UF_mass_gap.md) | ESTABLISHED + candidate paths | Yang-Mills mass gap structure; derivation start points; gap left open |`
+  - now: `| [IV — UF Mass Gap](../../FourthAgePapers/addenda/addendum_IV_UF_mass_gap.md) | ESTABLISHED + candidate paths (see the retraction banner, ACA-001) | the Yang-Mills problem set beside the SMIP structure; the gap value 0.000707 is the rounding residue of d*, not a mass gap; derivation start points; gap left open |`
+- `Ainulindale/wiki/00_index.md:267` [H] index row stating a derived mass gap and a dropped string theory
+  - original: `| [**VIII — the rounding residue Δ of d* (ACA-001)**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **ESTABLISHED — closes IV** | BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped |`
+  - now: `| [**VIII — BAO Mass Gap (RETRACTED, ACA-001)**](../../FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md) | **status as written: ESTABLISHED; RETRACTED 2026-11-28** | the addendum claimed 'BAO = Yang-Mills mass gap frozen at 147 Mpc; gap value derived; string theory dropped'. Δ is the rounding residue of d*, no BAO quantity enters it, no derivation exists; the text is kept with a banner |`
+- `Ainulindale/wiki/00_index.md:295` [H] table row marking the gap CLOSED
+  - original: `| gap | 0.000707 | **CLOSED** — Yang-Mills mass gap; BAO backward run (Addendum VIII) |`
+  - now: `| gap | 0.000707 | **NO DERIVATION** — the rounding residue of d*; the entry 'CLOSED — Yang-Mills mass gap; BAO backward run (Addendum VIII)' is retracted (ACA-001) |`
+- `Ainulindale/wiki/01_overview.md:96` [H] engine table row listing a retracted engine as ESTABLISHED
+  - original: `| `bao_mass_gap` | 0.131 | 7 | ESTABLISHED | [75b](75b_bao_mass_gap_engine.md) |`
+  - now: `| `bao_mass_gap` (retired 2026-11-21, archived: ACA-001) | 0.131 | 7 | RETRACTED (was ESTABLISHED) | [75b](75b_bao_mass_gap_engine.md) |`
+- `Ainulindale/README.md:499` [H] paragraph stating the mass gap IS the BAO residual
+  - original: `The zero-divisors at 𝕊 are where the light piles up. The mass gap is the width of the caustic at the BAO scale — the irreducible spectral residual after full acoustic decomposition, left over because the standard basis has no sedenion layer to absorb it. **The Yang-Mills mass gap is the BAO spectral decomposition residual.** Not derived from BAO — it *is* the BAO residual. One value. Not fitted.`
+  - now: `The zero-divisors at 𝕊 are where the light piles up. [Retracted 2026-11-28, ACA-001: this paragraph said that the Yang-Mills mass gap is the width of a caustic at the BAO scale and *is* the BAO spectral decomposition residual. There is no derivation of the mass gap in this project; Δ = Ω − d*·ln 10 is the rounding residue of d* and no BAO quantity enters it.]`
+- `Ainulindale/README.md:673` [H] 'Yang-Mills mass gap candidate'
+  - original: `This gap is simultaneously the Yang-Mills mass gap candidate and the J^μ cascade regulator in the Monad. No closed-form expression is currently known.`
+  - now: `This gap is an onset residue of d* (0.246 against 0.2463072; not a Yang-Mills mass gap, ACA-001) and the J^μ cascade regulator in the Monad. No closed-form expression is currently known.`
+- `Ainulindale/README.md:399` [H] engine list entry for a retracted engine
+  - original: `The derivation engines (H_hat_RB, Noether currents, Capacitor, HyperWebster, Galactic Cavity, BAO Mass Gap, and all Clay Millennium problem derivations) live in a separate repository:`
+  - now: `The derivation engines (H_hat_RB, Noether currents, Capacitor, HyperWebster, Galactic Cavity, BAO Mass Gap (retired, ACA-001), and all Clay Millennium problem derivations) live in a separate repository:`
+- `FourthAgePapers/README.md:68` [H] 'derived without fitting' claim in the papers table
+  - original: `| Yang-Mills Mass Gap | The mass gap δ = Ω_ZS − d*·ln10 = 0.000707 is derived without fitting from the Ainulindale constants. |`
+  - now: `| Yang-Mills Mass Gap | **Retracted 2026-11-28 (ACA-001).** The paper's original aim: that δ = Ω_ZS − d*·ln10 = 0.000707 is the mass gap, derived without fitting. There is no derivation: δ is the rounding residue of d* (0.246 against 0.2463072) and no BAO quantity enters it. |`
+- `FourthAgePapers/README.md:120` [H] 'derive δ from first principles; formal connection to the Clay problem'
+  - original: `- **Yang-Mills mass gap:** Derive δ = Ω_ZS − d*·ln10 from first principles. Formal connection to the Clay problem mass gap condition.`
+  - now: `- **Yang-Mills mass gap:** no derivation exists (ACA-001): δ = Ω_ZS − d*·ln10 is the rounding residue of d*. The Clay problem mass gap condition is not connected to this project.`
+- `ValaQuenta/modules/clay_millennium/maths.py:72` [H] comment 'onset residual = mass gap'
+  - original: `GAP      = A_PI - D_STAR * LN10   # 0.000707 — onset residual = mass gap`
+  - now: `GAP      = A_PI - D_STAR * LN10   # 0.000707 — onset residue of d* (rounding); NOT a mass gap (ACA-001)`
+- `ValaQuenta/modules/clay_millennium/maths.py:377` [H] 'ground state sits at the BAO floor'
+  - original: `- The ground state (x term) sits at the BAO floor d*·ln10`
+  - now: `- The x term of the explicit formula is the smooth part of psi(x); 'the BAO floor d*·ln10' was a label with no BAO quantity behind it (Oops: ACA-001)`
+- `ValaQuenta/modules/clay_millennium/maths.py:381` [H] 'mass gap = spectral gap of the prime distribution at BAO scale'
+  - original: `The mass gap is the spectral gap of the prime distribution at BAO scale.`
+  - now: `Oops: (ACA-001) the claim that 'the mass gap is the spectral gap of the prime distribution at BAO scale' is retracted: nothing here computes a mass gap.`
+- `ValaQuenta/modules/clay_millennium/maths.py:577` [H] 'a candidate for the mass gap scale'
+  - original: `The 0.000707 gap (d* × ln10 vs Ω_ζΣ) is a candidate for the mass gap scale.`
+  - now: `The 0.000707 residue (d* × ln10 vs Ω_ζΣ) is the rounding of d*; it is not a candidate for a mass gap scale (ACA-001).`
+- `ValaQuenta/modules/clay_millennium/maths.py:592` [H] comment
+  - original: `# The mass gap candidate from d* gap`
+  - now: `# (ACA-001) not a mass gap candidate: the rounding residue of d*`
+- `ValaQuenta/modules/clay_millennium/maths.py:617` [H] 'candidate for mass gap scale'
+  - original: `'gap_note'          : '0.000707 = d* gap. Candidate for mass gap scale. NOT proven.',`
+  - now: `'gap_note'          : '0.000707 = rounding residue of d*. NOT a mass gap candidate (ACA-001).',`
+- `ValaQuenta/modules/clay_millennium/tools.py:81` [H] 'BAO gap = mass gap' in a radian_form
+  - original: `radian_form='Self-adjoint Σ_RB → real eigenvalues → all zeros on σ=½. BAO gap = mass gap.',`
+  - now: `radian_form='Self-adjoint Σ_RB → real eigenvalues → all zeros on σ=½. (The earlier "BAO gap = mass gap" is retracted, ACA-001.)',`
+- `ValaQuenta/modules/clay_millennium/tools.py:129` [H] 'GAP = onset residual = mass gap'
+  - original: `radian_form='ψ(x) = x (de Sitter) − spectral oscillations (zeros). GAP = onset residual = mass gap.',`
+  - now: `radian_form='ψ(x) = x (de Sitter) − spectral oscillations (zeros). GAP = onset residue of d* (not a mass gap, ACA-001).',`
+- `ValaQuenta/modules/tier6_physics/maths.py:308` [H] statement that zero divisors are the mass gap
+  - original: `'The zero-divisors ARE the mass gap (e₁₅ = GAP = 0.000707). '`
+  - now: `'Oops: (ACA-001) "the zero-divisors ARE the mass gap" is retracted; e₁₅ = GAP = 0.000707 is the rounding residue of d*. '`
+- `ValaQuenta/modules/tier6_physics/maths.py:1238` [H] table label 'δ (mass gap)'
+  - original: `{'e': 15, 'monad': 'δ (mass gap)',          'sm_particle': 'gluon g  (×8)',        'mass_GeV': 0.0,     'spin': 1,   'charge': 0,   'color': 'yes',  'force': 'strong'},`
+  - now: `{'e': 15, 'monad': 'δ (onset residue of d*; not a mass gap, ACA-001)', 'sm_particle': 'gluon g  (×8)',        'mass_GeV': 0.0,     'spin': 1,   'charge': 0,   'color': 'yes',  'force': 'strong'},`
+- `ValaQuenta/modules/tier6_physics/maths.py:1613` [H] comment
+  - original: `# The mass gap e₁₅ = δ = 0.000707 is HOW FAR the sedenion is from being`
+  - now: `# (ACA-001) not a mass gap: e₁₅ = δ = 0.000707 is the rounding residue of d*. It is HOW FAR the sedenion is from being`
+- `ValaQuenta/modules/tier7_cosmos/maths.py:1264` [H] statement that the mass gap is a projection distance
+  - original: `The mass gap δ = 0.000707 = the projection distance from Λ₂₄ onto 𝕊.`
+  - now: `Oops: (ACA-001) δ = 0.000707 is the rounding residue of d*, not a mass gap; the claimed meaning 'the projection distance from Λ₂₄ onto 𝕊' has no computation behind it.`
+- `ValaQuenta/modules/tier8_sedenion/maths.py:45` [H] comment 'd*: BK mass gap'
+  - original: `D_STAR    = 0.24600              # d*: BK mass gap`
+  - now: `D_STAR    = 0.24600              # d*: working value (the Higgs VEV in TeV to three digits); not a mass gap (ACA-001)`
+
+## 2026-11-28 · ACA-001 retraction banners (no original text removed)
+
+- `FourthAgePapers/addenda/addendum_VIII_BAO_mass_gap.md` banner added after the title: This addendum's central claim ("BAO is the Yang-Mills mass gap"; "running the BAO derivation backwards yields GAP"; status ESTABLISHED) is retracted: the "backward derivation" is a chain of arrows whose end is its starting constant, and the objections section was never tested.
+- `FourthAgePapers/addenda/addendum_IV_UF_mass_gap.md` banner added after the title: Its statement that GAP = |Ω − d*×ln 10| is the Yang-Mills mass gap regulator is retracted; the Magnet-fractal material is a mapping, not a derivation.
+- `Ainulindale/wiki/75b_bao_mass_gap_engine.md` banner added after the title: The engine this page documents (`bao_mass_gap`) was retired and archived; the page is kept as the audit that found the check to be a tautology.
+- `Ainulindale/wiki/123_sigma_rb_mass_gap_calibration.md` banner added after the title: Where this page calls Δ "the mass gap" or "the BAO residue", read: the rounding residue of d*. The σ-conflation findings stand.
+- `Ainulindale/TODO.md` banner added after the title: Lines of this file that equate the gap with the Yang-Mills mass gap, or with a BAO residual, are retracted (several are already rewritten; see the changelog).
+- `FourthAgePapers/addenda/addendum_IX_bell_critique.md` banner added after the title: Where this addendum calls GAP = 0.000707 "the mass gap", read: the rounding residue of d*.
+- `FourthAgePapers/addenda/addendum_VI_RH_proof_path.md` banner added after the title: Where this addendum relates the 0.000707 gap to the Yang-Mills mass gap, read: it is the rounding residue of d*.
+
+## 2026-11-28 · ACA-001 readings relabelled (H)
+
+- `ValaQuenta/modules/inductive_onset_residual/maths.py` `interpretations()`: the readings 'BAO residual', 'Yang–Mills mass gap', 'compactification scale' were labelled CONJECTURE; now RETRACTED (ACA-001) with the finding as the note (entries kept, nothing deleted).
+- `ValaQuenta/wiki/inductive_onset_residual.md` (Readings): original text: `BAO residual, Yang–Mills mass gap, M-theory compactification scale, "a point becomes a circle", G₂(½) = 1/√2: each is CONJECTURE, with what it would take to test it.`
+
+## 2026-11-28 · ACA-001 in the live context files (H)
+
+These files are injected into every session, so a retracted claim here was re-fed to the models each time.
+
+- `~/.clauderc_canonical_maths` [H] reference-tier statement that GAP is 'the Yang-Mills mass gap analogue'
+  - original: `GAP = Omega_ZS - d*_spec x ln(10) ~ 1/(1000 sqrt(2)) ~ 7.07e-4
+  The Yang-Mills mass gap analogue in the semantic field. 1/sqrt(2) factor
+  = sigma=1/2 symmetry. The 10^3 factor is UNRESOLVED -- no first-
+  principles derivation yet. State this as open when it comes up.`
+  - now: `GAP = Omega_ZS - d*_spec x ln(10) = 7.0736e-4 = ln(10) x (d*_Boundary - 0.246)
+  The rounding of d* to three digits (0.246 is the Higgs VEV in TeV). NOT a
+  mass gap and NOT a BAO residue (ACA-001, retracted 2026-11-28): there is no
+  derivation of the Yang-Mills mass gap in this project and no BAO quantity
+  enters GAP. 1/(1000 sqrt(2)) agrees to 3 significant figures only (400 forms
+  tried, about 1 hit expected by chance); the 10^3 is not derived.`
+- `~/.clauderc_user_provenance` [H] provenance section recording the BAO identification, with a correction appended
+  - original: `Prior art: Yang–Mills mass-gap problem is Clay/established. The specific
+    value, its factorisation, and the BAO identification are Cody's.`
+  - now: `Prior art: Yang–Mills mass-gap problem is Clay/established. The specific
+    value, its factorisation, and the BAO identification are Cody's.
+    [CORRECTION 2026-11-28, ACA-001: the BAO identification and the 'mass gap'
+    reading are RETRACTED. Δ is the rounding residue of d* (0.246 vs 0.2463072);
+    no BAO quantity enters it; no derivation of the mass gap exists. This section
+    is kept as the record of what was claimed. See ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md.]`
+- `~/.clauderc_ValaQuenta` [H] history block: 'claimed mass gap = BAO acoustic residual'
+  - original: `GAP      = OMEGA_ZS - D_STAR*ln(10) = 0.000707   (claimed Yang-Mills
+                mass gap = BAO acoustic residual)`
+  - now: `GAP      = OMEGA_ZS - D_STAR*ln(10) = 0.000707   (was 'claimed Yang-Mills
+                mass gap = BAO acoustic residual': RETRACTED 2026-11-28, ACA-001;
+                the rounding residue of d*)`
+- `~/.clauderc_canonical_maths` [H] correction note inserted before the calibration block that describes `bao_mass_gap` and the 'mass gap -> string theory' chain (no text removed; inserted at line 1946).
