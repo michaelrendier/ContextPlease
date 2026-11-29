@@ -827,3 +827,12 @@ Only the path part of strings `TuringStack/<old path>` changed (old → new: `Tu
 
 ### 2026-11-29 · `ValaQuenta/gallery/inversion` About-panel numbers (my own, caught before commit)
 - original (first draft of `build_pages.py`): `d = 2: image radius 0.5·…; d = 1: a line; at d = 1.05 the image radius is 10.25 and its curvature 0.098`; `z = 1.4 − 0.8j gives Γ = 0.0725 − 0.2…`; `minimum displacement 1.4143`. Now: radius 1/|d² − 1| (0.3333, 2.2727, 9.7561), Γ = 0.25 − 0.25j, minimum 1.4146 on the page's 90 × 90 grid (√2 = 1.41421). ACA-005 pattern: numbers written into a page before they were computed; caught by looking at the first screenshot (radius 0.3333 beside "0.5") and then computing each quoted value.
+
+### 2026-11-29 · `ValaQuenta/modules/berry_keating` (ACA-007), original wording as it stood
+- module header: `RESOLVED — T_transform = Eichler-Shimura = Wiles 1995 (CLOSED Second Age)`; `Berry-Keating spectral value:: d* = 0.24600 (from xp Hamiltonian literature)`; `gap = |Ω - d*×ln(10)| = 0.000707 (OPEN — no closed form known)`; `Eigenvalues: E_n = ħ_NN · (n + 1/2) (harmonic oscillator spectrum)`.
+- `h_nn_eigenvalues`: `Harmonic oscillator approx — full xp spectrum is open`; `The Riemann zeros are conjectured to be eigenvalues of an operator of this form (Berry-Keating conjecture).`
+- `xp_spectrum_discrete`: `In classical (semiclassical) form: H_cl = x·p → torus in phase space.` and `'note': 'Classical xp torus — hyperbola x*p = E at d*'`.
+- `T_map_scaffold` note: `T_transform (interior/exterior) = Eichler-Shimura = Wiles 1995 (RESOLVED)`.
+- manifest / wiki: `d* gap workbench (gap=0.000707)`; `d* = 0.24600 is quoted to 5 significant figures from the BK spectral computation; whether that is exact or an approximation to something else is unsettled.`
+- `~/.clauderc_ValaQuenta` CTX_BERRY_KEATING: `d_star_gap_report (OPEN -- the 0.000707 gap itself, candidates tried and rejected)`, `h_nn_eigenvalues (OPEN -- harmonic-oscillator approx only, full xp spectrum open)`, `explicitly NOT the same object as the already-resolved inside/exterior T_transform = Eichler-Shimura = Wiles 1995`.
+Now: the same text is kept in the source under RETRACTED banners; the live context block says what is computed (spacing 2πħ/L; the count difference tends to 1/8) and what is retracted.

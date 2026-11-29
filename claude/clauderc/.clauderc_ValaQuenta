@@ -314,23 +314,15 @@ deep-read (built same day, already known). 2026-07-10.
 "
 
 export CTX_BERRY_KEATING="
-berry_keating -- H_NN Berry-Keating Operator. v0.111. confidence_floor=OPEN
-(the only module whose floor is OPEN -- this is explicitly the open-
-problems workbench for Riemann-zeros-as-eigenvalues).
-Engines: d_star_gap_report (OPEN -- the 0.000707 gap itself, candidates
-tried and rejected), lambert_W_approx (ESTABLISHED, pure numerics),
-two_loop_mass_gap_candidate (OPEN/CANDIDATE, explicitly does not close the
-gap), lambert_tsallis_Wq_candidate (CANDIDATE, first-order only),
-gap_candidates (OPEN -- brute-force scan of elementary-constant
-expressions, none match), h_nn_eigenvalues (OPEN -- harmonic-oscillator
-approx only, full xp spectrum open), xp_spectrum_discrete (OPEN),
-T_map_scaffold/T_map_trajectory (OPEN -- explicitly NOT the same object as
-the already-resolved inside/exterior T_transform = Eichler-Shimura = Wiles
-1995; don't conflate the two).
-Key constants: D_STAR_SPEC=0.24600 (active value), D_STAR_TAUT=OMEGA_ZS/ln10
-(tautological reference, zero gap BY CONSTRUCTION -- code itself warns this
-is 'reference only, not the result').
-This IS Open Problem 2's home module.
+berry_keating -- H_NN Berry-Keating Operator. v0.2 (Clean House 2026-11-29, ACA-007). confidence_floor=OPEN
+COMPUTED: dilation_spectrum (xp on a periodic ln x box: eigenvalues 2*pi*hbar*k/L, spacing 2*pi*hbar/L -> 0; no ladder);
+count_comparison (cutoff phase-space count (E/2pi)(ln(E/2pi)-1)+1 minus theta(E)/pi+1 = 0.12487, 0.12497, 0.124993,
+0.124998 at E = 50, 200, 1000, 3000: tends to 1/8 from below; the cutoff product 2*pi*hbar is an INPUT; 3,066 zeros in the data file).
+RETRACTED (kept, labelled): h_nn_eigenvalues (harmonic-oscillator ladder is NOT the xp spectrum), xp_spectrum_discrete (hyperbola,
+not a torus; E is an input), the RESOLVED/Wiles label on T_map (no code relates T to Eichler-Shimura or Wiles), d_star_gap_report /
+gap_candidates / two_loop / lambert_tsallis (the 0.000707 gap is the rounding of d*=0.246, the Higgs VEV in TeV: ACA-001).
+The engine does not decide the Riemann hypothesis; it computes the quantities named. Tests: tests/test_berry_keating.py (11).
+Key constants: D_STAR_SPEC=0.24600 (an input), D_STAR_TAUT=OMEGA_ZS/ln10 (zero gap BY CONSTRUCTION; reference only).
 "
 
 export CTX_CLAY_MILLENNIUM="
