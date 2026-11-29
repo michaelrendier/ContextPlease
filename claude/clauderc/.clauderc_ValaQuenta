@@ -367,27 +367,19 @@ closed form).
 "
 
 export CTX_DERIVATION_CHAIN="
-derivation_chain -- Tiers 1-5 narrative derivation chain. v0.100.
-confidence_floor=THEORETICAL. 13 functions walking Riemann=Fermat through
-6 'dropout' claims to H_RB emergence to a 'Geometric Observer' to ln(x).
-Tier1 riemann_equals_fermat: ESTABLISHED(Wiles 1995)+THEORETICAL(operator
-form). Tier2 six dropouts: yang_mills_dropout ESTABLISHED (constructs
-GAP=0.000707 -- but see _crosscutting #2, this constructs it, doesn't
-prove the physical identification), berry_keating_dropout ESTABLISHED,
-noether_dropout ESTABLISHED, navier_stokes_dropout THEORETICAL (cites Tao
-2016), langlands_dropout THEORETICAL (only GL(2)=Wiles case established,
-higher GL(n) explicitly open), bsd_dropout ESTABLISHED rank0/1 THEORETICAL
-rank>=2. Tier3 h_rb_emergence: ESTABLISHED but introduces unexplained
-third term d_hat_dM ('another Hamiltonian' -- code preserves this as
-Claude's own quoted reaction from whenever it was written). Tier4
-geometry_definition ESTABLISHED (real math: Re(s)=1/2 <=> equidistance
-from {0,1}); geometric_observer THEORETICAL (new object, links
-'consciousness' to ZD zone e8-e15 -- flag this as interpretive, not
-derived). Tier5 ln_natural_unit ESTABLISHED; d_star_tower_ln10 OPEN
-(explicitly 'highest priority in the project', 3 weighting hypotheses
-tried, none close it -- same Open Problem 2 again); planck_ln_connection
-THEORETICAL (speculative ILandauer-based hbar<->ln(2) bridge, explicitly
-called open).
+derivation_chain -- Tiers 1-5, the author's derivation chain kept as written. v0.2 (Clean House 2026-11-29, ACA-008). confidence_floor=OPEN;
+status CONJECTURE:CALCULATED. The interpretive statements are CLAIMS DC-1..DC-14 (maths.CLAIMS), none with machinery here; OUTCOMES lists each
+function. RETRACTED and kept labelled (original wording in ContextPlease/INFRACTIONS.md): the 'functional equation verified' check
+(|E(1/2+i g)| = |E(1/2-i g)| holds for any real Dirichlet series); 'Frey curve forbidden' (no Fermat input); 'Yang-Mills mass gap drops out'
+(0.000707 = ln10 x the rounding of d* = 0.246, ACA-001); 'H = xp is unique' (every f(xp) is scale invariant); the Noether balance (J_G is defined
+as -(J_R+J_B); no extremum at sigma = 1/2); the 'standing wave' (|psi| = 1, no node); Langlands 'verified: True' (literal); BSD curve y^2=x^3-x^2-2x
+typed as rank 1 (PARI: conductor 96, rank 0; rank 1 is y^2+y=x^3-x); 'not_postulated: True'; 'spec(H_obs) = {gamma_n}' (the input list);
+'one decade = one Hubble time' (it is ln10 = 2.3026); 'd* ln10 = first BAO peak' (ACA-001); 'linear dim is closest' (log2(dim+1) is); 'hbar/d*'
+(J.s against a number). COMPUTED (tests/test_derivation_chain.py, 31 tests): xi(s) = xi(1-s) to 9e-20; zeta centre 1/2 against an elliptic-curve L
+centre 1 (PARI, cypari); the gap follows the typed d*; ranks of four curves; the explicit formula for psi(x) with 3,066 zeros (diff <= 0.07 at x <= 300);
+the d* tower null (13 weights; closest 0.157 from ln10; 59% of random targets as close: no evidence); E_Planck, T_Planck against scipy.constants.
+Not decided by this engine: the Riemann hypothesis (reported verified in Lean by Alpoge and Claude, 2026-11-20; the author's control group), the
+Yang-Mills gap, Navier-Stokes regularity, Langlands, BSD. Tao 2016 (JAMS 29, 601-674) is blow-up for an AVERAGED equation, not Navier-Stokes.
 "
 
 export CTX_H_RB_HAT="
