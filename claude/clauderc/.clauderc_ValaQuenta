@@ -1567,7 +1567,7 @@ galaxies': the number reproduces (N=97, Q=1, baryonic fraction v_bar^2/v^2 over 
 0.407 at 1.0; 0.246 at M/L=0.4905), its 95% interval [0.226, 0.272] holds 1/4 and 1/phi^3, Q=2 gives 0.299, and the prediction's form was changed after the
 data. The arctan profile itself fits SPARC (BIC beats NFW in 153 of 175; witches-hat DM_GalacticCavity). Real-world example in the engine: a Wankel gear (ring
 radius 3E on a pinion 2E: 1 rotor turn per 3 shaft turns, checked by moving the mechanism) and a helix angle measured from lead against a design angle inside a
-tolerance (gauge_check). 13 equations; 18 tests (SPARC tests skip without the data; set SPARC_DIR).
+tolerance (gauge_check). 14 equations; 23 tests (SPARC tests skip without the data; set SPARC_DIR). Gallery gallery/oblique_gear: Wankel rotor with speed control, a Wankel oscilloscope view (chamber volume computed; pressure a labelled ideal-cycle model; one pulse per shaft revolution), gauge, SPARC vs M/L, helix.
 "
 export CTX_SPECTRAL_PRIMES="
 spectral_primes -- Spin / wobble decomposition of the Riemann-Siegel theta-spiral. v0.1. confidence_floor=OPEN.
