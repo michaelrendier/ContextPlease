@@ -21,7 +21,7 @@ INTER = [("Scaffold Gallery", "BulletCluster/scaffolds/gallery.html", "BulletClu
 import importlib.util, re as _re, html as _html
 _VQ = os.path.join(ROOT, "ValaQuenta", "gallery")
 _VQPORT = {"hrb": 8790, "t32_nilpotency": 8791, "hypergon_constructibility": 8792, "box_kite": 8793, "add_scale_sign": 8794, "bracketing_firing_order": 8795, "relativity": 8796,
-           "tier8_sedenion": 8797, "pi_derivations": 8798, "circle_atlas": 8799, "inversion": 8800, "derivation_chain": 8801, "oblique_gear": 8802}
+           "tier8_sedenion": 8797, "pi_derivations": 8798, "circle_atlas": 8799, "inversion": 8800, "derivation_chain": 8801, "oblique_gear": 8802, "nightmare_group": 8804, "two_trees": 8805}
 def _vq_gallery_index():
     spec = importlib.util.spec_from_file_location("vq_gallery_index", os.path.join(_VQ, "build_index.py")); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 def vq_entries():
@@ -36,10 +36,10 @@ INTER += vq_entries()
 def clay_cfg():
     """The Clay Millennium Problems gallery: its own place on the central page, with one card per problem (statement and pages), read from the gallery's own index page. It is a ValaQuenta engine (clay_millennium) and belongs to no repository gallery page."""
     s = open(os.path.join(_VQ, "clay_millennium", "index.html"), encoding="utf-8").read(); probs = []
-    for key, body in _re.findall(r'<section class="box" id="([a-z]+)">(.*?)</section>', s, _re.S):
-        t = _re.search(r"<h2>(.*?)</h2>", body, _re.S).group(1); st = _re.search(r'<div class="stmt">(.*?)</div>', body, _re.S).group(1)
-        pg = [(h, _re.sub(r"<[^>]+>", "", tt)) for h, tt in _re.findall(r'<a href="([^"]+\.html)"><b>(.*?)</b></a>', body, _re.S)]
-        probs.append(dict(key=key, title=_html.unescape(_re.sub(r"<[^>]+>", "", t)), statement=_html.unescape(_re.sub(r"</?(?:b|i|em|sub|sup|code|br)(?:\s[^>]*)?>", "", _re.sub(r"<a [^>]*>.*?</a>", "", st, flags=_re.S))).replace("  ", " ").strip(), pages=pg))
+    D = json.loads(_re.search(r"const D=(\{.*?\});const B=", s, _re.S).group(1))     # the gallery page is built from the shared template (2026-11-30): groups = problems, items = pages
+    for g in D["groups"]:
+        pg = [(i["page"], i["title"]) for i in D["items"] if i["group"] == g["name"] and i.get("page")]
+        probs.append(dict(key=_re.sub(r"[^a-z]+", "", g["name"].lower()), title=g["name"], statement=g["blurb"], pages=pg))
     return dict(name="Clay Millennium Problems Gallery", page="ValaQuenta/gallery/clay_millennium/index.html", dir="ValaQuenta/gallery/clay_millennium/", port=8803, problems=probs,
                 blurb="The seven Clay Millennium Problems, each with the statement of the problem and its own interactive pages: Canvas 2D, no libraries, every number recomputed in the browser and compared with the Python engine. The engine is clay_millennium (version 0.2); each problem also has its own paper and code flow chart.")
 CLAY = clay_cfg()
