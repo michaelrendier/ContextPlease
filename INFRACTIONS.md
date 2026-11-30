@@ -885,3 +885,12 @@ Now: the same text is kept in the source under RETRACTED notes; the live context
 - `NOTES_2026-08-31_bao_mass_gap_original.md`: the "first motion of recombination" frame (kept under a RETRACTED banner).
 - Ainulindale `56`, `03`, `07`: `within 0.035 % of 1/(1000√2)`, `It is ≈ 1/(1000√2)`, `(≈ 1/(1000√2))` (kept, bracketed notes added).
 Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Riemann part (ACA-012), original wording as it stood
+- module docstring: `1. Riemann Hypothesis — OPEN (two independent proofs)`; `rh_proof_stone()  — Proof I: Stone's theorem on self-adjoint Σ_RB`; `rh_proof_wiles_conjugate() — Proof II: R̂†=B̂, Frey curve impossible (Wiles 1995)`; `Poincaré (SOLVED) is the template for RH`; `Version: 0.130 — Third Age: RH two-proof engine`.
+- `rh_proof_stone`: `6. s_n = ½ + iγ_n, γ_n ∈ ℝ → Re(s_n) = ½. QED.`; `The framework is complete. The formal domain proof is the open step.`
+- `rh_proof_wiles_conjugate`: `RH is the negative-space adjoint of FLT … Exact R̂†=B̂ → Σ_RB exactly self-adjoint → RH.`
+- `rh_noether_balance_scan`: `σ=½ is the minimum of |ζ(σ+iγ₁)|. Two independent balance tests show σ=½ is forced, not assigned.`; `4.6 million independent verifications in the WordNet corpus.`; `confidence 'COMPUTATIONAL'`.
+- `rh_spectral_decomposition`: `The primes ARE the expansion of the universe.`; `This is the energy cost of the first gluon excitation above the vacuum`; `GAP = A_PI − D_STAR·ln10 — derived, not fitted.`
+- `riemann_hypothesis`: `'status': 'OPEN — two independent proofs, numerical verification'`; `'confidence': 'THEORETICAL — framework complete; domain proofs open.'`
+Now: the same text is kept in the source under RETRACTED banners; `riemann_hypothesis()` is rebuilt from RiemannHypothesisProof.
