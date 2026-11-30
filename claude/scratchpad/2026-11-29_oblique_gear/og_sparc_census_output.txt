@@ -1,0 +1,21 @@
+as defined in dark_matter_cavity.py (disk and bulge M/L = 0.5, outer 3 points, Q=1, n>=8): N=97 mean=0.24900 sd(np.std)=0.11259 sd(ddof=1)=0.11317 median=0.22361  t=0.261 p=0.794
+95% CI of the mean: [0.2262, 0.2718] (half-width 0.0228)
+constants inside the CI: 1/4=0.2500 1/phi^3=0.2361 d*_taut=0.2463 d*=0.246 -> [0.25, 0.23606797749978967, 0.2463072, 0.246, 0.2263, 0.2717]
+--- perturb the assumed stellar M/L (disk = bulge):
+  M/L = 0.2  N=97  mean fraction = 0.1540  median = 0.1459
+  M/L = 0.3  N=97  mean fraction = 0.1856  median = 0.1766
+  M/L = 0.4  N=97  mean fraction = 0.2173  median = 0.2049
+  M/L = 0.5  N=97  mean fraction = 0.2490  median = 0.2236
+  M/L = 0.6  N=97  mean fraction = 0.2807  median = 0.2498
+  M/L = 0.7  N=97  mean fraction = 0.3123  median = 0.2693
+  M/L = 0.8  N=97  mean fraction = 0.3440  median = 0.2947
+  M/L = 1.0  N=97  mean fraction = 0.4073  median = 0.3535
+--- the M/L at which the mean fraction equals 0.246:
+  M/L = 0.4905
+--- other readings (Lelli recommended 0.5 disk, 0.7 bulge; signed gas):
+  (0.5, 0.7): N=97 mean=0.2542
+  (0.5, 0.7) signed Vgas|Vgas|: N=97 mean=0.2542
+  quality Q=1 (n>=4): N=99 mean=0.2503 sd=0.1124
+  quality Q=2 (n>=4): N=64 mean=0.2994 sd=0.1841
+  quality Q=3 (n>=4): N=12 mean=0.6804 sd=0.3594
+  all galaxies n>=4: N=175 mean=0.2978

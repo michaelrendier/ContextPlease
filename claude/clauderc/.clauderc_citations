@@ -344,7 +344,7 @@ QUEUED | R. de Marrais, "The 42 Assessors and the Box-Kites They Fly On" (2000, 
 QUEUED | M. Stevens, E. Bursztein, P. Karpman, A. Albertini, Y. Markov, "The first collision for full SHA-1" (CRYPTO 2017) ; shattered.io
   | real collision files used for the schedule differential
   | wiki 81
-  | files are in TuringStack/shattered_data (hash 38762cf7...); paper not downloaded
+  | files are in TuringStack/udeo_crypto/shattered_data (hash 38762cf7...); paper not downloaded
 QUEUED | Nick Lucid (The Science Asylum), "Quantum Superposition, Explained Without Woo Woo" (Nov 2021)
   | the two-positive-axes vector picture behind the sigma-expansion question
   | wiki 76
@@ -511,3 +511,6 @@ Pascal, The Art of Persuasion (Wight transl.), en.wikisource.org/wiki/Blaise_Pas
 # ValaQuenta tier8_sedenion (2026-11-28): measured against Planck Collaboration 2020 A&A 641 A6 (arXiv:1807.06209) -> ContextPlease/claude/references/planck_2018/ ; Ingham 1926 (mean square of zeta, cited, not downloaded); de Marrais arXiv:math/0011260 (zero-divisor pairs)
 # BAO residue (2026-11-28): Eisenstein & Hu 1998 ApJ 496 605 (arXiv:astro-ph/9709112) -> ContextPlease/claude/references/bao_eh98/
 # AI construction artefacts (2026-11-28): Sharma 2023 arXiv:2310.13548; Denison 2024 arXiv:2406.10162; Miao 2026 arXiv:2607.01507; Moore 2026 arXiv:2603.16567 -> ContextPlease/claude/references/ai_construction_artefacts/
+# Circle atlas / pi_derivations pass (2026-11-28): Kocik 2020 arXiv:2008.04440 -> ContextPlease/claude/references/apollonian_gasket/ ; images viewed only (not stored): americanscientist.org 2010-01CompSciMackenzieFC.jpg (Descartes chalkboard), @physmagic gasket caption (5629 circles), Smith chart + gasket comparison thumbnail ; BH-star literature found by search, NOT downloaded: de Graaff et al. arXiv:2511.21820, Sun et al. arXiv:2601.20929 ; QCD crossover: HotQCD arXiv:1812.08235 (156.5+-1.5 MeV), Budapest-Wuppertal 158.0(6) MeV via arXiv:2210.06875 review (search results, not read in full)
+# Gravastar + black-hole-star papers (2026-11-28, downloaded by author's request): Naidu 2025 arXiv:2503.16596; de Graaff 2026 arXiv:2511.21820; Sun 2026 arXiv:2601.20929; Mazur & Mottola arXiv:gr-qc/0109035v6; Visser & Wiltshire arXiv:gr-qc/0310107v2 -> ContextPlease/claude/references/gravastar_and_black_hole_stars/ ; mirrored FourthAgePapers/PiFromAbove/references/
+DOWNLOADED | ValaQuenta nightmare_group (2026-11-30) | Schellekens 1993 CMP 153:159 arXiv:hep-th/9205072 ; van Ekeren-Moller-Scheithauer arXiv:1507.08142 ; Tatitscheff arXiv:1902.03118 ; OEIS A001379 (+ b-file) | ContextPlease/claude/references/monster_nightmare_voa/

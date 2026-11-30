@@ -1,0 +1,21 @@
+Collecting camb
+  Using cached camb-2.0.5-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting numpy
+  Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy
+  Using cached scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting sympy>=1.0 (from camb)
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting packaging>=24.2 (from camb)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.0->camb)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Using cached camb-2.0.5-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (2.4 MB)
+Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Using cached scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: mpmath, sympy, packaging, numpy, scipy, camb
+Successfully installed camb-2.0.5 mpmath-1.3.0 numpy-2.5.5 packaging-26.4 scipy-1.18.1 sympy-1.14.0
+done

@@ -1,0 +1,17 @@
+C1 mpmath W(1) - A_PI = 3.2888566875211743e-17 ; -log10 W = 0.24630720147342258 ; W/ln10 = 0.24630720147342258 ; ln W + W = 1.1479437019748901e-41
+C1 error ratio e(n+1)/e(n), last 4: [0.5671433228, 0.5671432721, 0.5671433008, 0.5671432845] -> W = 0.5671432904097838
+C2 Delta for typed d*: {0.2455: 0.00185865, 0.246: 0.000707358, 0.2461: 0.000477099, 0.2463: 1.6582e-05, 0.24631: -6.444e-06, 0.2465: -0.000443935}
+C2 half a unit of the last typed digit moves Delta by 0.001151292546497023 ; Delta itself 0.000707357533248576
+C3 Delta*1e3 = 0.707357533248576  1/sqrt2 = 0.7071067811865476  rel gap = 0.0003546169669135235
+C3 family a/sqrt(b), a/b with a,b<=9 (105 values): fraction of random targets within the same relative gap 0.013; Delta in it: False
+C4 fixed_point_weight source: n2 = sum(c * c for c in v) |     return (v[0] * v[0] / n2) if n2 > 0 else 0.0
+C4 hub_fiber(0.6) weight, 1-d^2: 0.6400000000000001 0.64
+C5 code zero table vs mpmath, max diff over first 20: 6.970633918967906e-07  table length 20
+C5 x=10.5: error vs zeros used {1: 0.3949, 5: 0.111, 10: -0.1299, 20: -0.2479}
+C5 x=20.5: error vs zeros used {1: 0.0061, 5: 0.1249, 10: 0.3899, 20: -0.243}
+C5 x=50.5: error vs zeros used {1: 0.0619, 5: 0.1356, 10: -0.0122, 20: -0.5034}
+C6 census totals {'running 0.246(0)': 267, 'boundary 0.2463x': 56, 'rg estimate 0.2468x': 16} repos 17
+C7 False /home/rendier/Projects/ThePlace/code/core/smnnip_lagrangian_pure.py
+C7 True /home/rendier/Projects/ThePlace/PtolemyDesktop/Archive/ainulindale_smip_core/smnnip_lagrangian_pure.py
+C7 True /home/rendier/Projects/ThePlace/RiemannHypothesisProof/docs/four_dstar_2026-11-12.md
+validate: 10 True explicit error -0.24793086947496157

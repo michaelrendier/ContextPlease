@@ -275,3 +275,659 @@ Every row: file, line, rule, original text (kept here in full), replacement.
 - `PTorrent/android/PtolemySeeder/app/src/main/python/monad.py:2954` [H] labels the uft_mass_gap message type / mass_gap_proof() call; code kept
   - original: `(new line inserted above `if mtype == 'uft_mass_gap':`)`
   - now: `# Oops (ACA-001): 'uft_mass_gap' returns UFTEngine.mass_gap_proof() (VAPMIP physics/uft_engine.py; that package is not shipped in this app, so this branch raises ImportError here). No mass-gap derivation exists; the returned 'proof' is the rounding residue Δ of d*. Kept and labelled (Directive #2), not deleted.`
+
+## 2026-11-28 · ACA-003 (`constants.derive_pi`) and `circle_atlas` 0.2: hand edits (Claude Sonnet 5.5)
+
+Why: Cody asked for the weak mappings in `circle_atlas` to be fixed to more exacting rigour and for code that cannot give a wrong answer to be found. Nothing was deleted from the record: the original text of every replaced statement is below. Commit: the ValaQuenta commit that carries `modules/circle_atlas` 0.2 and `modules/pi_derivations` 0.2.
+
+### ACA-003 · `ValaQuenta/modules/constants/maths.py` `derive_pi` (and `tools.py`)
+
+- [docstring head]
+  - original: `Derivation of π — the circle constant. TWO independent derivations from the prime distribution. No circle is drawn. No circumference is measured.`
+  - now: `Derivation of π — the circle constant. [corrected 2026-11-28, ACA-003; the original wording is in ContextPlease/INFRACTIONS.md] What this function does: it runs on ``_PI = math.pi`` throughout. The U(1) normalisation (2/π)·π = 2 is an IDENTITY (it holds for any value of π) and derives nothing. The Basel partial sum is computed without π (π_from_Basel = √(6 Σ n⁻²)), compared with ``_PI`` only as a reference; its kind is ``dual`` (the integers as the dual of the circle group). The emergent π (``pi_derivations.cos_zero``: twice the first zero of the cosine series) is computed below as ``emergent_pi``. Every route, with its kind (emergent / constructed) and error, is in ``modules/pi_derivations``
+
+- [I head]
+  - original: `Derivation I — U(1) gauge normalisation::`
+  - now: `Derivation I — U(1) gauge normalisation (an identity, not a derivation)::`
+
+- [II head]
+  - original: `Derivation II — Basel problem from prime sum at σ=2::`
+  - now: `Derivation II — Basel problem from prime sum at σ=2 (kind: dual)::`
+
+- [II body]
+  - original: `The prime distribution at the GR facet (σ=2) sums to π²/6. π appears because the prime sum at curvature-facet equals the circular constant squared divided by 6. No circle. The primes encode π.`
+  - now: `The prime distribution at the GR facet (σ=2) sums to π²/6. π appears because the prime sum at curvature-facet equals the circular constant squared divided by 6. No circle is drawn in the sum itself; the integers are the dual of the circle group.`
+
+- [chain 4-5]
+  - original: `'4. The prime product at σ=2 (GR facet) encodes π²/6. No circle drawn.', '5. Two independent derivations — same π. Not coincidence: same σ-facet.',`
+  - now: `'4. The prime product at σ=2 (GR facet) equals π²/6 (Euler); the sum is computed without π; kind: dual.', '5. Step 2 is an identity (holds for any π). The Basel sum and the emergent π (below) are computed without math.pi; the other routes are in modules/pi_derivations.',`
+
+- [chain 1-2]
+  - original: `'1. SMMIP Lagrangian: (2/π)∮ ... dθ. Full 2π period → binary 2.', '2. Condition: (2/π)·π = 2. π is the period that closes the binary mark.',`
+  - now: `'1. SMMIP Lagrangian: (2/π)∮ ... dθ. Full 2π period → binary 2.', '2. Condition: (2/π)·π = 2. An identity for any value of π: it does not derive π.',`
+
+- [u1 status]
+  - original: `'u1_closure' : {`
+  - now: `'u1_closure' : { 'status' : 'IDENTITY: true for any value of π (the check compares a number with itself); not a derivation (ACA-003)',`
+
+- [rot status]
+  - original: `'full_rotation' : {`
+  - now: `'full_rotation' : { 'status' : 'IDENTITY: e^{2πi} = 1 is checked with the same _PI that built it; not a derivation (ACA-003)',`
+
+- [basel kind]
+  - original: `'basel' : {`
+  - now: `'emergent_pi' : _emergent_pi_record(), 'basel' : { 'kind' : 'dual (computed without π; compared with _PI only as a reference)',`
+
+- [origin]
+  - original: `'algebraic_origin' : 'U(1) normalisation (2/π)·π=2 AND Basel ζ(2)=π²/6 from primes',`
+  - now: `'algebraic_origin' : 'U(1) normalisation (2/π)·π=2 (an identity) AND Basel ζ(2)=π²/6 from the integers (dual kind); the emergent π is in modules/pi_derivations',`
+
+- [conf]
+  - original: `'confidence' : 'ESTABLISHED (Basel / Euler product / U(1) identities); THEORETICAL (that they derive π from the primes)',`
+  - now: `'confidence' : 'ESTABLISHED (Basel / Euler product / U(1) identities); THEORETICAL (that they derive π from the primes); ACA-003: this function does not derive π, see pi_derivations',`
+
+- [helper]
+  - original: `def derive_pi() -> Dict[str, Any]:`
+  - now: `def _emergent_pi_record() -> Dict[str, Any]: from ..pi_derivations import maths as _PIM d = _PIM.emergent_pi() return {'value': d['value'], 'error_vs_reference': d['error'], 'kind': d['kind'], 'inputs': d['inputs']} def derive_pi() -> Dict[str, Any]:`
+
+- `ValaQuenta/modules/constants/tools.py` radian_form
+  - original: `Two independent derivations from prime distribution. No circle drawn.`
+  - now: `(2/π)·π=2 is an identity; Basel (kind: dual) and the emergent π (pi_derivations) are the computed routes. Corrected 2026-11-28, ACA-003.`
+
+### `ValaQuenta/modules/circle_atlas/maths.py`: FROM results that were written as success (T4, hard-coded success)
+
+14 FROM results of the form `"from": {"ok": True, "residual": 0.0, "fibre": …}` (no computation behind `ok`). Each was either replaced by a computed result (apollonian, inversion, hopf, sphere, hypersphere, bao_ring) or kept as text and marked `"ok": None, "checked": False` with the fibre text starting `STATED, not computed` (berry_keating, cardioid, roots_of_unity, ring, polygon, winding, field_axis, native_units, photon_sphere). Original lines (first 220 characters each):
+
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "needs the rotation t → it and the complexified phase space; the real hyperbola is the real slice"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the 2-term Fourier curve μ/2 − μ²/4 (two epicycles, ratio −½); one parameter ε turns a circle into the limaçon family r = 1 + ε cos θ, ε = 1 the cardioid"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the gasket is the orbit of the first four circles under the inversion group; every circle in it is a Möbius image of one"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "any inversion radius R fixes its own circle: the circle is chosen by R (1 parameter), the map is an involution"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a point of S² gives a circle up to the choice of starting point (a section): U(1)-torsor"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "constructible_n_le_64": cons, "fibre": "a circle yields the n-gon by ruler and compass only for the listed n; otherwise a different construction (neusis, origami) is the choice"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the pair (cos mθ, sin mθ) per m: the circle returns as the 2-fold degenerate eigenspace; orbital rings / de Broglie condition 2πr = nλ is the same statement"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a polygon is a choice of n and of a starting vertex; ruler-and-compass reaches only the Gauss–Wantzel n"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "any loop of the same class; the circle is the canonical representative (π enters as the residue of dz/z, route residue_square)"}}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circle gives S² by revolving it about an axis in R³ (choice: the axis, a point of S²) or by Hopf fibration (viewport hopf); sweeping a circle's radius through sin gives t`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circle in R^{n+1} is a 2-plane through the origin plus a start point: the Grassmannian Gr(2, n+1) has dimension 2(n−1); for the sedenion (n = 15) that is 28, and the poin`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "the axis is a point of S^14: a circle in the sedenion's imaginary part needs a choice from a 14-dimensional field of axes; 15 axes are the discrete basis picked out of it"}`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "(a = 0, b) → e^{iπb}; the period 2 in half-turns is the only length in the angular unit. In these units the unit circle has circumference 2 and the unit disc area 1: an ide`
+- original: `"from": {"ok": True, "residual": 0.0, "fibre": "a circular photon orbit is a choice of orbital plane through the centre (a point of S²) and a starting angle; unstable, so it is a boundary between inward and outward rays,`
+
+### Other replaced statements
+
+- `v_photon_sphere` TO: original test integrated from u = 1/3, an equilibrium of u'' + u = 3u², so `drift` was zero for any end angle (it could not fail). Replaced by: measured critical impact parameter by bisection (5.196152423), measured turning radius (3.001), instability against the linearisation cosh φ at φ = 0.5, 1, 2, and a negative control (orbit at 4M). The first version of the bisection in this edit had its branch direction reversed and converged to the end of the search interval (7.0); caught by running it, fixed, recorded here and as part of ACA-005's pattern (a number written before it was checked).
+- `v_bao_ring` TO: original was a Gaussian ring chosen by the code (r_s = 105, width 12) and a check that its own contour was round (`spread < 0.02`): the constructed answer checked against itself (T1, T2). Replaced by CAMB 2.0.5 numbers at Planck 2018 parameters: r_drag 147.059 Mpc and the r²ξ peak 150.5 Mpc (data/bao_camb.json, regenerated by data/make_bao_camb.py). The constructed Alcock–Paczyński stretch stays as FROM and is labelled constructed.
+- `v_apollonian` TO: original compared the Descartes construction with tangency of the same construction (T2); first rewrite of the new count was 1436 circles because the replacement of the outer circle of a quadruple (the central-gap circle, bend 15) was skipped; the area plateau at 0.943 exposed it; corrected to 5628 inner circles (5629 with the outer), which equals the cited caption count; the first version is recorded here.
+- `tests/test_circle_atlas.py::test_gaps_are_reported_not_hidden`: original asserted `"apollonian" in g["no_pi_route"]`; now asserts the set {apollonian, bao_ring, retraction} with reasons (inversion and photon_sphere have routes).
+- `pi_derivations/maths.py` docstring: original `Version: 0.1`; now `Version: 0.2`, with the `kind`/`face`/`NON_ROUTES` description added.
+- `ValaQuenta/tests/test_circle_atlas.py::test_photon_sphere_is_an_unstable_circle`: original asserted `abs(e["perturbation_growth_per_turn"] / e["linear_prediction_cosh_2pi"] - 1) < 1e-3` (a growth over one full turn of 2π, the 2π supplied by the integration range); now asserts the growth over cosh φ at φ = 0.5, 1, 2 within 1e-4 (no turn of 2π). The ratio-to-shell assertion is unchanged.
+- `ValaQuenta/Testing/test_relativity.py::test_the_engine_is_registered_and_its_manifest_validates`: original asserted `len(names) == 37`; now `== 38` because `relativity` gained the equation `curved_interior` (the interior signature swap, claim HC-3, test `test_interior_swap`).
+
+## 2026-11-29 · Clean House pass of circle_atlas: statements corrected (hand edits, Claude Sonnet 5.5)
+
+- `ValaQuenta/wiki/pi_derivations.md`, `wiki/circle_atlas.md`, `paper/make_paper.py` (section 13), `gallery/pi_derivations/build_pages.py` and the generated pages: original `tests/test_pi_derivations.py (22)`, `tests/test_circle_atlas.py (25)`, "22 for 43 routes (was 8 for 28)", "Tests: 25 (was 10)"; now 19, 33, "19 for 43 routes (was 8 for 28)", "33 (the page said 10; the file held 19 before this pass)". The counts 22 and 25 were written from the plan and never counted (T7/ACA-005 pattern: a number written into a page that was not computed). Caught by counting the test functions while chasing the CI failure below.
+- `ValaQuenta/modules/pi_derivations/maths.py` `_zero_heights`: original read `RiemannHypothesisProof/data/zeros_1_to_3600.csv` from a sibling repository and fell back to 60 zeros from mpmath; the sibling is absent on CI, the fallback reached about 1e-3, and `test_every_route_within_tolerance` failed on the gallery push (run 46228199030). My local runs had the sibling, which hid it. Now reads a byte-identical copy bundled in `modules/pi_derivations/data/` (md5 3691b508dce9e68f2e7eeebfd6de20a1), `pyproject.toml` package-data lists `*/data/*.csv|json|md` (the circle_atlas data file `bao_camb.json` had not been listed either: a pip install would have broken `v_bao_ring`), and a test asserts the bundled file is used.
+- `ValaQuenta/modules/circle_atlas/maths.py` header comment: original `TWO_PI = 2 * PI.cos_zero()            # the emergent π, doubled: no math.pi is read in this module` (T5: the claim was contradicted by the code: `ball_volume`, the n-ball recursion check and `native_coords`/`from_native` read `math.pi`, found by the perturbation test); now `HALF_TURN = TWO_PI / 2` is used in those four places and the comment says where `math.pi` still appears (only `verify()`, as the comparison value); test `test_no_viewport_reads_math_pi`.
+
+### 2026-11-29 · circle_atlas: seven STATED FROM results replaced by computed ones (originals)
+
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: the 2-term Fourier curve μ/2 − μ²/4 (two epicycles, ratio −½); one parameter ε turns a circle into the limaçon family r = 1 + ε cos θ, ε = 1 the cardioid"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "constructible_n_le_64": cons, "fibre": "STATED, not computed: a circle yields the n-gon by ruler and compass only for the listed n; otherwise a different construction (neusis, origami) is the choice"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: the pair (cos mθ, sin mθ) per m: the circle returns as the 2-fold degenerate eigenspace; orbital rings / de Broglie condition 2πr = nλ is the same statement"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: a polygon is a choice of n and of a starting vertex; ruler-and-compass reaches only the Gauss–Wantzel n"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: any loop of the same class; the circle is the canonical representative (π enters as the residue of dz/z, route residue_square)"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: the axis is a point of S^14: a circle in the sedenion's imaginary part needs a choice from a 14-dimensional field of axes; 15 axes are the discrete basis picked out of it"}}`
+- original: `"from": {"ok": None, "checked": False, "residual": None, "fibre": "STATED, not computed: (a = 0, b) → e^{iπb}; the period 2 in half-turns is the only length in the angular unit. In these units the unit circle has circumference 2 and the unit disc area 1: an identity of the unit choice, not a derivation of π",`
+- now: `_from_cardioid`, `_from_ring`, `_from_polygon` (also used by `roots_of_unity`), `_from_winding`, `_from_field_axis`, `_from_native_units` in `ValaQuenta/modules/circle_atlas/maths.py`; two remain STATED (`berry_keating`, `photon_sphere`).
+- `v_native_units` `independence` text: original `ln 10 / π is transcendental (Baker, after Gelfond: the ratio of two logarithms of algebraic numbers, here ln 10 and ln(−1) = iπ, is rational or transcendental, and it is not rational): …`; now attributed to Gelfond–Schneider with the argument written out (the earlier attribution was loose).
+
+## 2026-11-28 · ACA-006 `inversion` (hand edits, Claude Sonnet 5.5)
+
+Why: the Clean House pass of `inversion` found a retracted derivation, an identity written as a finding, a 'fixed point' that moves, an unreachable classifier and a recursion called a gradient flow. Every replaced line follows (original text, in full). The new text is in `ValaQuenta/modules/inversion/maths.py` and `tools.py`; the functions themselves are kept and labelled.
+
+### `ValaQuenta/modules/inversion/maths.py` (removed or replaced lines)
+
+- original: `Status of claims::`
+- original: `(I|O) map definition and fixed points: ESTABLISHED`
+- original: `Unification of 4 physical horizons: Cases 1,3,4 ESTABLISHED; Case 2 THEORETICAL`
+- original: `d* = 0.24600: THEORETICAL (numerically confirmed)`
+- original: `d* x ln(10) = A_PI: OPEN (gap = 0.00070, highest priority)`
+- original: `phi as recursion attractor: ESTABLISHED (numerically confirmed)`
+- original: `phi crossing step = H/4 = (pi/2) hbar_NN: CORRECTED, proof`
+- original: `closed -- see derive_horizon_rotation() below. Previously this used`
+- original: `pi/2 as a bare, unjustified input (C.PI/2.0, where C.PI = math.pi,`
+- original: `copy-pasted with no derivation) while the docstring claimed "proof`
+- original: `open" -- an honest admission that was never acted on. Fixed: the`
+- original: `rotation angle is now DERIVED, not assumed.`
+- original: `Version: 0.120`
+- original: `def derive_horizon_rotation(n_terms: int = 200000) -> Dict[str, Any]:`
+- original: `Derive the (I\|O) horizon's rotation angle phi = pi/2 from Hurwitz's`
+- original: `proven 4-division-algebra fact plus the Basel-derived value of pi,`
+- original: `rather than assuming phi as a bare input.`
+- original: `:returns: dict with the derived φ = π/2 and its derivation`
+- original: `n_division_algebras = 4          # Hurwitz 1898 -- R, C, H, O, exactly 4`
+- original: `'matches'             : residual < 1e-3,   # n_terms=200000 truncation`
+- original: `'confidence'          : 'ESTABLISHED',`
+- original: `'note'                : 'phi = (Basel-derived 2*pi) / (Hurwitz-forced 4) '`
+- original: `Check that applying J_N twice returns r to its start. θ shifts by π per double application; a full cycle takes four.`
+- original: `The fixed points of J_N satisfy r = 1/r => r = 1.`
+- original: `Return representative points on the unit circle at key angles.`
+- original: `def coordinate_regime(self, r: float) -> str:`
+- original: `"""`
+- original: `Classify which side of the horizon r is on.`
+- original: `:returns: which side of the horizon r is on`
+- original: `The four physical instances of (I\|O) unified by J_N.`
+- original: `Three ESTABLISHED, one THEORETICAL.`
+- original: `'status': 'ESTABLISHED',`
+- original: `'status': 'ESTABLISHED',`
+- original: `'status': 'ESTABLISHED',`
+- original: `Confirmed numerically: step = H/4 = (pi/2) * hbar_NN`
+- original: `Formal derivation from first principles: OPEN`
+- original: `Confirmed: H/4 = (pi/2) \* hbar_NN`
+- original: `Status: ESTABLISHED numerically. Formal proof OPEN.`
+- original: `'status':               'ESTABLISHED numerically — formal derivation OPEN',`
+- original: `The gap between d\* x ln(10) and A_PI.`
+- original: `Gap = 0.00070. HIGHEST PRIORITY OPEN DERIVATION.`
+- original: `'status':          'OPEN — highest priority derivation',`
+- original: `Explicit gradient flow from r=1 (inversion fixed point)`
+- original: `toward phi (recursion attractor).`
+- original: `The flow uses the Noether-conserved action to step along`
+- original: `the gradient of the inversion potential.`
+- original: `Step toward φ by the recursion r → 1 + 1/r.`
+
+### `ValaQuenta/modules/inversion/tools.py`
+
+- original: `Version: 0.111`
+- original: `return "0.111"`
+- original: `"different recursion depths. Fixed point r=1 is the horizon. "`
+- original: `return "ESTABLISHED"`
+- original: `display='Horizon rotation pi/2, derived not assumed',`
+- original: `latex=r'\phi = \frac{2\pi_{\mathrm{Basel}}}{4} = \frac{\pi}{2}',`
+- original: `radian_form='phi = (2 * pi_basel) / n_division_algebras(=4, Hurwitz)',`
+- original: `confidence='ESTABLISHED',`
+- original: `display='(I|O) Involution: J_N applied twice',`
+- original: `latex=r'J_N \circ J_N:\; r \mapsto r \quad (\theta \mapsto \theta + \pi)',`
+- original: `radian_form='J_N(J_N(r, theta)) -> (r, theta + pi)',`
+- original: `display='Gradient flow: r=1 to phi attractor',`
+- original: `latex=r'r_{n+1} = r_n - \hbar_{NN} \cdot \nabla V(r_n)',`
+- original: `radian_form='r_{n+1} = r_n - hbar_NN * (r_n - 1/r_n)',`
+- original: `display='phi-crossing step = H/4 = (pi/2) hbar_NN',`
+- original: `radian_form='step = (pi/2) * hbar_NN  [radian-primary form is exact]',`
+- original: `confidence='ESTABLISHED',`
+- original: `display='d* x ln(10) vs A_PI  [OPEN — gap = 0.00070]',`
+- original: `confidence='OPEN',`
+- original: `display='(I|O) unifies four physical horizons',`
+
+### `ValaQuenta/modules/inversion/manifest.json`: `version` 0.111 -> 0.2; `confidence_floor` ESTABLISHED -> THEORETICAL; `status_label` ESTABLISHED -> THEORETICAL:CALCULATED; the summary and the `origin` quote gain the retraction note (the original quoted claim, 'The map J_N: (r,θ) → (1/r, θ+π/2) is an involution whose fixed point r=1 is simultaneously four physical horizons', is kept in the text).
+
+- `ValaQuenta/wiki/inversion.md`: original `**Confidence floor:** ESTABLISHED  `; now `THEORETICAL (was ESTABLISHED until 2026-11-29)`. Original `**Claim:** The map J_N: (r,θ) → (1/r, θ+π/2) is an involution whose fixed point r=1 is simultaneously four physical horizons.`; kept inside `**Claim as recorded (RETRACTED 2026-11-29, ACA-006): …**` with the computed statement beside it. Retraction banner added at the top of this page and of `Ainulindale/wiki/03_inversion_engine.md` (text below kept as written).
+
+### 2026-11-29 · live context file `~/.clauderc_ValaQuenta` block `CTX_INVERSION` (injected every session; mirrored to `ContextPlease/claude/clauderc/`)
+- original (whole block): `export CTX_INVERSION=" inversion -- Inside-Out Inversion Engine (I|O). v0.111. confidence_floor= ESTABLISHED (highest stated floor of any module, despite containing the same open d*-gap problem as everywhere else -- read critically). Defines J_N: (r,theta)->(1/r,theta+pi/2), claimed to underlie 4 physical horizon phenomena. InversionMap class (apply/apply_n/is_involution/ fixed_points/coordinate_regime: ESTABLISHED, genuinely well-defined conformal map, verified). four_horizons(): table of Schwarzschild (ESTABLISHED), Hawking pair production (THEORETICAL), Dirac sea (ESTABLISHED), J_N/Riemann critical-line correspondence (maths.py says ESTABLISHED but tools.py registers code_verified=False, confidence= THEORETICAL for this equation -- tools.py MORE cautious than maths.py here, unusual direction for the flattening pattern). RecursionAttractor (phi-fixed-point recursion; phi_crossing_step claims a numerically- 'confirmed' relation with formal derivation explicitly OPEN; d_star_gap same Open Problem 2, 'highest priority'). GradientFlow (ESTABLISHED, straightforward fixed-point iteration). Also defines an _ObserverSingleton ('the r=0 destination point... cannot accumulate state'). "`
+- now: the block states the computed facts and the retractions (ACA-006).
+- `PtolemyDesktop/wiki/` (12 pages listed in `ValaQuenta/PROPAGATION_LEDGER.md`): a retraction banner inserted under the title; no text removed or replaced.
+
+## 2026-11-28 · TuringStack disambiguation (UDEO = SHA-1; RSA and families; GPI = LLM): replaced and removed lines (Claude Sonnet 5.5)
+
+Why: the author asked for the three methods to be separated throughout the repository. Files moved with `git mv`; the lines below were removed or rewritten in files that stayed or moved (original text in full, up to 300 characters per line). Code moved by splitting (Part 4 of `udeo_poc.py` to `RSA/rsa_zero_divisor_poc.py`; `demo_rsa_laplacian` of `hypercomplex_laplacian.py` to `RSA/rsa_laplacian_demo.py`; the UDEO subsection of the GPI paper and README to `udeo_crypto/extract_from_GPI_paper_2026-11-29.md`) is preserved verbatim at its new path; the map is `TuringStack/LAYOUT_MAP.md`. Lines containing an e-mail address are omitted here.
+
+### `GPI_LLMVulnerability/GPI_WhiteHat_Paper.md`
+
+- original: `### UDEO (User-Defined Envelope Overload) — TuringStack, 2026`
+- original: `**CVE Status:** Submitted to MITRE via legacy submission form 2026-06-08. Confirmation received. Awaiting MITRE evaluation and assignment decision.`
+- original: `**Embargo:** 180-day NIST coordinated disclosure. **Do not publish UDEO before CVE assignment.**`
+- original: `**TuringStack:** `TuringStack/zero_divisor_attack.md` — public repository, theoretical disclosure only.`
+- original: `UDEO is the author's prior identified attack class: zero-divisor attacks on cryptographic`
+- original: `primitives via the sedenion algebra of the Cayley-Dickson tower.`
+- original: `**Summary:** In the sedenion algebra 𝕊 (16-dimensional), there exist pairs (a,b) with a≠0, b≠0`
+- original: `such that a·b = 0. These zero-divisors are structured — 84 directed pairs, 42 classes —`
+- original: `and form a navigable locus. UDEO crafts cryptographic inputs (the "user-defined envelope")`
+- original: `to drive the system's algebraic state toward this locus, causing the invertibility assumptions`
+- original: `of ECC, hash functions, and potentially post-quantum primitives to fail.`
+- original: `**This is a classical attack — no quantum computer required.**`
+- original: `**Affected algorithms (current analysis):**`
+- original: `````
+- original: `Algorithm / System          Status              Notes`
+- original: `─────────────────────────────────────────────────────────────────────`
+- original: `RSA                         INDIRECT            modular arithmetic; boundary exposure`
+- original: `ECDSA / ECDH                DIRECT              ECC relies on division algebra property`
+- original: `P-256, P-384, P-521       UNDER ANALYSIS      Reachability of ZD locus: open question`
+- original: `Curve25519                UNDER ANALYSIS      Montgomery form; ZD adjacency unknown`
+- original: `secp256k1                 HIGH PRIORITY       Bitcoin/Ethereum; efficiency parameters`
+- original: `SHA-1                       POST-HOC EXPLAINED  SHAttered = unknowing ZD event`
+- original: `SHA-256 / SHA-3             UNDER ANALYSIS      Compression state ZD mapping: open`
+- original: `CRYSTALS-Kyber / ML-KEM     OPEN INVESTIGATION  n=256 = T_256 level; NTT ring structure`
+- original: `(FIPS 203, post-quantum)                      Dimensional coincidence warrants formal study`
+- original: `CRYSTALS-Dilithium          OPEN INVESTIGATION  Same ring structure as Kyber`
+- original: `FALCON                      OPEN INVESTIGATION  NTRU lattice; different algebraic profile`
+- original: `Kubernetes (k8s)            INFRASTRUCTURE      All ECDSA P-256 control-plane surfaces`
+- original: `Control plane TLS         DIRECT (via ECC)    kubeadm default = ECDSA P-256`
+- original: `etcd TLS                  DIRECT (via ECC)    Cluster secrets in transit`
+- original: `Service account tokens    INDIRECT (via RSA)  Pre-1.24: no-expiry tokens`
+- original: `Ingress/cert-manager      DIRECT (via ECC)    Let's Encrypt ECDSA by default`
+- original: `````
+- original: `GPI and UDEO are conceptually related (both exploit structural boundaries invisible to`
+- original: `current monitoring) but technically independent. UDEO targets algebraic structure in`
+- original: `cryptographic primitives. GPI targets the representational boundary in LLM safety systems.`
+- original: `The common thread is the sedenion Cayley-Dickson framework — the same mathematical`
+- original: `structure that identifies both attack classes.`
+### `GPI_LLMVulnerability/README.md`
+
+- original: `## Relation to UDEO`
+- original: `UDEO (User-Defined Envelope Overload) in the parent TuringStack directory targets`
+- original: `algebraic structure in cryptographic primitives (ECC, SHA-1) via sedenion zero-divisors.`
+- original: `GPI targets representational space boundaries in LLM safety systems via geometric priors.`
+- original: `Different attack class. Same white-hat principle. Same underlying mathematical framework`
+- original: `(Ainulindale / sedenion Cayley-Dickson tower).`
+### `README.md`
+
+- original: `# UDEO — the Unified Dimensional Entropy Oracle`
+- original: `## The named constants of SHA-1 lie exactly on the zero-divisor boundary of T₃₂`
+- original: `**ORCID:** https://orcid.org/0009-0007-7239-6760`
+- original: `**Disclosure posture:** White hat. SHA-1 is already publicly broken (SHAttered, Stevens et al. 2017); nothing here re-breaks it.`
+- original: `**Nature of this document:** a white paper on one exact algebraic fact — **not** a research paper, and it keeps no history of superseded results.`
+- original: `## The one fact`
+- original: `In the Cayley–Dickson algebra **T₃₂ over GF(2)**, the trace-Laplacian`
+- original: `````
+- original: `Δ(w) = w · 𝟏₃₂        (𝟏₃₂ = 0xFFFFFFFF, the all-ones vector)`
+- original: `````
+- original: `is zero **iff** `w` is nilpotent (`w² = 0`), iff `w` lies on the zero-divisor`
+- original: `nodal line — machine-verified exhaustively at low dimension and over 20 000 random`
+- original: `elements at dim 32. This is exact: it holds for an element or it does not, no`
+- original: `statistics. (Note: `𝟏₃₂` is **not** a global annihilator — for involutory `w`,`
+- original: `including the round constants and `e₀` itself, `w · 𝟏₃₂ = 𝟏₃₂ ≠ 0`. It annihilates`
+- original: `exactly the nilpotents. An earlier write-up's "global annihilator" lemma is`
+- original: `retracted; the theorem stands.)`
+- original: `Feed SHA-1's own constants through it. The **five initialization constants**`
+- original: `(the fractional parts of √2, √3, √5, √7, √11) all land on the boundary; the`
+- original: `**four round constants** land as far from it as the 32-dimensional space allows.`
+- original: `````
+- original: `IV constant   value        Δ(w)         spectral distance   on the locus?`
+- original: `H₀ frac√2   0x67452301   0x00000000   0                   ✓ nilpotent`
+- original: `H₁ frac√3   0xEFCDAB89   0x00000000   0                   ✓ nilpotent`
+- original: `H₂ frac√5   0x98BADCFE   0x00000000   0                   ✓ nilpotent`
+- original: `H₃ frac√7   0x10325476   0x00000000   0                   ✓ nilpotent`
+- original: `H₄ frac√11  0xC3D2E1F0   0x00000000   0                   ✓ nilpotent`
+- original: `round const   value        spectral distance   on the locus?`
+- original: `K₀          0x5A827999   32                  ✗ maximally far`
+- original: `K₁          0x6ED9EBA1   32                  ✗ maximally far`
+- original: `K₂          0x8F1BBCDC   32                  ✗ maximally far`
+- original: `K₃          0xCA62C1D6   32                  ✗ maximally far`
+- original: `````
+- original: `A clean bimodal split, with nothing in between: **the constants that name the`
+- original: `hash's initial state collide onto the zero-divisor locus; the constants that do`
+- original: `its arithmetic sit at the opposite extreme.** This is the name collision. It is`
+- original: `exact and it is reproducible in seconds — `python3 hypercomplex_laplacian.py`.`
+- original: `Reproduce the table directly:`
+- original: ````python`
+- original: `from hypercomplex_laplacian import trace_laplacian`
+- original: `for w in (0x67452301, 0xEFCDAB89, 0x98BADCFE, 0x10325476, 0xC3D2E1F0):`
+- original: `assert trace_laplacian(w)['spectral_dist'] == 0     # every IV nilpotent`
+- original: `for w in (0x5A827999, 0x6ED9EBA1, 0x8F1BBCDC, 0xCA62C1D6):`
+- original: `assert trace_laplacian(w)['spectral_dist'] == 32    # every round const maximal`
+- original: `````
+- original: `## Why it is more than a curiosity`
+- original: `The five IVs are not just individually nilpotent — they span a **null subalgebra**`
+- original: `of T₃₂/GF(2): every self-product `Hᵢ²` and every cross-product `Hᵢ·Hⱼ` annihilates.`
+- original: `Two design choices make this happen and are visible in the constants themselves:`
+- original: `````
+- original: `H₀ ⊕ H₂ = 0xFFFFFFFF = 𝟏₃₂`
+- original: `H₁ ⊕ H₃ = 0xFFFFFFFF = 𝟏₃₂`
+- original: `````
+- original: `so `H₂ = H₀ + 𝟏₃₂` and `H₃ = H₁ + 𝟏₃₂` in GF(2). Then, *because H₀ is itself on the`
+- original: `nodal line* (`H₀·𝟏₃₂ = Δ(H₀) = 0`, since H₀ is nilpotent — not because 𝟏₃₂`
+- original: `annihilates everything),`
+- original: `````
+- original: `H₀·H₂ = H₀·(H₀ + 𝟏₃₂) = H₀² + H₀·𝟏₃₂ = 0 + 0 = 0`
+- original: `````
+- original: `and the remaining cross-products are machine-verified. ("Null subalgebra," not`
+- … and 41 more removed lines (in `git show` of the commit)
+### `RSA/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md`
+
+- original: `in `udeo_poc.py`) revealed the 5-pair sample was a biased minority class.`
+### `RSA/RSA_DEMO.py`
+
+- original: `ainulindale_engine.modules.udeo_crypto.RSA_DEMO`
+- original: `udeo_poc.py) show anything at toy`
+- original: `Simplified Hyperwebster mapping, generalised from udeo_poc.py's`
+- original: `map_prime_to_sedenion() to arbitrary CD dimension.`
+- original: `(e_i+e_j) pairs udeo_poc.py's own zero-divisor search uses), but now`
+- original: `Reproduces udeo_poc.py's private_key_degeneration_demo() mechanism —`
+- original: `'note': 'This reproduces the already-published udeo_poc.py mechanism at toy scale. '`
+### `RSA/fermat_sedenion_test.py`
+
+- original: `Uses the CayleyDickson class from udeo_poc if available,`
+- original: `from udeo_poc import CayleyDickson`
+### `RSA/pqc_nshape_engine.py`
+
+- original: `Addresses Section 7.3 of the UDEO paper:`
+### `TODO.md`
+
+- original: `# TuringStack — TODO`
+- original: `**Repository:** https://github.com/michaelrendier/TuringStack`
+- original: `**Purpose:** UDEO crypto vulnerability, exploit development, and the Noether-Wiles`
+- original: `theoretical mathematics (D15 scope — same sedenion zero-divisor algebraic structure).`
+- original: `## 1. UDEO CVE / Embargo`
+- original: `- [x] CVE submitted 2026-06-08 via MITRE CVE submission portal`
+- original: `- [ ] Watch for CVE ID assignment email. On receipt:`
+- original: `- Update UDEO paper with CVE ID in §1 and acknowledgements`
+- original: `- Submit to arXiv (cs.CR + math.NT cross-list)`
+- original: `- Notify IACR for Crypto 2027 submission window (180-day NIST embargo from CVE submission)`
+- original: `- [ ] GPI-1 (Geometric Prior Injection) 90-day embargo expires 2026-09-17`
+- original: `Review GPI_LLMVulnerability/ for publication readiness before embargo lift.`
+- original: `## 2. D15 — Noether-Wiles Theoretical Scope`
+- original: `*The D15 theoretical mathematics belongs here because the algebraic structure (sedenion*`
+- original: `*zero-divisors, Noether currents, Modularity) is the same structure as the UDEO exploit.*`
+- original: `### 2.1 Core Identity`
+- original: `- [ ] Formal identity table: Noether notation → Wiles notation → H_hat_RB notation`
+- original: `Three columns, same equations. The Noether current ∂_μJ^μ = 0 ↔ modularity condition`
+- original: `↔ J_red × J_blue = e^{-E} (CONSERVED for all σ — NR5, 2026-06-17 engine result).`
+- original: `- [ ] FLT as one-line Noether corollary`
+- original: `If xⁿ+yⁿ=zⁿ (n>2): Frey curve → Galois representation with no modular form`
+- original: `= symmetry with no conserved current = Noether's theorem forbids. QED.`
+- original: `Verify this is logically complete without additional machinery.`
+- original: `### 2.2 Fermat-Riemann Duality`
+- original: `- [ ] State Fermat-Riemann duality as a formal theorem`
+- original: `Fermat negative space (prime incompressibility, ∇·u=0) = Riemann negative space`
+- original: `(zero geometry, spectral side). Same holes. Same primes. Dual descriptions.`
+- original: `- [ ] Derive σ=½ as conserved Noether charge`
+- original: `Symmetry: Fermat-Riemann duality transformation`
+- original: `Conserved charge: σ=½ (the critical line IS the conserved charge)`
+- original: `Wiles proved the symmetry exists. D15 identifies the charge.`
+- original: `- [ ] Hecke = Noether algebraic identity`
+- original: `Show Hecke algebra T is a Noetherian ring.`
+- original: `Show Hecke operators T_p correspond to prime terms p^{-σ} in H_hat_RB.`
+- original: `Hecke eigenvalues = Euler product coefficients = explicit H_hat_RB → Wiles bridge.`
+- original: `### 2.3 Spectral Residue of BAO — Null Result (stays in data)`
+- original: `- [x] D15 DESI BAO prediction FAILED: residuals O(1-5%), not O(24%).`
+- original: `d* is NOT a ~24% offset in BAO distance measurements.`
+- original: `d* governs sedenion algebra threshold — not cosmological BAO scale. Overreach.`
+- original: `Failed prediction stays in data. Integrity rule: full stop.`
+- original: `- [ ] Investigate where Noether-Wiles coupling manifests astrophysically`
+- original: `σ=½ fraction conserved at 22% from z=1100 (WMAP) to z=0 (Gaia) — this IS the coupling.`
+- original: `The conservation is real. It appears as a count fraction, not a distance-scale offset.`
+- original: `- [ ] Check CMB bispectrum / non-Gaussianity for d* signature`
+- original: `BAO scale test was wrong. Higher-order CMB statistics may still carry the d* signal.`
+- original: `### 2.4 Monster Group and Yang-Mills`
+- original: `- [ ] Monster group action on σ=½ surface`
+- original: `Pre-Bang state = Monster-symmetric. σ=½ breaking → 20 Happy Family subgroups survive.`
+- original: `Standard Model = Monster after σ=½ symmetry breaking.`
+- original: `Golay [24,12,8] → M24 → Leech → Monster → Moonshine chain: verify each link.`
+- original: `- [ ] GAP > 0 → Yang-Mills mass gap: formal proof`
+- original: `Non-associativity of 𝕆 → d* < 1/4 (established) → GAP = OMEGA_ZS − d*·ln10 > 0 (proven).`
+- original: `Write as a formal derivation chain. Clay Millennium Prize answer.`
+- original: `- [ ] Group structure of the 12 all-odd ZD constellations (prime-sector zero-divisor pairs)`
+- original: `NR1 (2026-06-17): 84 ZD pairs = 72 bridge pairs + 12 all-odd constellations.`
+- original: `The 12 constellations couple two prime pairs in ZD tension. What group do they generate?`
+- original: `## 3. UDEO Technical Targets`
+- original: `- [ ] Verify {4, 8, 4} invariant subspace split across all 42 canonical ZD classes`
+- original: `Not just canonical (e₁+e₁₀)/√2 — run `ValaQuenta/zero_lattice_operator.py` across all 42.`
+- original: `Singular values: [0×4, 1×8, √2×4]. Confirm √2 is exact (matches GAP = 1/(1000√2)).`
+- … and 8 more removed lines (in `git show` of the commit)
+### `references/rsa/logistic_bifurcation_RSA.md`
+
+- original: `Surfaced by `udeo_crypto/RSA_DEMO.py`: every multi-scale / spectral`
+### `udeo_crypto/hypercomplex_laplacian.py`
+
+- original: `# ─────────────────────────────────────────────────────────────────────────────`
+- original: `# DEMO: RSA FACTOR PAIRS — MOTION CORRELATION`
+- original: `# ─────────────────────────────────────────────────────────────────────────────`
+- original: `def demo_rsa_laplacian():`
+- original: `print()`
+- original: `print("═"*70)`
+- original: `print("  RSA FACTOR PAIRS — MOTION CORRELATION IN ZD SPACE")`
+- original: `print("═"*70)`
+- original: `print()`
+- original: `print("  Hypothesis: factor pairs (p, q) of N=p*q have HIGHER ZD correlation")`
+- original: `print("  than random non-factor pairs at the same scale.")`
+- original: `print("  The hypercomplex Laplacian reveals this motion — invisible otherwise.")`
+- original: `print()`
+- original: `import random`
+- original: `random.seed(42)`
+- original: `rsa_pairs = [`
+- original: `(7, 11, 'N=77'),`
+- original: `(53, 61, 'N=3233'),`
+- original: `(101, 151, 'N=15251'),`
+- original: `(257, 263, 'N=67591'),`
+- original: `(1009, 1013, 'N=1022117'),`
+- original: `]`
+- original: `print(f"  FACTOR PAIRS:")`
+- original: `print(f"  {'p':>6}  {'q':>6}  {'corr':>8}  {'match':>6}  Note")`
+- original: `print("  " + "─"*55)`
+- original: `factor_corrs = []`
+- original: `for p, q, note in rsa_pairs:`
+- original: `c = zd_correlation(p, q)`
+- original: `factor_corrs.append(c['correlation'])`
+- original: `print(f"  {p:>6}  {q:>6}  {c['correlation']:>+8.4f}  "`
+- original: `f"{str(c['motion_match']):>6}  {note}")`
+- original: `# BUG FIX (2026-07-21): the old baseline was r1=p+2*randint, r2=q+2*randint --`
+- original: `# a small perturbation of the SAME p,q under test, not an independent null.`
+- original: `# For these tiny primes that near-duplicate leaks the real pair's structure`
+- original: `# into the "random" control, which is why the old signal came out negative/`
+- original: `# wrong-direction. Draw genuinely independent primes instead.`
+- original: `def _sieve(n):`
+- original: `s = [True] * (n + 1); s[0] = s[1] = False`
+- original: `for i in range(2, int(n**0.5) + 1):`
+- original: `if s[i]:`
+- original: `for j in range(i*i, n+1, i):`
+- original: `s[j] = False`
+- original: `return [i for i, v in enumerate(s) if v]`
+- original: `_test_primes = set(p for p, q, _ in rsa_pairs) | set(q for p, q, _ in rsa_pairs)`
+- original: `_pool = [p for p in _sieve(2000) if p not in _test_primes]`
+- original: `print()`
+- original: `print(f"  RANDOM NON-FACTOR PAIRS (baseline, independent primes):")`
+- original: `print(f"  {'r1':>6}  {'r2':>6}  {'corr':>8}  {'match':>6}")`
+- original: `print("  " + "─"*40)`
+- original: `rand_corrs = []`
+- original: `for _ in rsa_pairs:`
+- original: `r1, r2 = random.sample(_pool, 2)`
+- original: `c = zd_correlation(r1, r2)`
+- original: `rand_corrs.append(c['correlation'])`
+- original: `print(f"  {r1:>6}  {r2:>6}  {c['correlation']:>+8.4f}  {str(c['motion_match']):>6}")`
+- original: `mean_factor = sum(factor_corrs) / len(factor_corrs)`
+- original: `mean_random = sum(rand_corrs) / len(rand_corrs)`
+- original: `print()`
+- original: `print(f"  Mean factor-pair correlation:  {mean_factor:+.4f}")`
+- original: `print(f"  Mean random-pair correlation:  {mean_random:+.4f}")`
+- … and 10 more removed lines (in `git show` of the commit)
+### `udeo_crypto/sha1_demonstration.md`
+
+- original: `# RSA private key degeneration (Section 4)`
+### `udeo_crypto/sha1_zero_divisor_demo.py`
+
+- original: `sha1_zero_divisor_demo.py — the RSA demo's methodology, reframed onto SHA-1.`
+- original: `RSA_DEMO.py's discipline: given only public information, does a`
+- original: `zero-divisor/geometric mechanism single out the true hidden value against`
+- original: `a control population of equally-plausible wrong ones, scored by percentile`
+- original: `rank, verified on an independent sample, checked for artifact-ness? Every`
+- original: `RSA method that got this treatment came back at chance except one identity`
+- original: `unrelated to sedenions (see udeo_crypto/RSA_DEMO.py).`
+- original: `This file applies the SAME discipline to SHA-1 instead of RSA, per Cody's`
+- original: `direction: "reframe the goal to SHA-1 not RSA."`
+- original: `TOY SCALE, SAME PHILOSOPHY AS THE RSA DEMO'S TOY KEYS:`
+- original: `here (that's the whole reason SHAttered took 9.2e18 evaluations). Toy RSA`
+- original: `used small real primes instead of RSA-2048; this uses the REAL, FULL`
+- original: `print("  SHA-1 ZERO-DIVISOR DEMO — RSA demo's control-scoring methodology,")`
+- original: `print("  reframed onto SHA-1 (Cody's direction, 2026-07-17)")`
+- original: `print(f"  brute-force tractability, same role as small p,q in the RSA demo's toy keys)")`
+### `udeo_crypto/sha1_zero_divisor_engine.py`
+
+- original: `not (same shape of miss as RSA_DEMO.py's Method 1). The`
+### `udeo_crypto/udeo_poc.py`
+
+- original: `User-Defined Envelope Overload: SHA-1 and RSA via Sedenion / Trigintaduonion`
+- original: `Three demonstrations:`
+- original: `3. RSA private key removal via zero-divisor degeneration`
+- original: `The RSA degeneration mechanism is real. A polynomial-time attack implementation`
+- original: `# ============================================================================`
+- original: `# PART 4 — RSA PRIVATE KEY REMOVAL VIA ZERO-DIVISORS`
+- original: `# ============================================================================`
+- original: `def rsa_keygen(p: int, q: int, e: int) -> dict:`
+- original: `"""Generate RSA key components."""`
+- original: `n       = p * q`
+- original: `phi_n   = (p-1) * (q-1)`
+- original: `assert math.gcd(e, phi_n) == 1, "e must be coprime to φ(n)"`
+- original: `d       = pow(e, -1, phi_n)`
+- original: `return {'p': p, 'q': q, 'n': n, 'phi_n': phi_n, 'e': e, 'd': d}`
+- original: `def map_prime_to_sedenion(p: int, s16: CayleyDickson) -> list:`
+- original: `"""`
+- original: `Map prime p to a sedenion element via the Hyperwebster prime hash.`
+- original: `The Hyperwebster assigns each word (including integers) to a Riemann`
+- original: `zero address. Primes map to their natural sedenion basis positions`
+- original: `via their index in the prime sequence.`
+- original: `For demonstration: use p's residues mod 16 to determine sedenion coordinates.`
+- original: `This is a simplified version of the full Horner bijection mapping.`
+- original: `The full mapping uses: E = hash(str(p)) → Riemann zero index.`
+- original: `"""`
+- original: `# Simplified Hyperwebster mapping: p → sedenion element`
+- original: `# Full implementation would use the Horner bijection from hyperwebster.py`
+- original: `coords = [0.0] * 16`
+- original: `# Place weight at position (p mod 16) with amplitude related to prime index`
+- original: `prime_idx = p % 16`
+- original: `coords[prime_idx] = 1.0`
+- original: `# Secondary weight from p's residue pattern`
+- original: `secondary = (p * 7 + 3) % 16`
+- original: `coords[secondary] += 0.5`
+- original: `# Normalise`
+- original: `norm = math.sqrt(sum(c*c for c in coords))`
+- original: `if norm > 0:`
+- original: `coords = [c/norm for c in coords]`
+- original: `return coords`
+- original: `def private_key_degeneration_demo(key: dict, s16: CayleyDickson) -> dict:`
+- original: `"""`
+- original: `Show how the RSA private key equation degenerates at zero-divisor boundaries.`
+- original: `RSA private key equation: e · d ≡ 1 (mod φ(n))`
+- original: `In sedenion coordinates: e_s · d_s must NOT be a zero-divisor pair.`
+- original: `If the sedenion embeddings of e and d accidentally fall near the`
+- original: `zero-divisor locus, the private key equation becomes:`
+- original: `e_s · d_s ≈ 0  (near zero-divisor)`
+- original: `which would mean the 'inverse' d is not unique — multiple values of d`
+- original: `produce the same algebraic effect. The private key is not uniquely`
+- original: `determined by the public key in this degenerate regime.`
+- original: `This is the 'removal of the private key from the equation':`
+- original: `the algebraic structure that should determine d uniquely has`
+- original: `collapsed at the zero-divisor boundary.`
+- original: `"""`
+- original: `p_s = map_prime_to_sedenion(key['p'], s16)`
+- original: `q_s = map_prime_to_sedenion(key['q'], s16)`
+- original: `e_s = map_prime_to_sedenion(key['e'], s16)`
+- original: `d_s = map_prime_to_sedenion(key['d'], s16)`
+- original: `n_s = s16.multiply(p_s, q_s)   # n = p·q in sedenion algebra`
+- original: `# Check: is p_s · q_s = 0? (would mean n degenerates in 𝕊)`
+- original: `pq_is_zd  = s16.is_zero(n_s)`
+- … and 118 more removed lines (in `git show` of the commit)
+### `wiki/udeo/SHA1-Real-Collision-Geometry-2026-07-17.md`
+
+- original: `commands — reproducible from `shattered_data/`).`
+- original: `**Data:** `shattered_data/shattered-1.pdf`, `shattered_data/shattered-2.pdf``
+- original: `phenomenon (§3) — same shape of miss as `RSA_DEMO.py`'s Method 1.`
+
+### 2026-11-29 · path pointers rewritten after the TuringStack reorganisation
+Only the path part of strings `TuringStack/<old path>` changed (old → new: `TuringStack/LAYOUT_MAP.md`); no claim text was altered. Files: see `ValaQuenta/PROPAGATION_LEDGER.md`, section "TuringStack reorganised". Live context files changed: `~/.clauderc_context`, `~/.clauderc_context_2`, `~/.clauderc_citations`, `~/.clauderc_canonical_maths`, `~/.clauderc_ValaQuenta` (mirrored to `ContextPlease/claude/clauderc/`).
+
+### 2026-11-29 · `ValaQuenta/gallery/inversion` About-panel numbers (my own, caught before commit)
+- original (first draft of `build_pages.py`): `d = 2: image radius 0.5·…; d = 1: a line; at d = 1.05 the image radius is 10.25 and its curvature 0.098`; `z = 1.4 − 0.8j gives Γ = 0.0725 − 0.2…`; `minimum displacement 1.4143`. Now: radius 1/|d² − 1| (0.3333, 2.2727, 9.7561), Γ = 0.25 − 0.25j, minimum 1.4146 on the page's 90 × 90 grid (√2 = 1.41421). ACA-005 pattern: numbers written into a page before they were computed; caught by looking at the first screenshot (radius 0.3333 beside "0.5") and then computing each quoted value.
+
+### 2026-11-29 · `ValaQuenta/modules/berry_keating` (ACA-007), original wording as it stood
+- module header: `RESOLVED — T_transform = Eichler-Shimura = Wiles 1995 (CLOSED Second Age)`; `Berry-Keating spectral value:: d* = 0.24600 (from xp Hamiltonian literature)`; `gap = |Ω - d*×ln(10)| = 0.000707 (OPEN — no closed form known)`; `Eigenvalues: E_n = ħ_NN · (n + 1/2) (harmonic oscillator spectrum)`.
+- `h_nn_eigenvalues`: `Harmonic oscillator approx — full xp spectrum is open`; `The Riemann zeros are conjectured to be eigenvalues of an operator of this form (Berry-Keating conjecture).`
+- `xp_spectrum_discrete`: `In classical (semiclassical) form: H_cl = x·p → torus in phase space.` and `'note': 'Classical xp torus — hyperbola x*p = E at d*'`.
+- `T_map_scaffold` note: `T_transform (interior/exterior) = Eichler-Shimura = Wiles 1995 (RESOLVED)`.
+- manifest / wiki: `d* gap workbench (gap=0.000707)`; `d* = 0.24600 is quoted to 5 significant figures from the BK spectral computation; whether that is exact or an approximation to something else is unsettled.`
+- `~/.clauderc_ValaQuenta` CTX_BERRY_KEATING: `d_star_gap_report (OPEN -- the 0.000707 gap itself, candidates tried and rejected)`, `h_nn_eigenvalues (OPEN -- harmonic-oscillator approx only, full xp spectrum open)`, `explicitly NOT the same object as the already-resolved inside/exterior T_transform = Eichler-Shimura = Wiles 1995`.
+Now: the same text is kept in the source under RETRACTED banners; the live context block says what is computed (spacing 2πħ/L; the count difference tends to 1/8) and what is retracted.
+
+### 2026-11-29 · `ValaQuenta/modules/derivation_chain` (ACA-008), original wording as it stood
+- `riemann_equals_fermat`: `'R†=B_verified': abs(abs(z_fwd) - abs(z_bwd)) < 1e-10` and `Functional equations of ζ and L coincide at the critical line.`; `Weierstrass discriminant — Frey curve forbidden` (`g2, g3 = 1.0, 0.0`); `'confidence': 'ESTABLISHED (Wiles 1995) + THEORETICAL (operator identity)'`.
+- `yang_mills_dropout`: `δ = A_PI − D_STAR × ln(10) = 0.000707...  — derived constructively. Not fitted. Not measured. Falls out of the two root constants.`; `'6. Constructive: GAP > 0 proven since A_PI > d*·ln10.'`; `'confidence': 'ESTABLISHED — derived constructively from two root constants'`.
+- `berry_keating_dropout`: `H = xp is NOT postulated. It falls out as the unique solution to these four simultaneous constraints.`; the `uniqueness` table of literal booleans; `'confidence': 'ESTABLISHED — BK literature + uniqueness from constraints'`.
+- `noether_dropout`: `This is NOT imported from Noether's theorem. It IS Noether's theorem applied to the specific symmetry of H_RB.`; `# Sigma forcing: balance minimum at σ=½`; `'confidence': 'ESTABLISHED — Noether + verified in monad.py'`.
+- `navier_stokes_dropout`: `Standing wave: ψ = A·e^{ikx}·e^{iωt}`; `'confidence': 'THEORETICAL — consistent with Tao 2016 averaged blow-up result'`.
+- `langlands_dropout`: `The sedenion multiplication table is the Langlands dictionary`; `'verified': True`; `'confidence': 'THEORETICAL — GL(2) established (Wiles); higher GL(n) open'`.
+- `bsd_dropout`: `{'curve': 'y²=x³−x²−2x', 'rank': 1, 'ord_L_at_1': 1, 'proved': True, 'source': 'Gross-Zagier+Kolyvagin'}`; `'confidence': 'ESTABLISHED (rank 0,1); THEORETICAL (rank ≥ 2)'`.
+- `h_rb_emergence`: `This was NOT postulated. It is what's left.`; `'not_postulated': True`; `'confidence': 'ESTABLISHED — all components derived; ∂̂_{∂M} open in Tier 4'`.
+- `geometry_definition`: `'confidence': 'ESTABLISHED (Chladni principle + equidistance geometry)'`; `The Riemann zeros settle at σ=½ because σ=½ IS the equatorial node.`
+- `geometric_observer`: `Its spectrum = the Riemann zero ordinates {γ_n}.`; `'confidence': 'THEORETICAL — new object; derivation follows from geometry definition'`.
+- `ln_natural_unit`: `'reading': 'One decade = one Hubble time in BK flow. ln(10) is the BAO scale factor.'`; derivation line `'5. ln(10): one decade = one BK Hubble time. BAO scale factor.'`; `d*·ln(10) = 0.56644 = first BAO acoustic peak`; `'confidence': 'ESTABLISHED — follows directly from BK equations'`.
+- `d_star_tower_ln10`: derivation line `'5. Best current hypothesis: linear dim gives 3.690 (closest but open).'`; gap signal `'The gap 0.000707 is the signal from d*_ℂ, d*_ℍ, d*_𝕆 that d*_ℝ cannot account for.'`; `'confidence': 'OPEN — Open Problem 2, highest priority in the project'`.
+- `planck_ln_connection`: docstring `T_Planck = ħ·c⁵/(G·k_B²)^{1/2}` (now `(ħ·c⁵/G)^{1/2} / k_B`); `One quantum of action (ħ) × one quantum of information (ln 2) = one Planck energy.`; `ratio_hbar_dstar = hbar / D_STAR   # ≈ 4.3e-34`; `'confidence': 'THEORETICAL (σ≈1-2) — Landauer established; BK-Planck bridge open'`.
+- registry (`tools.py`): `code_verified=True` on all 14 equations; confidence ESTABLISHED on `yang_mills_dropout`, `berry_keating_dropout`, `noether_dropout`, `h_rb_emergence`, `geometry_definition`, `ln_natural_unit`; display `T2 — Yang-Mills: δ = A_PI − d*·ln10 = 0.000707`; module floor THEORETICAL; description `all drop out`.
+- manifest / wiki: `Four are ESTABLISHED; Navier-Stokes and Langlands are THEORETICAL and say so.` and `A dropout is a result that falls out of the chain without being inserted: onset residual, H=xp, Noether conservation, BSD.`
+Now: the same text is kept in the source under RETRACTED banners except the lines corrected live (the tower's closest hypothesis, the decade line, the gap signal, the BSD typed row, the T_Planck formula) whose originals are above.
+
+### 2026-11-29 · `ValaQuenta/modules/oblique_gear` (ACA-009), original wording as it stood
+- `full_report`: `'black_hole_side': {... 'status': 'ESTABLISHED — 2026-06-17'}`; `'galaxy_side': {... 'sparc_confirmation': 'mean d_ratio 0.249 vs prediction 0.246, p=0.794, 175 galaxies', 'status': 'ESTABLISHED — confirmed against SPARC'}`.
+- module docstring: `Galaxy side: v(r) = v_flat * (2/pi) * arctan(r/r_t), r_t = d* * R_max, confirmed against 175 SPARC galaxies (galactic_cavity.py, mean 0.249 vs prediction 0.246, p=0.794).` and `Version: 0.1 -- first build, one honest negative result.`; `RESULT (computed, sympy-verified): REFUTED as stated.`
+- `crank_vs_galaxy_tangent_check`: `'verdict': 'REFUTED AS STATED — real ~3.836 deg gap, not a rounding artifact'` (now `DATA POINT: …`; the old text is the key `verdict_before_2026_11_29`).
+- tools / manifest: `h_rb_hat's Witches Hat half-angle, ESTABLISHED 2026-06-17`; `(galactic_cavity.py, SPARC-confirmed p=0.794)`; `REFUTED as stated -- a real ~3.84 degree gap`; display `17.657 deg vs 13.820 deg — REFUTED, real ~3.84 deg gap`.
+- `ValaQuenta/galactic_cavity.py`: `Both confirmed against SPARC 97-galaxy high-quality sample.` and `Confirmed against SPARC data: mean 0.249 vs prediction 0.246, p=0.794.` (kept in place under RETRACTED labels).
+- wiki: `P1 (r_t = d* × r_max_bar) confirmed against SPARC 97-galaxy sample` (`galactic_cavity.md`, `results_at_a_glance.md`; kept, labelled); `Ainulindale/wiki/CS_SIGMA_EVALUATION.md`: `p=0.794 means FAIL TO REJECT H₀ — the data is consistent with d*. High p is confirmation here, not weakness.` (kept, labelled, note added).
+- `~/.clauderc_ValaQuenta` CTX_OBLIQUE_GEAR: `REFUTED as stated: 3.8364 deg gap … 6 equations.`
+Now: the same text is kept in the source under RETRACTED banners (the verdict wording changed to DATA POINT); the live context block says what is computed.
+
+
+### 2026-11-29 · `ValaQuenta/modules/angular_rank` (ACA-010), original wording as it stood
+- module docstring, `__init__`, wiki, notebook, tools description: `Question 3 is the internal/external discriminator, and question 1 is the cetacean stress test. THEY ARE THE SAME MEASUREMENT. One instrument, two applications` (also `THEY ARE ONE MEASUREMENT.`, `with ONE measurement.`, `Same measurement both times.`).
+- `null_occupancy`, `null_occupancy_baseline`, wiki, notebook, tools: `A raw fraction near 0.25 is therefore EVIDENCE OF NOTHING. Report the excess over this baseline, never the raw fraction -- the same rule as "read the z-score, never the raw r".`
+- `null_occupancy`: `'reportable': frac > base` (now `reportable_before_2026_11_29`; `reportable` is p < 0.05 under Beta(2n, 6n)); docstring `A result near zero is AMBIGUOUS: either there is no external signal, or the ear is wired *through* L_a`.
+- `CALIBRATION['phonetic_face']['note_']`: `the only existing construction with real angular content`; notebook and wiki: `The phonetic face is the only existing construction with real angular content: 0.402 (Phase 27.2).`
+- `datum` docstring: `a single changed element is visible`.
+- tools description and manifest summary: `THEY ARE ONE MEASUREMENT`, `a raw fraction near 0.25 is evidence of NOTHING and only the excess is reportable`; `confidence_floor` ESTABLISHED, statuses ESTABLISHED on `embed_log_bands`, `bearing`, `null_space` and others.
+- `~/.clauderc_ValaQuenta` CTX_ANGULAR_RANK: `ONE measurement`, `EVIDENCE OF NOTHING`, `confidence_floor=ESTABLISHED for the instrument`, `Calibration is EMBEDDING-SPECIFIC` (kept).
+Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.
+
+### 2026-11-29 · `ValaQuenta/modules/inductive_onset_residual` (ACA-011), original wording as it stood
+- `validate` docstring: `Run the checks. Each compares two independently computed quantities.`; wiki: `ten checks, each comparing two independently computed quantities (no check compares a constant to itself)`.
+- `ValaQuenta/wiki/00_index.md`: `ESTABLISHED | **Δ=0.0007073575=1/(1000√2)** NOT 1/√2000; residual between the induction rate and the running d*; invariant in n; 7/7 checks, 0 free params`; `Why 10³ in GAP ≈ 1/(1000√2)?`.
+- `ValaQuenta/wiki/results_at_a_glance.md`: `Write GAP ≈ 1/(1000√2) … the approximate identity (0.035% error)`, `The 1/√2 factor is explained (σ=½ symmetry, first CD doubling).`
+- `ValaQuenta/wiki/berry_keating.md`: `the ignition impulse of recombination (wiki/inductive_onset_residual.md § "The gap is the first motion")`.
+- tools: `explicit_formula` ESTABLISHED, `induction`/`hub_fiber`/`couplings` ESTABLISHED; wiki: `about 120 code files write 0.246/0.24600; about 15 write 0.2463x`; `symbols()`: `where='code/core/smnnip_lagrangian_pure.py'`.
+- `NOTES_2026-08-31_bao_mass_gap_original.md`: the "first motion of recombination" frame (kept under a RETRACTED banner).
+- Ainulindale `56`, `03`, `07`: `within 0.035 % of 1/(1000√2)`, `It is ≈ 1/(1000√2)`, `(≈ 1/(1000√2))` (kept, bracketed notes added).
+Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Riemann part (ACA-012), original wording as it stood
+- module docstring: `1. Riemann Hypothesis — OPEN (two independent proofs)`; `rh_proof_stone()  — Proof I: Stone's theorem on self-adjoint Σ_RB`; `rh_proof_wiles_conjugate() — Proof II: R̂†=B̂, Frey curve impossible (Wiles 1995)`; `Poincaré (SOLVED) is the template for RH`; `Version: 0.130 — Third Age: RH two-proof engine`.
+- `rh_proof_stone`: `6. s_n = ½ + iγ_n, γ_n ∈ ℝ → Re(s_n) = ½. QED.`; `The framework is complete. The formal domain proof is the open step.`
+- `rh_proof_wiles_conjugate`: `RH is the negative-space adjoint of FLT … Exact R̂†=B̂ → Σ_RB exactly self-adjoint → RH.`
+- `rh_noether_balance_scan`: `σ=½ is the minimum of |ζ(σ+iγ₁)|. Two independent balance tests show σ=½ is forced, not assigned.`; `4.6 million independent verifications in the WordNet corpus.`; `confidence 'COMPUTATIONAL'`.
+- `rh_spectral_decomposition`: `The primes ARE the expansion of the universe.`; `This is the energy cost of the first gluon excitation above the vacuum`; `GAP = A_PI − D_STAR·ln10 — derived, not fitted.`
+- `riemann_hypothesis`: `'status': 'OPEN — two independent proofs, numerical verification'`; `'confidence': 'THEORETICAL — framework complete; domain proofs open.'`
+Now: the same text is kept in the source under RETRACTED banners; `riemann_hypothesis()` is rebuilt from RiemannHypothesisProof.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Yang–Mills part (ACA-013), original wording as it stood
+- `yang_mills_mass_gap` docstring: `Σ_RB derivation: 1. Yang-Mills is the facet of Σ_RB at σ=1 on a gauge bundle. 2. Geometric coupling G_p(1) = p^{-1} for each prime p. 3. The ground state energy is the minimum eigenvalue of Σ_RB at σ=1. 4. G_p(1) = p^{-1} > 0 for all primes p. 5. The elliptic potential ℘(x) > −∞ … 6. Minimum eigenvalue = ground state > 0 → mass gap Δ > 0.`
+- `What it CAN'T BE (Blue): A massless Yang-Mills vacuum (Δ = 0) would mean the minimum eigenvalue is zero. But zero coupling G_p(1) = 0 requires p → ∞ (no prime is infinite).`
+- return value: `'what_it_cant_be': 'Δ = 0 requires G_p(1) = 0, but p^{-1} > 0 for all primes.'`; `'validation': ['Lattice QCD: mass gap confirmed numerically. ESTABLISHED numerical.', …]`; tools: `display='Yang-Mills mass gap — min eigenvalue at σ=1 > 0'`, `radian_form='G_p(1) = p^{-1} > 0 for all primes → ground state > 0 → mass gap.'`
+Now: the same text is kept in the source under a RETRACTED banner; `yang_mills_mass_gap` is rebuilt from computed gauge theory.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Navier–Stokes part (ACA-014), original wording as it stood
+- `navier_stokes_existence` docstring: `Σ_RB derivation: 1. Navier-Stokes = facet of Σ_RB at σ=1 with Im(ψ) = 0 forced. 2. Yang-Mills at σ=1 IS smooth (gauge fields are analytic on ℂ). 3. NS is the REAL PROJECTION of Yang-Mills: Yang-Mills minus i. … 5. The real projection may not preserve smoothness: A complex zero projected onto ℝ appears as a singularity. 6. The blow-up in NS is the real projection of a complex standing wave node.`
+- `What it CAN'T BE (Blue): … The singularity is not a fluid pathology. It is a geometry projection failure.`; `Dark matter / dark energy connection: … Dark matter halos = standing gravitational wave antinodes. NS cannot represent them because NS dropped i.`
+- return value: `'missing_i': 'NS cannot write e^{iθ}. It can only write cos(θ). This is the break.'`; `'eddy_period_s'` (2 L / 340 m/s), `'galaxy_period_s'`, `'scale_ratio'`; `'validation': [… 'Σ_RB: lacks-i argument. THEORETICAL — consistent with Tao.']`; tools: `display='Navier-Stokes — real projection of Σ_RB lacks i'`, `radian_form='NS = Yang-Mills minus i. Smooth in ℂ; may blow up in ℝ.'`
+Now: the same text is kept in the source under a RETRACTED banner; `navier_stokes_existence` is rebuilt from computed fluid dynamics.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` P versus NP part (ACA-015), original wording as it stood
+- `p_vs_np` docstring: `Σ_RB derivation: 1. Red channel (H_xp = xp): trajectory is ANALYTIC. … Computing the trajectory is O(1) per step — polynomial time. P = problems solvable by the Red channel. 2. Blue channel (H_elliptic = ½p² + ℘(x)): trajectory has NO CLOSED FORM. … NP = problems requiring the Blue channel to find a solution. 3. … 4. P ≠ NP claim from Σ_RB: Red and Blue are ADJOINT but NOT COMPUTATIONALLY EQUIVALENT. … 1 = 1 (P: fast to verify) is adjoint to 1! = 1 (NP: factorial structure). The factorial is exponential in general.`
+- return value: `'h_rb_derivation': [… 'Adjointness preserves truth, not cost. P ≠ NP.']`, `'what_it_cant_be': 'P = NP — adjoint ≠ computationally equivalent. 1=1 ≠ 1! in cost.'`, `'validation': […'Aaronson: Algebrization barrier. ESTABLISHED.']`; tools: `display='P vs NP — Red (analytic) vs Blue (elliptic) complexity'`, `radian_form='Adjoint ≠ computationally equivalent. 1=1 is cheaper than 1!=1.'`
+Now: the same text is kept in the source under a RETRACTED banner; `p_vs_np` is rebuilt from computed complexity.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Hodge part (ACA-016), original wording as it stood
+- `hodge_conjecture` docstring: `Σ_RB derivation: 1. Σ_RB projected onto a projective complex algebraic variety X. 2. The inductive structure (Σ_p over primes) generates algebraic cycles. Each prime p contributes one algebraic facet. 3. The geometric coupling G_p(σ) = p^{-σ} at integer σ takes rational values … 4. Hodge classes = the facets generated by the inductive sum. 5. Rationality of the Hodge classes follows from rationality of G_p(σ). 6. Completeness … is the open part.`; `Each prime p generates one cycle: the hypersurface at prime p. The Hodge decomposition H^{p,q}(X) arises from the Red-Blue split: H^{p,q} corresponds to the Red channel, H^{q,p} to the Blue channel.`; `The Blue constraint: ℘(x) has no rational points at the Frey parameters.`
+- validation: `Hodge (1950): decomposition theorem. ESTABLISHED. Grothendieck (1969): reformulation in terms of absolute Hodge classes. ESTABLISHED. Deligne: absolute Hodge cycles on abelian varieties. ESTABLISHED special case.`; return values `'hodge_split': 'H^{p,q}(X) = Red facet, H^{q,p}(X) = Blue facet (adjoint).'`, `'rational_couplings'`; tools: `display='Hodge — algebraic cycles from inductive prime sum'`, `radian_form='Inductive Σ_p generates algebraic cycles. Rational coupling → rational Hodge.'`
+Now: the same text is kept in the source under a RETRACTED banner; `hodge_conjecture` is rebuilt from computed Hodge numbers and Hodge classes.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Birch and Swinnerton-Dyer part (ACA-017), original wording as it stood
+- `birch_swinnerton_dyer` docstring: `Σ_RB derivation: 1. The L-function L(E, s) = Π_p (local factor at p) is the Euler product of the Blue channel B̂_p restricted to the elliptic curve E. 2. The Blue channel B̂_p = ½p² + ℘(x; g₂(p), g₃(p)) is the elliptic potential at prime p. Its Euler product IS L(E, s). 3. rank(E) = … = dimension of the Blue eigenspace at s=1 … 4. ord_{s=1} L(E,s) = … spectral multiplicity of eigenvalue s=1 in Blue channel. 5. BSD: these two counts agree.`; `rank(E) ≠ ord_{s=1} L(E,s) would mean the geometric and spectral counts differ. The Blue elliptic potential connects geometry (rational points) to spectrum (zeros).`
+- validation: `Coates-Wiles (1977): rank 0, CM case. ESTABLISHED. Gross-Zagier (1986): rank 1 case. ESTABLISHED. Kolyvagin (1990): rank ≤ 1 for modular curves. ESTABLISHED. Σ_RB Blue Euler product = L(E,s): formally correct. THEORETICAL.`; return values `'what_it_is': 'L(E,s) = Blue Euler product. rank(E) = Blue eigenspace dimension.'`, `'what_it_cant_be': 'rank ≠ spectral order — adjointness of E (Wiles) forbids this.'`; tools: `display='BSD — rank(E) = ord L(E,1) = Blue eigenspace multiplicity'`, `radian_form='L(E,s) = Blue Euler product. Geometric rank = spectral order.'`
+Now: the same text is kept in the source under a RETRACTED banner; `birch_swinnerton_dyer` is rebuilt from computed L-functions, ranks and the BSD quotient.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Poincaré part (ACA-018), original wording as it stood
+- `poincare_conjecture` docstring: `Σ_RB validation: 1. Simply-connected 3-manifold M has no nontrivial distinction. (No loop that cannot be contracted = no topological hole = trivial Σ_RB.) 2. Σ_RB on M with trivial topology = Σ_RB at the trivial facet. 3. The only compact 3-manifold with trivial Σ_RB distinction is S³. 4. Perelman's Ricci flow is the Σ_RB flow converging to the trivial facet. … This is the geometric coupling flow: G_p(σ) → G_p(∞) = 0 at every prime.`; `This validates Σ_RB:: The framework predicted the structure before Perelman's proof was in hand. (In hindsight: Ricci flow = Σ_RB coupling flow to trivial facet.) The solved problem confirms the framework's geometry is correct.`
+- `Σ_RB trivial-facet argument: VALIDATED by Perelman's proof.`; return values `'what_it_is': 'Trivial Σ_RB facet on compact 3-manifold → S³.'`, `'what_it_means': 'The Ricci flow IS the Σ_RB coupling flow to trivial facet.'`, `'validation_note': 'SOLVED. Confirms Σ_RB geometric structure is correct.'`; tools: `display='Poincaré — trivial Σ_RB → S³  [SOLVED — validation]'`, `radian_form='Ricci flow = Σ_RB coupling flow to trivial facet. Validates framework.'`
+Now: the same text is kept in the source under a RETRACTED banner; `poincare_conjecture` is rebuilt as a cited theorem with computed groups, homology and Ricci flow.
+
+### 2026-11-30 · `TuringStack/RSA/fermat_sedenion_test.py` and `FourthAgePapers/CryptoVulnerability/fermat_sedenion_test.py` (ACA-019), original wording as it stood
+- header: `CONJECTURE: For N = p*q (odd semiprime), the Hyperwebster addresses of the Fermat parameters a=(p+q)//2 and b=(q-p)//2 land on zero-divisor pairs in T32/GF(2), while the Hyperwebster addresses of random non-factor pairs do NOT. If true: factoring reduces to searching 168 sedenion ZD pairs (O(1)) rather than O(sqrt(N)) integers. FLT guarantees this is the complete factoring structure — no higher-power analogues exist.`
+- verdict printed by `run_test()`: `*** SIGNAL DETECTED via 'hw_low32' (ratio = infx) *** Factor pairs land on T32 ZD positions at infx the random rate. The Fermat-Sedenion mapping has locality — this is the algorithm direction.` and `The sedenion ZD locus has 168 pairs — O(1) regardless of key size. That bound on the search space is real. The right mapping finds it.`
+Now: the file carries a banner; the result is re-measured with a control and a look-elsewhere count in `ValaQuenta/modules/nightmare_group` (no signal).

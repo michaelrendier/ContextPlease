@@ -85,70 +85,72 @@
 # ============================================================================
 
 export CTX_ANGULAR_RANK="
-angular_rank -- The 16D Oscilloscope (Angular Rank). v0.1 (2026-08-15).
-confidence_floor=ESTABLISHED for the instrument; THEORETICAL for the
-provenance application (the wiring it depends on is unverified).
+angular_rank -- The 16D Oscilloscope (Angular Rank). v0.2 (Clean House 2026-11-29, ACA-010; v0.1 2026-08-15).
+confidence_floor=THEORETICAL. ESTABLISHED:CALCULATED for the algebra (the {4,8,4} split, antisymmetry of L_a, the exact
+isotropic baseline); THEORETICAL:CALCULATED for the readings, the calibration and the provenance application.
 
-WHAT IT IS: one measurement answering two questions about any signal embedded
-in the 16 sedenion dimensions, without knowing its language, meaning, or author.
-  1. ANGULAR CONTENT  how much direction survives once the common mode is
-     removed. Scalar address 0.0000 / char encoder 0.0002 / phonetic face
-     0.4020 (Phase 27.2). A scalar is magnitude with no direction -- text
-     entering 0_RB as one scalar lands on e0 and scores exactly 0.
-  2. NULL OCCUPANCY   energy landing in ker(L_a), the 4 dimensions a zero
-     divisor annihilates. The internal channel is a functional of its own
-     state and CANNOT emit there. This is the internal/external provenance
-     test. Same measurement as (1).
+WHAT IT IS: three numbers read from one frozen datum of a signal embedded in the 16 sedenion dimensions, without knowing
+its language, meaning or author:
+  1. ANGULAR RESIDUAL   direction left after the common mode. Scalar address 0.0000 (by construction), char encoder
+     0.0002, phonetic face 0.4020 as quoted (re-measured 2026-11-29: 0.3852 on the page's 23 words, 0.3104 over 123,455
+     CMUdict entries).
+  2. OCCUPANCY / RANK   which of the 16 dimensions are populated.
+  3. KERNEL OCCUPANCY   energy landing in ker(L_a), the 4 dimensions a zero divisor annihilates.
+!! RETRACTED 2026-11-29: 'questions 1 and 3 are the same measurement'. They are independent (identical vectors in the
+kernel: residual 0, excess +0.75; isotropic field outside the kernel: residual 0.93, excess -0.25).
 
-!! WHY IT EXISTS -- THE HALTING STRUCTURE. From inside the monad the function
-scope and the equation being processed are the SAME OBJECT; it is code all the
-way down. A decider D(x) -> internal|external can be diagonalised. Provenance
-is UNDECIDABLE from the signal, so it must be CARRIED from the port, never
-re-derived. The scope is not a display -- it is a RANK TEST, and it does not
-diagonalise because the machine is never asked to decide anything.
+!! TWO NULLS FOR TWO QUESTIONS (measured). 'Is it purely internal?' null = 0: L_a is antisymmetric, so an internal output
+L_a x has kernel energy 1.5e-32; a fraction of 0.25 REFUTES 'purely internal'. 'Is the external signal concentrated in
+the kernel?' null = 4/16 = 0.25 (exact for isotropic Gaussian rows: the fraction is Beta(2n, 6n); null_occupancy gives
+p_value_isotropic). RETRACTED: 'a raw kernel fraction near 0.25 is evidence of nothing' as a provenance statement, and
+the old reportable = fraction > 0.25 (fired on noise 48-52%; kept as reportable_before_2026_11_29; reportable now means
+p < 0.05). The test is one-sided: an external signal inside image(L_a) reads 0, like an internal one.
 
-!! THE DATUM DISCIPLINE. Cody, 2026-08-15: reading the internal span while the
-thinking threads GROW it is iterate-while-modify one level up. It does not
-raise -- it DRIFTS until the span covers the kernel and the instrument reports
-all-quiet forever. Fix is not a lock, it is an EPOCH: datum() freezes the
-field with a sha256 stamp and is the ONLY way in; every other entry point
-raises TypeError on a live sequence; bearing() DATES mutation between two
-epochs instead of straddling it. NO MEASUREMENT IS REPORTABLE WITHOUT ITS
-DATUM. Bounded reference is Phase 27.3: net winding +0.0000, non-accumulating,
-held by the gearing not computed.
+!! THE CALIBRATION HAS A NULL NOW. A column-shuffled copy of the phonetic vectors (same per-feature values, no row
+structure) gives 0.385 +- 0.004 = the residual itself: it is the geometry of nonnegative features sharing one direction,
+not evidence of row structure. Verdict thresholds 0.01 / 0.20 / 0.60 are ASSIGNED by hand; an isotropic field scores
+'HIGHLY ANGULAR' (about 0.95). embed_log_bands output is nonnegative: white noise reads kernel fraction 0.486 and residual
+0.027; use null_occupancy_matched and angular_residual_null (read the excess over the null, not z). The calibration does
+not transfer between embeddings; the embedding is an INPUT.
 
-!! TWO MANDATORY NULLS.
-  1. Isotropic kernel baseline is EXACTLY nullity/dim = 4/16 = 0.25 (measured
-     0.250968, 20k draws). A raw fraction near 0.25 is EVIDENCE OF NOTHING.
-     Report the EXCESS. Same rule as read-the-z-score-never-the-raw-r.
-  2. Calibration is EMBEDDING-SPECIFIC (phonetic face). It does NOT transfer
-     to embed_log_bands or any other embedding. The embedding is an INPUT,
-     not a property of the signal. Report it with every number.
+!! THE DATUM DISCIPLINE (holds). datum() freezes a field with a sha256 stamp (13 significant digits: about 1e-12 of the
+leading digit) and is the only way in; sight() is the cheap binary re-stamp; bearing() dates mutation between two datums.
+NO MEASUREMENT IS REPORTABLE WITHOUT ITS DATUM. Phase 27.3 'net winding 0' is e < R, not the gear ratio (0 for every
+e < R, -4 at e = 1.3).
 
-!! SILENT FAILURE. null_occupancy() ~0 is AMBIGUOUS: either no external signal
-OR the ear is wired THROUGH L_a instead of summed downstream of it, in which
-case the external component is annihilated identically and the instrument is
-blind with NO ERROR RAISED. Demonstrated in the notebook: the same external
-signal reads 0.276 summed downstream and 0.000000 routed through L_a.
+HONEST CHECK (holds, independent route): verify_null_space() = nullity 4, rank 12, {sqrt2 x4, 1 x8, 0 x4}; an
+independent Cayley-Dickson doubling product gives the same matrix, and 84 of the 210 vectors (e_i +- e_j)/sqrt2 are zero
+divisors, each nullity 4 (the other 126 nullity 0).
 
-HONEST CHECK: verify_null_space() reproduces nullity 4, rank 12, singular
-values sqrt2 x4 / 1 x8 / 0 x4 -- the published {4,8,4} split -- as a CHECK not
-an input. L_a is built from box_kite basis_mul (one CD table in the repo) and
-cross-checked against box_kite multiply().
+CLAIM, NO MACHINERY: the provenance argument ('undecidable from the signal, so carry it from the port'; page 86 labels it
+an informal diagonal argument). OPEN: does a real ear injection land in ker(L_a) at all (no ear); is the ear summed
+downstream of L_a (measured: downstream reads about 0.25, through L_a reads 0); VAPMIP monad.c one G under one mutex
+(provenance destroyed at write); no cetacean corpus; no embedding-independent angular statistic.
 
-OPEN: does a real ear injection land in ker(L_a) at all (untested, the whole
-test depends on it); is the ear summed downstream of L_a (wiring unverified);
-VAPMIP monad.c has one G under one pthread_mutex_t G.lock so provenance is
-destroyed at write (BLOCKER); no cetacean corpus in repo; no
-embedding-independent angular statistic exists.
+CANNOT SUPPORT: any claim about what a signal MEANS.
 
-CANNOT SUPPORT: any claim about what a signal MEANS. That is a beta, it needs
-a source position, and no instrument on this bench supplies one.
+FILES: ValaQuenta/modules/angular_rank/{__init__,maths,tools}.py (15 equations); tests/test_angular_rank.py (15);
+notebooks/engines/16_angular_rank.ipynb (37 cells, executed); wiki/angular_rank.md; Ainulindale/wiki/86_the_16d_oscilloscope.md;
+census ContextPlease/claude/scratchpad/2026-11-29_angular_rank/.
+"
 
-FILES: ValaQuenta/modules/angular_rank/{__init__,maths,tools}.py;
-notebooks/engines/16_angular_rank.ipynb (15/15 cells clean);
-wiki/angular_rank.md; Ainulindale/wiki/86_the_16d_oscilloscope.md;
-VAPMIP/docs/wiki/Operating-L-IO.md section 4.
+export CTX_INDUCTIVE_ONSET_RESIDUAL="
+inductive_onset_residual -- v0.3 (Clean House 2026-11-29, ACA-011; replaces bao_mass_gap on 2026-11-21, ACA-001). confidence_floor=OPEN;
+the arithmetic is ESTABLISHED:CALCULATED.
+WHAT IT IS (plain words): iterate x -> exp(-x); it converges to W(1) = 0.5671... and gains -log10 W(1) = W(1)/ln10 = 0.2463072 digits
+per step (mpmath agrees to 3e-17). That rate is what this repository DEFINES as d* (Boundary). The engine compares it with the 3-digit
+d* = 0.246 the code runs with: Delta = W(1) - 0.246 ln10 = 0.000707357533 = the ROUNDING of the typed d*. It follows the typed value
+(0.2463 -> 1.7e-5; 0.24631 -> -6.4e-6) and half a unit of the last typed digit moves it by 1.15e-3 (Delta is 0.61 of that).
+Side tables sharing the constants, not the computation: the 0_RB hub weight 1 - depth^2 (definitional), couplings p^(-sigma)
+(definitional), the explicit formula for psi (a theorem; one point at tolerance 0.5; rms error 0.62 -> 0.37 over 10 -> 60 zeros, max ~1.5),
+a live census of where d* is written (2026-11-29: 267 / 54 / 16 files, 17 repos), and the symbol record.
+!! Delta = 1/(1000 sqrt2) is NOT an identity: relative gap 3.5e-4, absolute 2.5e-7, input uncertainty 1.15e-3 (4,600x); ~1.4% of random
+targets match a family of 36 such forms. The 'ESTABLISHED / 0.035% / the 1/sqrt2 is explained' wording is retracted (wiki index,
+results_at_a_glance). validate(): 5 of 10 checks independent; 2 definitional, 2 self-comparisons, 1 loose; validate()['kinds'] labels them.
+RETRACTED (ACA-001): BAO residual, Yang-Mills mass gap, compactification scale. CONJECTURE, no machinery: 'a point becomes a circle'.
+FILES: ValaQuenta/modules/inductive_onset_residual/ (13 equations); tests/test_inductive_onset_residual.py (19);
+notebooks/core/19_inductive_onset_residual.ipynb; wiki/inductive_onset_residual.md; experiments/inductive_onset_tests.py (registered tests);
+census ContextPlease/claude/scratchpad/2026-11-29_inductive_onset_residual/.
 "
 
 export CTX_DESITTER_CAVITATION="
@@ -238,7 +240,7 @@ FILES: ValaQuenta/modules/zeta_uns_path/{maths,tools,manifest.json}; Testing/tes
 NOT YET: phase-offset reading of the diagonal prime quadratics; an orthogonal Dirichlet-character wave beside zeta; Euler product is formal on the line (a picture, not a value).
 "
 
-export VALAQUENTA_ENGINE_INDEX="berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path"
+export VALAQUENTA_ENGINE_INDEX="berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inductive_onset_residual inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path"
 
 ctxengine() {
   local var="CTX_$(echo "$1" | tr '[:lower:]' '[:upper:]')"
@@ -314,44 +316,42 @@ deep-read (built same day, already known). 2026-07-10.
 "
 
 export CTX_BERRY_KEATING="
-berry_keating -- H_NN Berry-Keating Operator. v0.111. confidence_floor=OPEN
-(the only module whose floor is OPEN -- this is explicitly the open-
-problems workbench for Riemann-zeros-as-eigenvalues).
-Engines: d_star_gap_report (OPEN -- the 0.000707 gap itself, candidates
-tried and rejected), lambert_W_approx (ESTABLISHED, pure numerics),
-two_loop_mass_gap_candidate (OPEN/CANDIDATE, explicitly does not close the
-gap), lambert_tsallis_Wq_candidate (CANDIDATE, first-order only),
-gap_candidates (OPEN -- brute-force scan of elementary-constant
-expressions, none match), h_nn_eigenvalues (OPEN -- harmonic-oscillator
-approx only, full xp spectrum open), xp_spectrum_discrete (OPEN),
-T_map_scaffold/T_map_trajectory (OPEN -- explicitly NOT the same object as
-the already-resolved inside/exterior T_transform = Eichler-Shimura = Wiles
-1995; don't conflate the two).
-Key constants: D_STAR_SPEC=0.24600 (active value), D_STAR_TAUT=OMEGA_ZS/ln10
-(tautological reference, zero gap BY CONSTRUCTION -- code itself warns this
-is 'reference only, not the result').
-This IS Open Problem 2's home module.
+berry_keating -- H_NN Berry-Keating Operator. v0.2 (Clean House 2026-11-29, ACA-007). confidence_floor=OPEN
+COMPUTED: dilation_spectrum (xp on a periodic ln x box: eigenvalues 2*pi*hbar*k/L, spacing 2*pi*hbar/L -> 0; no ladder);
+count_comparison (cutoff phase-space count (E/2pi)(ln(E/2pi)-1)+1 minus theta(E)/pi+1 = 0.12487, 0.12497, 0.124993,
+0.124998 at E = 50, 200, 1000, 3000: tends to 1/8 from below; the cutoff product 2*pi*hbar is an INPUT; 3,066 zeros in the data file).
+RETRACTED (kept, labelled): h_nn_eigenvalues (harmonic-oscillator ladder is NOT the xp spectrum), xp_spectrum_discrete (hyperbola,
+not a torus; E is an input), the RESOLVED/Wiles label on T_map (no code relates T to Eichler-Shimura or Wiles), d_star_gap_report /
+gap_candidates / two_loop / lambert_tsallis (the 0.000707 gap is the rounding of d*=0.246, the Higgs VEV in TeV: ACA-001).
+The engine does not decide the Riemann hypothesis; it computes the quantities named. Tests: tests/test_berry_keating.py (11).
+Key constants: D_STAR_SPEC=0.24600 (an input), D_STAR_TAUT=OMEGA_ZS/ln10 (zero gap BY CONSTRUCTION; reference only).
+"
+
+export CTX_NIGHTMARE_GROUP="
+nightmare_group -- The Nightmare Group: the Monster and its 70 siblings (Fermat's Monster). v0.1, confidence_floor=OPEN (Full Engine Protocol 2026-11-30, from Cody's listings fermat/h_hat_rb/monster/nightmare/riemann).
+71 = 1 + 70 holomorphic VOAs of central charge 24 (Schellekens): V-natural (V_1 = 0, Aut = Monster) and 70 siblings; cited tables: Schellekens Table 1 (arXiv hep-th/9205072; entry 62 = E8,2 B8,1), the 194 Monster degrees
+(OEIS A001379), Thompson's decompositions (Tatitscheff 1902.03118). Checked by computations that do not use them: dim V_1 = N and h^v/k = (N-24)/24 for 69/69; 24 lattice + 47 sibling entries; the 23 Niemeier
+root systems; Leech kissing 196560 from E4^3 - 720 Delta; character J + N so dim V_2 = 196884 for all; E8^3 lattice VOA character = j; |M| and its 15 primes from the sum of squared degrees; supersingular primes
+= genus-0 X_0^+(p); first five coefficients of j = sums of degrees; Heegner j values (e^(pi sqrt163) = 640320^3 + 744 - 7.5e-13); j mod 16 theorem (c7 = 15). SLOT MAP (new, defined from N alone): r = (N-24)/24 = the
+Coxeter number for lattice entries; siblings sit on residues 1 (entries 5-11), 11 (entry 56), 15 (entry 62, and V-natural at r=-1): all 16 residues reached, but every modulus up to 18 is: 16 not special. Fermat side:
+Fermat curves over F_p (Weil/Jacobi), exceptional primes, Fermat cubic = 27a (a_p three ways), near misses, Frey discriminant, CD norm fails at dim 16, Fermat does NOT define the primes (wiki 58 Correction A).
+RETRACTED (ACA-019): fermat_sedenion_test 'SIGNAL' = 1 hit of 97 vs 0; re-measured: tail 0.15, x10 tests, none. OPEN: 71 = complete Fermat map; Monster's existence forced (a theorem independent of Fermat).
+25 equations, 33 tests. Old code: FourthAgePapers/MonsterSiblings, FermatMonster (pointer added). Name collision: VAPMIP/skills/fermat_lattice.py is an ethics gate, unrelated.
 "
 
 export CTX_CLAY_MILLENNIUM="
-clay_millennium -- Clay Millennium Problems via Sigma_RB. v0.130.
-confidence_floor=THEORETICAL. Derives all 7 Clay problems as 'facet
-projections' of Sigma_RB (defined in h_rb_hat).
-Per-problem status: RH (rh_proof_stone/rh_proof_wiles_conjugate/
-rh_noether_balance_scan/rh_spectral_decomposition -> riemann_hypothesis:
-THEORETICAL, framework complete but deficiency-index/domain proof and
-Frey-curve bijection explicitly open); Yang-Mills mass gap
-(yang_mills_mass_gap: THEORETICAL, continuum-limit renormalization proof
-open, 0.000707 an unproven candidate scale); Navier-Stokes
-(navier_stokes_existence: THEORETICAL, blow-up-projection smoothness
-explicitly OPEN); P vs NP (p_vs_np: THEORETICAL, explicitly a 'structural
-argument, not a proof'); Hodge (hodge_conjecture: THEORETICAL,
-exhaustiveness for general varieties open); BSD (birch_swinnerton_dyer:
-ESTABLISHED for rank 0/1 -- correctly cites real Coates-Wiles,
-Gross-Zagier+Kolyvagin -- THEORETICAL/open for rank>=2); Poincare
-(poincare_conjecture: ESTABLISHED, the only genuinely SOLVED entry --
-Perelman 2003-2006 -- used post hoc to argue 'Sigma_RB geometry is
-correct', which is an asserted identification, not a derivation).
+clay_millennium -- The seven Clay Millennium Problems: statement, label on every step, computations. v0.2 (Clean House 2026-11-29/30, ACA-012 to ACA-018). confidence_floor=OPEN.
+Per problem (maths.py, one paper each in paper/clay/<problem>/PAPER.md with a code flow chart; gallery gallery/clay_millennium, its OWN gallery apart from any repository):
+Riemann (riemann_hypothesis: pi-factor symmetry, Hardy phase, Gram points, xi'/xi flow, Hadamard constant, Cayley equator, the RHP ledger 14/14; step 4, a self-adjoint operator
+whose spectrum is the zeros, OPEN). Yang-Mills (BPST instanton, one-loop running, 2D U(1) exact vs Monte Carlo, SU(2) lattice area law; continuum limit and mass gap OPEN).
+Navier-Stokes (2D Taylor-Green exact, Burgers by Hopf-Cole, 3D pseudo-spectral Taylor-Green with dE/dt=-2 nu Z; 3D regularity OPEN). P vs NP (seeded 3-SAT, DPLL tree, checking <= 3m literal
+evaluations vs finding, threshold, WalkSAT, landscape; P=NP OPEN). Hodge (Hodge numbers by the Jacobian ring vs the Chern-class Euler characteristic, rational Hodge classes of Fermat
+varieties by Galois orbits, E x E rank 3 or 4; 2<=k<=dim X-2 OPEN). BSD (a_p, L-function with the root number found from the cut-off independence, analytic ranks 0,1,2,3 of 11a3,
+37a1, 389a1, 5077a1, regulators from canonical heights, BSD quotient 1.000000000, 1.000000002, 1.0000052, 1.0000004; rank = analytic rank for every curve OPEN). Poincare (a THEOREM,
+Perelman, cited not recomputed: Todd-Coxeter group orders 1,5,12,8,24,48,120, the homology sphere has H_1=0 and order 120, round-sphere Ricci flow, an S2xS1 neckpinch).
+RETRACTED (kept, labelled, originals in ContextPlease/INFRACTIONS.md): every 'Sigma_RB derivation' (ACA-012 RH, 013 Yang-Mills, 014 Navier-Stokes, 015 P vs NP, 016 Hodge,
+017 BSD, 018 Poincare): no manifold/curve/L-value/instance was computed; 'one cycle per prime', 'Blue Euler product', 'Red/Blue define P and NP', 'validates the framework'. The old
+functions are *_before_2026_11_29. 44 equations; ~70 tests. The engine is based on Cody's work, not the Alpoge-Claude proof; no scope reminders in ValaQuenta (standing rule).
 "
 
 export CTX_CONSTANTS="
@@ -375,27 +375,19 @@ closed form).
 "
 
 export CTX_DERIVATION_CHAIN="
-derivation_chain -- Tiers 1-5 narrative derivation chain. v0.100.
-confidence_floor=THEORETICAL. 13 functions walking Riemann=Fermat through
-6 'dropout' claims to H_RB emergence to a 'Geometric Observer' to ln(x).
-Tier1 riemann_equals_fermat: ESTABLISHED(Wiles 1995)+THEORETICAL(operator
-form). Tier2 six dropouts: yang_mills_dropout ESTABLISHED (constructs
-GAP=0.000707 -- but see _crosscutting #2, this constructs it, doesn't
-prove the physical identification), berry_keating_dropout ESTABLISHED,
-noether_dropout ESTABLISHED, navier_stokes_dropout THEORETICAL (cites Tao
-2016), langlands_dropout THEORETICAL (only GL(2)=Wiles case established,
-higher GL(n) explicitly open), bsd_dropout ESTABLISHED rank0/1 THEORETICAL
-rank>=2. Tier3 h_rb_emergence: ESTABLISHED but introduces unexplained
-third term d_hat_dM ('another Hamiltonian' -- code preserves this as
-Claude's own quoted reaction from whenever it was written). Tier4
-geometry_definition ESTABLISHED (real math: Re(s)=1/2 <=> equidistance
-from {0,1}); geometric_observer THEORETICAL (new object, links
-'consciousness' to ZD zone e8-e15 -- flag this as interpretive, not
-derived). Tier5 ln_natural_unit ESTABLISHED; d_star_tower_ln10 OPEN
-(explicitly 'highest priority in the project', 3 weighting hypotheses
-tried, none close it -- same Open Problem 2 again); planck_ln_connection
-THEORETICAL (speculative ILandauer-based hbar<->ln(2) bridge, explicitly
-called open).
+derivation_chain -- Tiers 1-5, the author's derivation chain kept as written. v0.2 (Clean House 2026-11-29, ACA-008). confidence_floor=OPEN;
+status CONJECTURE:CALCULATED. The interpretive statements are CLAIMS DC-1..DC-14 (maths.CLAIMS), none with machinery here; OUTCOMES lists each
+function. RETRACTED and kept labelled (original wording in ContextPlease/INFRACTIONS.md): the 'functional equation verified' check
+(|E(1/2+i g)| = |E(1/2-i g)| holds for any real Dirichlet series); 'Frey curve forbidden' (no Fermat input); 'Yang-Mills mass gap drops out'
+(0.000707 = ln10 x the rounding of d* = 0.246, ACA-001); 'H = xp is unique' (every f(xp) is scale invariant); the Noether balance (J_G is defined
+as -(J_R+J_B); no extremum at sigma = 1/2); the 'standing wave' (|psi| = 1, no node); Langlands 'verified: True' (literal); BSD curve y^2=x^3-x^2-2x
+typed as rank 1 (PARI: conductor 96, rank 0; rank 1 is y^2+y=x^3-x); 'not_postulated: True'; 'spec(H_obs) = {gamma_n}' (the input list);
+'one decade = one Hubble time' (it is ln10 = 2.3026); 'd* ln10 = first BAO peak' (ACA-001); 'linear dim is closest' (log2(dim+1) is); 'hbar/d*'
+(J.s against a number). COMPUTED (tests/test_derivation_chain.py, 31 tests): xi(s) = xi(1-s) to 9e-20; zeta centre 1/2 against an elliptic-curve L
+centre 1 (PARI, cypari); the gap follows the typed d*; ranks of four curves; the explicit formula for psi(x) with 3,066 zeros (diff <= 0.07 at x <= 300);
+the d* tower null (13 weights; closest 0.157 from ln10; 59% of random targets as close: no evidence); E_Planck, T_Planck against scipy.constants.
+Not decided by this engine: the Riemann hypothesis (reported verified in Lean by Alpoge and Claude, 2026-11-20; the author's control group), the
+Yang-Mills gap, Navier-Stokes regularity, Langlands, BSD. Tao 2016 (JAMS 29, 601-674) is blow-up for an AVERAGED equation, not Navier-Stokes.
 "
 
 export CTX_H_RB_HAT="
@@ -438,23 +430,24 @@ are aspirational rather than hedged.
 "
 
 export CTX_INVERSION="
-inversion -- Inside-Out Inversion Engine (I|O). v0.111. confidence_floor=
-ESTABLISHED (highest stated floor of any module, despite containing the
-same open d*-gap problem as everywhere else -- read critically).
-Defines J_N: (r,theta)->(1/r,theta+pi/2), claimed to underlie 4 physical
-horizon phenomena. InversionMap class (apply/apply_n/is_involution/
-fixed_points/coordinate_regime: ESTABLISHED, genuinely well-defined
-conformal map, verified). four_horizons(): table of Schwarzschild
-(ESTABLISHED), Hawking pair production (THEORETICAL), Dirac sea
-(ESTABLISHED), J_N/Riemann critical-line correspondence (maths.py says
-ESTABLISHED but tools.py registers code_verified=False, confidence=
-THEORETICAL for this equation -- tools.py MORE cautious than maths.py
-here, unusual direction for the flattening pattern). RecursionAttractor
-(phi-fixed-point recursion; phi_crossing_step claims a numerically-
-'confirmed' relation with formal derivation explicitly OPEN; d_star_gap
-same Open Problem 2, 'highest priority'). GradientFlow (ESTABLISHED,
-straightforward fixed-point iteration). Also defines an _ObserverSingleton
-('the r=0 destination point... cannot accumulate state').
+inversion -- Inside-Out Inversion Engine (I|O). v0.2 (Clean House 2026-11-29,
+ACA-006). confidence_floor=THEORETICAL. J_N: (r,theta)->(1/r,theta+pi/2) =
+z -> i/conj(z). COMPUTED (tests/test_inversion.py, 14): ORDER exactly 4 (J
+composed with J is -z), so NOT an involution; NO fixed point (unit circle is
+INVARIANT, rotated by a quarter turn, min displacement sqrt2). The pointwise-
+fixed circle belongs to the quarter-turn-free inversion z -> 1/conj(z)
+(circle_atlas viewport 'inversion'). RETRACTED (functions kept, labelled):
+derive_horizon_rotation (phi=pi/2 'derived' from Hurwitz+Basel = 2pi/n with n
+the REQUIRED order: an assigned input, T1/T2/T9), phi_crossing_step (identity
+of the definition hbar=H/2pi, true for any H_NN), fixed_points_on_unit_circle
+(they move by sqrt2), GradientFlow (the recursion r->1+1/r: no gradient, no
+potential, no Noether action), coordinate_regime original (2 unreachable
+labels; corrected). four_horizons = a table of CLAIMS: Schwarzschild's t<->r
+swap is standard GR (tested in relativity.schwarzschild_interior); that J_N
+IS that swap is untested; Dirac sea has no code; the Riemann/Wiles row is
+false as stated (no fixed set). d_star_gap = the rounding of d* (ACA-001), not
+an open derivation. TRUE and tested: r->1+1/r converges to phi from any r>0.
+Record: ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md ACA-006, INFRACTIONS.md.
 "
 
 export CTX_JWST="
@@ -805,7 +798,7 @@ just reported as 'working'. One proven ESTABLISHED-tier classical result
 (d = e mod 4, elementary number theory, unrelated to sedenions) plus
 several OPEN/CONJECTURE-tier sedenion/zero-divisor mechanisms, NONE of
 which recover d from (n,e) alone. See TuringStack/wiki/RSA-Key-Recovery-
-Attempts-2026-07-09.md and TuringStack/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md
+Attempts-2026-07-09.md and TuringStack/RSA/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md
 for full detail. Files: maths.py (renamed from UDEO_RSA_DEMO.py 2026-09-28), tools.py, __init__.py.
 "
 
@@ -1232,7 +1225,7 @@ Routes with orbit/path/none inputs: oscillator_period, jacobi_conjugate_point (L
 export CTX_EMERGER="
 emerger -- The Emerger (Sedenion Bracketing & Firing Order). v0.1 (2026-09-01).
 confidence_floor=THEORETICAL. Pure Python 3, Fraction throughout. First-pass
-prototype: TuringStack/the_emerger.py.
+prototype: TuringStack/references/the_emerger.py.
 
 WHAT: a dynamic permutative bracketer. e_0 (real) is the FIXED ANCHOR -- the
 tilt to the i axis -- never bracketed; every imaginary group is paired against
@@ -1573,11 +1566,16 @@ what is measurable.
 
 # ── Added 2026-09-28 (ValaQuenta public-release pass). Facts below were read from the manifests/wiki/code and run.
 export CTX_OBLIQUE_GEAR="
-oblique_gear -- The Oblique Gear across scale (black hole / galaxy). v0.1. confidence_floor=OPEN, label
-OPEN:CALCULATED. Tests whether the crank angle arctan(d*)=13.8203 deg (h_rb_hat) equals the tangent angle of the galaxy
-Stokes-drift curve (2/pi)atan(r/r_t) at r=r_t (17.6568 deg). REFUTED as stated: 3.8364 deg gap. Matching radius
-x=sqrt(2/(pi d*)-1)=1.26011 (nearest cbrt(2)=1.25992, not significant). Survives: shared d*, shared arctan kinship.
-6 equations. Wiki page created 2026-09-28. Born 2026-09-26 from FourthAgePapers/ChiralityBlackHole (claim 2).
+oblique_gear -- The Oblique Gear across scale (black hole / galaxy). v0.2 (Clean House 2026-11-29, ACA-009). confidence_floor=OPEN, label OPEN:CALCULATED.
+Tests whether the crank angle arctan(d*)=13.8203 deg (h_rb_hat; arithmetic on the typed d*, the Witches Hat half-angle reading is a CLAIM) equals the tangent
+angle of the galaxy Stokes-drift curve (2/pi)atan(r/r_t) at r=r_t (17.6568 deg): a DATA POINT, 3.8364 deg apart = 142 x the angle that the rounding of d* gives
+(was worded REFUTED). Matching radius x=sqrt(2/(pi d*)-1)=1.26011; the cbrt(2) near match (1.9e-4) is inside the movement of x under the rounding of d* (2.1e-3).
+RETRACTED (kept, labelled; originals in ContextPlease/INFRACTIONS.md): 'galaxy side ESTABLISHED, confirmed against SPARC, mean 0.249 vs 0.246, p=0.794, 175
+galaxies': the number reproduces (N=97, Q=1, baryonic fraction v_bar^2/v^2 over the outer 3 points, M/L 0.5) but follows the assumed stellar M/L (0.154 at 0.2,
+0.407 at 1.0; 0.246 at M/L=0.4905), its 95% interval [0.226, 0.272] holds 1/4 and 1/phi^3, Q=2 gives 0.299, and the prediction's form was changed after the
+data. The arctan profile itself fits SPARC (BIC beats NFW in 153 of 175; witches-hat DM_GalacticCavity). Real-world example in the engine: a Wankel gear (ring
+radius 3E on a pinion 2E: 1 rotor turn per 3 shaft turns, checked by moving the mechanism) and a helix angle measured from lead against a design angle inside a
+tolerance (gauge_check). 14 equations; 23 tests (SPARC tests skip without the data; set SPARC_DIR). Gallery gallery/oblique_gear: Wankel rotor with speed control, a Wankel oscilloscope view (chamber volume computed; pressure a labelled ideal-cycle model; one pulse per shaft revolution), gauge, SPARC vs M/L, helix.
 "
 export CTX_SPECTRAL_PRIMES="
 spectral_primes -- Spin / wobble decomposition of the Riemann-Siegel theta-spiral. v0.1. confidence_floor=OPEN.

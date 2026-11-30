@@ -1,0 +1,1629 @@
+                                                                                                          CERN–TH.6478/92
+
+
+
+
+                                         Meromorphic c=24 Conformal Field Theories
+arXiv:hep-th/9205072v1 20 May 1992
+
+
+
+
+                                                                       A. N. Schellekens
+
+
+                                                            CERN, 1211 Geneva 23, Switzerland
+
+
+
+
+                                                                         ABSTRACT
+
+                                         Modular invariant conformal field theories with just one primary field and central
+                                     charge c = 24 are considered. It has been shown previously that if the chiral algebra of
+                                     such a theory contains spin-1 currents, it is either the Leech lattice CFT, or it contains
+                                     a Kac-Moody sub-algebra with total central charge 24. In this paper all meromorphic
+                                     modular invariant combinations of the allowed Kac-Moody combinations are obtained.
+                                     The result suggests the existence of 71 meromorphic c = 24 theories, including the 41
+                                     that were already known.
+
+
+
+
+                                     CERN–TH.6478/92
+                                     April 1992 — hep-th/9205072
+                                               −1−
+
+
+                                       1. Introduction
+
+    A conformal field theory is characterized by two algebraic structures: the chiral
+algebra and the fusion algebra. The chiral algebra consists at least of the Virasoro
+algebra, which in general is extended by other operators of integer conformal weight.
+The representations or primary fields of the chiral algebra obey a set of fusion rules,
+determining which primary fields can appear in the operator product of two such fields.
+In general, both the chiral algebra and the set of fusion rules are non-trivial.
+
+    If one is interested in classifying conformal field theories, it seems natural to start
+with the simplest ones. For example, one might consider theories in which either the
+chiral algebra or the fusion algebra is as simple as possible. Theories of the former kind
+form the “minimal series” [1] (whose chiral algebra consists a priori only of the Vira-
+soro algebra) and have been classified completely [2-4]. The theories with the simplest
+possible set of fusion rules are those with only one primary field 1, and a fusion rule
+1 × 1 = 1. In such theories the entire non-trivial structure resides obviously in the chiral
+algebra.
+
+    Theories of this kind have extremely simple modular transformation properties [5].
+The identity is self-conjugate, and hence the charge conjugation matrix C must be equal
+to 1. Therefore S = ±1 and the identity character X (τ ) satisfies X (− τ1 ) = ±X (τ ).
+Choosing τ = i, and noting that the character is a polynomial with positive coefficients
+in q = e2πiτ so that X (i) 6= 0, we see that S = 1. Furthermore, since (ST )3 = C, we find
+      2kπi                               c
+T = e 3 , k ∈ Z. Since T = e2πi(h− 24 ) and h = 0 it follows that c must be a multiple of 8.
+The one-loop partition function of such a theory is simply X X ∗ , where X is the character
+of the only representation of the theory. If c is a multiple of 24 the character itself is a
+modular invariant partition function, and one can consider a corresponding purely chiral
+conformal field theory. In such a theory all correlation functions are meromorphic, and
+                                                                                               ⋆
+hence these theories have been called meromorphic conformal field theories in [6].
+
+    Examples of conformal field theories with just one character are easy to construct.
+Consider N free chiral bosons whose momenta lie on an even self-dual Euclidean lattice.
+
+  ⋆ This terminology is in fact used in a broader sense in [6]. Throughout this paper we use the adjec-
+    tive “meromorphic” to indicate “one-loop modular invariant meromorphic”, or, in the terminology
+    of [6], “bosonic self-dual meromorphic”.
+                                          −2−
+
+
+The one-loop character X (τ ) is simply the lattice partition function divided by N η-
+functions. Using Poisson resummation it is easy to show that this function transforms
+into itself (up to phases) under both S and T . Hence this character transforms as a
+one-dimensional representation of the modular group, and c = N must be a multiple of
+8, which indeed is necessary in order to have an even self-dual Euclidean lattice.
+
+    Even self-dual Euclidean lattices have been classified for dimensions 8 (the root
+lattice of the Lie algebra E8 ), 16 (the root lattice of E8 × E8 and that of D16 with the
+addition of a spinor weight), and 24 (the 24 Niemeier lattices [7]). Any of these lattices
+defines a distinct conformal field theory, and it is natural to ask whether this exhausts
+the list of meromorphic conformal field theories in these dimensions.
+
+    For c = 8 and c = 16 it is easy to see that this must be true. If there were any
+meromorphic theories one could use them instead of E8 or E8 × E8 in the construc-
+tion of the heterotic string. In particular one could construct new modular invariant
+supersymmetric heterotic strings, to which the relation between modular invariance and
+cancellation of chiral anomalies of [8] (easily generalized to higher level, see [9]) would
+apply. Hence any such meromorphic theory would manifest itself in the gravitational
+anomaly (and the gauge anomaly if there are gauge fields) of the field theory. Since only
+the two gauge groups E8 × E8 and SO(32) were found to be allowed we know that no
+such theory can exist.
+
+    This argument does not apply to the meromorphic c = 24 theories. Indeed, several
+theories are already known that cannot be described by free bosons on Niemeier lattices.
+The first example is the “monster module” [10], a meromorphic c = 24 theory without
+any spin-1 operators, and which therefore lacks the 24 bosonic operators ∂X that are
+present in any lattice theory. This theory can be obtained by applying an orbifold Z2 -
+twist X → −X to one of the 24 Niemeier lattice CFTs [11,12]. Such a twist does not
+directly yield a meromorphic CFT, but a theory with four primary fields E, O, σO and
+σE , with spins 0, 1, 23 and 2 respectively. The corresponding states form respectively
+the odd and even states of the original Hilbert space, and the odd and even states of
+the twisted Hilbert space. The fusion rules of these primary fields may be found in [13].
+In particular one has O 2 = σO
+                             2 = σ 2 = E, showing that all of them are simple currents.
+                                  E
+Hence if they have integral spin they can be put into the chiral algebra. Putting O into
+the chiral algebra projects out the twist fields σ and τ , and gives us back the original
+                                           −3−
+
+
+lattice theory, with character X = XE + XO . The more interesting possibility is to put
+σE into the chiral algebra. This projects out J and σ, and gives a new, meromorphic
+CFT whose character is XE + XσE . The number of spin-1 operators in this new theory
+is easy to compute [11], and is given by Ntwisted = 21 Nlattice − 12, where N denotes the
+number of spin-1 operators in the chiral algebra.
+
+    This twisting procedure can be applied to any of the 24 Niemeier lattices. Although
+it always yields a different theory, that theory may itself be another lattice theory. In
+[6] it was shown in a very elegant way, using the theory of codes, that in 15 cases one
+obtains something new. One of those 15 is the monster module, obtained from the Leech
+lattice CFT, which has N = 24. Thus we know now altogether 39 meromorphic c = 24
+theories.
+
+    The existence of one more theory can be inferred [14] from the existence of a ten-
+dimensional (non-supersymmetric) heterotic string theory with Kac-Moody algebra E8,2
+[15] (here and in the following Xm,n denotes an untwisted Kac-Moody algebra of type
+X, rank m and level n). In [16] a mapping from ten-dimensional heterotic strings
+constructed by means of the covariant lattice construction (or free complex fermions)
+to a subset of the Niemeier lattices was described. This produced an easy classification
+of all ten-dimensional heterotic strings with a rank-16 gauge group. However, the same
+map takes any ten-dimensional heterotic string to some meromorphic c = 24 theory. The
+E8,2 theory does not have a rank-16 gauge group and cannot be described by a lattice,
+but it is still mapped to some c = 24 theory. This theory has 384 spin-1 currents forming
+a B8,1 E8,2 Kac-Moody algebra, which does not correspond to any twisted or untwisted
+Niemeier theory. Hence it must be a new item on the growing list of meromorphic c = 24
+theories.
+
+    The last example known to us before starting this work was found more or less
+accidentally, as a result of a computer search for integer spin extensions of Kac-Moody
+algebras [17],[14]. A modular invariant of F4,6 emerged that was neither a simple current
+invariant nor a conformal embedding. Although this new theory is not a meromorphic
+theory, it turned out that its six characters could be combined with the six characters
+of A2,2 , so that a meromorphic theory was formed with N = 60. A twisted Niemeier
+theory exists with the same number of spin-1 currents, but that theory has a Kac-Moody
+symmetry (C2,2 )6 , and is thus clearly different. This brings the total so far to 41.
+                                          −4−
+
+
+    The goal of this paper is to complete the list of meromorphic c = 24 theories. This
+goal will indeed be achieved, but under three additional assumptions. First of all our
+methods require that N =
+                       6 0. It has been conjectured that there is just one theory
+with N = 0; for counting purposes this will be assumed to be true in the following.
+Secondly, we will assume that the chiral algebra is generated by a finite number of
+currents. This is indeed true for all unitary rational conformal field theories we know,
+and it might be possible to derive this rather than assume it. Finally, we will not really
+construct conformal field theories, but modular invariant combinations of Kac-Moody
+characters. It will be shown in the next section that if N =
+                                                           6 0, then the chiral algebra
+contains a spin-1 algebra with a total central charge 24. Hence the partition function
+of any such theory must be a modular invariant combination of Kac-Moody characters,
+and these combinations will be enumerated completely. There are 69, not including the
+Leech lattice and the monster module. Barring the unlikely possibility of having two or
+more distinct conformal field theories per combination (which in any case must all have
+the same representation content in each excitation level), this limits the set of possible
+distinct c = 24 theories to 71. It remains to be proved that a conformal field theory
+corresponding to all of these 71 partition functions actually exists. In particular, one
+would like to write down the operator product algebra of the set of the higher spin fields
+appearing in the partition function. This is simply an example of the familiar problem
+of writing down operator products for non-diagonal theories. Methods to address this
+problem exist and have been applied to various examples, but they are rather laborious,
+and will not be pursued here. The existence of non-diagonal modular invariant partition
+functions requires a large number of conditions to be satisfied, and it is difficult to
+believe that this would be a mere coincidence without having the significance it strongly
+suggests. For this reason we conjecture that a meromorphic c = 24 theory exists for any
+of the new partition functions.
+
+    Explicit constructions exist for the twisted and untwisted Niemeier theories as well
+as the B8,1 E8,2 theory (which can be built out of real fermions), but for the second
+example of [14] only the modular invariant character combination is known.
+
+    There are several motivations for attempting to classify the c = 24 meromorphic
+conformal field theories. Originally our interest in this problem was related to the
+aforementioned relation between this classification and that of ten-dimensional heterotic
+strings. Indeed, from a list of the c = 24 theories one can obtain a list of all d = 10
+                                                −5−
+
+
+heterotic strings by simply looking for all possible embeddings of D8,1 . Several d = 10
+heterotic strings have been constructed by various methods [15], [18,19], (in particular
+orbifolding, fermionic and lattice constructions), but none of these methods has any
+claim to completeness. In a recent paper we have proved completeness for d = 10
+heterotic strings from a partial classification of the meromorphic c = 24 theories [20].
+This work made it clear that with some more effort a complete classification of the
+latter should be possible. Although at present our main motivation for completing the
+classification is just curiosity, there are many interesting facts related to c = 24 that
+suggest these theories might have their rôle to play (for example in connection with the
+bosonic string or the intriguing even self-dual Lorentzian lattice Γ25,1 , or in connection
+with the Monster group). In fact, we hoped that the complete list might reveal an
+underlying structure that was not apparent from the partial list, but this hope has not
+been fulfilled so far.
+
+    Finally, the new solutions will provide us with interesting information about a class of
+Kac-Moody modular invariants that is still not understood at all. There are three known
+methods for constructing in a systematic way extensions of the chiral algebra of Kac-
+Moody algebras: simple currents, conformal embeddings and rank-level duality. Simple
+                                                                         ⋆
+currents [17] yield generalizations of the D-invariants of SU(2). Conformal embeddings
+H ⊂ G [27] imply extensions of the chiral algebra of H to that of G [28]. They can be
+recognized by the presence of spin-1 currents in the extension. Sometimes this method
+can be applied to embeddings H1 × H2 ⊂ G to infer the existence of invariants of H2
+from those of H1 . Rank-level duality [29-32] can be viewed as a special case of this, and
+implies relations between the modular group representations and invariants of the pairs
+SU(n) level k ↔ SU(k) level n, Cn,k ↔ Ck,n and SO(n) level k ↔ SO(k) level n.
+
+    Unfortunately this is not sufficient to obtain all extensions of Kac-Moody algebras.
+Only one genuine exception (which cannot be obtained by any combination of these
+methods) was known so far, namely the F4,6 invariant of [14] (note that we are not
+considering fusion rule automorphisms here). The list of meromorphic c = 24 theories
+yields several additional examples.
+
+   ⋆ In the special case of Kac-Moody algebras, most of these invariants can be obtained by orbifolding
+     with respect to certain extended Dynkin diagram automorphisms, which form a group isomorphic
+     to the center of the Lie algebra [21-24]. The only exception [25,26] is E8,2 , which has a simple
+     current that can yield extensions of the chiral algebra in certain tensor products.
+                                          −6−
+
+
+   The methods we used can be summarized as follows. The starting point of the
+classification is the fact, mentioned above, that the c = 8 and c = 16 theories can be
+classified using anomaly cancellation in superstring theory. For c = 24 we do not use
+chiral anomalies of some string theory, but consider directly the same trace-identities
+that imply anomaly cancellation in superstring theory [8], and which contain in fact
+far more information. This will be explained in the next section (some of the results
+have already appeared in [20]). The crucial observation is that the spin-1 currents of
+any c = 24 theory must form a Kac-Moody algebra with c = 24, or a product of 24
+U(1)’s. (Note that this property does not hold for c > 24; a trivial counter-example is
+the monster module tensored with E8,1 . The trouble is that there could be non-trivial
+counter-examples as well.) Furthermore all Kac-Moody algebras appearing in a given
+theory must have the same ratio g/k (where g is the dual Coxeter number and k the
+level), and g/k can be computed from N , the total number of spin-1 currents. There
+are only 221 solutions to these three conditions.
+
+   This is a very small number in comparison with the number of ways of writing 24
+as a sum of central charges of Kac-Moody algebras (not to mention rational U(1)’s).
+Since this simple argument gets us so close to the final answer, it is worthwhile to try
+to continue. From here on, further reduction of the number of solutions is considerably
+harder, though.
+
+   The next step is to use higher trace identities to rule out accidental solutions. This is
+a fairly laborious task, but one is finally left with 69 Kac-Moody combinations for which
+one or more candidates for the second excited level (with 196884 elements) exist that
+satisfy all trace identities. Now we consider directly the modular invariance conditions
+for the remaining candidates. This looks hopeless at first, since the total number of
+primary fields can be huge (for example 512 ), and often the number of integer spin
+fields is much too large as well. Here simple currents come to the rescue. In many
+cases, we can conclude from the already known results at the second level that certain
+simple currents of spin 2 are present in the chiral algebra. This implies that some
+primary fields are projected out, and the remaining ones are organized into orbits. Each
+independent simple current of order N reduces the number of primary fields by a factor
+of N 2 (ignoring fixed points). This makes it possible to find the solution. Indeed, for
+all of the 69 combinations for which a second-level solution exists we find precisely one
+modular invariant partition function (up to outer automorphisms).
+                                                          −7−
+
+
+                                           2. Trace identities
+
+    In this section we construct the character-valued partition functions for (unitary,
+modular invariant) meromorphic conformal field theories with central charge 8n, n ∈ Z,
+and derive the resulting trace identities for c = 24.
+
+    Consider a unitary meromorphic theory with spin-1 operators, i.e. N =
+                                                                        6 0. Then
+these operators must have the following operator product [33][6]
+
+
+                                    kδ ab    1
+               J a (z)J b (w) =           +      if abc J c (w) + finite terms .
+                                  (z − w)2 z − w
+
+
+If for some label a all f abc vanish, then J a generates a U(1) factor. Otherwise the coef-
+ficients f abc must be structure constants of a semi-simple Lie algebra, and the current
+algebra is then a Kac-Moody algebra. The central charge of the Sugawara energy mo-
+mentum tensor of this algebra is smaller than or equal to the total central charge. The
+states in the theory are transforming in certain representations of the zero-mode algebra,
+and this allows us to write down a “character-valued” partition function containing this
+information:
+
+                                          ~ ) = Tr eF~ ·J~0 q L0 −c/24 ,
+                                    P (q, F                                                                   (2.1)
+
+
+where F~ · J~ ≡ a F a J a , and F a is a set of real coefficients. (In anomaly applications
+               P
+
+F a would be a Yang-Mills two-form, but this will not be needed here.)
+
+    In general, the Kac-Moody algebra generated by the spin-1 current consists of several
+simple factors, and the partition function can be expressed in terms of the characters
+Xiℓℓ of the ℓth factor and an unknown function without spin-1 contributions:
+
+
+                     ~1, . . . , F~L ) =                Xi11 (q, F~1 ) . . . XiLL (q, F~L )Xi1 ,...iL (q) .
+                                             X
+               P (q, F
+                                           i1 ,...,iL
+
+
+Now we wish to make use of the modular transformation properties of the theory. For
+c = 8n it transforms with S = 1 and T = e−2πin/3 . It is convenient to multiply P with
+η(q)8n to remove the phase in the T transformation. Then the function P̂ (q, 0, . . . , 0) =
+(η(q))8n P (q, 0, . . . , 0) transforms as a modular function of weight 4n. Furthermore we
+                                                  −8−
+
+
+know the transformation properties of the Kac-Moody characters [34]
+
+
+                 τ →τ +1 :         Xi (τ + 1, F~ ) = e2πi(hi −c/24) Xi (τ, F~ )
+                           1             1 F~          i k         2
+                                                                                                    (2.2)
+                   τ →−      :     Xi (− , ) = e− 8πτ g Tradj F Sij Xj (τ, F~ ) ,
+                           τ             τ τ
+
+where
+
+                                                ~ ~
+                             Xi (τ, F~ ) = Tri eF ·J0 e2πiτ (L0 −c/24) ,                            (2.3)
+
+
+with the trace evaluated over the positive norm states of the representation “i”. In (2.2)
+g is the dual Coxeter number of the Kac-Moody algebra, and we have traded q for τ ,
+                                                                                                ⋆
+with q = e2πiτ . The trace in (2.2) is evaluated in the adjoint representation, except
+for U(1) factors, where one can use any non-trivial representation, provided that k/g
+                                          †
+is replaced by some normalization N. This normalization turns out to be irrelevant for
+our purposes.
+
+    Using (2.2) and the fact that the P̂ must be a modular function for F~ = 0, we can
+derive how it must transform when F~ 6= 0. (This is precisely the same argument as
+was used in [8] to derive the transformation properties of the chiral partition function
+of heterotic strings, from which one can derive the Green-Schwarz factorization of the
+anomaly.) One finds
+
+                                  !
+                          F~                   −ic
+                                                                
+                 aτ + b
+            P̂          ,             = exp            F2            (cτ + d)4n P̂ (τ, F~ ) ,       (2.4)
+                 cτ + d cτ + d              8π(cτ + d)
+
+
+where we have defined
+                                              X kℓ
+                                      F2 =             Tradj Fℓ2 ,
+                                                  gℓ
+                                              ℓ
+
+
+with the appropriate modifications for U(1)’s as explained above.
+
+
+  ⋆ Conventions: J0a is Hermitian, fabc fabe = 2gδce . A factor i/2π in the usual definition of Chern
+    characters has been absorbed in F .
+  † The natural choice is the charge-1 representation, where “charge” is defined to be the eigenvalue
+    of the spin-1 operator “∂X”, i.e. the “lattice momentum”. In that case N = 1.
+                                                  −9−
+
+
+    To analyse the consequences of these transformation properties we need the Eisen-
+stein functions, for convenience normalized as follows
+
+                                                       ∞
+                                                       X  nq n
+                                 E2 (q) = 1 − 24                ,
+                                                         1 − qn
+                                                       n=1
+                                                         ∞
+                                                        X       n3 q n
+                                 E4 (q) = 1 + 240                      ,
+                                                               1 − qn
+                                                         n=1
+                                                          ∞
+                                                         X      n5 q n
+                                 E6 (q) = 1 − 504                      ,
+                                                               1 − qn
+                                                         n=1
+
+
+The last two are entire modular functions of weight 4 and 6 respectively, whereas E2
+has an anomalous term in its modular transformation
+                                      
+                              aτ + b                                6i
+                     E2                    = (cτ + d)2 E2 (τ ) −       c(cτ + d) .
+                              cτ + d                                π
+
+
+    The anomalous term in the E2 transformation can be used to cancel the exponential
+prefactor in (2.4). Indeed, if we define
+
+                                       ~ ) = e−1/48E2 (q)F 2 P̂ (q, F~ )
+                                P̃ (q, F
+
+
+we find
+                                                  !
+                               aτ + b   F~
+                       P̃             ,               = (cτ + d)4n P̃ (τ, F~ ) .       (2.5)
+                               cτ + d cτ + d
+
+Expanding P̃ in powers of F one finds that the expansion coefficients of terms of order
+m must be modular functions of weight 4n + m. To proceed, we need to know that they
+are regular in the upper half-plane.
+
+    The Kac-Moody characters Xi (τ, F~ ) are explicitly known and regular by inspection.
+However, the functions Xi1 ,...,iL are characters of an unknown conformal field theory. It
+can be shown [35] that these characters are regular if the chiral algebra of this unknown
+theory is generated by a finite number of currents, essentially because this limits the
+growth of the number of states with increasing level. The unknown conformal field
+theory is in any case unitary and rational (since the modular group closes on the finite
+set of characters Xi1 ,...iL ), and all known theories of this type have a finitely generated
+                                                   − 10 −
+
+
+chiral algebra. It might be possible to prove that this is true in general, but at present
+the best we can do is assume it. The multiplication with η 8n removes the singularity at
+q = 0, so that the coefficient functions are entire modular functions of weight 4n + m on
+the upper half-plane including τ = i∞. Basic theorems on modular functions can then
+be invoked to show that all coefficient functions must be polynomials in E4 and E6 .
+
+    We define the functions En as polynomials in E4 and E6 with total weight n. These
+functions have one or more free parameters. For example E8 = α(E4 )2 , E10 = αE4 E6 ,
+E12 = α(E4 )3 +β(E6 )2 , E14 = α(E4 )2 E6 , etc. Clearly E12k+l depends on k+1 parameters
+for l = 0, 4, 6, 8 and 10, and k for l = 2. An important linear combination of the two
+weight 12 functions is
+                                      1
+                           ∆(q) =         [(E4 )3 − (E6 )2 ] = (η(q))24 .
+                                     1728
+
+    The characters out of which P was built are traces over exponentials of the repre-
+sentation matrices of each excitation level. This yields traces of arbitrary order and over
+different representations. Traces over different representations can always be expressed
+in terms of traces over some fixed representation (called the reference representation in
+the following). Furthermore all traces can be expressed in terms of a number (equal to
+the rank) of basic traces Tr F s , where s is equal to the order of one of the fundamental
+Casimir operators of the Lie algebra (these are equal to the “exponents” of the Lie al-
+gebra plus 1). The reference representation must be chosen so that for all s these basic
+traces are non-trivial and cannot be expressed in terms of lower-order traces (unfortu-
+nately, this often excludes the adjoint representation). In the following all traces will be
+over the reference representation unless a different one is explicitly indicated.
+
+    Thus we arrive at the following expression for the character-valued partition function
+                                                                        ∞ X
+                                            1
+                                              E (q)F 2
+                                                                        X
+              P (q, F1, . . . , FL ) = e   48 2          (η(q))   −8n
+                                                                                E4n+m (i)Tim .        (2.6)
+                                                                        m=0 i
+
+Here Tim denotes a trace of total order m, and i labels the various traces of that order.
+Such a trace has the general form
+                                             L
+                                             Y
+                                  Tim =            [Tr(Fℓ )s(ℓ,i) ]m(ℓ,i) ,
+                                             ℓ=1
+
+                                                                                             th Lie algebra.
+       P
+with   ℓ s(ℓ, i)m(ℓ, i) = m, and s(ℓ, i)−1 is one of the exponents of the (ℓ)
+                                          − 11 −
+
+
+Each such trace can have a different coefficient function, as indicated by the argument
+(i) of E.
+
+    Since the ground state is a singlet representation of the theory, it does not contribute
+to any of the higher traces. This fixes some of the parameters in the coefficient functions
+E. In the absence of the exponential “anomaly” factor this would simply mean that all
+coefficient functions for m > 0 must start with q 1 rather than q 0 . However, because
+of the extra factor this is not true if Tim is a product of second-order traces. In that
+case the coefficient function must cancel the traces generated by the exponential factor
+multiplying the m = 0 terms in the sum. We can take the required terms out of the
+coefficient functions E by rewriting the partition function in the following way
+                                               
+                                   1          2
+               P (q, F ) = exp       E2 (q)F η(q)−8n
+                                  48
+                           (                                           
+                                                 n        1p          2
+                         × E4n (0) + (E4 (q)) cosh           E4 (q)F − 1
+                                                         48
+                                                                                   (2.7)
+                                    n−3/2                1p         2
+                         − (E4 (q))       E6 (q) sinh       E4 (q)F
+                                                        48
+                            ∞ X
+                                                        )
+                           X
+                         +           ∆E4n+m−12 (i)Tim ,
+                         m=2   i
+
+
+where E4n (0) has a leading term equal to 1. Note that the cosh and sinh terms, when
+expanded in F , produce coefficient functions that are polynomials in E4 and E6 of the
+correct weight. We can take out a factor ∆ from the remaining coefficient functions,
+because we know that they must be proportional to q. This leaves E4n+m /∆, which is
+an entire modular function of weight 4n + m − 12 (since ∆ has no zeroes). The functions
+El exist only for l = 0 and l ≥ 4, l even. For all other values that occur in the sum they
+must be interpreted as 0.
+
+    Now consider the first excited level. Expanding (2.7) to second order in F one gets
+
+                                  N
+                                    
+                             31             X
+                     N + 15 − n +      F2 +   αℓ Tradj Fℓ2 .                           (2.8)
+                              6   48
+                                                      ℓ
+
+
+Here αℓ is the leading coefficient of E4n−10 (ℓ) (times a factor for the conversion from
+reference to adjoint representation). This term vanishes if n ≤ 3. Since by construction
+the first excited level (the spin-1 currents) consists entirely of adjoint representation
+                                             − 12 −
+
+
+of the Kac-Moody algebras, the result should be equal to the Chern-character Tr eF.Λ ,
+where Λ is the adjoint representation matrix. Upon expansion this yields, for non-
+Abelian algebras
+                               X               1
+                                                             
+                                          dimℓ + Tradj Fℓ2       .                    (2.9)
+                                                2
+                                 ℓ
+
+For U(1) factors there is no F 2 contribution in (2.9), and any non-trivial representation
+can be used for the other traces. Comparing (2.8) and (2.9) we get, for non-Abelian
+algebras
+                                     X
+                                          dimℓ = N     and
+                                      ℓ
+                                                                                    (2.10)
+                                       N kℓ
+                                        
+                                  31
+                              30 − n +       + αℓ = 1
+                                   3   24 gℓ
+
+For n > 3 (i.e. c ≥ 32) the second equation simply determines the coefficients αℓ , and
+one does not learn anything about the possible Kac-Moody algebras. However, for n ≤ 3
+these coefficients are absent, and we get
+
+                                     gℓ       31   N
+                                        = 30 − n +    ,                             (2.11)
+                                     kℓ       3    24
+
+which is independent of ℓ. For U(1) factors the right-hand side of the second equation
+in (2.10) is zero instead of one, and kℓ /gℓ is replaced by the non-vanishing normalization
+constant Nℓ . Hence in this case we find (if n ≤ 3)
+
+
+                                      N = 248n − 720 .                              (2.12)
+
+
+This makes sense only if n = 3. Then one finds that N = 24, and substituting this
+into (2.11) we conclude that any non-Abelian factor that might still be present must
+have vanishing dual Coxeter number. Since this is not possible, all 24 spin-1 currents
+must generate U(1)’s. This saturates the central charge, and hence the entire theory
+can be written in terms of free bosons with momenta on a Niemeier lattice. The only
+such lattice with 24 spin-1 currents is the Leech lattice. Therefore this is the only
+meromorphic c = 24 theory in which Abelian factors appear.
+
+    Hence we may ignore U(1)’s from here on, and focus on non-Abelian factors. One can
+find the solutions of (2.12) by determining for each N the allowed Kac-Moody algebras,
+                                             − 13 −
+
+
+and then trying to combine them in such a way that the total adjoint dimension is N .
+In addition the total Kac-Moody central charge must be less than 8n. For n = 1, 2 we
+get only four solutions: E8,1 for n = 1, and (E8,1 )2 , D16,1 , and B8,1 for n = 2. However,
+for n = 1 and 2 the number of spin-1 currents is not a free parameter: it must be equal
+to 248n, which eliminates the fourth solution.
+
+    It is instructive to compute the total Kac-Moody central charge:
+
+                                        X kℓ dimℓ
+                               ctot =
+                                             kℓ + gℓ
+                                         ℓ
+                                                   N
+                                    = 24                    ,
+                                             248(3 − n) + N
+
+which is valid only if n ≤ 3. For n = 3 we see that the result is always equal to
+24, which implies that the Kac-Moody system “covers” the entire theory, and that the
+unknown part of the theory defined above is necessarily trivial. Our results so far can
+be summarized as follows
+
+Theorem Let C be a modular invariant meromorphic c = 24 theory whose chiral algebra
+is finitely generated and contains N spin-1 currents, with N =
+                                                             6 0. Then either N = 24,
+and C is the conformal field theory of the Leech lattice, or N > 24, and the spin-1
+currents form a Kac-Moody algebra with total central charge 24. The values of g/k for
+each simple factor of this algebra are equal to one another, and given by N /24 − 1.
+
+    This is all that can be learned from the trace identities at the first level. The iden-
+tities for higher-order traces involve (for n ≥ 3) always unknown coefficients analogous
+to αℓ above. These coefficients can be determined and then used to compute traces over
+the second excitation level.
+
+    To write down these higher-order trace identities we first need some definitions. The
+indices Jm1 ,...,mr (R) of a representation R of a simple Lie algebra are defined as
+
+                                    X                     r
+                                                          Y
+                        TrR F m =       Jm1 ,...,mr (R)         Tr(F si )mi ,
+                                                          i=1
+
+
+where the traces on the right-hand side are over the reference representation, and
+P
+  i mi si = m. Here r is the rank of the Lie algebra, and the sum is over all combi-
+nations of basic traces with the correct total order m. Note that with this definition the
+                                                     − 14 −
+
+
+indices depend on the reference representation. For our purposes it will be sufficient to
+consider the coefficients Jm,0,...,0 , i.e. the coefficient of (Tr F 2 )m . In a tensor product of
+L Kac-Moody algebras we will denote the coefficient of (Tr(F1 )2 )n1 × . . . × (Tr(FL )2 )nL
+for a representation R = (R1 , . . . , Rℓ ) as KR (n1 , . . . , nL ). Thus
+
+                                                          L
+                                                          Y
+                                KR (n1 , . . . , nL ) =         Jnℓ ,0,...,0 (Rℓ ) .
+                                                          ℓ=1
+
+
+
+    The second-level trace identities can now be derived from (2.7). After a rather
+lengthy computation we get
+
+                                                                                   
+                                       L                                      nℓ
+                                                   (2nℓ − 1)!
+                                                                    
+    X                                  Y                                 kℓ
+          KR (n1 , . . . , nL ) =                                                  
+                                                 2nℓ −1 (nℓ − 1)!       2Nℓ
+      R                             ℓ=1,nℓ 6=0
+                                           L X
+                                             nℓ
+                                "                                                                 k          #
+                                                               2k+1 nℓ !
+                                                                                        
+                                           X                                                2Nℓ
+                             × CP −                                                                    Ck,ℓ        ,
+                                                      (nℓ − k)!(P + k − 1)!B2k               kℓ
+                                           ℓ=1 k=1
+                                                                                                                  (2.13)
+                                                 P
+which is valid if the total order, P =             ℓ nℓ , is smaller than or equal to 5. The sum on the
+left-hand side is over all representations appearing at the second excitation level. The
+identity is valid for any (non-trivial) choice of reference representation. The dependence
+on this choice enters via the exponential “anomaly” factor in (2.7), and manifests itself
+through the normalization constants Nℓ . They are defined by the quadratic trace of the
+reference representation matrices Λℓ in the ℓth group
+
+
+                                           Tr Λaℓ Λbℓ = 2Nℓ δ ab .
+
+
+If one chooses the adjoint representation one must set Nℓ = gℓ (the adjoint is a valid
+choice as long as only quadratic traces appear). The coefficients Ck,ℓ are the indices of
+the adjoint representation in the ℓth factor, e.g. Ck,1 = Kadj (k, 0, . . . , 0), with respect
+to the reference representation. The coefficients CL in (2.13) are respectively equal to
+196884, 32760, 5040, 720, 96, and 12 for P = 0, 1, 2, 3, 4, and 5, where P is the total
+                       P
+order of the trace, P = ℓ nℓ . Finally, B2k are the Bernoulli numbers.
+
+    There is a trace identity of order P whenever the function E2P has one (or fewer)
+parameters. Hence one expects also an identity for P = 7. This one is more subtle, since
+                                                 − 15 −
+
+
+one has to cancel the undetermined parameter of E12 by subtracting traces of order 12.
+The result is
+
+                             L
+                             X       kℓ
+   12K(n1 , . . . , nL ) −               nℓ (2nℓ − 1)K(n1 , . . . , nℓ−1 , nℓ − 1, nℓ+1 , . . . , nℓ ) =
+                                    2Nℓ
+                         ℓ=1,nℓ 6=0
+                                                                   
+                              L                                 n
+                                        (2nℓ − 1)!
+                                                                ℓ
+                             Y                            kℓ
+                        ×                                          
+                                      2nℓ −1 (nℓ − 1)! 2Nℓ
+                           ℓ=1,nℓ 6=0
+                                    L X nℓ
+                         "                                                    l     #
+                                            2k+1 nℓ !(k − 6)(k + 5) 2Nℓ
+                                   X                                   
+                        × −8 +                                                   Cl,ℓ ,
+                                             (nℓ − k)!(k + 6)!B2k          kℓ
+                                   ℓ=1 k=1
+                                                                                                    (2.14)
+Once the correct linear combination for the left-hand side has been determined the
+expression on the right-hand side can be derived from (2.13), which is still valid for
+P = 6 and P = 7, except that the coefficients depend on an undetermined parameter
+α. Parametrizing E12 in a certain way one gets for example C6 = 94 − α, C7 = 31    7
+                                                                             48 − 12 α.
+The parameter α cancels if one combines the seventh- and sixth-order traces as indicated
+      ⋆
+above.
+
+    As already mentioned, these identities hold independent of the choice of reference
+representation. For example, the lowest-order trace identity reads
+
+                                                                         
+                   X                            k1                2N1
+                        KR (1, 0, . . . , 0) =       32760 − 24         C1,1 .
+                                               2N1                 k1
+                    R
+
+
+If the reference representation is the adjoint representation, then C1,1 = 1 and N1 = g1
+                                k1
+and the right-hand side becomes 2g 1
+                                     [32808 − 2N ]; if for example the first Kac-Moody
+factor is of type An and we choose the vector representation, then N = 21 and C1,1 = 2g1 .
+Now the right-hand side is larger than before by a factor 2g1 , but the same is true for
+all indices on the left-hand side.
+
+    For higher-order traces this independence is less manifest. The indices J can be
+computed by means of the symmetric invariant tensors of the Lie algebra [36]. There is
+one such tensor for each exponent, and they are uniquely defined, up to normalization,
+
+
+  ⋆ There is in fact a separate free parameter for each distinct subtrace of order 12. The precise form
+    of the left-hand side of (2.14) is obtained by requiring the cancellation of all these parameters.
+                                                  − 16 −
+
+
+if one requires that their contraction with all lower-order tensors should vanish. For
+example to fourth order one has (ignoring odd traces):
+
+                                Tr Λa Λb = I2 (R)g ab
+                                                                                                  (2.15)
+                        Tr Λ(a Λb Λc Λd) = I4 (R)g abcd + I2,2 (R)g (abg cd) ,
+
+where Λa is a representation matrix of an irreducible representation R, and the round
+brackets denote symmetrization with weight 1. The second-rank invariant tensor g ab can
+be chosen equal to δ ab by a suitable basis choice. In this basis tensor g abcd is traceless,
+and is fully determined by fixing the value of I4 (R) for one representation. A general
+expression is known for I2,2 :
+
+                                     3I2 (R)2
+                                                              
+                                                D   1 I2 (adj)
+                          I2,2 (R) =              −              ,
+                                      D + 2 dim(R) 6 I2 (R)
+
+where D is the dimension of the adjoint representation. The indices I2 , I2,2 and I4 are
+closely related to the indices J1,0,...,0 , J2,0,...,0 , and J0,1,0...,0 (or J0,0,1,0,...,0 if there is a
+trace of order 3, which, for obvious notational purposes, we will from now on assume
+that there is not) defined above, but they are not quite the same. Note in particular
+that I2,2 does not depend on a choice of a reference representation.
+
+    To compute the indices J one can choose some reference representation, contract
+all indices in (2.15) with vectors Fa , and then solve for F 2 and g abcd Fa Fb Fc Fd in terms
+of the indices of the reference representation. Then one can express the traces over all
+other representations in terms of those of the reference representation, and read off the
+indices J. This yields
+
+                                       I2 (R)
+                      J1,0,...,0 (R) =
+                                       I2 (ref)
+                                       I4 (R)
+                    J0,1,0,...,0 (R) =                                                            (2.16)
+                                       I4 (ref)
+                                                                2
+                                                      I2 (R)                          I4 (R)
+                      J2,0,...,0 (R) = I2,2 (R)                       − I2,2 (ref)            .
+                                                      I2 (ref)                       I4 (ref)
+
+The dependence on the reference representation is partly through the normalizations
+I2 (ref), I4 (ref) and (I2 (ref))2 , which cancel as explained above. The main complication
+is that the last formula contains an extra term. However, this term is proportional to
+                                          − 17 −
+
+
+I4 (R) and contains no other dependence on R. Since (2.13) must hold independently of
+the choice of reference representation, both terms must satisfy separate trace identities.
+From this we may conclude that the terms proportional to I4 (appearing on both sides
+of (2.13) because KR as well as C2,ℓ are modified) must satisfy the trace identity for
+J0,1,0,...,0 . This can easily be checked explicitly. Furthermore the term proportional
+to I2,2 must satisfy the J2,0,...,0 trace identity even when the second term in (2.16) is
+omitted.
+
+    This gives us one method for computing the left-hand side of (2.13) for P = 2. If
+the third index vanishes (which is true for all Lie algebras except An , n ≥ 2) there is
+also a formula for I2,2,2 , which may be used instead of (but is not equal to) J3,0,...,0 for
+analogous reasons:
+                                "            2                                         2 #
+                  15I2 (R)3
+                                                                          
+                                       D             1 I2 (adj) D     1       I2 (adj)
+  I2,2,2 (R) =                                     −                +                           .
+               (D + 2)(D + 4)        dim(R)          2 I2 (R) dim(R) 12        I2 (R)
+
+This allows us to use trace identities for P ≤ 3.
+
+    A method for computing the indices J directly is to use Chern characters. For exam-
+ple in An Lie algebras the Chern characters of the anti-symmetric tensor representations
+can be expressed easily in terms of the Chern character of the vector representation.
+Suppose the Chern characters are known for some set of representations S. Now tensor
+each element of S with one of the antisymmetric tensor representations. If only one
+new representation appears in the product, one can compute its Chern character and
+enlarge the set S (Chern characters are multiplied for tensor products and added for
+direct sums). It is easy to see that for An this procedure will yield all representations.
+For other algebras we are already able to go to sixth-order in F (P = 3), which turns
+out to be sufficient.
+
+    In these computations one has to take into account the vanishing relations due to
+the non-existence of certain fundamental traces. For An these are the traces of order
+larger than the rank plus one. To remove them one starts by expanding the Chern
+character of the vector representation up to the required order, an then one substitutes
+the vanishing relations. This yields a polynomial involving only fundamental traces,
+whose coefficients are the indices J of the vector representation (the natural choice for
+the reference representation). To obtain the indices of all other representations is then
+                                          − 18 −
+
+
+a matter of straightforward multiplication and addition of polynomials. The vanishing
+relations, as well as a more detailed account of this method, may be found in [8].
+
+    Our strategy is now to compute the right-hand side of (2.13), and then try to match
+it with the traces of some set of irreducible representations on the left-hand side. This set
+of representations consists of the descendants of the ground state and the spin-1 states,
+plus a choice of the spin-2 primary fields of a given Kac-Moody combination. Equation
+(2.13) yields diophantine equations for the multiplicities of these primary fields, which
+must be positive integers. If these equations do not have a solution, there cannot exist
+a modular invariant partition function for the combination under consideration.
+
+    The main purpose of this method is to rule out “fake” solutions to the first level
+conditions. These conditions (summarized in the theorem above) yield 221 solutions.
+Especially for small groups such as SU(2), accidental solutions should certainly be an-
+ticipated. One may hope to eliminate them by means of second-level trace identities.
+The main advantage of using the trace identities instead of directly checking the condi-
+tions for modular invariance is of course that we only have to deal with spin-2 currents,
+whereas in the latter case all integer spin currents need to be included. However, in
+many cases the number of spin-2 currents is still much too large. For example, one of
+the 221 combinations is (A1,16 )9 . This has (17)9 primary fields, of which 581820 have
+spin 2. The number of equations we have at our disposal to determine all these variables
+is “only” 8437. Clearly this is still untractable. Note that since only A1 Kac-Moody
+algebras appear, whose only fundamental trace is the quadratic one, there is no chance
+to get more equations than we already have.
+
+    The large number of primary fields in this (and many other examples) turns out
+to be due to large combinatorial factors arising from permutations of identical Kac-
+Moody factors. The solution to this problem is to sum over all permutations of the
+orders n1 , . . . , nL of the equations within identical Kac-Moody factors. In the present
+example, this reduces the number of equations to just 34, but it also reduces the number
+of variables, since fields that are permutations of each other become indistinguishable
+from the point of view of the symmetrized equations. Note that the equations are
+already insensitive to the difference between (complex) conjugation and SO(8) triality.
+Conjugation forms, together with permutation of identical factors and triality, the group
+of outer automorphisms of the Dynkin diagram of the Lie algebra. By symmetrizing the
+                                          − 19 −
+
+
+equations we are thus identifying all representations related to one another by outer
+automorphisms. In the example, the number of variables is reduced to 62. This would
+still be too much for real variables, but since they are positive integers the situation
+improves drastically. In this case we find that no positive integer solution exists. Of
+course, if solutions do exist, we still have to disentangle the symmetrization.
+
+    For all 221 combinations this computation is now manageable. The maximal number
+of variables that occurs is 288. Typically, the number of equations is roughly the same or
+much larger than the number of variables. A computer was used to solve these equations,
+but no limit was imposed on the size of the integer coefficients (of course there is an
+absolute maximum, namely 196884). We are finally left with 69 combinations for which
+there are solutions to all equations considered, including of course the 39 known cases.
+
+
+                               3. Modular Invariance
+
+    Since “accidental” solutions to all trace identities are highly improbable, we expect
+modular invariant partition functions to exist in all 69 cases. Therefore it is not worth-
+while to consider trace identities for spin-3 currents. Although, given the representation
+content of the second level, the spin-3 currents have to satisfy even more equations (traces
+of order up to 26 can be used), the computations become forbiddingly complicated, and
+would anyhow not settle the existence of modular invariants definitively.
+
+    In principle, the conditions for modular invariance are much simpler than the trace
+identities. The partition function has the form
+
+                                            X
+                                  P(τ ) =       mi Xi (τ ) ,                           (3.1)
+
+
+where Xi is a combination of Kac-Moody characters for the combination of fields labelled
+by i. Invariance under T implies that i must have integer spin, and invariance under
+S that the positive integers mi must be an eigenvector of S with eigenvalue 1. The
+obvious strategy for solving this is to enumerate all integer spin fields, and then solving
+                           P
+the set of linear equations i Sf i mi = 0, where f is a fractional spin field. The number
+of fractional spin fields is much larger than that of integer spin ones, so that there is no
+lack of equations. (In all cases considered, the solutions mi turn out to satisfy also the
+                      P
+remaining equations, i Sji mi = mj , where j has integral spin.)
+                                          − 20 −
+
+
+    The problem with this approach is again the large number of variables that occur in
+certain cases due to permutations. Now symmetrization does not help, since this does
+not determine mi completely and does not even settle the existence of a solution, only
+its non-existence. The solution to this problem is to make use of simple currents.
+
+    Simple currents are primary fields J whose fusion rules with any primary field yield
+just one field. Obviously this organizes the set of fields into orbits, and it also assigns
+charges to all fields. One would expect the presence of a simple current in the chiral
+algebra to greatly reduce the amount of work needed to determine the rest of the algebra,
+since this effectively reduces the number of primary fields by N12 , where N is the order
+of the current. One factor of N is due to the fact that fractionally charged fields are
+projected out, and the second one is due to combining N fields into a single one, a
+primary field of an algebra which has been extended by J (this counting argument is
+modified if the current has fixed points). The idea is now to consider the spin-2 content
+of the theory, previously determined from the trace identities, and check whether any of
+those fields are simple currents. This knowledge can then be used to simplify the search
+for modular invariants.
+
+    First, some of the previous intuitive statements have to be made more precise.
+Consider thus a partition function built out of characters of some CFT, as in (3.1),
+and suppose that one of those characters corresponds to a simple current J. Closure
+of the chiral algebra implies that J, acting on any other current in the algebra, must
+yield another such current. This immediately rules out fields with fractional charge with
+respect to J, since in that case J changes the conformal weight by a fractional amount,
+leading to a violation of T -invariance. Now we prove
+
+
+Theorem Suppose that a simple current J appears in a modular invariant of the form
+(3.1) with multiplicity mJ > 0. Then mi is constant on the orbits of J.
+
+
+Proof Define m′i = mJi , where Ji denotes the field obtained from i by the action of J.
+In the presence of simple currents, the matrix S satisfies [37] [38]
+
+
+
+                                    Sj,Ji = e2πiQ(j) ,
+                                              − 21 −
+
+
+where Q(j) is the charge of the field j. Modular invariance implies
+
+                                              X
+                                     mi =          Sij mj .
+                                               j
+
+
+The summation index j is equal to Jk for some other field k, uniquely determined by j.
+Thus we get
+                                        X
+                                 mi =         Si,Jk mJk
+                                         k
+                                                 X
+                                         2πiQ(i)
+                                     =e                Si,k m′k .
+                                                   k
+
+Now we make use of the fact that J appears in the algebra. This implies that all other
+fields in the algebra must have integer charge, i.e. either mi = 0 or Q(i) ∈ Z. Hence the
+phase in the foregoing equation may be omitted, and we get
+
+                                         X
+                                 m′k =         −1
+                                              Sk,i mi = mk ,
+                                          i
+
+
+because of modular invariance of m. Hence m is invariant under J-shifts, i.e. m must
+be constant on the J-orbits.
+
+    An immediate consequence is that the multiplicity of J itself must be equal to that
+of the identity, i.e. equal to one. (The generalization of this result to arbitrary modular
+invariants Xi Mij Xj∗ is the statement that Mij = MJL i,j = Mi,JR j , if JL (JR ) is a current
+in the left (right) chiral algebra. This was proved in a somewhat different way in [39],
+but only in the case where the chiral algebra exists only out of simple currents, which
+is not true here.)
+
+    A similar result applies to charge conjugation. Since S 2 = C, the charge conjugation
+matrix, one gets immediately Cm = S 2 m = m, so that the coefficients are invariant
+under simultaneous charge conjugation in all Kac-Moody factors.
+
+    The knowledge that each simple current can appear only once is usually enough to
+reconstruct the set of spin-2 simple currents from the symmetrized multiplicities. In a
+few complicated cases it was helpful (though probably not necessary) to determine the
+spin-2 multiplicities with less than maximal symmetrization. Having determined a set of
+                                               − 22 −
+
+
+simple-current orbits that must appear in the chiral algebra, we eliminate all fractional
+charge fields, and rewrite the equations for mi as follows
+
+                                      X
+                                            Sf,i0 Ni0 mi0 = 0 ,
+                                       i0
+
+
+where f is an integral charge, fractional spin field, and the sum is over all orbits of
+integral charge, integral spin fields. Each such orbit is represented by one field i0 , and
+Ni0 is the number of fields on an orbit. It should be emphasized that S is the original
+Kac-Moody modular transformation matrix, and not the matrix of the theory with a
+chiral algebra extended by simple currents. The latter is in general not easy to determine
+because of fixed points.
+
+    An illustrative example is (A2,3 )6 . This combination has 106 primary fields and 6819
+spin-2 currents, which are permutations of only 9 distinct primary field combinations.
+The unique solution to the trace identities for the spin-2 fields is
+
+
+  30 × [(3, 0)2 (0, 0)4] + 15 × [(1, 1)4 (0, 0)2] + 30 × [(0, 2)2 (0, 1)4] + 12 × [(1, 2)(0, 1)5] ,
+
+
+where (n, m) are A2 Dynkin labels, and the square brackets denote a representative
+from a set of fields identified under charge conjugation and permutation. The result
+tells us to select 30 elements of the set of 60 spin-2 simple currents (i.e. 15 permutations
+of [(3, 0)2(0, 0)4 ] times a factor 4 from charge conjugation). Requiring locality of the
+currents with respect to each other, and using the fact that each of them can appear
+only once, one easily determines the solution, which is unique up to conjugation in each
+A2,3 factor. It consists of all permutations of [(3, 0)2 (0, 0)4 ] plus their conjugates. The
+simple currents generate a (Z3 )5 subgroup of the center, and the “naı̈ve” estimate of the
+number of integral charge orbits is thus 106 /310 ≈ 17. Because of fixed points the actual
+number is somewhat larger (53), including 19 integral spin orbits. Solving the equations
+for these 19 variables is easy, and one finds that all occur with multiplicity one, except
+the fixed point field (1, 1)6 , which occurs with multiplicity 6.
+
+    In many cases we find that after taking into account the simple currents, all remain-
+ing orbits occur in the algebra with multiplicity 1. There are several exceptions where
+some orbits do not appear, and a few with multiplicities larger than 1. This happens
+only for orbits that are fixed points of the simple currents, and can be interpreted as
+                                           − 23 −
+
+
+follows. If one were to extend the original Kac-Moody algebras with the simple cur-
+rents, the new diagonal invariant has multiplicities N0 /Nf on its diagonal, where N0 is
+the length of the identity orbit, and Nf the length of the fixed-point orbit. The well-
+known interpretation is that the extended theory contains N0 /Nf fields corresponding
+to this term in the modular invariant. In the example discussed above there are thus
+243 fields in the “intermediate” theory with representation (1, 1)6 . When the algebra
+is extended further, six of those fields appear in the chiral algebra. From the point of
+view of the intermediate theory, these are however distinct fields (or at least that is a
+logical possibility; to check this, one has to construct the matrix S of the intermediate
+theory by resolving the fixed points, which is not an easy task). All occurrences of higher
+multiplicities in the 69 solutions are consistent with this interpretation.
+
+    In some cases there are no simple currents with spin 2 (for example C4,10 has a simple
+current of spin 10). Luckily, in those cases it turned out to be possible to determine the
+mi ’s completely without reducing the set of primary fields by means of simple currents.
+
+    For all 69 solutions of the trace identities we wish to prove existence as well as
+uniqueness (up to equivalence) of the meromorphic modular invariant. No further work
+is needed for one third of the solutions, for which both of these features follow from the
+work of Niemeier. For the 14 theories corresponding to Z2 Niemeier lattices existence has
+been proved in [12], but this does not rule out the existence of other partition functions
+for the same Kac-Moody combination.
+
+    Uniqueness holds in general only up to the outer automorphisms described above.
+                                                                                              ⋆
+Furthermore, we often find additional solutions with spin-1 currents in the chiral algebra.
+Their presence implies an enlargement of the Kac-Moody algebra of the theory, with the
+original theory conformally embedded in the new one. Clearly these invariants should
+not be counted as separate theories, since they will be encountered again when the
+enlarged Kac-Moody algebra is studied directly. Note that conformal embeddings will
+never appear as solutions to the trace identities, because they were derived under the
+assumption that there are no additional spin-1 currents.
+
+    Apart from outer automorphisms and conformal embeddings, we have found exactly
+
+  ⋆ In particular all combinations with N = 48 have at least one meromorphic modular invariant
+    of this type, since one can easily show that they can all be embedded conformally in the D24
+    Niemeier CFT.
+                                            − 24 −
+
+
+one modular invariant partition function of the form (3.1) for each of the 69 combina-
+tions.
+
+
+
+                                         4. Results
+
+    The complete results are listed in the table. Columns 1-3 are self-explanatory. Col-
+umn 4 lists the simple current orbits that appear in the chiral algebra. Since the simple
+currents form an Abelian group under addition, it is sufficient to list a set of genera-
+tors of this group. In all cases except Dn , the simple currents generate a ZM group,
+and the elements J m of this group are labelled by m. In algebras of type An,k , J is
+chosen to be the field with Dynkin labels (k, 0, . . . , 0); in E6,k the one with Dynkin
+labels (k, 0, 0, 0, 0, 0); Bn , Cn , E7 , and E8,2 have only one non-trivial simple current, and
+G2 , F4 , E8,k , k 6= 2 have none. Finally the Dn simple currents are denoted as v, s, or c if
+their Dynkin labels are k times those of the vector, spinor or conjugate spinor represen-
+tation. The simple currents appearing in the case of simply laced level-1 algebras (i.e.
+even self-dual lattices) were taken from [40], where they were called glue vectors. We
+have adopted this terminology also for the other combinations in the table.
+
+    Column 5 contains the orbits and the multiplicity with which each orbit appears.
+Note that sometimes the choice of orbit representative may hide symmetries and other
+relevant features.
+
+    Some notation has been introduced to deal with permutations. By {A1 ; A2 ; . . . ; AK }
+we mean all permutations of the entries separated by semicolons; { }E means even
+permutations only, and [ ] means all cyclic permutations; ( )n means of course that the
+entry between round brackets is to be repeated n times. In principle, if there is more
+than one Kac-Moody factor, their simple currents and representations are separated by
+commas and enclosed in round brackets. However, these symbols are omitted when no
+confusion is possible.
+
+    Finally, the last column indicates where a certain conformal field theory or modu-
+lar invariant partition function has appeared before. (Although the twisted Niemeier
+theories have been listed in [12], this paper does not contain the partition functions.)
+
+    A few cases require a separate discussion:
+                                                     − 25 −
+
+
+No. 0 This theory, the “monster module”, can of course be described in terms of a
+Z2 -twisted Leech lattice. Apparently no explicit expression is known giving its modular
+invariant partition functions in terms of simpler theories, although one would expect
+this to be possible.
+
+No. 1 The Leech lattice [41] can be described as a modular invariant partition function
+of 24 copies of “D1 ”, putting it on a more or less equal footing with the other Niemeier
+lattices. An example of a set of simple currents yielding the Leech lattice can be found
+in [42], although a simpler presentation might be possible. In principle one can obtain
+various representations of the Leech lattice from the trace identities. We have investi-
+gated this by solving the equations for just one U(1) factor, allowing different radii for
+the U(1). The trace identities are ((2N + 1)!! = 1 × 3 × 5 × ... × 2N + 1)
+
+                       n                    2P
+                       X               q
+                             Mq       √            = CP (2P − 1)!! (P = 0, . . . 5)
+                       q=0
+                                        2n
+
+
+and
+                   n
+                              "               14                     12 #
+                   X                  q                           q
+                         Mq       12 √ )              − 91       √              = −8.13!! ,
+                   q=0
+                                      2n                           2n
+
+where CP are the coefficients appearing in the trace identities (2.13), and n defines the
+radius, in such a way that one obtains a rational U(1) with 2n primary fields with charges
+  √
+q/ 2n, q = −n + 1, . . . , n. Note that opposite charges give the same contribution to the
+traces, so that the sums can be reduced to half this range. (One can reduce them even
+                                                                                √
+further by requiring that the conformal weights do not exceed 2, i.e. q ≤ 2 2n.) For
+                                                                                       √
+n = 1 these identities are not valid because they do not take into account the charge ± 2
+states (the SU(2) roots) appearing at the first level; likewise, for n = 2 there are charge
+±2 (q = 4) descendants at the second level, which must be included in the sum on the
+left-hand side, with multiplicity M4 equal to 2 (i.e. 1 for each charge). For larger n the
+first such descendant appears at level n, and does not affect the argument. One may try
+to solve the equations to obtain the unknown multiplicities Mq of the primary fields. For
+n ≤ 10 we always found one or more solutions (since the number of contributing fields
+increases with n it does not make much sense to consider larger values). For example,
+for n = 2 the equations are satisfied with M0 = 93474, M1 = 94208, and M2 = 9200.
+                                               − 26 −
+
+
+This can be inverted to obtain a somewhat strange closed formula for the coefficients
+CP , P ≥ 1:
+
+                        CP (2P − 1)!! = 92(100 + 210−2P ) + 22P +1 .
+
+The fact that solutions exist for larger values of n indicates that there are many other
+ways to write the Leech lattice as a product of rational U(1)’s. Constructing some
+of these by considering traces over more than one U(1) factors might be feasible; but
+proving that all solutions are in fact the same, up to rotations, is certainly impossible
+with these methods alone. Fortunately, this is already known by other arguments.
+
+No. 2 This was one of the most difficult cases, owing to the presence of a large number
+of fixed-point fields. The solution is, with the set of simple currents listed in the table:
+
+
+         (0)12 + (1)11 3 + {(2; )9 (0; )3 } + 12 × (2)12 + 132 chosen from {26 05 } ,
+
+
+i.e. all 220 permutations of the spin-3 fields (2)9 (0)3 appear once, but only 17 of the
+permutations of (2)6 (0)6 . Using identities symmetrized on subsets one can show that
+all 132 must be different, but the hard problem is to select them. The answer can be
+characterized as follows. Take the set of 11 vectors
+
+
+                                  1[0; 0; 1; 0; 0; 0; 1; 1; 1; 0; 1] ,
+
+
+and generate all 113 vectors obtained by adding them modulo 3. One then obtains
+729 different vectors, each appearing with a multiplicity 243. Now replace the non-
+vanishing entries of all vectors (which are either 1 or 2) by the SU(2) fixed-point field
+(2), and divide by 2 the multiplicities of all these fields, except the identity. In this
+way one obtains 12 copies of (2)12 , all 220 permutations of (2)9 (0)3 , and 132 different
+permutations of (2)6 (0)6 (2 × (132 + 220 + 12) + 1 = 729). This is the solution, up to
+permutations of the SU(2) factors. The description given here was obtained by working
+                                                        ⋆
+out the Z2 twist of the (A2 )12 Niemeier lattice. However, this was only used to obtain
+a presentable description of the 132 spin-2 fields. Uniqueness was proved by solving the
+modular invariance conditions, as in all other cases.
+
+  ⋆ The spin-2 field (1)11 3, 12-fold degenerate because of the simple current action on it, plays the
+    rôle of one of the twist fields, referred to as σE in the introduction.
+                                                   − 27 −
+
+
+No. 5 As in the previous case, the only complication is the determination of combina-
+tions of SU(2) fixed points. The answer is
+
+
+                                        (0)16 + 8 × (1)16 + JS ,
+
+
+where S is the set of 30 vectors
+
+
+          n0 (1)16 + n1 (0)8 (1)8 + n2 ((0)4 (1)4 )2 + n3 ((0)2 (1)2 ))4 + n4 (01)8 mod 2 ,
+
+
+with ni defined modulo 2, with at least one of the ni , 1 ≥ i ≥ 4 equal to 1. As indicated,
+the vector entries (which of course are SU(2) Dynkin labels) are added modulo 2. The
+combination (0)8 (1)8 has spin 32 . A spin-2 field is obtained by acting once with the
+SU(2) simple current J on one of the identity components. The simple currents in the
+chiral algebra imply that it does not matter in which factor one performs this action.
+
+No. 12 The notation in column 5 uses a double cyclic permutation, which may be con-
+fusing. It means to perform all cyclic permutations of the six representations, combined
+with all permutations of the last two pairs of representations, with all the distinct com-
+binations that are obtained counted once. The total number of representations obtained
+this way is 30.
+
+    The other modular invariants do not require further explanation.
+
+    An interesting by-product of these results is a list of some new invariants of simple
+Kac-Moody algebras. They can be read off from the table by looking for cases where
+non-trivial primary fields appear in combination with the identity of all other simple
+Kac-Moody algebras (if any) in the theory. In this way we find modular invariants
+(with extension of the chiral algebra with spins 2 and higher) for D4,12 , D5,8 , A7,4 , D5,4 ,
+D6,5 , C5,3 , A8,3 , D7,3 , C7,2 , A9,2 , C10,1 , C4,10 , A5,6 , A6,7 , D9,2 , B12,2 , F4,6 , E6,4 , and E7,3 .
+These invariants correspond neither to conformal embeddings, nor are they simple cur-
+                                                                  †
+rent invariants. However, the first 11 are presumably                 related to conformal embeddings
+by rank-level duality. The invariants to which they are related are respectively those of
+D6,8 , D4,10 , A3,8 ≡ D3,8 , D2,10 ≡ (A1,10 )2 , B2,12 , C3,5 , A2,9 , B1,14 ≡ A1,28 , C2,7 ≡ B2,7 ,
+
+   † This has not been checked, but is conjectured here on the basis of the existence of a rank-level
+     dual conformal embedding, using the duality relations Cn,k ↔ Ck,n , SO(n)k ↔ SO(k)n , and
+     SU (n)k ↔ SU (k)n .
+                                          − 28 −
+
+
+A1,10 and C1,10 ≡ A1,10 . Of the remaining ones, C4,10 is dual to C10,4 , which cannot be
+conformally embedded in any Kac-Moody algebra. Hence we anticipate the existence of
+a higher spin extension of C10,4 . The algebras A5,6 and A6,7 are “self-dual”, and D9,2
+and B12,2 are formally related to SO(2), but since this is Abelian it is difficult to give
+meaning to the level. Finally, the three exceptional algebras are not dual to anything.
+Some of these Kac-Moody invariants have already been obtained or conjectured on the
+basis of rank-level duality, and the F4,6 invariant appeared first in [17].
+
+
+
+                                      5. Discussion
+
+    In this paper we have shown that all meromorphic c = 24 conformal field theories
+with finitely generated chiral algebras containing at least one spin-1 current have a
+partition function which can be written entirely as a modular invariant combination of
+Kac-Moody character. Furthermore we have enumerated all 69 such partition functions,
+30 of which were not yet known. The actual construction of the conformal field theories
+corresponding to these new partition functions remains to be done. If there is exactly
+one CFT per modular invariant, and only one theory without spin-1 currents, then the
+total number of c = 24 meromorphic CFT’s is 71 (an interesting fact, though perhaps
+a meaningless coincidence is that 71 is precisely the largest prime in the order of the
+monster group).
+
+    We hope that these theories have an interesting rôle to play in physics or mathemat-
+ics, but this remains to be elucidated. The list itself could have revealed some underlying
+structure, but if it exists it must be rather subtle. In the spirit of generalizing from lat-
+tices to conformal field theories there are several questions that suggest themselves. For
+example, for self-dual lattices a formula exists [43] for the sum of the inverse orders of
+the lattice automorphism groups (this is known as the Minkowsky-Siegel formula). If
+there is a generalization of this formula to conformal field theory one could use it to
+prove completeness of our list, and at the same time prove uniqueness of the monster
+module. A second interesting fact about the Niemeier lattices is that they can all be
+embedded into the unique Lorentzian self-dual lattice Γ25,1 , and are “orthogonal” to
+certain lightlike vectors on this lattice. It would be very interesting to see if this fact
+has a generalization to conformal field theory.
+                                           − 29 −
+
+
+    The last two points are pure speculation, but in any case the list has enabled us to
+make some modest progress in two other classification problems, namely string theory in
+10 dimensions, and modular invariants of Kac-Moody algebras. The main lesson learned
+about the latter classification problem is that we still know essentially nothing about it.
+Several new invariants were found that could not have been anticipated with any known
+method. One might hope that this exhausts the list of exceptional extensions of the
+chiral algebra of simple Kac-Moody algebras, but there is not really any good reason to
+believe that. The situation is much worse for semi-simple Kac-Moody algebras. A very
+large number of exceptional invariants for such algebras can be read off from the table. It
+would be very strange indeed if no new exceptional invariants appear on a list of c = 32
+(or larger) conformal field theories, which undoubtedly will never by enumerated.
+
+    Indeed, the present classification has made it clear once more that something changes
+drastically beyond c = 24 (this can also be seen in other ways, e.g. from the Minkowsky-
+Siegel formula, or from the properties of Γ8n+1,1 Lorentzian self-dual lattices). Even
+though the number of meromorphic conformal field theories is to large to allow a com-
+plete listing (already the number of lattices is much larger the 8 × 107 ), one would at
+least like to have a finite algorithm that can produce the list in principle. Even for
+the subclass that has a c = 32 spin-1 algebra the methods we used for c = 24 do not
+yield a finite algorithm, since one has to allow a priori U(1) factors with arbitrary radii.
+These difficulties are closely related to the unsolved problem of arriving at a practical
+classification of rational conformal field theories.
+
+Acknowledgements: I would like to thank Elias Kiritsis and Hermann Nicolai for discus-
+sions of several aspects of this work. Furthermore I would like Jürgen Fuchs for making
+some of his computer programs available to me, and for providing some S-matrices of
+large-rank algebras, computed with the method explained in [44].
+                                        − 30 −
+
+
+Table Caption
+
+
+
+   Modular invariant partition functions of the 69 theories with a non-Abelian spin-1
+algebra. The monster module and the Leech lattice are included for completeness as
+Nos. 0 and 1. The table is explained in section 4.
+                                                           − 31 −
+
+
+
+No. N Spin-1 algebra                Glue                                             Orbits                                Ref.
+ 0   0         —                                                                                                           [10]
+                   24
+ 1   24      U (1)                                                                      (0)                                [41]
+ 2   36     (A1,4 )12            1[1; (0; )10 ]                                      see text                              [12]
+ 3   36     D4,12 A2,6     (0, 1) + (s, 0) + (v, 0)          (0000 + 0006 + 0060 + 0066 + 0400 + 3033, 00)
+                                                            +(0204 + 0240 + 0300 + 0244 + 1411 + 2122, 03)
+                                                            +(0044 + 0600 + 1213 + 1231 + 1233 + 2022, 11)
+                                                              +(0004 + 0040 + 0048 + 0320 + 0302 + 0324
+                                                                  +1033 + 1035 + 1053 + 3 × 2222, 22)
+ 4   36       C4,10                    1                  0000 + 0024 + 0040 + 0044 + 00,10,0 + 0260 + 0321
+                                                        +0323 + 0500 + 0800 + 1051 + 1430 + 1431 + 2 × 2222
+                                                                            +2242 + 3031 + 4140
+ 5   48     (A1,2 )16          11[11; (00; )6]                                       see text                              [12]
+                           +1010[1010; (0000; )2]
+                                 +(1000)4
+ 6   48      (A2,3 )6            1[1; (0; )4 ]        (00)6 + {(11; )4 (00; )2 } + (01)5 (12) + (10)5 (21) + 6 × (1, 1)6
+ 7   48   (A3,4 )3 A1,2           [1; 0; 0]1          ((000)3 + (012)3 , 0) + ({002; 010; 111}, 1) + 4 × ((111)3 , 1)
+                                                                +([000; 020; 020], 2) + ([012; 020; 020], 2)
+ 8   48   A5,6 C2,3 A1,2     (1, 0, 1) + (0, 1, 1)           (00000 + 02020, 00, 0) + (00003 + 00211, 30, 1)
+                                                            +(00200 + 02020, 20, 2) + (00130 + 03100, 11, 1)
+                                                             +(00022, 01, 0) + (00030, 00, 2) + (01102, 10, 1)
+                                                          +(01121, 20, 0) + (01210, 01, 2) + 2 × (11111, 11, 1)
+ 9   48      (A4,5 )2          (1, 0) + (0, 1)               (0000, 0000) + (0102, 0102) + 4 × (1111, 1111)
+                                                                         +[0021; 0110] + [1111; 0013]
+10   48     D5,8 A1,2               (s, 0)                        (00000 + 00222 + 03011 + 10111, 0)+
+                                                                       (00113 + 00131 + 2 × 11111, 1)+
+                                                                      (00044 + 00200 + 01022 + 01211, 2)
+11   48       A6,7                     1                           000000 + 001301 + 103100 + 002030
+                                                                            +010122 + 3 × 111111
+                      6                      5
+12   60      (C2,2 )             1[1; (0; ) ]                (00) + [00; (20; )5 ] + [00; (01; )5 ] + [11; (10; )5]
+                                                                  6
+                                                                                                                           [12]
+                                                                +{(01; )3 (20; )3 } + [(00; )2 [(01; )2 ; (20; )2 ]]
+13   60   D4,4 (A2,2 )4         (0, 1, 1, 1, 0)                          (0000, (00)4) + (0100, (11)4)
+                               +(0, 2, 1, 0, 1)                 +(0200, [11; (00; )3]) + (1011, [00; (11; )3])
+                               +(v, 0, 0, 0, 0)               +(0002, 00, 11, 11, 00) + (0002, 11, 00, 00, 11)
+                               +(s, 0, 0, 0, 0)               +(0020, 00, 00, 11, 11) + (0020, 11, 11, 00, 00)
+                                                              +(0022, 00, 11, 00, 11) + (0022, 11, 00, 11, 00)
+                                                                   − 32 −
+
+
+
+No. N       Spin-1 algebra                      Glue                                             Orbits                          Ref.
+14   60         F4,6 A2,2                         —                              (0000 + 0004 + 0030 + 1100, 00)                 [14]
+                                                                                +(0003 + 0006 + 0021 + 2010, 11)
+                                                                       +(0101 + 1012, 10 + 01) + (0102 + 2000, 02 + 20)
+                       24                 5                        2
+15   72         (A1,1 )            1[(0; ) 1; 0; 1; (0; 0; 1; 1; )                                 (0)                           [7]
+                                               0; 1; 0; (1; )4]
+16   72     (A3;2 )4 (A1,1 )4          (1100)2 + (1010)2                             ((000)4 + [000; (101; )3], (0)4 )           [12]
+                                   +(1001)2 + (2, (0)3 , (1)4 )                         +((001)3 , 011, 0, 1, 0, 0)
+17   72    A5,3 D4,3 (A1,1 )3     (0, s, 0, 1, 1) + (0, v, 1, 1, 0) ((00000, 0000) + (00111, 1011) + (01002, 0100), (0)3)
+                                          +(1, 0, 1, 1, 1)                     +((01010, 0002 + 0020 + 2000, (0)3)
+18   72       A7,4 (A1,1 )3                   (1, 1, 0, 0)                            (0000000 + 0001101, (0)3)
+                                                                                     +(0000202 + 0010100, 0, 1, 1)
+                                                                              +(0010011, 0, 0, 1) + (0010011, 0, 1, 0)
+19   72    D5,4 C3,2 (A1,1 )2        (0, 1, 1, 1) + (s, 1, 0, 0)        ((00000, 000) + (00200, 000) + (01011, 020), 0, 0)
+                                                                       +((00011, 010) + (00022, 020) + (00200, 010), 1, 1)
+                                                                       +((00100, 110) + (00111, 001) + (10011, 011), 0, 1)
+20   72       D6,5 (A1,1 )2             (s, 0, 1) + (c, 1, 0)                    (000000 + 010002 + 010020, 0, 0)
+                                                                                +(100111 + 002000 + 200100, 0, 0)
+21   72      C5,3 G2,2 A1,1                    (1, 0, 1)                          (00000 + 00020 + 03000, 00, 0)
+                                                                                 +(00002 + 02000 + 10110, 02, 0)
+                                                                                 +(10001 + 00030 + 02010, 10, 0)
+                                                                                 +(00200 + 01101 + 20010, 01, 0)
+22   84       C4,2 (A4,2 )2            (1, 0, 0) + (0, 1, 2)           (0000, (0000)2) + (0020, (0110)2) + (0100, (1001)2)
+                                                                            +(0001, [0000; 0110]) + (0200, [0000; 1001])
+                                                                                         +(1010, [0110; 1001])
+23   84         (B3,2 )4                      1[1; 0; 0]                  (000)4 + (001)3 (101) + {000; 010; 100; 002}E          [12]
+                                                                                          3                 3                3
+                                                                        +[100; (002; ) ] + [002; (010; ) ] + [010; (100; ) ]
+24   96         (A2,1 )12            2[1; 1; 2; (1; )3(2; )3 1; 2]                                 (0)                           [7]
+25   96     (D4,2 )2 (C2,1 )4            ([s; 0], 1, 1, 0, 0)                 ((0000)2 , (00)4 ) + ([0000; 0100], (10)4)         [12]
+                                                                                 2                              2
+                                        +([v, 0], 0, 1, 1, 0)          +((0001) , 00, 01, 10, 10) + ((0001) , 10, 10, 00, 01)
+                                        +(0, 0, 1, 1, 1, 1)            +((0010)2, 00, 10, 01, 10) + ((0010)2 , 10, 00, 10, 01)
+                                                                       +((0011)2, 00, 10, 10, 01) + ((0011)2 , 10, 00, 01, 10)
+                                                                                         +((0100)2 , (00)3 , 01)
+26   96 (A5,2 )2 C2,1 (A2,1 )2 ) (1, 0, 1, 1, 1) + (0, 1, 1, 1, 2)           ((00000)2 , (00)3 ) + ((01010)2 , 01, (00)2 )
+                                                                                     +([00001; 10010], 10, 01, 00)
+                                                               − 33 −
+
+
+
+No.   N     Spin-1 algebra              Glue                                         Orbits                              Ref.
+27    96     A8,3 (A2,1 )2             (1, 1, 1)          (00000000, (00)2) + (00010101, [01; 10]) + (00100011, (00)2)
+28    96     E6,4 C2,1 A2,1            (1, 0, 1)             (000000 + 100011, 00, 00) + (110000 + 000110, 10, 00)
+                                                                           (200020 + 001000, 01, 00)
+29    108       (B4,2 )3                1[1; 0]                 (0000)3 + (0001, 0001, 1001) + (0010, 0010, 0010)        [12]
+                                                                      +[0000; (0010; )2] + [0100; (0002; )2]
+                                                                      +[0002; (1000; )2] + [1000; (0100; )2]
+30    120       (A3,1 )8         3[2; 0; 0; 1; 0; 1; 1]                                (0)                               [7]
+31    120   (D5,2 )2 (A3,1 )2        (0, s, 1, 1)                      ((00000)2 + [00011; 01000], (000)2)               [12]
+                                    +(s, 0, 3, 1)                            +((00001)2 , 010, 001)
+32    120    E6,3 (G2,1 )3           (1, 0, 0, 0)                       (000000, (00)3) + (000001, (01)3)
+                                                                 +(001000, [00; 00; 01]) + (100010, [00; 01; 01])
+33    120 A7,2 (C3,1 )2 A3,1         (1, 0, 1, 1)                (0000000, (000)2, 000) + (0010100, (010)2, 000)
+                                    +(0, 1, 1, 2)                          +(0100010, [000; 010], 000)
+34    120   D7,3 A3,1 G2,1             (s, 1, 0)          (0000000 + 1000100, 000, 00) + (0000011 + 1010000, 000, 01)
+35    120      C7,2 A3,1                (1, 2)                  (0000000 + 0000200 + 1000001 + 0101000, 000)
+                                                                             +(0010010, 001 + 100)
+36    132      A8,2 F4,2                (3, 0)              (00000000, 0000) + (00011000, 1000) + (10000001, 0002)
+                                                                     +(00100100, 0010) + (01000010, 0001)
+                        6
+37    144       (A4,1 )            1[0; 1; 4; 4; 1]                                    (0)                               [7]
+38    144       (C4,1 )4              1[1; 0; 0]                  (0000)4 + [0000; (0100; )3] + ((0010)3 , 1000)         [12]
+39    144 D6,2 C4,1 (B3,1 )2         (s, 0, 0, 1)              (000000, 0000, 000, 000) + (000100, 0100, 000, 000)       [12]
+                                    +(0, 1, 1, 1)             +(000011, 0100, 001, 001) + (001000, 0000, 001, 001)
+                                    +(v, 0, 1, 1)             +(000001, 0010, 000, 001) + (000010, 0010, 001, 000)
+40    144    A9,2 A4,1 B3,1            (1, 2, 1)          (000000000 + 001000100, 0000, 000) + (001001000, 0001, 001)
+41    156       (B6,2 )2                (1, 1)                        (000000, 000000) + (000001, 100001)                [12]
+                                                            +[000010; 100000] + [000100; 000002] + [001000; 010000]
+42    168       (D4,1 )6        (s)6 + 0[0; v; c; c; v]                                (0)                               [7]
+                    4
+43    168    (A5,1 ) D4,1            2[0; 2; 4]0                                       (0)                               [7]
+                                   +(3, 3, 0, 0, s)
+                                   +(3, 0, 3, 0, v)
+                                   +(3, 0, 0, 3, c)
+44    168    E6,2 C5,1 A5,1            (1, 1, 1)          ((000000, 00000) + (000001, 00010) + (100010, 01000), 00000)
+45    168      E7,3 A5,1                (1, 3)              (0000000 + 0000011, 00000) + (0000100, 00010 + 01000)
+                                                                − 34 −
+
+
+
+No.    N     Spin-1 algebra               Glue                                        Orbits                            Ref.
+46    192        (A6,1 )4               1[2; 1; 6]                                        (0)                           [7]
+                              2                                                       2                         2
+47    192     D8,2 (B4,1 )        (s, 0, 0) + (v, 1, 1)              (00000000, (0000) ) + (00000100, (0001) )          [12]
+                                                                 +(00000001, [1000; 0001]) + (00010000, 0000, 1000)
+48    192     (C6,1 )2 B4,1       (1, 0, 1) + (0, 1, 1)                ((000000)2 , 0000) + ((000100)2, 1000)
+                                                                             +([000010; 001000], 0001)
+49    216    (A7,1 )2 (D5,1 )2 (1, 1, s, v) + (1, 7, v, s)                                (0)                           [7]
+50    216       D9,2 A7,1                 (s, 2)             (000000000 + 000001000, 0000000) + (000000001, 0000100)    [12]
+51    240        (A8,1 )3                [1; 1; 4]                                        (0)                           [7]
+                              2                                                       2                         2
+52    240     C8,1 (F4,1 )               (1, 0, 0)                   (00000000, (0000) ) + (00000100, (0001) )
+                                                                             +(00010000, [0000; 0001])
+53    240     E7,2 B5,1 F4,1             (1, 1, 0)                (0000000, 00000, 0000) + (0000001, 00001, 0000)
+                                                                 +(0000010, 00001, 0001) + (0000100, 00000, 0001)
+                          4
+54    264        (D6,1 )              {0; s; v; c}E                                       (0)                           [7]
+55    264     (A9,1 )2 D6,1              (2, 4, 0)                                        (0)                           [7]
+                                  +(5, 0, s) + (0, 5, c)
+56    288      C10,1 B6,1                 (1, 1)             (0000000000 + 0000010000, 000000) + (0000001000, 000001)
+57    300         B12,2                     —                             000000000000 + 100000000001                   [12]
+                                                                         +000000000100 + 000010000000
+58    312        (E6,1 )4               1[0; 1; 2]                                        (0)                           [7]
+59    312    A11,1 D7,1 E6,1             (1, s, 1)                                        (0)                           [7]
+60    336       (A12,1 )2                 (1, 5)                                          (0)                           [7]
+61    360        (D8,1 )3                [s; v; v]                                        (0)                           [7]
+62    384       E8,2 B8,1                 (1, 1)                   (00000000, 00000000) + (10000000, 00000001)          [14]
+63    408      A15,1 D9,1                 (2, s)                                          (0)                           [7]
+                              2
+64    456     D10,1 (E7,1 )        (s, 1, 0) + (c, 0, 1)                                  (0)                           [7]
+65    456      A17,1 E7,1                 (3, 1)                                          (0)                           [7]
+66    552       (D12,1 )2                 [s; v]                                          (0)                           [7]
+67    624         A24,1                    (5)                                            (0)                           [7]
+68    744        (E8,1 )3                   —                                             (0)                           [7]
+69    744      D16,1 E8,1                 (s, 0)                                          (0)                           [7]
+70    1128        D24,1                    (s)                                            (0)                           [7]
+                                      − 35 −
+
+
+                                 REFERENCES
+
+ [1] A. Belavin, A. Polyakov and A. Zamolodchikov, Nucl. Phys. B241 (1984) 333.
+
+ [2] D. Friedan, Z. Qiu and S. Shenker, Phys. Rev. Lett. 52 (1984) 1575.
+
+ [3] P. Goddard, A. Kent and D. Olive, Phys. Lett. 152B (1985) 88; Commun. Math.
+     Phys. 103 (1986) 105.
+
+ [4] A. Cappelli, C. Itzykson and J.-B. Zuber, Nucl. Phys. B280 (1987) 445; Commun.
+     Math. Phys. 113 (1987) 1.
+
+ [5] E. Verlinde, Nucl. Phys. B300 (1988) 360.
+
+ [6] P. Goddard, Meromorphic Conformal Field Theory, preprint DAMTP-89-01.
+
+ [7] H. Niemeier, Journal of Number Theory 5 (1973) 142.
+
+ [8] A.N. Schellekens and N.P. Warner, Phys. Lett. B177 (1986) 317; Phys. Lett.
+     B181 (1986) 339; Nucl. Phys. B287 (1987) 317.
+
+ [9] P. Ginsparg, Informal String Lectures, in the Proceedings of the U.K. Institute
+     for Theoretical High Energy Physics, Cambridge, 16 Aug. - 5 Sept. 1987, Harvard
+     preprint HUTP-87/A077 (1987).
+
+[10] I. Frenkel, J. Lepowsky and J. Meurman, Proc. Natl. Acad. Sci. U.S.A. 81, 32566
+     (1984).
+
+[11] L. Dixon, P. Ginsparg and J. Harvey, Commun. Math. Phys. 119 (1988) 221.
+
+[12] L. Dolan, P. Goddard and P. Montague, Phys. Lett. B236 (1990) 165.
+
+[13] R. Dijkgraaf, C. Vafa, E. Verlinde and H. Verlinde, Commun. Math. Phys. 123
+     (1989) 16.
+
+[14] A.N. Schellekens and S. Yankielowicz, Phys. Lett. B226 (1989) 285.
+
+[15] H. Kawai, D. Lewellen and S. Tye, Phys. Rev. D34 (1986) 3794.
+
+[16] W. Lerche, D. Lüst and A.N. Schellekens, Phys. Lett. B181 (1986) 71; Erratum,
+     Phys. Lett. B184 (1987) 419.
+
+[17] A.N. Schellekens and S. Yankielowicz, Nucl. Phys. B327 (1989) 673; Phys. Lett.
+     B227 (1989) 387.
+
+[18] L. Dixon and J. Harvey, Nucl. Phys. B274 (1986) 93.
+                                       − 36 −
+
+
+[19] L. Alvarez-Gaumé, P. Ginsparg, G. Moore and C. Vafa, Phys. Lett. B171 (1986)
+     155.
+
+[20] A.N. Schellekens, Phys. Lett. B277 (1992) 277.
+
+[21] D. Bernard, Nucl. Phys. B288 (1987) 628.
+
+[22] D. Altschuler, J. Lacki and P. Zaugg, Phys. Lett. B205 (1988) 281.
+
+[23] G. Felder, K. Gawedzki and A. Kupainen, Commun. Math. Phys. 117 (1988) 127.
+
+[24] C. Ahn and M. Walton, Phys. Lett. B223 (1989) 343.
+
+[25] J. Fuchs, Commun. Math. Phys. 136 (1991) 345.
+
+[26] P. Forgacs, L. Palla, Z. Horvath and P. Vecsernyés, Nucl. Phys. B308 (1988) 477.
+
+[27] F. Bais and P. Bouwknegt, Nucl. Phys. B279 (1987) 561; A.N. Schellekens and
+     N.P. Warner, Phys. Rev. D34 (1986) 3092.
+
+[28] P. Bouwknegt and W. Nahm, Phys. Lett. B184 (1987) 359.
+
+[29] V.Kac and M. Wakimoto, Adv. Math. 70 (1988) 156.
+
+[30] M. Walton, Nucl. Phys. B322 (1989) 775.
+
+[31] D. Altschuler, M. Bauer and C. Itzykson, Commun. Math. Phys. 132 (1990) 349.
+
+[32] D. Verstegen, Nucl. Phys. B346 (1990) 349; Commun. Math. Phys. 137 (1991)
+     567.
+
+[33] A. Zamolodchikov, Theor. Math. Phys. 65 (1986) 1205.
+
+[34] V.G. Kac and D.H. Peterson, Adv. in Math. 53 (1984) 125.
+
+[35] E. Kiritsis, Nucl. Phys. B324 (1989) 475.
+
+[36] J. Math. Phys. 17 (1976) 1972; S. Okubo and J. Patera, J. Math. Phys. 24 (1983)
+     2722; 25 (1984) 219.
+
+[37] A.N. Schellekens and S. Yankielowicz, Phys. Lett. B227 (1989) 387.
+
+[38] K. Intriligator, Nucl. Phys. B332 (1990) 541.
+
+[39] B. Gato-Rivera and A.N. Schellekens, Commun. Math. Phys. 145 (1992) 85.
+
+[40] J. Conway and M. Sloane, Journal of Number Theory 15 (1982) 83;
+     Europ. J. Combinatorics 3 (1982) 219.
+                                      − 37 −
+
+
+[41] J. Leech, Canadian Journal of Mathematics 19 (1967) 251.
+
+[42] W. Lerche, A. Schellekens and N. Warner, Phys. Lett. B214 (1988) 41.
+
+[43] C. Siegel, Ann. Math. 36 (1935) 527.
+
+[44] J. Fuchs and P. van Driel, Lett. Math. Phys. 23 (1991) 11.
+

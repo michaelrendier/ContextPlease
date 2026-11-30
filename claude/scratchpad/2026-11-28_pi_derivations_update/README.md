@@ -1,0 +1,7 @@
+# 2026-11-28 pi_derivations and circle_atlas pass: scratch record
+
+- `proto.py`, `proto2.py`: the first prototypes of the new routes (Planck integral, Bernoulli zeta, lattice counts, ball slices, Schwarzschild sweep with Richardson levels, zero density). The engine versions are in `ValaQuenta/modules/pi_derivations/maths.py` (0.2).
+- `bao_camb.py` (first attempt, polynomial smoother: noisy; kept as the failure record) and `bao_camb2.py` (the one used: r_drag from CAMB's background and the peak of r²ξ from the Hankel transform of CAMB's linear P(k)); `bao_camb.json` is its output, copied to `ValaQuenta/modules/circle_atlas/data/`. Planck 2018 parameters as in `2026-11-28_bao_residue/`.
+- `pip_camb.log`: the install log.
+- **Software installed (2026-11-28, on the author's standing permission to install and report):** CAMB 2.0.5 (a Boltzmann code: computes the CMB and matter power spectra and the sound horizon), with numpy 2.5.5, scipy 1.18.1, sympy 1.14.0, mpmath 1.3.0 and packaging 26.4, in the virtual environment `.venv_camb` in this directory (317 MB; not committed: regenerate with `python3 -m venv .venv_camb` and the pip install of camb numpy scipy). Use: the independent BAO ring check in `circle_atlas.v_bao_ring`. The repository root `.venv` is untouched.
+- Not committed: the images the author linked (a chalkboard image on americanscientist.org, a gasket caption image by @physmagic, a Smith-chart and gasket comparison thumbnail, a gasket by L. Moroni, one by malinc.se): third-party, viewed only. Their use is recorded in `~/.clauderc_citations`.

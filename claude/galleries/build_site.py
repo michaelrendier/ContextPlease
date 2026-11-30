@@ -10,11 +10,11 @@ HEAD = {"Ainulindale": f"{SG}/Gemini_Generated_Image_Ainulindale_Conjecture_1mb.
         "RiemannHypothesisProof": f"{SG}/Gemini_Generated_Image_Riemann_Proof_1mb.png", "SedenionSpectralRelativity": f"{SG}/Gemini_Generated_Image_Sedenion_1mb.png",
         "ValaQuenta": f"{SG}/Gemini_Generated_Image_SMMIP_1mb.png", "UniversalSynth": f"{SG}/Gemini_Generated_Image_UniversalSynth_1mb.png",
         "VAPMIP": f"{SG}/Gemini_Generated_Image_VAPMIP_corrected.png", "BulletCluster": f"{ROOT}/BulletCluster/Gemini_Generated_Image_Bulletcluster_social.png",
-        "TuringStack": f"{ROOT}/TuringStack/Gemini_Generated_Image_Breaking_Enigma.png", "AbrikosovTree": f"{SG}/Gemini_Generated_Image_zero-tree-images.png"}
+        "TuringStack": f"{ROOT}/TuringStack/udeo_crypto/Gemini_Generated_Image_Breaking_Enigma.png", "AbrikosovTree": f"{SG}/Gemini_Generated_Image_zero-tree-images.png"}
 GAL = {"AbrikosovTree": [("Abrikosov Atlas Gallery", "image_gallery/Abrikosov_Atlas_Gallery.html")], "Ainulindale": [("Ainulindalë Gallery", "image_gallery/Ainulindale_Gallery.html")],
        "RiemannHypothesisProof": [("Riemann–Fermat Atlas Gallery", "image_gallery/Riemann_Fermat_Atlas_Gallery.html")], "GenerationalLineage": [("Generational Lineage Gallery", "image_gallery/Generational_Lineage_Gallery.html")],
        "SedenionSpectralRelativity": [("Sedenion Spectral Relativity Gallery", "image_gallery/Sedenion_Spectral_Relativity_Gallery.html"), ("Equation Space Gallery", "EquationSpace/gallery/equation_space_gallery.html")],
-       "VAPMIP": [("VAPMIP Gallery", "image_gallery/VAPMIP_Gallery.html"), ("Holcus 16D Paths Gallery", "holcus_paths_gallery/Holcus_16D_Paths_Gallery.html")]}
+       "ValaQuenta": [("ValaQuenta engine galleries", "gallery/index.html")], "VAPMIP": [("VAPMIP Gallery", "image_gallery/VAPMIP_Gallery.html"), ("Holcus 16D Paths Gallery", "holcus_paths_gallery/Holcus_16D_Paths_Gallery.html")]}
 ORDER = ["VAPMIP", "ValaQuenta", "Ainulindale", "RiemannHypothesisProof", "FourthAgePapers", "SedenionSpectralRelativity", "GenerationalLineage", "AbrikosovTree", "BulletCluster", "UniversalSynth", "PtolemyDesktop"]
 LOCAL_ONLY = {"BulletCluster": "The Scaffold Gallery and its viewers (JWST scaffolds with shear and polarization overlays) run locally: the telescope data is not on GitHub."}
 fav = open(os.path.join(HERE, "favicon_datauri.txt")).read().strip()
@@ -50,7 +50,7 @@ for r in repos:
         body = f'<h1>{n}: gallery</h1><p class="sub">{d}</p>{hero}<div class="card">{html.escape(note)}</div>{gh}'; out = page(f"{n} gallery", body)
     open(os.path.join(SITE, "gallery", n + ".html"), "w").write(out)
 import build_index as BI
-INTER_PAGES = [x for x in BI.INTER if x[0] in ("Equation Space Gallery", "T32 Nilpotency Gallery")]
+INTER_PAGES = [x for x in BI.INTER if x[0] == "Equation Space Gallery" or x[1].startswith("ValaQuenta/gallery/")]
 BI.render("/", "/", False, repos, INTER_PAGES, [os.path.join(SITE, "index.html")])
 open(os.path.join(SITE, "README.md"), "w").write("""# michaelrendier.github.io
 
