@@ -62,6 +62,11 @@ def gitinfo(rel):
         o = subprocess.run(["git", "-C", REPO, "log", "--diff-filter=A", "--follow", "--format=%ad|%h|%s", "--date=short", "--", rel], capture_output=True, text=True, timeout=30).stdout.strip().split("\n")[-1]
         d, h, s = (o.split("|", 2) + ["", ""])[:3]; return d, h, s[:140]
     except Exception: return "", "", ""
+def nav_links(repo, cfg):
+    """Navigation from a gallery back to its repository and to the galleries index (every gallery carries it)."""
+    n = [dict(label="\u2190 " + repo + " (repository page)", url=f"https://michaelrendier.github.io/gallery/{repo}.html"), dict(label="GitHub", url=f"https://github.com/michaelrendier/{repo}"),
+         dict(label="All galleries", url="https://michaelrendier.github.io/")]
+    return cfg.get("nav", n)
 cat = {}
 if cfg.get("catalog") and os.path.exists(os.path.join(REPO, cfg["catalog"])):
     txt = open(os.path.join(REPO, cfg["catalog"])).read()
@@ -106,7 +111,7 @@ groups = [dict(name=g["name"], blurb=g.get("blurb", ""), count=sum(1 for x in it
 groups = [g for g in groups if g["count"]] + ([dict(name="Other", blurb="", count=sum(1 for x in items if x["group"] == "Other"))] if any(x["group"] == "Other" for x in items) else [])
 os.makedirs(OUT, exist_ok=True)
 fav = open(os.path.join(HERE, "favicon_datauri.txt")).read().strip(); open(os.path.join(OUT, "favicon.png"), "wb").write(base64.b64decode(fav.split(",", 1)[1]))
-data = dict(name=cfg["name"], tagline=cfg.get("tagline", ""), built=datetime.date.today().isoformat(), thumb_bright=bool(cfg.get("thumb_bright")), repo=os.path.basename(REPO), groups=groups, items=items, port=cfg.get("port", 8800))
+data = dict(name=cfg["name"], tagline=cfg.get("tagline", ""), built=datetime.date.today().isoformat(), thumb_bright=bool(cfg.get("thumb_bright")), repo=os.path.basename(REPO), nav=nav_links(os.path.basename(REPO), cfg), groups=groups, items=items, port=cfg.get("port", 8800))
 tpl = open(os.path.join(HERE, "image_gallery_template.html")).read().replace("/*DATA*/", json.dumps(data, ensure_ascii=False)).replace("%%FAVICON%%", fav).replace("%%CT_CSS%%", contact.CSS).replace("%%CT_TOP%%", contact.top()).replace("%%CT_BOTTOM%%", contact.bottom()).replace("%%TITLE%%", cfg["name"])
 open(os.path.join(OUT, cfg["slug"] + ".html"), "w").write(tpl)
 sh = os.path.join(OUT, "serve_gallery.sh")
