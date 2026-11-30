@@ -134,6 +134,25 @@ notebooks/engines/16_angular_rank.ipynb (37 cells, executed); wiki/angular_rank.
 census ContextPlease/claude/scratchpad/2026-11-29_angular_rank/.
 "
 
+export CTX_INDUCTIVE_ONSET_RESIDUAL="
+inductive_onset_residual -- v0.3 (Clean House 2026-11-29, ACA-011; replaces bao_mass_gap on 2026-11-21, ACA-001). confidence_floor=OPEN;
+the arithmetic is ESTABLISHED:CALCULATED.
+WHAT IT IS (plain words): iterate x -> exp(-x); it converges to W(1) = 0.5671... and gains -log10 W(1) = W(1)/ln10 = 0.2463072 digits
+per step (mpmath agrees to 3e-17). That rate is what this repository DEFINES as d* (Boundary). The engine compares it with the 3-digit
+d* = 0.246 the code runs with: Delta = W(1) - 0.246 ln10 = 0.000707357533 = the ROUNDING of the typed d*. It follows the typed value
+(0.2463 -> 1.7e-5; 0.24631 -> -6.4e-6) and half a unit of the last typed digit moves it by 1.15e-3 (Delta is 0.61 of that).
+Side tables sharing the constants, not the computation: the 0_RB hub weight 1 - depth^2 (definitional), couplings p^(-sigma)
+(definitional), the explicit formula for psi (a theorem; one point at tolerance 0.5; rms error 0.62 -> 0.37 over 10 -> 60 zeros, max ~1.5),
+a live census of where d* is written (2026-11-29: 267 / 54 / 16 files, 17 repos), and the symbol record.
+!! Delta = 1/(1000 sqrt2) is NOT an identity: relative gap 3.5e-4, absolute 2.5e-7, input uncertainty 1.15e-3 (4,600x); ~1.4% of random
+targets match a family of 36 such forms. The 'ESTABLISHED / 0.035% / the 1/sqrt2 is explained' wording is retracted (wiki index,
+results_at_a_glance). validate(): 5 of 10 checks independent; 2 definitional, 2 self-comparisons, 1 loose; validate()['kinds'] labels them.
+RETRACTED (ACA-001): BAO residual, Yang-Mills mass gap, compactification scale. CONJECTURE, no machinery: 'a point becomes a circle'.
+FILES: ValaQuenta/modules/inductive_onset_residual/ (13 equations); tests/test_inductive_onset_residual.py (19);
+notebooks/core/19_inductive_onset_residual.ipynb; wiki/inductive_onset_residual.md; experiments/inductive_onset_tests.py (registered tests);
+census ContextPlease/claude/scratchpad/2026-11-29_inductive_onset_residual/.
+"
+
 export CTX_DESITTER_CAVITATION="
 desitter_cavitation -- No Singularity: the Abrikosov-Vortex Core and De
 Sitter Cavitation over a black hole's life. v0.100 (2026-08-30).
@@ -221,7 +240,7 @@ FILES: ValaQuenta/modules/zeta_uns_path/{maths,tools,manifest.json}; Testing/tes
 NOT YET: phase-offset reading of the diagonal prime quadratics; an orthogonal Dirichlet-character wave beside zeta; Euler product is formal on the line (a picture, not a value).
 "
 
-export VALAQUENTA_ENGINE_INDEX="berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path"
+export VALAQUENTA_ENGINE_INDEX="berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inductive_onset_residual inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path"
 
 ctxengine() {
   local var="CTX_$(echo "$1" | tr '[:lower:]' '[:upper:]')"

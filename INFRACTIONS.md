@@ -875,3 +875,13 @@ Now: the same text is kept in the source under RETRACTED banners (the verdict wo
 - tools description and manifest summary: `THEY ARE ONE MEASUREMENT`, `a raw fraction near 0.25 is evidence of NOTHING and only the excess is reportable`; `confidence_floor` ESTABLISHED, statuses ESTABLISHED on `embed_log_bands`, `bearing`, `null_space` and others.
 - `~/.clauderc_ValaQuenta` CTX_ANGULAR_RANK: `ONE measurement`, `EVIDENCE OF NOTHING`, `confidence_floor=ESTABLISHED for the instrument`, `Calibration is EMBEDDING-SPECIFIC` (kept).
 Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.
+
+### 2026-11-29 · `ValaQuenta/modules/inductive_onset_residual` (ACA-011), original wording as it stood
+- `validate` docstring: `Run the checks. Each compares two independently computed quantities.`; wiki: `ten checks, each comparing two independently computed quantities (no check compares a constant to itself)`.
+- `ValaQuenta/wiki/00_index.md`: `ESTABLISHED | **Δ=0.0007073575=1/(1000√2)** NOT 1/√2000; residual between the induction rate and the running d*; invariant in n; 7/7 checks, 0 free params`; `Why 10³ in GAP ≈ 1/(1000√2)?`.
+- `ValaQuenta/wiki/results_at_a_glance.md`: `Write GAP ≈ 1/(1000√2) … the approximate identity (0.035% error)`, `The 1/√2 factor is explained (σ=½ symmetry, first CD doubling).`
+- `ValaQuenta/wiki/berry_keating.md`: `the ignition impulse of recombination (wiki/inductive_onset_residual.md § "The gap is the first motion")`.
+- tools: `explicit_formula` ESTABLISHED, `induction`/`hub_fiber`/`couplings` ESTABLISHED; wiki: `about 120 code files write 0.246/0.24600; about 15 write 0.2463x`; `symbols()`: `where='code/core/smnnip_lagrangian_pure.py'`.
+- `NOTES_2026-08-31_bao_mass_gap_original.md`: the "first motion of recombination" frame (kept under a RETRACTED banner).
+- Ainulindale `56`, `03`, `07`: `within 0.035 % of 1/(1000√2)`, `It is ≈ 1/(1000√2)`, `(≈ 1/(1000√2))` (kept, bracketed notes added).
+Now: the same text is kept in the source under RETRACTED notes; the live context block says what is computed.
