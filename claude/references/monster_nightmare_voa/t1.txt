@@ -1,0 +1,2161 @@
+                                                               Construction and classification of
+                                                             holomorphic vertex operator algebras
+
+
+                                                                  Jethro van Ekeren1 , Sven Möller2 , Nils R. Scheithauer2
+                                                                  1
+                                                                   Universidade Federal Fluminense, Niterói, RJ, Brazil
+                                                              2
+                                                                  Technische Universität Darmstadt, Darmstadt, Germany
+arXiv:1507.08142v3 [math.RT] 28 Nov 2017
+
+
+
+
+                                           We develop an orbifold theory for finite, cyclic groups acting on holomorphic vertex operator
+                                           algebras. Then we show that Schellekens’ classification of V1 -structures of meromorphic confor-
+                                           mal field theories of central charge 24 is a theorem on vertex operator algebras. Finally we use
+                                           these results to construct some new holomorphic vertex operator algebras of central charge 24
+                                           as lattice orbifolds.
+
+
+
+
+                                           1    Introduction
+                                           Vertex algebras give a mathematically rigorous description of 2-dimensional quantum field the-
+                                           ories. They were introduced into mathematics by R. E. Borcherds [B1]. The most prominent
+                                           example is the moonshine module V \ constructed by Frenkel, Lepowsky and Meurman [FLM].
+                                           This vertex algebra is Z-graded and carries an action of the largest sporadic simple group, the
+                                           monster. Borcherds showed that the corresponding twisted traces are hauptmoduls for genus 0
+                                           groups [B2].
+                                               The moonshine module was the first example of an orbifold in the theory of vertex algebras.
+                                           The (−1)-involution of the Leech lattice Λ lifts to an involution g of the associated lattice vertex
+                                           algebra VΛ . The fixed points VΛg of VΛ under g form a simple subalgebra of VΛ . Let VΛ (g) be
+                                           the unique irreducible g-twisted module of VΛ and VΛ (g)Z the subspace of vectors with integral
+                                           L0 -weight. Then the vertex algebra structure on VΛg can be extended to VΛg ⊕ VΛ (g)Z . This sum
+                                           is the moonshine module V \ . In contrast to VΛg , which has 4 irreducible modules, the moonshine
+                                           module V \ has only itself as irreducible module.
+                                               It was believed for a long time that the above construction can be generalised to automor-
+                                           phisms of any finite order (see. e.g. [D]). We show that under certain regularity assumptions
+                                           this conjecture is true. More precisely we prove (see. Theorem 5.16):
+                                               Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type and
+                                           let g be an automorphism of V of order n and type 0. Then the cyclic group G = hgi acts naturally
+                                           on the irreducible g i -twisted V -modules V (g i ) and these actions are unique up to multiplication
+                                           by an n-th root of unity. Suppose the modules V (g i ) have positive conformal weight, i.e. positive
+                                           smallest L0 -eigenvalue, for i 6= 0 mod n. Then the actions can be chosen such that
+                                                                                                M
+                                                                                  V orb(G) =        V (g i )G
+                                                                                             i∈Zn
+
+                                           has the structure of a vertex operator algebra extending that of V G . With this structure V orb(G)
+                                           is simple, rational, C2 -cofinite, holomorphic and of CFT-type.
+
+
+                                                                                             1
+    We sketch the proof. By [DM1], [M3] and [CM] the vertex operator algebra V G is simple,
+rational, C2 -cofinite, self-contragredient and of CFT-type. The irreducible modules of V G are
+given up to isomorphism by the eigenspaces W (i,j) = {v ∈ V (g i ) | g.v = e(j/n)v} [MT]. Using
+the Verlinde formula proved by Huang [H3] for vertex operator algebras we show that the modules
+W (i,j) are simple  currents and that the fusion group is isomorphic to Z2n . This implies that the
+sum W = (i,j)∈Z2n W (i,j) is an abelian intertwining algebra whose braiding is determined by
+             L
+
+the conformal weights of the modules W (i,j) . From this the theorem can be derived.
+    We remark that our approach is inspired by Miyamoto’s theory of Z3 -orbifolds of lattice
+vertex algebras [M2].
+    Another important problem in the theory of vertex algebras is the classification of vertex
+operator algebras satisfying the above regularity conditions.
+    The rank of a positive definite, even, unimodular lattice is divisible by 8. In rank 8 there is
+exactly one such lattice up to isomorphism, the E8 -lattice. In rank 16 there are two isomorphism
+                    +
+classes, E82 and D16  . Niemeier showed that in rank 24 there are exactly 24 isomorphism classes,
+the Niemeier lattices, and that the isomorphism class of such a lattice is determined by its root
+sublattice, the sublattice generated by the elements of norm 2. The Minkowski-Siegel mass
+formula shows that with increasing rank the number of classes grows very rapidly. For example
+in rank 32 there are more than 107 classes.
+    A similar result is expected to hold for simple, rational, C2 -cofinite, holomorphic vertex
+operator algebras of CFT-type. Examples of such vertex operator algebras are obtained from
+positive definite, even, unimodular lattices. The central charge of such a vertex operator algebra
+is a positive integer multiple of 8. Dong and Mason [DM2] proved that for central charge 8
+there is exactly one isomorphism class, the vertex operator algebra VE8 of the E8 -lattice, and
+for central charge 16 there are two classes, VE82 and VD+ . The vectors of weight 1 in a vertex
+                                                                16
+operator algebra of CFT-type form a Lie algebra. We show that the classification of V1 -structures
+given by Schellekens is a theorem on vertex operator algebras (Theorem 6.4):
+    Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type
+and central charge 24. Then either V1 = 0 or dim(V1 ) = 24 and V is isomorphic to the vertex
+operator algebra of the Leech lattice or V1 is one of 69 semisimple Lie algebras described in Table
+1 of [S].
+    The argument is essentially the one given by Schellekens. The vertex operator subalgebra W
+of V generated by the elements in V1 is isomorphic to a tensor product of affine vertex operator
+algebras. It is rational with well-known irreducible modules [FZ]. The vertex operator algebra
+V decomposes into finitely many irreducible W -modules under the action of W . The regularity
+conditions imply that the character of V is a Jacobi form of weight 0 and index 1 [KM]. This
+imposes strong restrictions on W and the structure of V as W -module. In particular the possible
+isomorphism types of W are completely fixed and given in Schellekens list. The main difference
+to [S] is that we write down explicitly the equations which imply the classification in terms of
+homogeneous weight polynomials.
+    It is believed that all the Lie algebras given in Schellekens list are realised as V1 -structures of
+holomorphic vertex operator algebras of central charge 24 and that the V1 -structure determines
+the vertex operator algebra up to isomorphism.
+    Using the main results described above we construct 5 new holomorphic vertex operator
+algebras of central charge 24 as orbifolds of Niemeier lattices and determine their V1 -structure
+(Theorem 8.1):
+    There exist holomorphic vertex operator algebras of central charge 24 with the Lie algebra V1
+given by A2,1 B2,1 E6,4 , A24,5 , A2,6 D4,12 , A1,1 C5,3 G2,2 and C4,10 .
+    Together with recent results by Lam et al. [LS1], [LS2], [LL] this implies that the first part
+of the above classification conjecture holds.
+
+
+                                                   2
+    Another application of our results is Carnahan’s proof of Norton’s generalised moonshine
+conjecture [C].
+    The paper is organised as follows.
+    First we recall some important modularity properties of vertex operator algebras.
+    Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-
+type. Suppose that all irreducible V -modules are simple currents so that the fusion algebra of
+V is the group algebra of some finite abelian group D and that the irreducible modules different
+from V all have positive conformal weight.
+    In section 3 we show that the conformal weights of the irreducible modules of V define a
+quadratic form q∆ on D and that Zhu’s representation is up to a character the Weil representation
+of D (Theorem 3.4).
+    The direct sum of the irreducible V -modules has the structure of an abelian intertwining
+algebra whose associated quadratic form is −q∆ (Theorem 4.1). Restricting the sum to an
+isotropic subgroup gives a vertex operator algebra extending V (Theorem 4.2).
+    Next assume that V is a simple, rational, C2 -cofinite, holomorphic vertex operator algebra
+of CFT-type and let G = hgi be a finite, cyclic group of order n acting by automorphisms on V .
+Suppose that the g i -twisted modules V (g i ) of V have positive conformal weight for i 6= 0.
+    In section 5 we show that the irreducible modules of V G are simple currents. This implies
+that the fusion algebra of V G is the group algebra of some finite abelian group D. We show that
+D is a central extension of Zn by Zn whose isomorphism type is determined by the conformal
+weight of the twisted module V (g) (Theorem 5.13). Furthermore the direct sum of all irreducible
+V G -modules is an abelian intertwining algebra with the braiding determined by the conformal
+weights of the irreducible V G -modules and the restriction of the sum to an isotropic subgroup
+H of D is a vertex operator algebra extending V G called the orbifold of V with respect to G and
+H (Theorem 5.16).
+    In section 6 we show that Schellekens’ classification of V1 -structures of meromorphic conformal
+field theories of central charge 24 is a rigorous theorem on vertex operator algebras.
+    Next we recall some results on lattice vertex algebras.
+    In the last section we apply our results to construct 5 new holomorphic vertex operator
+algebras of central charge 24 as orbifolds of Niemeier lattices. We show that they have V1 -
+structures A2,1 B2,1 E6,4 , A24,5 , A2,6 D4,12 , A1,1 C5,3 G2,2 and C4,10 (Theorem 8.1).
+    We thank P. Bantay, S. Carnahan, T. Creutzig, G. Höhn, Y.-Z. Huang, V. Kac, C.-H. Lam,
+M. Miyamoto, A. Schellekens, H. Shimakura and H. Yamauchi for valuable discussions and the
+referee for suggesting several improvements.
+    The first author was supported by a grant from the Alexander von Humboldt Foundation
+and later by CAPES-Brazil. The second author was partially supported by a scholarship of the
+Studienstiftung des deutschen Volkes. The second and third author both were supported by the
+DFG-project “Infinite-dimensional Lie algebras in string theory”.
+    After completion of this work we learned of [DRX] which has some overlap with our Section
+5, in particular Proposition 5.6.
+
+
+2    Modular invariance and the Verlinde formula
+In this section we recall some important modularity properties of vertex operator algebras.
+   Let V be a rational, C2 -cofinite vertex operator algebra of central charge c and W an irre-
+ducible V -module. We denote the conformal weight of W , i.e. the smallest L0 -eigenvalue of W ,
+by ρ. Then c and ρ are rational numbers ([DLM], Theorem 11.3). For v ∈ V we define the formal
+
+
+
+                                                 3
+sum
+                                                                             ∞
+                                                                             X
+                                                  L0 −c/24          ρ−c/24
+                          TW (v, q) = trW o(v)q                =q                  trWρ+n o(v)q n
+                                                                             n=0
+
+where o(v) = vwt(v)−1 for homogeneous v, extended linearly to V . Zhu has shown ([Z], Theorems
+5.3.2 and 4.2.1)
+
+Theorem 2.1
+Let V be a rational, C2 -cofinite vertex operator algebra of central charge c and W ∈ Irr(V ), the
+set of isomorphism classes of irreducible V -modules. Then
+
+ i) Let q = e2πiτ . Then the formal sum TW (v, τ ) converges to a holomorphic function on the
+    complex upper halfplane H.
+ ii) Let v ∈ V[k] be of weight k with respect to Zhu’s second grading. Then there is a represen-
+     tation
+                                      ρV : SL2 (Z) → GL(V(V ))
+                                              L
+     of SL2 (Z) on the fusion algebra V(V ) = W ∈Irr(V ) CW of V such that
+                                                                 X
+                                 TW (v, γτ ) = (cτ + d)k                ρV (γ)W,M TM (v, τ )
+                                                           M ∈Irr(V )
+
+                    a b
+                          
+      for all γ =   c d       ∈ SL2 (Z).
+
+   We denote the images of the standard generators S = 01 −1
+                                                               
+                                                            0     and T = ( 10 11 ) of SL2 (Z) under
+Zhu’s representation ρV by S and T . The definition of TM (v, τ ) as trace implies
+
+                                           TM,N = δM,N e((ρ(M ) − c/24))
+
+where e(x) denotes e2πix . The S-matrix is related to the fusion coefficients by the Verlinde
+formula proved for vertex operator algebras by Huang ([H3], section 5).
+
+Theorem 2.2
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-type.
+Then
+ i) The matrix S is symmetric and S 2 is the permutation matrix sending M to its contragredient
+    module M 0 . Moreover SV,U 6= 0 for U ∈ Irr(V ).
+
+ ii) The fusion coefficients are given by
+
+                                            W
+                                                      X          SM,U SN,U SW 0 ,U
+                                           NM,N =                                  .
+                                                                      SV,U
+                                                    U ∈Irr(V )
+
+
+    Now let V be a simple, rational, C2 -cofinite vertex operator algebra of central charge c which
+is holomorphic, i.e. V has only one irreducible module, and let G = hgi be a finite, cyclic group
+of automorphisms of V of order n. Then for each h ∈ G there is a unique irreducible h-twisted
+V -module V (h) of conformal weight ρ(V (h)) ∈ Q and a representation
+
+                                               φh : G → AutC (V (h))
+
+
+
+                                                           4
+of G on the vector space V (h) such that
+
+                             φh (k)YV (h) (v, z)φh (k)−1 = YV (h) (kv, z)
+
+for all k ∈ G and v ∈ V [DLM]. By Schur’s lemma this representation is unique up to multipli-
+cation by an n-th root of unity. Setting h = g i , k = g j we define the twisted trace functions
+
+                            T (v, i, j, q) = trV (gi ) o(v)φgi (g j )q L0 −c/24 .
+
+Dong, Li and Mason have shown ([DLM], Theorem 1.4)
+
+Theorem 2.3
+Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of central charge c
+and G = hgi a finite, cyclic group of automorphisms of V of order n. Then
+ i) Let q = e2πiτ . Then the twisted trace function T (v, i, j, τ ) converges to a holomorphic
+    function on H.
+
+ ii) For homogeneous v ∈ V[k] the twisted trace functions satisfy
+
+                           T (v, i, j, γτ ) = σ(i, j, γ)(cτ + d)k T (v, (i, j)γ, τ )
+                     
+    for all γ = ac db ∈ SL2 (Z). The constants σ(i, j, γ) ∈ C depend only on i, j, γ and the
+    choice of the functions φgi .
+
+
+3    Simple currents
+In this section we show that a rational vertex operator algebra satisfying certain regularity
+conditions and whose modules are all simple currents has group-like fusion and that the conformal
+weights define a quadratic form on the fusion group. We also show that Zhu’s representation is
+up to a character the Weil representation in this case.
+    Let V be a rational, C2 -cofinite vertex operator algebra of CFT-type. It is well-known that
+the fusion algebra V(V ) of V is a finite-dimensional, associative, commutative algebra over C
+with unit V . A V -module M is called a simple current if the fusion product M V W is irreducible
+for any irreducible V -module W . We define Irr(V ) = {W α | α ∈ D} as the set of isomorphism
+classes of irreducible V -modules and assume that all W α are simple currents. Then we can define
+a composition on D by W α V W β ∼      = W α+β . The following result is well-known (see. [LY],
+Corollary 1).
+
+Theorem 3.1
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-type.
+Assume that all irreducible V -modules are simple currents. Then the fusion algebra V(V ) of V
+is the group algebra C[D] of some finite abelian group D, i.e.
+
+                                        W α V W β ∼
+                                                   = W α+β
+                                                                                               0
+                                                                                             ∼
+for all α, β ∈ D. The neutral element is given by W 0 = V and the inverse of α by W −α = W α =
+    α 0
+(W ) .
+
+
+
+
+                                                     5
+   If V is as in the theorem we say that V has group-like fusion. We will assume this from now
+on. We denote the conformal weight of W α by ρ(W α ) and define
+
+                                               q∆ : D → Q/Z
+
+with
+                                           q∆ (α) = ρ(W α ) mod 1
+and
+                                             b∆ : D × D → Q/Z
+by
+                          b∆ (α, β) = q∆ (α + β) − q∆ (α) − q∆ (β) mod 1 .
+
+Proposition 3.2
+Suppose V has group-like fusion with fusion group D and the modules W α have positive confor-
+mal weights for α 6= 0. Then
+                                                    1
+                                      S00 = S0α = p
+                                                    |D|
+for all α ∈ D.
+Proof: Using the results on quantum dimensions in [DJX] it is easy to see that S00 = S0α =
+Sα0 ∈ R+ . Now                                  X
+                           1 = δ00 = (S 2 )00 =                 2
+                                                  S0γ Sγ0 = |D|S00
+                                                        γ∈D
+
+implies the statement.                                                                                  
+
+Proposition 3.3
+Suppose V has group-like fusion with fusion group D and the modules W α have positive confor-
+mal weights for α 6= 0. Then
+                                   Sαβ = S00 e(−b∆ (α, β))
+for all α, β ∈ D.
+Proof: The relation T ST ST = S in SL2 (Z) implies T ST ST = S. Using the above formula for
+T we obtain                 X
+                      Sαβ =    Sαγ Sγβ e(q∆ (α) + q∆ (β) + q∆ (γ) − c/8) .
+                                 γ∈D
+
+By the Verlinde formula we have
+                             X                    X
+                                                             δ
+                                                                        X           Sαρ Sβρ S−δ,ρ
+                  Sα+β,γ =         Sδγ δα+β,δ =         Sδγ Nαβ =             Sδγ
+                                                                                         S0ρ
+                             δ∈D                  δ∈D                 δ,ρ∈D
+                             X Sαρ Sβρ X                          X Sαρ Sβρ               Sαγ Sβγ
+                         =                        Sδγ S−δ,ρ =                   δγρ =
+                                     S0ρ                                 S0ρ               S0γ
+                             ρ∈D            δ∈D                   ρ∈D
+
+because
+            X                   X                           X
+                  Sδγ S−δ,ρ =           Sγδ δ−δ,µ Sµρ =           Sγδ (S 2 )δµ Sµρ = (S 4 )γρ = δγρ .
+            δ∈D                 δ,µ∈D                     δ,µ∈D
+
+Hence
+                                            Sα+β,γ S0γ = Sαγ Sβγ
+
+
+                                                        6
+so that
+                                 X
+                        Sαβ =          Sαγ Sγβ e(q∆ (α) + q∆ (β) + q∆ (γ) − c/8)
+                                 γ∈D
+                                 X
+                             =         Sα+β,γ S0γ e(q∆ (α) + q∆ (β) + q∆ (γ) − c/8)
+                                 γ∈D
+                                                             X
+                             = e(q∆ (α) + q∆ (β) − c/8)            Sα+β,γ S0γ e(q∆ (γ))
+                                                             γ∈D
+
+                             = e(q∆ (α) + q∆ (β) − c/8)Sα+β,0 e(−q∆ (α + β) + c/8)
+                             = e(−b∆ (α, β)) Sα+β,0
+
+since
+                  X                                                              X
+          Sα0 =         Sαγ Sγ0 e(q∆ (α) + q∆ (γ) − c/8) = e(q∆ (α) − c/8)             Sαγ Sγ0 e(q∆ (γ)) .
+                  γ∈D                                                            γ∈D
+
+This finishes the proof.                                                                                     
+
+Theorem 3.4
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-
+type. Suppose V has group-like fusion with fusion group D and the modules W α have positive
+conformal weights for α 6= 0. Then
+                                                  1
+                                           Sαβ = p     e(−b∆ (α, β)),
+                                                   |D|
+                                           Tαβ = e(q∆ (α) − c/24)δαβ .
+
+Moreover q∆ is a quadratic form on D and b∆ the associated bilinear form.
+Proof: The formula for S follows from the previous two results. The relation Sαγ Sβγ = Sα+β,γ S0γ
+together with Proposition 3.3 shows that b∆ is bilinear. We have q∆ (0) = 0 mod 1 and
+q∆ (α) = q∆ (−α) for all α ∈ D. This implies that q∆ is a quadratic form with associated
+bilinear form b∆ .                                                                             
+
+Proposition 3.5
+Suppose V has group-like fusion with fusion-group D and the modules W α have positive confor-
+mal weights for α 6= 0. Then the bilinear form b∆ is non-degenerate.
+Proof: We have
+                                              X                  1 X
+                        δα,−β = (S 2 )αβ =          Sαγ Sβγ =        e(−b∆ (α + β, γ))
+                                                                |D|
+                                              γ∈D                    γ∈D
+
+so that
+                                                   1 X
+                                          δα0 =        e(−b∆ (α, γ)) .
+                                                  |D|
+                                                      γ∈D
+
+This implies the statement.                                                                                  
+   It follows that D is a finite abelian group with a quadratic form q∆ : D → Q/Z such that
+the corresponding bilinear form is non-degenerate, i.e. a discriminant form [N]. The group
+
+
+                                                         7
+algebra C[D] carries two representations of the metaplectic group Mp2 (Z), one coming from
+Zhu’s theorem and the other being the Weil representation [B3], [NRS]. These representations
+commute and the explicit formulas for S and T show that they are related by a character. As a
+consequence we have
+
+Theorem 3.6
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-
+type. Suppose V has group-like fusion with fusion group D and the modules W α have positive
+conformal weights for α 6= 0. Then the central charge c of V is an integer and D is a discriminant
+form under q∆ of signature
+                                     sign(D) = c mod 8.
+
+
+4     Abelian intertwining algebras
+In this section we show that the irreducible modules of a rational vertex operator algebra V
+satisfying certain regularity conditions and with group-like fusion form an abelian intertwining
+algebra whose quadratic form is determined by the conformal weights. Restricting the sum to
+an isotropic subgroup gives a vertex operator algebra extending V .
+    Let D be a finite abelian group and (F, Ω) a normalised abelian 3-cocycle on D with coeffi-
+cients in C∗ , i.e. the maps
+
+                                          F : D × D × D → C∗
+                                             Ω : D × D → C∗
+
+satisfy
+
+              F (α, β, γ)F (α, β, γ + δ)−1 F (α, β + γ, δ)F (α + β, γ, δ)−1 F (β, γ, δ) = 1
+                F (α, β, γ)−1 Ω(α, β + γ)F (β, γ, α)−1 = Ω(α, β)F (β, α, γ)−1 Ω(α, γ)
+                    F (α, β, γ)Ω(α + β, γ)F (γ, α, β) = Ω(β, γ)F (α, γ, β)Ω(α, γ)
+
+and
+
+                                 F (α, β, 0) = F (α, 0, γ) = F (0, β, γ) = 1
+                                          Ω(α, 0) = Ω(0, β) = 1
+
+for all α, β, γ, δ ∈ D. Define
+                                          B : D × D × D → C∗
+by
+                            B(α, β, γ) = F (β, α, γ)−1 Ω(α, β)F (α, β, γ) .
+We also define a quadratic form
+                                              qΩ : D → Q/Z
+by
+                                            Ω(α, α) = e(qΩ (α))
+for all α ∈ D. We denote the corresponding bilinear form by bΩ . The level of (F, Ω) is the
+smallest positive integer N such that N qΩ (α) = 0 mod 1 for all α ∈ D.
+
+
+
+                                                     8
+   An abelian intertwining algebra [DL1] of level N associated to D, F and Ω is a C-vector space
+V with a N1 Z-grading and a D-grading
+                                                   M              M
+                                            V =            Vn =           Vα
+                                                     1            α∈D
+                                                  n∈ N Z
+
+
+such that                                                  M
+                                                Vα =              Vnα ,
+                                                          1
+                                                       n∈ N Z
+
+where Vnα = Vn ∩ V α , equipped with a state-field correspondence
+
+                                      Y : V → End(V )[[z −1/N , z 1/N ]]
+                                                          X
+                                          a 7→ Y (a, z) =      an z −n−1
+                                                                    1
+                                                                 n∈ N Z
+
+
+and with two distinguished vectors 1 ∈ V00 , ω ∈ V20 satisfying the following conditions. For
+α, β ∈ D, a, b ∈ V and n ∈ N1 Z
+
+                                           an V β ⊂ V α+β        if a ∈ V α
+                                       an b = 0 for n sufficiently large
+                                  Y (a, z)1 ∈ V [[z]] and lim Y (a, z)1 = a
+                                                           z→0
+                                                   X
+                                Y (a, z)|V β =           an z −n−1 if a ∈ V α ,
+                                              n∈bΩ (α,β)+Z
+
+the Jacobi identity
+                    bΩ (α,β)        
+      −1       y−z               y−z
+  x                           δ          Y (a, y)Y (b, z)c
+                x                  x
+                                                    b (α,β)       
+                                              z−y Ω             z−y
+                           − B(α, β, γ) x−1                  δ         Y (b, z)Y (a, y)c
+                                               eπi x             −x
+                                                                                         −bΩ (α,γ)
+                                                         −1    y−x                      y−x
+                                          = F (α, β, γ)z δ           Y (Y (a, x)b, z)                  c
+                                                                z                        z
+
+holds for all a ∈ V α , b ∈ V β and c ∈ V γ , the operators Ln defined by
+                                                   X
+                                       Y (ω, z) =      Ln z −n−2
+                                                           n∈Z
+
+satisfy
+                                                                     m3 − m
+                                  [Lm , Ln ] = (m − n)Lm+n +                δm+n c
+                                                                       12
+for some c ∈ C and
+
+                                            L0 a = na for a ∈ Vn ,
+                                           d
+                                              Y (a, z) = Y (L−1 a, z) .
+                                           dz
+
+
+                                                           9
+    The cohomology class of (F, Ω) in Hab 3
+                                            (G, C∗ ) is determined by qΩ (see. [ML], Theorem 3
+and [DL1], Remark 12.22). We also remark that rescaling the intertwining operators amounts
+to changing (F, Ω) by a coboundary ([DL1], Remark 12.23).
+    A consequence of the Jacobi identity is the skew-symmetry formula
+                                              1
+                              Y (a, z)b =           ezL−1 Y (b, e−πi z)a
+                                            Ω(β, α)
+
+for a ∈ V α , b ∈ V β .
+    It is well-known that the vertex operator algebra of a positive definite, even lattice together
+with its irreducible modules forms an abelian intertwining algebra where qΩ is determined by
+the conformal weights ([DL1], Theorem 12.24). More generally we have
+
+Theorem 4.1
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-type.
+Assume that V has group-like fusion, i.e. the fusion algebra of V is C[D] for some finite abelian
+group D, and that the irreducible V -modules W α , α 6= 0 have positive conformal weights. Then
+                                                   M
+                                            W =        Wα
+                                                  α∈D
+
+can be given the structure of an abelian intertwining algebra with normalised abelian 3-cocycle
+(F, Ω) such that
+                                           qΩ = −q∆ .
+Proof: Choosing non-trivial intertwining operators between the modules W α of V the Jacobi
+identity defines maps F and Ω. Huang has shown that (F, Ω) is an abelian 3-cocycle on D
+(see. [H2], Theorem 3.7 and [H1]). Any abelian 3-cocycle is cohomologous to a normalised one
+so that W is an abelian intertwining algebra. Furthermore the modules of V form a modular
+tensor category with the twist morphisms θα : W α → W α on the irreducible modules given by
+θα = e(q∆ (α)) idW α (see. [H4]). Since V has group-like fusion the braiding isomorphism
+
+                                  cα,β : W α  W β → W β  W α
+
+is for α = β given by
+                              cα,α = e(qΩ (α))e(2q∆ (α)) idW α W α .
+We have
+                                     trW α θα = trW α W α cα,α
+(see. Proposition 2.32 in [DGNO]) so that
+
+                     e(q∆ (α)) trW α idW α = e(qΩ (α))e(2q∆ (α)) trW 2α idW 2α .
+
+The trace
+                                            dα = trW α idW α
+is the categorical quantum dimension of W α . For Huang’s construction under the positivity
+assumption on the conformal weights it coincides with the definition of the quantum dimension
+as the limit of a certain character ratio so that dα = 1 if W α is a simple current (see. [DLN],
+Proposition 3.11 and [DJX], Proposition 4.17). Then the above identity implies
+
+                                      e(qΩ (α)) = e(−q∆ (α))
+
+
+                                                  10
+for all α ∈ D. This proves the theorem.                                                            
+    This result is also stated as Theorem 2.7 in [HS]. In the above proof we fill a gap pointed out
+by S. Carnahan. The theorem can also be derived from Bantay’s formula for the Frobenius-Schur
+indicator and the fact that the theorem holds for abelian intertwining algebras associated with
+positive definite, even lattices.
+    An explicit construction of the 3-cocycle (F, Ω) in the lattice case is described in [DL1],
+Theorem 12.24. Since every discriminant form can be realised as dual quotient of a positive
+definite, even lattice this also covers the general case.
+    As an application we obtain
+
+Theorem 4.2
+Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-
+type with group-like fusion and fusion group D. Suppose that the irreducible V -modules W α ,
+α ∈ D \ {0} have positive conformal weights. Let H be an isotropic subgroup of D with respect
+to q∆ . Then                                     M
+                                        WH =         Wγ
+                                                  γ∈H
+
+admits the structure of a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra
+of CFT-type extending the vertex operator algebra structure on V . If H = H ⊥ then W H is
+holomorphic.
+Proof: Suppose q∆ |H = qΩ |H = 0 mod 1. Then (F |H , Ω|H ) is cohomologous to the trivial 3-
+             3
+cocycle in Hab (H, C∗ ). Hence the abelian intertwining algebra W H admits the structure of a
+vertex operator algebra upon rescaling of the intertwining operators. The irreducible modules of
+W H are given by                                 M
+                                      W H,γ =          Wα
+                                                 α∈γ+H
+
+                        ⊥
+where γ ranges over H /H (see. [Y], Theorems 3.2 and 3.3).                                         
+
+
+5    Orbifolds
+Let G = hgi be a finite, cyclic group of order n acting on a holomorphic vertex operator algebra
+V . We show that the fixed-point subalgebra V G has group-like fusion and that the fusion group
+is a central extension of Zn by Zn whose isomorphism type is fixed by the conformal weight of
+the twisted module V (g). We also determine the S-matrix and describe the level of the trace
+functions. If the twisted modules V (g j ) have positive conformal weights for j 6= 0 then the direct
+sum of the irreducible V G -modules is an abelian intertwining algebra and the restriction of the
+sum to an isotropic subgroup with respect to the conformal weights is a vertex operator algebra
+extending V G . Our approach is inspired by Miyamoto’s theory of Z3 -orbifolds [M2].
+   Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type
+and G = hgi a finite, cyclic group of order n acting by automorphisms on V . Then we have (see.
+[CM], [M3])
+
+Theorem 5.1
+The fixed-point subalgebra V G is a simple, rational, C2 -cofinite, self-contragredient vertex op-
+erator algebra of CFT-type. Every irreducible V G -module is isomorphic to a V G -submodule of
+the irreducible g i -twisted V -module V (g i ) for some i.
+
+
+                                                 11
+    Recall that for each h ∈ G there is a representation φh : G → AutC (V (h)) of G on the vector
+space V (h) such that φh (k)YV (h) (v, z)φh (k)−1 = YV (h) (kv, z) for all k ∈ G and v ∈ V and these
+representations are unique up to multiplication by an n-th root of unity. If h is the identity we
+can and will assume that φh (k) = k for all k ∈ G. We will often write φi for φgi . We denote the
+eigenspace of φi (g) in V (g i ) with eigenvalue e(j/n) = e2πij/n by W (i,j) , i.e.
+
+                              W (i,j) = {v ∈ V (g i ) | φi (g)v = e(j/n)v} .
+
+The twisted trace functions T (v, i, j, τ ) transform under S as
+
+                      T (v, i, j, Sτ ) = T (v, i, j, −1/τ ) = τ wt[v] λi,j T (v, j, −i, τ )
+
+where the λi,j = σ(i, j, S) are complex numbers depending only on i, j.
+  Combining Theorem 5.1 with Theorem 2 of [MT] we obtain
+
+Theorem 5.2
+The fixed-point subalgebra V G has exactly n2 distinct irreducible modules up to isomorphism,
+the eigenspaces W (i,j) .
+                                                            0
+   We describe the contragredient module W (i,j) of W (i,j) .
+
+Proposition 5.3
+We have
+                                                  0
+                                          W (i,j) ∼
+                                                  = W (−i,α(i)−j)
+for some function α : Zn → Zn satisfying α(i) = α(−i) and α(0) = 0.
+Proof: Let W be an irreducible twisted or untwisted V -module and let φW : G → AutC (W )
+denote the action of G on the vector space W such that
+
+                                 YW (gv, z) = φW (g)YW (v, z)φW (g)−1
+
+for all g ∈ G. The definition of the contragredient module implies
+
+                                YW 0 (gv, z) = φ0W (g)−1 YW 0 (v, z)φ0W (g)
+
+where φ0W : G → AutC (W 0 ) denotes the graded dual representation of φW . Hence by uniqueness
+the representation φW 0 is proportional to the inverse of φ0W . From V (g i )0 ∼
+                                                                               = V (g −i ) we obtain
+                                               0
+                                                 ∼
+                                    M              M
+                                        W (i,j) =      W (−i,j)
+                                       j∈Zn              j∈Zn
+
+               0            0
+so that W (i,j) ∼
+                                                                               −1
+                 = W (−i,j ) for some j 0 ∈ Zn . Write φ−i = e(α(i)/n)φ0i         for some α(i) ∈ Zn .
+                  (i,j)         i
+The subspace W          of V (g ) is the eigenspace of φi (g) with eigenvalue e(j/n). The subspace
+       0          0
+W (i,j) ∼= W (−i,j ) of V (g i )0 ∼
+                                  = V (g −i ) is the eigenspace of φ0i (g) = e(α(i)/n)φ−1
+                                                                                        −i (g) with the
+same eigenvalue e(j/n). Hence e(j/n) = e(α(i)/n)e(−j 0 /n) so that
+                                                 0
+                                         W (i,j) ∼
+                                                 = W (−i,α(i)−j) .
+
+Now W 00 ∼ = W implies j = α(−i) − (α(i) − j) and α(i) = α(−i). With φ0 (g) = g we have
+W (0,0) = V G so that α(0) = 0.                                                      
+   We determine the fusion algebra V(V G ) of V G .
+
+                                                       12
+Proposition 5.4
+The S-matrix of V G is given by
+                                                        1
+                                       S(i,j),(k,l) =     e(−(il + jk)/n)λi,k .
+                                                        n
+Proof: We have
+                               T (v, i, j, τ ) = trV (gi ) o(v)φi (g j )q L0 −c/24
+                        X                                         X
+                      =   trW (i,k) o(v)e(jk/n)q L0 −c/24 =             e(jk/n)TW (i,k) (v, τ )
+                        k∈Zn                                         k∈Zn
+
+so that
+                                                        1 X
+                                  TW (i,j) (v, τ ) =        e(−lj/n)T (v, i, l, τ )
+                                                        n
+                                                          l∈Zn
+
+and
+                                         1 X
+                      TW (i,j) (v, Sτ ) =       e(−jk/n)T (v, i, k, Sτ )
+                                         n
+                                           k∈Zn
+                                         1 X
+                                       =        e(−jk/n)τ wt[v] λi,k T (v, k, −i, τ )
+                                         n
+                                           k∈Zn
+                                         1 X
+                                       =         e(−(jk + il)/n)τ wt[v] λi,k TW (k,l) (v, τ )
+                                         n
+                                              k,l∈Zn
+
+by twisted modular invariance.                                                                    
+
+Proposition 5.5
+The constants λi,j satisfy
+                                                       λi,j = λj,i
+                                                λi,j λi,−j = e(iα(j)/n)
+                                                       λ0,i = 1
+for all i, j ∈ Zn .
+Proof: The first equation follows from the symmetry of the S-matrix. S 2 is a permutation matrix
+sending the index (i, j) to the index of the contragredient module (−i, −j + α(i)), i.e.
+                                        (S 2 )(i,j),(l,m) = δi,−l δj,−m+α(i) .
+By the previous proposition we have
+                                  X
+              (S 2 )(i,j),(l,m) =   S(i,j),(a,b) S(a,b),(l,m)
+                                       a,b∈Zn
+                                       1 X
+                                   =       e(−(ib + ja + am + bl)/n)λi,a λa,l
+                                       n2
+                                            a,b∈Zn
+                                      1 X                              X
+                                   = 2        e(−a(j + m)/n)λi,a λa,l      e(−b(i + l)/n)
+                                     n
+                                         a∈Zn                         b∈Zn
+                                           1 X
+                                   = δi,−l       e(−a(j + m)/n)λi,a λa,l
+                                           n
+                                                a∈Zn
+
+
+
+                                                            13
+so that
+                                 1 X
+                                     e(−a(j + m)/n)λi,a λa,−i = δj,α(i)−m
+                                 n
+                                     a∈Zn
+
+and
+                                  1 X
+                                      e(−ab/n)λi,a λa,−i = δb−m,α(i)−m .
+                                  n
+                                      a∈Zn
+
+Multiplying with e(db/n) and summing over b gives the second equation of the proposition. This
+equation implies λ20,i = 1. In order to prove the last equation we show that λ0,i ∈ R≥0 . We have
+T (1, 0, j, −1/τ ) = λ0,j T (1, j, 0, τ ) so that
+          ∞
+          X                                                      X
+                e((−1/τ )(k − c/24)) trVk g j = λ0,j                        e((k − c/24)τ ) dim(V (g j )k )
+          k=0                                             k∈ρj +(1/n)Z≥0
+
+
+where ρj ∈ Q is the conformal weight of V (g j ) and c ∈ Q the central charge of V . Specialising
+to τ = it with t ∈ R>0 we obtain
+                  ∞
+           1 X −2πk/t                                            X
+               e      trVk g j = e2πc(t−1/t)/24                             e−2πkt dim(V (g j )k ) ∈ R≥0 .
+          λ0,j
+                 k=0                                      k∈ρj +(1/n)Z≥0
+
+
+The limit of the left hand side for t → 0 exists and is 1/λ0,j because V is of CFT-type. Hence
+λ0,j is a non-negative real number.                                                         
+
+Proposition 5.6
+The irreducible V G -modules W (i,j) are simple currents.
+
+Proof: As before let (i, j)0 denote the index of the contragredient module of W (i,j) . Then
+
+          S(i,j),(k,l) S(i,j)0 ,(k,l) = S(i,j),(k,l) S(−i,α(i)−j),(k,l)
+                                        1                          1
+                                      = e(−(kj + il)/n)λi,k e(−(k(α(i) − j) + (−i)l)/n)λ−i,k
+                                        n                          n
+                                         1                              1
+                                      = 2 e(−kα(i)/n)λi,k λ−i,k = 2
+                                        n                               n
+by Proposition 5.5. We compute the fusion coefficients with the Verlinde formula
+
+                (l,k)
+                              X S(i,j),(a,b) S(i,j)0 ,(a,b) S(a,b),(l,k)0
+           N(i,j),(i,j)0 =
+                                             S(0,0),(a,b)
+                             a,b∈Zn
+                             1 X S(a,b),(l,k)0   1 X S(a,b),(−l,α(l)−k)
+                        =      2
+                                               = 2
+                             n   S(0,0),(a,b)   n       S(0,0),(a,b)
+                                 a,b∈Zn                        a,b∈Zn
+
+                             1 X e(−((−l)b + a(α(l) − k))/n)λa,−l
+                        =
+                             n2                λ0,a
+                                 a,b∈Zn
+                          1 X                       X
+                        = 2   e(a(k − α(l))/n)λa,−l   e(lb/n)
+                         n
+                                 a∈Zn                             b∈Zn
+
+                                 1 X                                        1 X
+                        = δl,0              e(a(k − α(0))/n)λa,0 = δl,0         e(ak/n) = δl,0 δk,0 .
+                                 n                                          n
+                                     a∈Zn                                     a∈Zn
+
+
+
+                                                          14
+This means                                                 0
+                                         W (i,j)  W (i,j) ∼
+                                                           = W (0,0)
+for all i, j ∈ Zn . By Corollary 1 in [LY] this implies that all W (i,j) are simple currents.   
+                                     G
+    Hence the fusion algebra of V is the group algebra C[D] of a finite abelian group D of order
+n2 . Propositions 5.4 and 5.5 show
+                                                                  1
+                                   S(0,0),(0,0) = S(0,0),(i,j) = p     .
+                                                                   |D|
+
+Since the positivity assumption in the results of Section 3 only enters through Proposition 3.2
+this implies that all results of Section 3 hold for V G without the assumption on the conformal
+weights. In particular the reduction of the conformal weights modulo 1 defines a quadratic form
+q∆ on D whose associated bilinear form b∆ is non-degenerate.
+
+Proposition 5.7
+The fusion product takes the form
+
+                                  W (i,j)  W (k,l) ∼
+                                                    = W (i+k,j+l+c(i,k))
+
+for some symmetric, normalised 2-cocycle c : Zn × Zn → Zn satisfying
+                                                                 λi,a λk,a
+                                         e(−ac(i, k)/n) =
+                                                                  λi+k,a
+
+for all i, k, a ∈ Zn .
+Proof: Let W (i,j)  W (k,l) ∼
+                             = W (s,t) . Then
+                                                                 1
+                                   S(i,j),(a,b) S(k,l),(a,b) =     S(s,t),(a,b)
+                                                                 n
+for all a, b ∈ Zn as shown in the proof of Proposition 3.3. This implies
+
+                     λi,a λk,a /λs,a = e(−(sb + ta)/n)e((ib + ja)/n)e((kb + la)/n) .
+
+Taking a = 0 we obtain s = i + k mod n because λi,0 = 1. For b = 0 we get
+
+                                  λi,a λk,a /λi+k,a = e((j + l − t)a/n) .
+
+This shows that t − j − l depends only on i and k and we define c(i, k) = t − j − l. The associa-
+tivity of the fusion algebra V(V G ) implies that c : Zn × Zn → Zn is a 2-cocycle. This cocycle is
+symmetric since V(V G ) is commutative and normalised because λ0,1 = 1.                         
+
+    The 2-cocycle c is related to the map α by
+
+                                      α(i) + c(i, −i) = 0 mod n .
+
+    The maps Zn → D, j 7→ (0, j) and D → Zn , (i, j) 7→ i give an exact sequence
+
+                                         0 → Zn → D → Zn → 0 ,
+
+
+
+
+                                                      15
+i.e. D is a central extension of Zn by Zn . This extension is determined up to isomorphism by
+the cohomology class of the 2-cocycle c in H 2 (Zn , Zn ). The group H 2 (Zn , Zn ) is isomorphic to
+Zn and the 2-cocycle cd corresponding to d in Zn is represented by
+                                              (
+                                                0 if in + jn < n
+                                  cd (i, j) =
+                                                d if in + jn ≥ n
+
+where in denotes the representative of i in {0, . . . , n − 1}. Since c is normalised its cohomology
+class d can be determined by
+
+                         d = c(1, 1) + c(1, 2) + . . . + c(1, n − 1)    mod n .
+
+   We write ρi for the conformal weight ρ(V (g i )) of the irreducible g i -twisted V -module V (g i ).
+
+Proposition 5.8
+We can choose the representation φi of G on V (g i ) such that
+
+                                φi (g (i,n) ) = e (i/(i, n))−1 (L0 − ρi )
+                                                                            
+
+
+where (i/(i, n))−1 denotes the inverse of i/(i, n) modulo n/(i, n).
+Proof: First we consider the case (i, n) = 1. The module W = V (g i ) has L0 -decomposition
+                                              M
+                                        W =     Wρi +j/n .
+                                                j∈Z
+
+For k ∈ Zn define                                M
+                                      Wk =               Wρi +j/n .
+                                                j∈Z
+                                             j=k mod n
+
+Let v ∈ V be a homogeneous eigenvector of g with eigenvalue e(r/n), i.e. gv = e(r/n)v. Then
+by the definition of g i -twisted modules the modes vt of YW (v, z) vanish unless t ∈ −ir/n + Z and
+increase the L0 -eigenvalue by wt(v) − (t + 1) ∈ ir/n + Z. Hence vt Wk ⊂ Wk+ir . Define the map
+
+                                          ξ(g j ) = e(i−1 jL0 )
+
+where i−1 denotes the inverse of i modulo n. Then for homogeneous w ∈ W and t ∈ −ir/n + Z
+we have (g j v)t w = e(jr/n)vt w and
+
+          ξ(g j )vt ξ(g j )−1 w = e(i−1 jL0 )vt e(−i−1 jL0 )w = e(i−1 jL0 )vt we(−i−1 j wt(w))
+                            = e(i−1 j(wt(w) + ir/n))vt we(−i−1 j wt(w)) = e(jr/n)vt w
+
+so that
+                              ξ(g j )YW (v, z)ξ(g j )−1 w = YW (g j v, z)w .
+The same relation holds for
+                                     φ(g j ) = e(i−1 j(L0 − ρi )) .
+The shift by ρi implies that φ defines a group homomorphism φ : G → AutC (W ). Hence by
+uniqueness φ is up to a constant equal to φi or put differently we can choose φi as φ. This
+finishes the proof for (i, n) = 1. The general case follows by replacing g with g (i,n) . 
+
+
+                                                   16
+Proposition 5.9
+Choose the representation φi of G on V (g i ) such that
+
+                               φi (g (i,n) ) = e((i/(i, n))−1 (L0 − ρi )) .
+
+Then the irreducible V G -modules W (i,j) have conformal weights
+
+                                  ρ(W (i,j) ) = ρi + ij/n      mod 1
+
+and the function α satisfies
+                                         iα(i) = 0      mod n .
+Proof: The first statement is easy to see. For the second statement about the map α observe
+that ρi = ρ−i .                                                                          
+   If we choose the maps φi as in the proposition then the quadratic form q∆ on D is given by
+
+                                  q∆ ((i, j)) = ρi + ij/n      mod 1
+
+and
+                                                   il + jk (i + k)c(i, k)
+              b∆ ((i, j), (k, l)) = ρi+k − ρi − ρk +       +                  mod 1 .
+                                                      n          n
+We will use this choice in the proofs of the next 3 results.
+
+Proposition 5.10
+The cohomology class of the central extension defined by the 2-cocycle c is given by
+
+                                        d = 2n2 ρ1      mod n .
+
+Proof: We have q∆ ((i, j)) = ρi + ij/n mod 1 so that
+
+                 λi,i = ne(2ij/n)S(i,j),(i,j) = e(2ij/n)e(−2q∆ ((i, j))) = e(−2ρi )
+
+by Proposition 5.4 and Theorem 3.4. It follows that
+
+              e(d/n) = e((c(1, 1) + c(1, 2) + . . . + c(1, n − 1))/n)
+                         λ2,1      λ3,1               λn,1        λn,1
+                     =                     · ... ·             = n = λ−n
+                                                                       1,1 = e(2nρ1 )
+                       λ1,1 λ1,1 λ1,1 λ2,1         λ1,1 λn−1,1    λ1,1
+
+because λn,1 = λ0,1 = 1.                                                                    
+   Since D has order n2 the bilinear form b∆ takes its values in (1/n2 )Z/Z and the associated
+quadratic form q∆ in (1/2n2 )Z/Z. We show that the values of q∆ actually lie in (1/n2 )Z/Z.
+
+Theorem 5.11
+The unique irreducible g-twisted V -module V (g) has conformal weight
+
+                                             ρ1 ∈ (1/n2 )Z
+
+and more generally V (g i ) has conformal weight ρi ∈ ((n, i)2 /n2 )Z.
+
+
+
+
+                                                   17
+Proof: It is sufficient to prove the statement for i = 1. We have
+
+                        n2 ρ1 = n2 q∆ ((1, j)) = q∆ (n(1, j)) = q∆ ((0, k))      mod 1
+
+for some k ∈ Zn . But this last value is 0 mod 1. This proves the theorem.                         
+    This result generalises Theorem 1.6 (i) in [DLM]. The value of ρ1 determines the group
+structure of D. We will see that it also determines the quadratic form q∆ up to isomorphism.
+    We define the type t ∈ Zn of g by
+
+                                               t = n 2 ρ1      mod n .
+
+Then d = 2t mod n. Let N be the smallest positive multiple of n such that N ρ1 = 0 mod 1,
+i.e. N = n2 /(t, n). Then N is the level of q∆ .
+
+Proposition 5.12
+The conformal weights ρi satisfy
+
+                                                   i2 t           (i, n)
+                                            ρi =           mod           .
+                                                   n2               n
+Proof: We have
+
+                  i2 ρ1 = i2 q∆ ((1, 0)) = q∆ (i(1, 0)) = q∆ ((i, c(1, 1) + . . . + c(1, i − 1))
+                                 i(c(1, 1) + . . . + c(1, i − 1))
+                        = ρi +
+                                                 n
+so that
+                                                                  (i, n)
+                                            i2 ρ1 = ρi      mod          .
+                                                                    n
+On the other hand i2 ρ1 = i2 t/n2 mod (i, n)/n. This proves the proposition.                       
+  The 2-cocycle c is cohomologous to cd with d = 2t mod n. Changing the representations φi
+amounts to shifting c by a coboundary.
+  Recall that in denotes the representative of i ∈ Zn in {0, . . . , n − 1}.
+
+Theorem 5.13
+Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type and
+G = hgi a finite, cyclic group of automorphisms of V of order n. Suppose g has type t mod n
+and let d = 2t mod n. Then we can define the maps φi such that
+  i) W (i,j)  W (k,l) ∼
+                       = W (i+k,j+l+cd (i,k))
+                                                          ij  i2 tn
+ ii) W (i,j) has conformal weight q∆ ((i, j)) =              + n 2 mod 1
+                                                          n    n
+             0
+iii) W (i,j) ∼
+             = W (−i,−j−cd (i,−i))
+                   1                      1
+iv) S(i,j),(k,l) =   e(−(il + jk)/n)λi,k = e(−(il + jk)/n)e(−2tn in kn /n2 ),
+                   n                      n
+                                2
+     i.e. λi,k = e(−2tn in kn /n )
+for i, j, k, l ∈ Zn .
+
+
+                                                          18
+Proof: We prove the statement for t = 0 mod n. The general case is similar. Then ρi = 0
+mod (i, n)/n. This implies that we can choose the representations φi of G on V (g i ) such that
+
+                                 φi (g (i,n) ) = e (i/(i, n))−1 L0
+                                                                   
+
+(see. the proof of Proposition 5.8). Then
+                                                               ij
+                                 q∆ ((i, j)) = ρ(W (i,j) ) =        mod 1
+                                                               n
+and
+                     λi,i = ne(2ij/n)S(i,j),(i,j) = e(2ij/n)e(−2q∆ ((i, j))) = 1
+(see. the proof of Proposition 5.10). The equation
+                                       λi,a λk,a
+                                                 = e(−ac(i, k)/n)
+                                        λi+k,a
+
+in Proposition 5.7 implies that the λi,j are n-th roots of unity. We define a map ϕ : Zn → Zn by
+
+                                           λ1,i = e(−ϕ(i)/n) .
+
+In particular ϕ(0) = ϕ(1) = 0 mod n. Then
+
+                                   c(i, k) = ϕ(i) + ϕ(k) − ϕ(i + k) ,
+
+i.e. c is a 2-coboundary arising from ϕ. We show that iϕ(i) = 0 mod n. The above equation
+implies
+                         λi+1,j = e(−ϕ(j)/n)e(j(ϕ(i) − ϕ(i + 1))/n)λi,j
+so that by induction
+                                     λi,j = e(−(iϕ(j) + jϕ(i))/n) .
+Hence λi,j = λji,1 λij,1 . Define ξi = λi1,i = e(−iϕ(i)/n). Then ξi2 = λi,i = 1 so that ξi = ±1. Now
+
+              λi,k = ne((il + jk)/n)S(i,j),(k,l) = e((il + jk)/n)e(−b∆ ((i, j), (k, l)))
+                   = e(−(i + k)c(i, k)/n) = λi,i+k λk,i+k /λi+k,i+k = λi,i+k λk,i+k
+
+implies ξi ξj = ξi+j so that ξi = 1 for all i because ξ1 = λ1,1 = 1. We define representations
+φ̃i = e(ϕ(i)/n)φi and the corresponding eigenspaces
+
+                       f (i,j) = {v ∈ V (g i ) | φ̃i (g)v = e(j/n)v} = W (i,j−ϕ(i)) .
+                       W
+
+Then
+
+            W         f (k,l) = W (i,j−ϕ(i)  W (k,l−ϕ(k)) ∼
+            f (i,j)  W                                    = W (i+k,j+l+c(i,k)−ϕ(i)−ϕ(k))
+                               = W (i+k,j+l−ϕ(i+k)) = W
+                                                      f (i+k,j+l)
+
+and
+                         f (i,j) ) = ρ(W (i,j−ϕ(i)) ) =   i(j − ϕ(i))   ij
+                       ρ(W                                            =      mod 1
+                                                               n        n
+because iϕ(i) = 0 mod n. Furthermore
+
+            f (i,j)0 = W (i,j−ϕ(i)) ∼
+            W                       = W (−i,α(i)−j+ϕ(i)) = W (−i,−j−ϕ(−i)) = W
+                                                                             f (−i,−j)0
+
+
+                                                    19
+because α(i) = −c(i, −i) = −ϕ(i) − ϕ(−i) mod n. Finally
+                                              1                                      1
+   S̃(i,j),(k,l) = S(i,j−ϕ(i)),(k,l−ϕ(k)) =     e(−b∆ ((i, j − ϕ(i), (k, l − ϕ(k))) = e(−(il + jk)/n) .
+                                              n                                      n
+This finishes the proof.                                                                                  
+    We emphasise that the maps φi chosen in the theorem are not necessarily the same as in
+Proposition 5.8.
+    The fusion group D is given as a set by D = Zn × Zn with multiplication (i, j) + (k, l) =
+(i + k, j + l + cd (i, k)). This group is isomorphic to the group Zn2 /(n,d) × Z(n,d) .
+
+Proposition 5.14
+                form D is isomorphic to the discriminant form of the even lattice with Gram
+The discriminant
+        −2tn n
+matrix    n 0 .
+
+    For homogeneous v ∈ V G the functions TW (i,j) (v, τ ) transform under Zhu’s representation
+ρV G . Up to a character this representation is the Weil representation ρD . Since V is holomorphic
+the central charge c of V is a positive integer multiple of 8. In particular c is even so that the
+Weil representation ρD is a representation of SL2 (Z) and
+
+                                         ρV G (M ) = χc (M )ρD (M )
+
+for all M ∈ SL2 (Z). The character χc is defined by
+
+                            χc (S) = e(c/8) = 1 and χc (T ) = e(−c/24) .
+
+The Weil representation is trivial on Γ(N ) where N is the level of D so that we obtain
+
+Theorem 5.15
+Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type and
+central charge c. Let G = hgi be a finite, cyclic group of automorphisms of V of order n. Suppose
+the fusion group D of V G has level N under q∆ . Then the trace functions TW (i,j) (v, τ ) and the
+twisted traces T (v, i, j, τ ) are modular forms of weight wt[v] for a congruence subgroup of SL2 (Z)
+of level N if 24|c and level lcm(3, N ) otherwise.
+This result generalises Theorem 1.6 (ii) in [DLM].
+   Combining our knowledge of the fusion algebra of V G with the results about abelian inter-
+twining algebras we can construct new holomorphic vertex operator algebras.
+
+Theorem 5.16
+Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type and
+central charge c. Let G = hgi be a finite, cyclic group of automorphisms of V of order n. Suppose
+the modules W (i,j) , (i, j) 6= (0, 0) of V G have positive conformal weights. Then the direct sum
+                                             M              M
+                                       W =        W (i,j) =     Wγ
+                                               i,j∈Zn          γ∈D
+
+has the structure of an abelian intertwining algebra extending the vertex operator algebra struc-
+ture of V G with associated discriminant form (D, −q∆ ). Let H be an isotropic subgroup of D.
+Then                                             M
+                                         WH =        Wγ
+                                                        γ∈H
+
+
+                                                        20
+admits the structure of a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra
+of CFT-type and central charge c extending the vertex operator algebra structure of V G . If
+H = H ⊥ then W H is holomorphic.
+    We make some comments on the theorem.
+    We call W H the orbifold of V with respect to G and H and denote it by V orb(G,H) . Any
+isotropic subgroup H of D of order n satisfies H = H ⊥ .
+    If g is of type t 6= 0 mod n then W H can already be obtained from some lower order auto-
+morphism with t = 0 mod n.
+    The case when g is of type t = 0 mod n is particularly nice. Then it is possible to choose
+the representations φi such that
+
+ i) W (i,j)  W (k,l) ∼
+                      = W (i+k,j+l)
+ ii) W (i,j) has conformal weight q∆ ((i, j)) = ij/n mod 1
+           0
+iii) W (i,j) ∼
+             = W (−i,−j)
+                     1
+iv) S(i,j),(k,l) =     e(−(jk + il)/n), i.e. σ(i, k, S) = λi,k = 1
+                     n
+ v) T(i,j),(k,l) = e(ij/n − c/24)δ(i,j),(k,l) , i.e. σ(i, k, T ) = e(−c/24)
+for i, j, k, l ∈ Zn . This means that the fusion algebra of V G is the group algebra of the abelian
+group Zn × Zn with quadratic form
+                                                         ij
+                                         q∆ ((i, j)) =          mod 1 .
+                                                         n
+The direct sum of irreducible V G -modules
+                                                    M
+                                            W =               W (i,j)
+                                                   i,j∈Zn
+
+has the structure of an abelian intertwining algebra and the sum
+                                               M
+                                       WH =        W (i,0)
+                                                    i∈Zn
+
+over the maximal isotropic subgroup H = {(i, 0) | i ∈ Zn } is a simple, rational, C2 -cofinite,
+holomorphic vertex operator algebra of CFT-type which extends the vertex operator algebra
+structure on V G . In this case we simply write V orb(G) for the orbifold W H .
+    We can define an automorphism k of V orb(G) of order n by setting kv = e(i/n)v for v ∈ W (i,0) .
+Let K be the cyclic group generated by k. Then (V orb(G) )K = WL       (0,0)
+                                                                             = V G and the twisted
+             orb(G)                    j                 orb(G) j
+modules of V         corresponding to k are given by V         (k ) = i∈Zn W (i,j) . Hence
+                                                         M
+                                   (V orb(G) )orb(K) =           W (0,j) = V ,
+                                                         j∈Zn
+
+i.e. there is an inverse orbifold which gives back V .
+
+
+
+
+                                                     21
+6    Schellekens’ list
+In this section we show that Schellekens’ classification of V1 -structures of meromorphic conformal
+field theories of central charge 24 [S] is a rigorous theorem on vertex operator algebras.
+    Let g be a finite-dimensional simple Lie algebra over C and h a Cartan subalgebra of g. We
+fix a systemPΦ+ of positive roots. Let θ be the corresponding highest root and ρ the Weyl vector,
+i.e. ρ = 21 α∈Φ+ α. We normalise the non-degenerate, invariant, symmetric bilinear form on
+g such that (θ, θ) = 2. This form is related to the Killing form ( , )K on g by ( , ) = 2h1∨ ( , )K
+where h∨ is the dual Coxeter number of g (see. [K], section 6). Note that dim(g) > (h∨ /2)2 .
+The affine Lie algebra ĝ associated to g is defined as
+
+                                     ĝ = g ⊗ C[t, t−1 ] ⊕ CK
+
+where K is central and
+
+                          [a(m), b(n)] = [a, b](m + n) + mδm+n (a, b)K
+
+with a(m) = a ⊗ tm . Define ĝ+ = g ⊗ tC[t], ĝ− = g ⊗ t−1 C[t−1 ] and identify g with g ⊗ 1. Then
+
+                                     ĝ = ĝ+ ⊕ ĝ− ⊕ g ⊕ CK .
+
+Let V be a g-module and k ∈ C. We can extend the action of g to an action of ĝ+ ⊕ g ⊕ CK by
+letting ĝ+ act trivially and K as k Id. Then we form the induced ĝ-module
+
+                                   V̂k = U (ĝ) ⊗U (ĝ+ ⊕g⊕CK) V .
+
+Applied to an irreducible highest-weight module L(λ) of g we obtain the ĝ-module L̂(λ)k which
+we denote by Mk,λ . If k 6= −h∨ then Mk,0 is a vertex operator algebra of central charge
+
+                                             k dim(g)
+                                                      .
+                                              k + h∨
+The graded pieces of Mk,0 are g-modules, and the lowest few are
+
+                                Mk,0 = C ⊕ g ⊕ (g ⊕ ∧2 (g)) ⊕ . . .
+
+Let Jk,λ be the maximal proper ĝ-submodule of Mk,λ . Then the quotient Lk,λ = Mk,λ /Jk,λ is
+an irreducible ĝ-module. Suppose k is a positive integer. Then Jk,0 is generated by eθ (−1)k+1 1
+where eθ is any non-zero element in the root space gθ of g. By the PBW theorem the lowest
+graded piece of Jk,0 has L0 -degree k + 1 and is given by U (g)eθ (−1)k+1 1. Since (Jk,0 )k+1 is a
+finite-dimensional g-module with highest weight vector eθ (−1)k+1 1 of weight (k + 1)θ it follows
+that
+                                    (Jk,0 )k+1 = L((k + 1)θ)
+as a g-module. Furthermore Lk,0 is a rational vertex operator algebra whose irreducible modules
+are the spaces Lk,λ where λ ∈ h∗ ranges over the integrable weights satisfying (λ, θ) ≤ k ([FZ],
+Theorem 3.1.3). The irreducible Lk,0 -module Lk,λ has conformal weight
+
+                                            (λ, λ + 2ρ)
+                                             2(k + h∨ )
+
+([K], Corollary 12.8) and its piece of lowest degree is an irreducible g-module isomorphic to L(λ)
+because it contains a highest weight vector of weight λ.
+
+
+                                                 22
+     Let V be a simple, rational, C2 -cofinite, self-contragredient vertex operator algebra of CFT-
+type. Then V carries a unique symmetric, invariant, bilinear form h , i satisfying h1, 1i = −1
+where 1 denotes the vacuum of V and the subspace V1 of L0 -degree 1 is a Lie algebra under
+[a, b] = a0 b. The bilinear form h , i is non-degenerate on V and on V1 .
+     Now we assume in addition that V is holomorphic and of central charge 24. Then V1 is either
+trivial or abelian of dimension 24 or semisimple (see. [S] and [DM2]). In the second case V is
+isomorphic to the vertex algebra of the Leech lattice. We consider the third case where V1 is a
+semisimple Lie algebra g. Then the restriction of h , i to a simple ideal gi of g satisfies
+
+                                                 h , i = ki ( , )
+
+where ( , ) is the normalised bilinear form on gi and ki a positive integer [DM3]. We indicate
+these integers by writing
+                                     g = g1,k1 ⊕ . . . ⊕ gn,kn .
+We choose a Cartan subalgebra h of g and decompose h accordingly as
+
+                                        h = h1,k1 ⊕ . . . ⊕ hn,kn .
+
+The map a(m) 7→ am defines a representation of ĝi,ki on V of level ki . The vertex operator
+subalgebra of V generated by V1 is isomorphic to
+
+                                              Lk1 ,0 ⊗ . . . ⊗ Lkn ,0
+
+and the Virasoro elements of both vertex operator algebras coincide. Since Lk1 ,0 ⊗ . . . ⊗ Lkn ,0
+is rational and the L0 -eigenspaces of V are finite-dimensional, V decomposes into finitely many
+irreducible Lk1 ,0 ⊗ . . . ⊗ Lkn ,0 -modules
+                                      M
+                             V =            m(λ1 ,...,λn ) Lk1 ,λ1 ⊗ . . . ⊗ Lkn ,λn .
+                              (λ1 ,...,λn )
+
+The sum extends over the integrable weights λi of gi,ki satisfying (λi , θi ) ≤ ki where θi is the
+highest root of gi,ki . The character chV : H × h → C defined by
+
+                                     chV (τ, z) = trV e2πiz q L0 −1
+
+is holomorphic on H × h and transforms as a Jacobi form of weight 0 and index 1 (see. [G],
+section 2, [M1] and [KM], Theorem 2). In particular it satisfies
+                                                               
+                           aτ + b    z                 hz, zi c
+                     χV           ,          = exp 2πi              χV (τ, z)
+                           cτ + d cτ + d                 2 cτ + d
+             
+for all ac db ∈ SL2 (Z). A finite-dimensional g-module M decomposes into weight spaces and we
+define for z ∈ h the function                    X
+                                       j
+                                     SM  (z) =       mµ µ(z)j
+                                                     µ∈Π(M )
+                                                                                       0
+where Π(M ) denotes the set of weights of M and mµ the multiplicity of µ. For example SM (z) =
+dim(M ).
+
+Theorem 6.1
+We have
+                                                  1
+                                 SV21 (z) =         (dim(V1 ) − 24)hz, zi
+                                                 12
+
+                                                        23
+and for V2
+
+             SV02 (z) = 196884
+             SV22 (z) = 32808hz, zi − 2 dim(V1 )hz, zi
+             SV42 (z) = 240 SV41 (z) + 15264hz, zi2 − dim(V1 )hz, zi2
+             SV62 (z) = − 504 SV61 (z) + 900 SV41 (z)hz, zi + 11160hz, zi3 − 15 dim(V1 )hz, zi3
+             SV82 (z) = 480 SV81 (z) − 2352 SV61 (z)hz, zi + 2520 SV41 (z)hz, zi2 + 10920hz, zi4
+                        − 35 dim(V1 )hz, zi4
+             SV102 (z) = − 264 SV101 (z) + 2700 SV81 (z)hz, zi − 7560 SV61 (z)hz, zi2
+                                                                    315
+                         + 6300 SV41 (z)hz, zi3 + 13230hz, zi5 −         dim(V1 )hz, zi5
+                                                                     4
+and
+
+  48 SV142 (z) − 364 SV122 (z)hz, zi = −1152 SV141 (z)
+                + 288288 SV101 (z)hz, zi2 − 2162160 SV81 (z)hz, zi3 + 5045040 SV61 (z)hz, zi4
+                                  − 3783780 SV41 (z)hz, zi5 − 5405400hz, zi7 + 45045 dim(V1 )hz, zi7 .
+
+Proof: Let                                                    
+                                                 hz, zi
+                          P (τ, z) = exp −(2πi)2        E2 (τ ) ∆(τ ) chV (τ, z)
+                                                  24
+where
+                                                         ∞
+                                                         Y
+                                           ∆(τ ) = q          (1 − q m )24
+                                                       m=1
+
+is Dedekind’s ∆-function and
+                                                              ∞
+                                                              X
+                                         E2 (τ ) = 1 − 24           σ(m)q m
+                                                              m=1
+
+the Eisenstein series of weight 2. Since ∆ is a modular form of weight 12 and E2 transforms as
+                                     
+                               aτ + b                          12
+                          E2             = E2 (τ )(cτ + d)2 +      c(cτ + d)
+                               cτ + d                         2πi
+         
+for ac db ∈ SL2 (Z) we have
+                                                
+                                 aτ + b     z
+                             P          ,           = (cτ + d)12 P (τ, z) .
+                                 cτ + d cτ + d
+
+This implies that the m-th coefficient in the Taylor expansion of P in z is a modular form for
+SL2 (Z) of weight 12 + m. Using
+                                    X                     X
+                chV (τ, z) = q −1 +       mλ e2πiλ(z) + q      mλ e2πiλ(z) + . . .
+                                         λ∈Π(V1 )                     λ∈Π(V2 )
+                                         ∞                            ∞
+                                         X (2πi)m                     X (2πi)m
+                              = q −1 +                 SVm1 (z) + q                SVm2 (z) + . . .
+                                         m=0
+                                                m!                    m=0
+                                                                              m!
+
+
+
+                                                         24
+we find that the coefficient of degree 2 in the Taylor expansion of P (τ, z) is (2πi)2 times
+                                                 
+    hz, zi       1 2        hz, zi
+  −        +q       S (z) −        (dim(V1 ) − 48)
+     24          2 V1        24
+                                                                                     
+                  2   1 2            2              hz, zi                     63
+               +q      S (z) − 12SV1 (z) − dim(V2 )        + 2 dim(V1 )hz, zi − hz, zi + . . . .
+                      2 V2                           24                         2
+
+Since the space of modular forms for SL2 (Z) of weight 14 is spanned by
+
+                         E14 (τ ) = 1 − 24q − 196632q 2 − 38263776q 3 + . . .
+
+this implies
+                                        1 2       hz, zi
+                               hz, zi =  S (z) −         (dim(V1 ) − 48)
+                                        2 V1        24
+which gives the first equation in the theorem. The second equation is clear. Comparing the co-
+efficients at q 0 and q 2 we obtain the third equation of the theorem. Looking at higher orders in
+z and using the relations between the coefficients of modular forms we can derive the remaining
+relations.                                                                                      
+   The following result is well-known (see. [S], [DM2]).
+
+Corollary 6.2
+For each simple component gi,ki of g we have
+
+                                          h∨
+                                           i   dim(g) − 24
+                                             =             .
+                                          ki       24
+Proof: The first equation of Theorem 6.1 gives
+                                   1                       X
+                                     (dim(g) − 24)hz, zi =   µ(z)2
+                                  12
+                                                           µ∈Φ
+
+where Φ is the root system of g. Restricting z to zi ∈ hi and using
+                                   X
+                                        µi (zi )2 = 2h∨
+                                                      i (zi , zi )
+                                      µ∈Φi
+
+we obtain the assertion.                                                                           
+    Now we show how Theorem 6.1 and Corollary 6.2 can be used to classify the possible affine
+structures of V .
+Proposition 6.3
+The equation h∨
+              i /ki = (dim(g) − 24)/24 has 221 solutions.
+
+Proof: The equation gives the following inequality
+                           n                   n                                n
+                                                                              2 X
+                           X              1X ∨ 2        1       dim(g) − 24
+               dim(g) =     dim(gi,ki ) >       (hi ) =                               ki2 .
+                        i=1
+                                          4 i=1
+                                                        4           24          i=1
+      Pn
+Since i=1 ki2 ≥ 1 this implies dim(g) ≤ 2352. There is a finite set of semisimple Lie algebras
+satisfying this condition and a computer search yields from this set a list of 221 solutions. 
+
+
+                                                   25
+   Let V be as above with V1 given by one of the solutions
+
+                                          g = g1,k1 ⊕ . . . ⊕ gn,kn
+
+of h∨i /ki = (dim(g) − 24)/24. Let k = (k1 , . . . , kn ), λ = (λ1 , . . . , λn ) and Lk,λ = Lk1 ,λ1 ⊗ . . . ⊗
+Lkn ,λn . Then V decomposes as Lk,0 -module as
+                                               M
+                                       V =            mλ Lk,λ
+                                                    λ
+
+where λ ranges over the integrable weights of g whose components λi satisfy (λi , θi ) ≤ ki . Since
+V0 = C1 and V1 = g, the modules Lk,λ with λ 6= 0 that appear in the decomposition have
+conformal weight at least 2. Hence
+                                                 M
+                                 V2 = (Lk,0 )2 ⊕   mλ (Lk,λ )2
+                                                            λ
+
+where the sum extends over the weights λ such that Lk,λ has conformal weight exactly 2. The
+structure of (Lk,0 )2 as g-module is given by
+
+                                     (Lk,0 )2 = (Mk,0 )2 = g ⊕ ∧2 (g)
+
+if k ≥ 2 and
+                            (Lk,0 )2 = (Mk,0 )2 /(Jk,0 )2 = (g ⊕ ∧2 (g))/L(2θ)
+with θ = (θ1 , . . . , θn ) if k = 1. If Lk,λ has conformal weight 2 then
+
+                                             (Lk,λ )2 = L(λ) .
+
+Hence we can decompose the polynomials SVj 2 as
+                                                            X
+                                     SVj 2 = S(L
+                                              j
+                                                 k,0 )2
+                                                        +               j
+                                                                    mλ SL(λ) .
+                                                                λ
+
+Since the polynomials SVj 1 are also known we can write down the second set of equations in
+Theorem 6.1 explicitly. By equating coefficients we obtain a system of linear equations for the
+mλ which, by the existence of V , has a solution in the non-negative integers. We can define
+an equivalence relation on the weights of g by identifying weights which become equal after a
+permutation of isomorphic components   P of g. Then the linear system for the mλ gives a reduced
+system for the multiplicities m[λ] = µ∈[λ] mµ of the classes [λ]. This system still has a solution
+in Z≥0 .
+    We illustrate this discussion with an example. One of the solutions of the equation h∨       i /ki =
+                           8
+(dim(g) − 24)/24 is g = C2,1  A22,1 . We write the weights of C2 ∼
+                                                                 = so5 (C) as (s1 , s2 ) = s1 ω1 + s2 ω2
+where ω1 denotes the fundamental weight corresponding to the short root of C2 and ω2 the
+fundamental weight corresponding to the long root of C2 and similarly for A2 =           ∼ sl3 (C). The
+irreducible module L(µ) of C28 A22 with highest weight µ = ((0, 0)4 , (0, 1)4 , (0, 0)2 ) has dimension
+dim L(µ) = 14 · 54 · 12 = 625. It may be verified that the Lk,0 -module Lk,µ has conformal weight
+2. The other irreducible Lk,0 -modules Lk,λ of conformal weight 2 can be obtained by permuting
+the first 8 components of µ. In particular they all have dimension 625. Since dim(Lk,0 )2 = 4418
+the second equation of Theorem 6.1 becomes
+                                             X
+                                         625    mλ = 192466
+                                                λ
+
+
+                                                      26
+where the sum extends over the 84 = 840 permutations of the weight µ introduced above. This
+                                  
+
+equation has no solution in integers so that there is no holomorphic vertex operator algebra of
+central charge 24 with V1 isomorphic to C28 A22 .
+
+Theorem 6.4
+Let V be a simple, rational, C2 -cofinite, holomorphic vertex operator algebra of CFT-type and
+central charge 24. Then either V1 = 0 or dim(V1 ) = 24 and V is isomorphic to the lattice vertex
+operator algebra of the Leech lattice or V1 is one of 69 semisimple Lie algebras described in
+Table 1 of [S].
+
+Proof: If the Lie algebra V1 is non-abelian then it is one of the 221 solutions g of the condition
+h∨
+ i /ki = (dim(g) − 24)/24. For each of these cases we obtain from Theorem
+                                                                       L 6.1 a system of linear
+equations on the multiplicities mλ of the decomposition V2 = (Lk,0 )2 ⊕ Pλ mλ (Lk,λ )2 . We reduce
+the system by rewriting it as a system on the multiplicities m[λ] = µ∈[λ] mµ of equivalence
+classes as described above. These computations are done using the computer algebra system
+Magma.L For 69 of the Lie algebras g Schellekens [S] gives an explicit candidate decomposition
+V = λ mλ Lk (λ). We verified in these cases that the multiplicities satisfy the reduced linear
+system described above. It remains to eliminate the other g which we do by ruling out the
+existence of a solution in m[λ] ∈ Z≥0 to the corresponding reduced linear system. Since
+                                     X
+                                          m[λ] dim(Lk (λ)) ≤ 196884
+                                      λ
+
+and m[λ] ≥ 0 we have m[λ] ≤ 196884/ dim(Lk (λ)). The whole linear system imposes a possibly
+stronger upper bound on each m[λ] . We use the simplex algorithm implemented in Mathematica
+to determine upper bounds for each m[λ] subject to the condition m[µ] ≥ 0 for all [µ] 6= [λ]. For
+140 of the g at least one of the upper bounds on the m[λ] is strictly negative and the case is thus
+                                                         8
+ruled out. We eliminate a further 4 cases as we did C2,1   A22,1 above by showing that there is no
+solution in m[λ] ∈ Z. This leaves 8 cases. From the preceding discussion we have a rational upper
+bound on each multiplicity m[λ] . If for some [λ] this upper bound is less than 1 then in fact m[λ]
+should vanish, so we augment the system with the equation m[λ] = 0. Adding this equation to
+the reduced system we can exclude the cases A3,16 A51,8 , A21,8 A32,12 , A61,6 G2,12 , A42,9 and A21,4 C2,6
+                                                                                                        3
+                                                                                                            .
+               9          10
+In the cases A1,16 and A1,8 we isolate a subset of variables possessing small upper bounds and
+assign integer values to these variables within their ranges. All possibilities lead to systems that
+have no solution in Q. The only remaining case is A23,4 A61,2 . We supplement the reduced linear
+system by additional conditions coming from the equality of multiplicities under orbits by fusion
+with a simple current (see. [S], Section 3). With these extra equations the system is shown not
+to possess a solution in m[λ] ∈ Z≥0 in the same manner as above.                                          
+    We remark that the first six of the total seven equations in Theorem 6.1 on V2 are not
+sufficient to rule out V1 = g = A10
+                                 1,8 . Only the addition of the seventh equation eliminates this
+case.
+    Furthermore entry 62 in Table 1 of [S] should read E8,2 B8,1 .
+
+
+7     Lattice vertex algebras
+In this section we describe some results on lattice vertex algebras and their twisted modules.
+    Let L be an even lattice and ε : L × L → {±1} a 2-cocycle satisfying ε(α, α) = (−1)(α,α)/2
+and ε(α, β)/ε(β, α) = (−1)(α,β) . Then ε(α, 0) = ε(0, α) = 1, i.e. ε is normalised. The twisted
+group algebra C[L]ε is the algebra with basis {eα | α ∈ L} and products eα eβ = ε(α, β)eα+β .
+
+
+                                                     27
+   Let g ∈ O(L), the orthogonal group of L, and η : L → {±1} a function. Then the map ĝ on
+C[L]ε defined by ĝ(eα ) = η(α)eg(α) is an automorphism of C[L]ε if and only if
+                                          η(α + β)   ε(g(α), g(β))
+                                                   =
+                                          η(α)η(β)      ε(α, β)
+for all α, β ∈ L. In this case we call ĝ a lift of g.
+
+Proposition 7.1
+Let g ∈ O(L) and g1 , g2 be two lifts of g with associated functions η1 , η2 : L → {±1}. Suppose
+η1 = η2 on the fixed-point sublattice Lg . Then g1 and g2 are conjugate in Aut(C[L]ε ).
+Proof: Let f = 1 − g and M = f (L). Set η = η1 /η2 . Then η is a homomorphism on L which is
+trivial on Lg . Furthermore for all α, β ∈ L with f (α) = f (β) we have η(α) = η(β). We construct
+a homomorphism µ : L → C∗ satisfying µ ◦ f = η as follows. By the elementary divisor theorem
+there is a basis (v1 , . . . , vn ) of L such that (a1 v1 , . . . , am vm ) with m ≤ n and non-zero integers
+ai is a basis of M . For i = 1, . . . , m choose αi ∈ L such that ai vi = f (αi ) and define µ(vi ) ∈ C∗
+such that µ(vi )ai = η(αi ). For i = m + 1, . . . , n define µ(vi ) ∈ C∗ arbitrarily. Then extend µ to L
+by multiplicativity. Note that µ(α)/µ(g(α)) = η(α) for all α ∈ L. This implies that the function
+h on C[L]ε defined by h(eα ) = µ(α)eα is an automorphism of C[L]ε satisfying hg1 = g2 h.                  
+
+Proposition 7.2
+Let g ∈ O(L) and suppose η : L → {±1} satisfies the above lifting condition. Then for all
+       k
+α ∈ Lg
+                η(α + g(α) + . . . + g k−1 (α)) = η(α)η(g(α)) . . . η(g k−1 (α))
+if k is odd and
+                                                             k/2
+                η(α + g(α) + . . . + g k−1 (α)) = (−1)(α,g         (α))
+                                                                          η(α)η(g(α)) . . . η(g k−1 (α))
+if k is even.
+Proof: We have η(α + β) = η(α)η(β)ε(g(α), g(β))/ε(α, β) for all α, β ∈ L. This implies
+                            η(α + g(α)) = η(α)η(g(α))ε(g(α), g 2 (α))/ε(α, g(α)) .
+More generally, using the 2-cocycle property of ε, induction on k shows that
+
+  η(α + g(α) + . . . + g k−1 (α)) = η(α)η(g(α)) . . . η(g k−1 (α))
+                                          ε(g(α) + . . . + g k−1 (α), g k (α))/ε(α, g(α) + . . . + g k−1 (α)) .
+                        k
+Hence for all α ∈ Lg
+                                                                                                    k−1
+        η(α + g(α) + . . . + g k−1 (α)) = η(α)η(g(α)) . . . η(g k−1 (α))(−1)(α,g(α)+...+g                  (α))
+                                                                                                                  .
+From this the statement follows easily.                                                                               
+    There is a lift ĝ of g such that η = 1 on the fixed-point sublattice Lg of L. We call such a lift
+a standard lift of g.
+
+Proposition 7.3
+Suppose g has odd order n and let ĝ be a standard lift of g. Then
+
+                                                 ĝ k (eα ) = eα
+                 k
+for all α ∈ Lg . In particular ĝ has order n.
+
+                                                       28
+Proof: First suppose that k is odd. Then
+
+          ĝ k (eα ) = η(α)η(g(α)) . . . η(g k−1 (α))eα = η(α + g(α) + . . . + g k−1 (α))eα = eα
+
+because α + g(α) + . . . + g k−1 (α) is in Lg and η = 1 on Lg . Now suppose that k is even. Then
+k + n is odd and eα = ĝ k+n (eα ) = ĝ k (ĝ n (eα )) = ĝ k (eα ) because ĝ has order n.    
+   In the same way one shows
+
+Proposition 7.4
+                                                                                   k
+Suppose g has even order n and let ĝ be a standard lift of g. Then for all α ∈ Lg
+
+                                               ĝ k (eα ) = eα
+
+if k is odd and                                                 k/2
+                                       ĝ k (eα ) = (−1)(α,g          (α)) α
+                                                                         e
+                                                      n/2
+if k is even. In particular ĝ has order n if (α, g         (α)) is even for all α ∈ L and order 2n otherwise.
+
+    Let h = L ⊗ C and ĥ be the Heisenberg algebra corresponding to h. Then the group O(L)
+acts on S(ĥ− ). The elements of O(L) can be lifted as described above to automorphisms of C[L]ε
+and these liftings act naturally on the vertex algebra VL = S(ĥ− ) ⊗ C[L]ε corresponding to L.
+Proposition 7.1 implies that two standard lifts of g ∈ O(L) are conjugate in Aut(VL ).
+    Now let L be a positive definite even lattice and g ∈ O(L) of order n. Then for even k the
+                                                k/2                                    k
+map ξ : L → {±1} defined by ξ(α) = (−1)(α,g (α)) is a group homomorphism on Lg and we
+define the twisted theta function
+                                              X            2
+                                    θξ,Lgk =        ξ(α)q α /2 .
+                                                  α∈Lgk
+
+Let ĝ be a standard lift of g. We describe the trace of ĝ k on VL .
+
+Proposition 7.5
+Suppose n is odd. Then
+                                                                 θLgk (τ )
+                                       trVL ĝ k q L0 −c/24 =
+                                                                  ηgk (τ )
+for all k. If n is even then
+                                                                 θLgk (τ )
+                                       trVL ĝ k q L0 −c/24 =
+                                                                  ηgk (τ )
+for odd k and
+                                                                θξ,Lgk (τ )
+                                      trVL ĝ k q L0 −c/24 =
+                                                                  ηgk (τ )
+for even k. Here ηgk denotes the eta-product corresponding to g k .
+    Finally we describe the twisted modules of lattice vertex algebras. We assume for simplicity
+that L is an even unimodular lattice. Let g ∈ O(L) and Lg⊥ the orthogonal complement of Lg in
+L. Then the orthogonal projection π : h → h of h onto Lg ⊗ C sends L to the dual lattice Lg 0 of
+Lg . Let η be a function on L satisfying the lifting condition. Then η is a homomorphism on Lg
+and there is an element sη ∈ π(h) such that η(α) = e((sη , α)) for all α ∈ Lg . The element 2sη is
+in Lg 0 and sη is unique up to Lg 0 . Let ĝ be the lift of g corresponding to η. A minor variation
+on the arguments in [BK] and [DL2] which deal with the case of standard lifts only gives
+
+
+                                                       29
+Theorem 7.6
+The unique irreducible ĝ-twisted VL -module is isomorphic as a vector space to
+
+                                           S(ĥ−      sη
+                                               g ) ⊗ e C[π(L)] ⊗ X
+
+where X is a complex vector space of dimension d with d2 = |Lg⊥ /(1 − g)L| and S(ĥ−
+                                                                                   g ) the
+twisted Fock space. Under this identification the L0 -eigenvalue of the vector
+
+                              a1 (−n1 ) . . . al (−nl ) ⊗ esη +π(α) ⊗ x
+                                                       
+
+              ni + (sη + π(α))2 /2 + ρ where
+            P
+is equal to
+                                                n−1
+                                             1 X
+                                     ρ=             j(n − j) dim(hj ) .
+                                            4n2 j=1
+
+Here hj denotes the e(j/n)-eigenspace of g in h.
+    We need the description of twisted modules for non-standard lifts because sometimes ĝ m is
+not a standard lift of g m if ĝ is a standard lift of g. For example in the case of the order 4 orbifold
+in the next section ĝ 2 , where ĝ is a standard lift of g, is not a standard lift of g 2 .
+
+
+8     Construction of some new holomorphic vertex operator
+      algebras
+In this section we construct 5 new holomorphic vertex operator algebras of central charge 24 as
+orbifolds of lattice vertex algebras.
+    We proceed as follows. Let N (Φ) be a Niemeier lattice with root system Φ and g an auto-
+morphism of N (Φ) of order n. We take a standard lift of g to the vertex algebra V of N (Φ)
+which we also denote by g. Then the twisted modules V (g j ) have positive conformal weights for
+j 6= 0 mod n and we can compute the type of g using Theorem 7.6. Suppose that g has type 0.
+Then the orbifold of V corresponding to g is given by
+                                                 M
+                                      V orb(G) =   W (i,0) .
+                                                          i∈Zn
+
+The twisted traces T (1, 0, j, τ ) are described in Proposition 7.5. We can determine the other
+twisted traces T (1, i, j, τ ) using the twisted modular invariance
+
+                                    T (1, i, j, M τ ) = T (1, (i, j)M, τ )
+
+which holds for all M ∈ SL2 (Z). We have
+                                                              1 X
+                      chW (i,j) (τ ) = TW (i,j) (1, τ ) =         e(−lj/n)T (1, i, l, τ )
+                                                              n
+                                                                 l∈Zn
+
+so that
+                                                                   1 X
+                           chW (i,0) (τ ) = TW (i,0) (1, τ ) =         T (1, i, j, τ )
+                                                                   n
+                                                                        j∈Zn
+
+and finally
+                                           X                         1 X
+                       chV orb(G) (τ ) =          chW (i,0) (τ ) =       T (1, i, j, τ ) .
+                                                                     n
+                                           i∈Zn                         i,j∈Zn
+
+
+                                                         30
+                                                                                           orb(G)
+The constant coefficient in the Fourier expansion of chV orb(G) is dim(V1           ). Once we we
+                                      orb(G)
+have determined the dimension of V1          , Theorem 6.4 gives the possible Lie algebra structures
+     orb(G)                                                  orb(G)
+of V1       . We can further restrict the structure of V1           by an argument which is due to
+Montague [M]. We have seen that there is an automorphism k of order n acting on V orb(G)
+such that the corresponding orbifold (V orb(G) )orb(K) gives back V . The fixed-point subalgebra is
+                                                                                        orb(G)
+(V orb(G) )K = V G so that V1G is the fixed-point subalgebra of an automorphism of V1          whose
+order divides n. Kac classified the finite order automorphisms of finite-dimensional simple Lie
+algebras and their fixed-point subalgebras (see Theorem 8.6 and Proposition 8.6 in [K]). This
+                                              orb(G)
+reduces the possible affine structures of V1         . In two cases we need additional arguments to
+completely fix this structure.
+
+The affine structure A24,5 as a Z5 -orbifold
+The lattice A4 can be written as A4 = { (x1 , . . . , x5 ) ∈ Z5 | x1 + . . . + x5 = 0 } ⊂ R5 . The dual
+                          S4
+lattice is given by A04 = i=0 ((i) + A4 ) where (i) = ( 5i , . . . , 5i , − 5j , . . . , − 5j ) with j components
+equal to 5i and i+j = 5. The lattice L = A64 has an automorphism g of order 5 obtained by acting
+with a permutation of order 5 on the coordinates of the first A4 -component and a permutation of
+order 5 of the remaining A4 -components. The characteristic polynomial of g is (x−1)−1 (x5 −1)5 ,
+i.e. g has cycle shape 1−1 55 . Let H be the isotropic subgroup of LS               0
+                                                                                      /L generated by the glue
+                                                                          6
+vectors [1(01441)] (see [CS], Chapter 16). Then the lattice N (A4 ) = γ∈H (γ + L) is a Niemeier
+lattice with root system A64 and g defines an automorphism of N (A64 ). The fixed-point sublattice
+of g in N (A64 ) is isomorphic to A04 (5). Let V be the vertex operator algebra corresponding to
+N (A64 ). We take a standard lift of g which we also denote by g. Then g has order 5 and type 0.
+The functions
+                         θN (A64 ) (τ )
+            f1 (τ ) =                     = j(τ ) − 600 = q −1 + 144 + 196884q + 21493760q 2 + . . .
+                            ∆(τ )
+                         θN (A64 )g (τ )         η(τ )6
+            f5 (τ ) =                      =5+           = q −1 − 1 + 9q + 10q 2 − 30q 3 + 6q 4 + . . .
+                            ηg (τ )              η(5τ )6
+are modular forms of weight 0 for SL2 (Z) and Γ0 (5), respectively and
+                                                   T (1, 0, 0, τ ) = f1 (τ )
+                                                   T (1, 0, i, τ ) = f5 (τ )
+for i 6= 0 mod 5. An expansion of f5 at the cusp 1/1 = 0 is given by
+                                                  η(τ )6
+           f5,1/1 (τ ) = f5 (Sτ ) = 5 + 53                = 5 + 125q 1/5 + 750q 2/5 + 3375q 3/5 + . . .
+                                                 η(τ /5)6
+                         = f5,1/1,0 (τ ) + . . . + f5,1/1,4 (τ )
+with f5,1/1,j (T τ ) = e(j/5)f5,1/1,j (τ ). We obtain
+                         1 X                  1
+      chW (0,0) (τ ) =       T (1, 0, i, τ ) = (f1 + 4f5 ) = q −1 + 28 + 39384q + 4298760q 2 + . . .
+                         5                    5
+                            i∈Z5
+
+and
+                                              1 X                   1 X
+                          chW (i,0) (τ ) =        T (1, i, j, τ ) =     T (1, (i, 0)T j , τ )
+                                              5                     5
+                                                j∈Z5                     j∈Z5
+
+
+
+                                                              31
+                         1 X                          1 X
+                    =        T (1, (0, i)ST j , τ ) =     f5,1/1 (T j τ )
+                         5                            5
+                             j∈Z5                                   j∈Z5
+
+                         1 X                                   1 X
+                    =               T (1, (0, i)ST j , τ ) =       f5,1/1 (T j τ )
+                         5                                     5
+                             j∈Z5                                   j∈Z5
+
+                    = f5,1/1,0 (τ ) = 5 + 39375q + 4298750q 2 + 172860000q 3 + . . .
+for i 6= 0 mod 5 so that
+                                    X
+            chV orb(G) (τ ) =              chW (i,0) (τ ) = q −1 + 48 + 196884q + 21493760q 2 + . . .
+                                    i∈Z5
+
+                             orb(G)
+Hence the subspace V1              of V orb(G) has dimension 48 and by Theorem 6.4 is isomorphic
+as a Lie algebra to A1 , A2 , A1 A33 , A24 , A1 A5 B2 , A1 D5 or A6 . It is not difficult to see that
+                          16    6
+    (0,0)
+W1        = V1G is isomorphic to A4 C4 with C4 coming from the 4 orbits of G on the 20 roots of the
+                                  orb(G)
+first A4 -component. Hence V1            admits an automorphism of order dividing 5 whose fixed-point
+subalgebra contains A4 . The simple components in the above list possessing such an automor-
+phism are A4 , A5 , D5 and A6 . The corresponding fixed-point subalgebras are A4 , A4 C, A4 C and
+                   orb(G)
+A4 C2 . Hence V1          = A24 or A1 A5 B2 . The conformal weight of the spaces W (i,0) , i 6= 0 mod 5
+is 1. By Lemma 2.2.2 in [SS] this implies that A4 ⊂ V1G is not only a subalgebra but an ideal in
+   orb(G)
+V1        . Hence V orb(G) has the affine structure A24,5 .
+
+The affine structure C4,10 as a Z10 -orbifold
+Again we consider the Niemeier lattice N (A64 ) with root system A64 . Let g be the product of
+the automorphism of the previous example with −1. Then g has order 10 and cycle shape
+                                                                             2k
+11 2−1 5−5 105 . The inner product (α, g k (α)) is even for all α ∈ N (A64 )g . We take a standard
+                                           6
+lift of g to the vertex algebra V of N (A4 ) which we also denote by g. Then g has order 10 and
+type 0. We define functions
+             f1 (τ ) = j(τ ) − 600 = q −1 + 144 + 196884q + 21493760q 2 + . . .
+                        η(τ )24
+             f2 (τ ) =           = q −1 − 24 + 276q − 2048q 2 + 11202q 3 − 49152q 4 + . . .
+                       η(2τ )24
+                             η(τ )6
+             f5 (τ ) = 5 +          = q −1 − 1 + 9q + 10q 2 − 30q 3 + 6q 4 − 25q 5 + . . .
+                            η(5τ )6
+                       η(2τ )η(5τ )5
+            f10 (τ ) =                = q −1 + 1 + q + 2q 2 + 2q 3 − 2q 4 − q 5 − 4q 7 + . . .
+                       η(τ )η(10τ )5
+Then fn is a modular form for Γ0 (n) with trivial character of weight 0 and
+                                    T (1, 0, i, τ ) = trV g i q L0 −1 = f10/(i,10) (τ ) .
+
+In order to calculate the characters of the modules W (i,0) we need the expansions of these
+functions at the different cusps. The group Γ0 (2) has 2 cusps and an expansion of f2 at the cusp
+1/1 is given by
+                                                η(τ )24
+           f2,1/1 (τ ) = f2 (Sτ ) = 212                  = 4096q 1/2 + 98304q + 1228800q 3/2 + . . .
+                                               η(τ /2)24
+                     = f2,1/1,0 (τ ) + f2,1/1,1 (τ )
+
+
+                                                               32
+with f2,1/1,j (T τ ) = e(j/2)f2,1/1,j (τ ). The group Γ0 (5) has 2 cusps and an expansion of f5 at the
+cusp 1/1 is
+                                                   η(τ )6
+             f5,1/1 (τ ) = f5 (Sτ ) = 5 + 53               = 5 + 125q 1/5 + 750q 2/5 + 3375q 3/5 + . . .
+                                                  η(τ /5)6
+                         = f5,1/1,0 (τ ) + . . . + f5,1/1,4 (τ ) .
+Finally the expansions of f10 at the cusps 1/5, 1/2 and 1/1 of Γ0 (10) are given by
+                                             η(τ /2)η(5τ )5
+         f10,1/5 (τ ) = f10 (M τ ) = −4                     = −4q 1/2 + 4q + 4q 2 − 4q 5/2 − 16q 3 + . . .
+                                             η(τ )η(5τ /2)5
+                     = f10,1/5,0 (τ ) + f10,1/5,1 (τ )
+where M = ( 15 16 ),
+                                          η(2τ )η(τ /5)5
+       f10,1/2 (τ ) = f10 (N τ ) = −                     = −1 + 5q 1/5 − 10q 2/5 + 15q 3/5 − 30q 4/5 + . . .
+                                          η(τ )η(2τ /5)5
+             = f10,1/2,0 (τ ) + . . . + f10,1/2,4 (τ )
+
+with N = 12 −3
+               
+            −5 and
+
+                                           η(τ /2)η(τ /5)5
+          f10,1/1 (τ ) = f10 (Sτ ) = 4                     = 4 + 20q 1/10 + 60q 2/10 + 160q 3/10 + . . .
+                                           η(τ )η(τ /10)5
+                         = f10,1/1,0 (τ ) + . . . + f10,1/1,9 (τ ) .
+It follows
+                          1 X                    1
+      chW (0,0) (τ ) =        T (1, 0, i, τ ) =    (f1 + f2 + 4f5 + 4f10 ) = q −1 + 12 + 19720q + . . .
+                         10                     10
+                              i∈Z10
+
+and
+                               1 X                   1 X
+          chW (5,0) (τ ) =         T (1, 5, j, τ ) =     (T (1, 5, j, τ ) + T (1, 5, 5 + j, τ ))
+                              10                     10
+                                  j∈Z10                       j∈Z5
+                             1
+                          =    (T (1, 5, 0, τ ) + T (1, 5, 5, τ ))
+                            10
+                                 1 X
+                               +             (T (1, 5, j, τ ) + T (1, 5, 5 + j, τ ))
+                                 10
+                                        j∈Z5
+                                       (j,5)=1
+                               1
+                          =      (T (1, (0, 5)S, τ ) + T (1, (0, 5)ST, τ ))
+                              10
+                                   1 X
+                                 +             (T (1, (0, j)M, τ ) + T (1, (0, j)M T, τ ))
+                                   10
+                                        j∈Z10
+                                       (j,10)=1
+                             1                              4
+                          =    (f2 (Sτ ) + f2 (ST τ )) + (f10 (M τ ) + f10 (M T τ ))
+                            10                             10
+                             1                                4
+                          =    (f2,1/1 (τ ) + f2,1/1 (T τ )) + (f10,1/5 (τ ) + f10,1/5 (T τ ))
+                            10                                10
+                            1                4
+                          = f2,1/1,0 (τ ) + f10,1/5,0 = 19664q + 2149584q 2 + 86428864q 3 + . . .
+                            5                5
+
+
+                                                             33
+                           (5,0)
+In particular dim(W1               ) = 0. Suppose (i, 10) = 2. Choose k ∈ Z10 such that 2k = i mod 10
+and (k, 10) = 1. Then
+                            1 X                   1 X                   1 X
+        chW (i,0) (τ ) =        T (1, i, j, τ ) =     T (1, i, j, τ ) +     T (1, i, j, τ )
+                           10                     10                    10
+                                j∈Z10                           j∈Z10                 j∈Z10
+                                                               (j,2)=2               (j,2)=1
+                            1 X                          1 X
+                       =        T (1, (0, i)ST j , τ ) +     T (1, (0, k)N T j , τ )
+                           10                            10
+                                j∈Z5                                    j∈Z5
+                            1 X                         1 X
+                       =               f5 (ST j τ ) +               f10 (N T j τ )
+                           10                           10
+                                j∈Z5                         j∈Z5
+                          1 X                   1 X
+                       =      f5,1/1 (T j τ ) +     f10,1/2 (T j τ )
+                         10                     10
+                                j∈Z5                          j∈Z5
+                        1          1
+                       = f5,1/1,0 + f10,1/2,0 = 2 + 19715q + 2149170q 2 + 86431120q 3 + . . .
+                        2          2
+Finally for (i, 10) = 1 we find
+             chW (i,0) (τ ) = f10,1/1,0 (τ ) = 4 + 19660q + 2149580q 2 + 86428880q 3 + . . . .
+
+Hence the character of V orb(G) is given by
+              chV orb(G) (τ ) = q −1 + 36 + 196884q + 21493760q 2 + 864299970q 3 + . . . .
+              orb(G)
+The space V1          has dimension 36 and therefore is isomorphic as a Lie algebra to A121 , A2 D4
+or C4 . The Lie algebra structure of V1G is B2 C2 . This excludes the first possibility. Recall that
+the automorphism k on V orb(G) acts as kv = e(i/10)v for v ∈ W (i,0) . Hence the fixed-point
+                                              2                                (5,0)
+subalgebra of k 2 on V orb(G) is (V orb(G) )K = W (0,0) ⊕ W (5,0) . Since dim(W1 ) = 0 this implies
+                (0,0)                                      orb(G)
+that V1G = W1          is the fixed-point subalgebra of V1          of an automorphism whose order
+                                           orb(G)
+divides 5 and not just 10. It follows V1          = C4 .
+
+The affine structure A1,1 C5,3 G2,2 as a Z6 -orbifold
+Recall that the lattice E6 has 3 conjugacy classes of automorphisms of order 3 of cycle shape
+1−3 33 , 32 and 13 31 . The lattice L = E64 has an automorphism of order 3 acting by a fixed-point
+free automorphism of order 3 on the first E6 -component and a permutation of order 3 of the
+remaining E6 -components. Let g be the product of this automorphism with −1. Then g has
+cycle shape 13 2−3 3−9 69 . Let H be the isotropic subgroup of S
+                                                               L0 /L generated by the glue vectors
+                                                         4
+[1(012)] (see [CS], Chapter 16). Then the lattice N (E6 ) = γ∈H (γ + L) is a Niemeier lattice
+                                                                                               k
+with root system E46 and g defines an automorphism of N (E64 ) satisfying (−1)(α,g (α)) = 1 for
+                  2k
+all α ∈ N (E64 )g . Let V be the vertex operator algebra corresponding to N (E64 ). We take a
+standard lift of g to V which we also denote by g. Then g has order 6 and type 0. Let V orb(G) be
+                                                                   orb(G)
+the corresponding orbifold. We determine the dimension of V1              as in the previous examples.
+                orb(G)                  orb(G)
+We find dim(V1         ) = 72 so that V1        is isomorphic as a Lie algebra to A24    4 4     3
+                                                                                    1 , A1 A3 , A1 A5 D 4 ,
+  2          3                    2                                        G               1
+A1 C3 D5 , A1 A7 , A1 C5 G2 or A1 D6 . The Lie algebra structure of V1 is A1 A2 C4 C . The only
+                                         orb(G)
+simple components in the list for V1             which admit an automorphism of order dividing 6
+                                                                                      orb(G)
+whose fixed-point subalgebra contains C4 are A7 and D5 . This implies that V1                = A31 A7 or
+A1 C5 G2 . In the first case C4 is the full fixed-point subalgebra of A7 so that A2 would have to
+                                                         orb(G)
+be a subalgebra of A1 which is impossible. Hence V1             = A1 C5 G2 .
+
+
+                                                               34
+The affine structure A2,1 B2,1 E6,4 as a Z4 -orbifold
+The lattice D6 = {(x1 , . . . , x6 ) ∈ Z6 | x1 + . . . + x6 = 0 mod 2 } ⊂ R6 has an automorphism of
+order 4 defined by (x1 , x2 , x3 , x4 , x5 , x6 ) 7→ (x1 , x2 , x4 , x3 , −x6 , x5 ). Composing this map with
+the automorphism (x, y) 7→ (−y, x) on A29 we obtain an automorphism g of the Niemeier lattice
+N (A29 D6 ) (see [CS], Chapter 16) of cycle shape 12 2−9 410 . Here (−1)(α,g(α)) = −1 for some
+                          2                      2
+elements α ∈ N (A29 D6 )g while (−1)(α,g (α)) = 1 for all α ∈ N (A29 D6 ). We take a standard lift
+of g to the vertex algebra V of N (A29 D6 ) which we also denote by g. Then g has order 4 and type
+                         orb(G)                       orb(G)
+0. The dimension of V1             is 96 so that V1             = A12       4 2       2 2     2
+                                                                      2 , B2 D4 , A2 A5 B2 , A2 A8 or A2 B2 E6 .
+                                    G                 1                                                  orb(G)
+The Lie algebra structure of V1 is A2 B2 D5 C . Out of the list of simple components of V1
+only E6 admits an automorphism of order dividing 4 whose fixed-point subalgebra contains D5 .
+                orb(G)
+This implies V1        = A2 B2 E6 .
+
+The affine structure A2,6 D4,12 as a Z6 -orbifold
+The lattice A2 has a fixed-point free automorphism of order 3 which we denote by f . We define
+an automorphism of A12 2 = {(x1 , . . . , x12 ) | xi ∈ A2 } of order 6 by composing the maps
+
+                           (x2 , x3 , x7 , x9 , x10 , x12 ) 7→ (x3 , x12 , x9 , x10 , x2 , x7 )
+                                          (x6 , x8 , x11 ) 7→ (−x8 , −x11 , −x6 )
+                                                (x1 , x5 ) 7→ (−f (x5 ), −f (x1 ))
+                                                       x4 7→ −f (x4 )
+
+This automorphism has cycle shape 11 2−2 3−3 66 and defines an automorphism g of the Niemeier
+                                                                                           (α,g k (α))
+lattice N (A12
+            2 ) (see [CS], Chapter 16) because it preserves the glue group. Then (−1)                  =1
+                    g 2k
+for all α ∈ N (A12
+                 2 )     . We take  a standard lift of g  to the vertex algebra V of N (A 12
+                                                                                          2  ) which   we
+also denote by g. Then g has order 6 and type 0. The Lie algebra structure of V1G is A1 A2 C3 .
+                           orb(G)                 orb(G)                   orb(G)
+For the dimension of V1            we find dim(V1        ) = 36 so that V1        = A12
+                                                                                      1 , A2 D4 or C4 .
+                orb(G)
+This implies V1          = A2 D4 .
+
+Lattice orbifolds
+We summarise our results in the following theorem.
+
+Theorem 8.1
+There exist holomorphic vertex operator algebras of central charge c = 24 with the following 5
+affine structures.
+
+                        Aff. structure       No. in [S] Niemeier lat.              Aut. order
+                         A2,1 B2,1 E6,4           28               A29 D6                 4
+                              A24,5               9                 A64                   5
+                          A2,6 D4,12              3                 A122                  6
+                         A1,1 C5,3 G2,2           21                E64                   6
+                             C4,10                4                 A64                  10
+
+    Together with some recent results by Lam et al. (see. [LS1], [LS2], [LL]) this implies that
+all Lie algebras in Schellekens list are realised as V1 -algebras of holomorphic vertex operator
+algebras of central charge 24.
+
+
+                                                           35
+References
+[BK]     B. Bakalov, V. G. Kac, Twisted modules over lattice vertex algebras, Lie theory and
+         its applications in physics V, 3–26, World Sci. Publ., River Edge, NJ, 2004
+[B1]     R. E. Borcherds, Vertex algebras, Kac-Moody algebras and the Monster, Proc. Nat.
+         Acad. Sci. U.S.A. 83 (1986), 3068–3071
+[B2]     R. E. Borcherds, Monstrous moonshine and monstrous Lie superalgebras, Invent.
+         Math. 109 (1992), 405–444
+[B3]     R. E. Borcherds, Automorphic forms with singularities on Grassmannians, Invent.
+         Math. 132 (1998), 491–562
+[C]      S. Carnahan, Generalized moonshine IV: monstrous Lie algebras, arXiv:1208.6254
+[CM]     S. Carnahan, M. Miyamoto, Regularity of fixed-point vertex operator subalgebras,
+         arXiv:1603.05645
+[CS]     J. H. Conway, N. J. A. Sloane, Sphere packings, lattices and groups, Grundlehren der
+         Math. Wiss. 290, 3 ed., Springer, New York, 1999
+[D]      C. Dong, Representations of the moonshine module vertex operator algebra, Math-
+         ematical aspects of conformal and topological field theories and quantum groups,
+         Contemp. Math., 175, Amer. Math. Soc., Providence, RI, 1994
+[DGNO]   V. Drinfeld, S. Gelaki, D. Nikshych, V. Ostrik, On braided fusion categories I, Selecta
+         Math. (N.S.) 16 (2010), 1–119
+[DJX]    C. Dong, X. Jiao, F. Xu, Quantum dimensions and quantum Galois theory, Trans.
+         Amer. Math. Soc. 365 (2013), 6441–6469
+[DL1]    C. Dong, J. Lepowsky, Generalized vertex algebras and relative vertex operators,
+         Progr. Math. 112, Birkhäuser, Boston, MA, 1993
+[DL2]    C. Dong, J. Lepowsky, The algebraic structure of relative twisted vertex operators, J.
+         Pure Appl. Algebra 110 (1996), 259–295
+[DLM]    C. Dong, H. Li, G. Mason, Modular-invariance of trace functions in orbifold theory
+         and generalized Moonshine, Comm. Math. Phys. 214 (2000), 1–56
+[DLN]    C. Dong, X. Lin, S.-H. Ng, Congruence property in conformal field theory, Algebra
+         Number Theory 9 (2015), 2121–2166
+[DM1]    C. Dong, G. Mason, On quantum Galois theory, Duke Math. J. 86 (1997), 305–321
+[DM2]    C. Dong, G. Mason, Holomorphic vertex operator algebras of small central charge,
+         Pacific J. Math. 213 (2004), 253–266
+[DM3]    C. Dong, G. Mason, Rational vertex operator algebras and the effective central charge,
+         Int. Math. Res. Not. 2004, 2989–3008
+[DRX]    C. Dong, L. Ren, F. Xu, On Orbifold Theory, Adv. Math. 321 (2017), 1–30
+[FLM]    I. Frenkel, J. Lepowsky, A. Meurman, Vertex operator algebras and the Monster, Pure
+         Appl. Math. 134, Academic Press, Boston, MA, 1988
+[FZ]     I. B. Frenkel, Y. Zhu, Vertex operator algebras associated to representations of affine
+         and Virasoro algebras, Duke Math. J. 66 (1992), 123–168
+[G]      V. Gritsenko, 24 faces of the Borcherds modular form Φ12 , arXiv:1203.6503
+[H1]     Y.-Z. Huang, Generalized rationality and a “Jacobi identity” for intertwining operator
+         algebras, Selecta Math. (N.S.) 6 (2000), 225–267
+[H2]     Y.-Z. Huang, Differential equations and intertwining operators, Commun. Contemp.
+         Math. 7 (2005), 375–400
+[H3]     Y.-Z. Huang, Vertex operator algebras and the Verlinde conjecture, Commun. Con-
+         temp. Math. 10 (2008), 103–154
+[H4]     Y.-Z. Huang, Rigidity and modularity of vertex tensor categories, Commun. Contemp.
+         Math. 10 (2008), 871–911
+
+
+                                             36
+[HS]    G. Höhn, N. R. Scheithauer, A generalized Kac-Moody algebra of rank 14, J. Algebra
+        404 (2014), 222–239
+[K]     V. G. Kac, Infinite-dimensional Lie algebras, 3 ed., Cambridge University Press,
+        Cambridge, 1990
+[KM]    M. Krauel, G. Mason, Vertex operator algebras and weak Jacobi forms, Internat. J.
+        Math. 23 (2012)
+[LL]    C.-H. Lam, X. Lin A Holomorphic vertex operator algebra of central charge 24 with
+        weight one Lie algebra F4,6 A2,2 , arXiv:1612.08123
+[LS1]   C.-H. Lam, H. Shimakura, Orbifold construction of holomorphic vertex operator al-
+        gebras associated to inner automorphisms, Comm. Math. Phys. 342 (2016), 803–841
+[LS2]   C.-H. Lam, H. Shimakura, A holomorphic vertex operator algebra of central charge 24
+        whose weight one Lie algebra has type A6,7 , Lett. Math. Phys. 106 (2016), 1575–1585
+[LY]    C.-H. Lam, H. Yamauchi, On the structure of framed vertex operator algebras and
+        their pointwise frame stabilizers, Comm. Math. Phys. 277 (2008), 237–285
+[ML]    S. MacLane, Cohomology theory of abelian groups, Proceedings of the International
+        Congress of Mathematicians, Cambridge, Mass., 1950, vol. 2, 8–14, Amer. Math. Soc.,
+        Providence, R. I., 1952
+[M1]    M. Miyamoto, A modular invariance on the theta functions defined on vertex operator
+        algebras, Duke Math. J. 101 (2000), 221–236
+[M2]    M. Miyamoto, A Z3 -orbifold theory of lattice vertex operator algebra and Z3 -orbifold
+        constructions, Symmetries, integrable systems and representations, Springer Proc.
+        Math. Stat. 40, 319–344, Springer, Heidelberg, 2013
+[M3]    M. Miyamoto, C2 -cofiniteness of cyclic-orbifold models, Comm. Math. Phys. 335
+        (2015), 1279–1286
+[MT]    M. Miyamoto, K. Tanabe, Uniform product of Ag,n (V ) for an orbifold model V and
+        G-twisted Zhu algebra, J. Algebra 274 (2004), 80–96
+[M]     P. S. Montague, Conjectured Z2 -orbifold constructions of self-dual conformal field
+        theories at central charge 24 – the neighborhood graph, Lett. Math. Phys. 44 (1998),
+        105–120
+[N]     V. V. Nikulin, Integral symmetric bilinear forms and some of their geometric appli-
+        cations, Math. USSR Izv. 14 (1980), 103–167
+[SS]    D. Sagaki, H. Shimakura, Application of a Z3 -orbifold construction to the lattice
+        vertex operator algebras associated to Niemeier lattices, Trans. Amer. Math. Soc. 368
+        (2016), 1621–1646
+[NRS]   N. R. Scheithauer, The Weil representation of SL2 (Z) and some applications, Int.
+        Math. Res. Notices 2009 (2009), no. 8, 1488–1545
+[S]     A. N. Schellekens, Meromorphic c = 24 conformal field theories, Comm. Math. Phys.
+        153 (1993), 159–185
+[Y]     H. Yamauchi, Module categories of simple current extensions of vertex operator alge-
+        bras, J. Pure Appl. Algebra 189 (2004), 315–328
+[Z]     Y. Zhu, Modular invariance of characters of vertex operator algebras, J. Amer. Math.
+        Soc. 9 (1996), 237–302
+
+
+
+
+                                            37
+

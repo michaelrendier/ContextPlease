@@ -1,0 +1,714 @@
+                                                    A short introduction to Monstrous Moonshine
+                                                                                Valdo Tatitscheff
+                                                                        valdo.tatitscheff@normalesup.org
+                                                              IRMA, UMR 7501, Université de Strasbourg et CNRS
+                                                                 7 rue René Descartes 67000 Strasbourg, France
+arXiv:1902.03118v4 [math.NT] 24 May 2021
+
+
+
+
+                                                                                January 24, 2019
+
+
+                                                                                      Abstract
+                                               This article is a short and elementary introduction to the monstrous moonshine aiming
+                                           to be as accessible as possible. I first review the classification of finite simple groups out of
+                                           which the monster naturally arises, and features of the latter that are needed in order to state
+                                           the moonshine conjecture of Conway and Norton. Then I motivate modular functions and
+                                           modular forms from the classification of complex tori, with the definitions of the J-invariant
+                                           and its q-expansion as a goal. I eventually provide evidence for the monstrous moonshine
+                                           correspondence, state the conjecture, and then present the ideas that led to its proof. Lastly
+                                           I give a brief account of some recent developments and current research directions in the
+                                           field.
+
+
+                                           1    Finite simple groups and the monster
+                                           Why finite simple groups ? A group G is a set endowed with an associative inner
+                                           law with neutral element e ∈ G, and such that each x ∈ G has an inverse. A subgroup H
+                                           of G is a non-empty subset of G closed under multiplication and inverses, in which case one
+                                           writes H ≤ G. Any subgroup H of G defines a partition of G into left and right H-orbits;
+                                           the left (respectively, right) H-orbit of a g ∈ G is written gH (respectively, Hg). The set of
+                                           left (respectively, right) orbits is denoted G/H (resp., H\G). Left and right H-orbits of a
+                                           g ∈ G need not coincide. However, there are as many left H-orbits in G as right H-orbits.
+                                           This number is called the index of H in G.
+                                               A subgroup H of G is said to be normal (and one writes H ✂ G) if the following holds:
+
+                                                                                 ∀g ∈ G, gH = Hg .                                      (1)
+
+                                           In that case, the set G/H ≃ H\G can be endowed with a group structure. The group G/H
+                                           is called the quotient group of G by H. A group G always has two trivial normal subgroups:
+                                           {e}, and G itself. These yield the quotient groups G/{e} = G and G/G = {e}.
+                                               When G has a non-trivial normal subgroup H, the knowledge of H and G/H, which are
+                                           two ”smaller” groups, is useful in order to understand the structure of G. Simple groups are
+                                           the groups which do not have any non-trivial normal subgroup, and thus cannot be “broken
+                                           into smaller pieces”, in the following sense.
+                                               A composition series for a group G is a finite sequence
+
+                                                                          {e} = G0 ✂ G1 ✂ · · · ✂ Gn = G ,                              (2)
+
+                                           where n ≥ 1 is an integer, such that for any 1 ≤ i ≤ n one has Gi−1 ✂ Gi , and where each
+                                           factor Gi /Gi−1 is simple. Groups do not always admit composition series (Z does not admit
+                                           any, for example), however every finite group does.
+                                               Furthermore, a group G may admit different composition series. For instance, the cyclic
+                                           group C12 fits into:
+
+
+
+                                                                                          1
+                               {e} ✂ C3       ✂    C6   ✂   C12
+                               {e} ✂ C2       ✂    C6   ✂   C12 .                            (3)
+                               {e} ✂ C2       ✂    C4   ✂   C12
+    Fortunately, the Jordan-Hölder theorem says that any two composition series for a finite
+group G have the same factors, up to permutation. The set of factors for C12 , for example,
+is always {C2 , C2 , C3 }.
+    Two non-isomorphic groups may have the same factors. For instance, and for p a prime
+number, the dihedral group Dp (the group of symmetries of a regular p-gon) and the cyclic
+group C2p both have exactly {C2 , Cp } as their set of factors.
+    We may make an analogy with the pursuit of building structures with small plastic bricks.
+Given a set of bricks of different shapes and different colors, one can built many objects by
+assembling them together differently just as factors do not characterize a group.
+    The Jordan-Hölder Theorem corresponds to the fact that even if there are many ways to
+build the same object, one must use the same set of bricks.
+    Since there often is a catalog of the different bricks in the game, one may wonder if it is
+possible to write a catalog of the finite simple groups. It has actually been done, and it is
+one of the greatest mathematical achievements of the last century.
+
+The classification of finite simple groups Group theory finds its roots in 1832,
+as Galois introduced permutation groups and normal subgroups, and proved that the groups
+An of even permutations of a set of n elements and PSL2 (Fp ) are simple respectively when
+n ≥ 5 and p ≥ 5. However, the abstract definition of groups as the one we gave above
+was only formulated by Cayley more than twenty years later [Cay54]. The Sylow theorems,
+cornerstones of the theory of finite groups, were published in 1872 in [Syl72]. Twenty more
+years later, Hölder proves that the order of non-abelian finite simple groups is a product of
+at least four primes, and asks for a general classification of finite simple groups [Höl92].
+    The first half of the 20th century saw the development of new ideas in finite group
+theory. In Note M of the second edition of his book [Bur11], Burnside conjectures that
+every non-abelian finite simple group has even order, motivated by numerous observations
+that odd-order and even-order groups behave very differently. The Feit-Thompson theorem
+[FT63] eventually completed the proof of Burnside’s intuition, proving that odd-order groups
+are solvable. This opened the doors to study and classify finite simple groups since a con-
+sequence of the Feit-Thompson theorem is that every non-abelian finite simple group has
+an involution. One could thus try to classify centralizers of involutions. In 1972 Gorenstein
+announced a program to achieve the classification of finite simple groups [gor, Appendix]. It
+was eventually completed in 2004 by Aschbacher and Smith [AS04] (even if in fact, a small
+oversight of the classification was corrected in 2008). For a more detailed account of the
+history of the classification of finite simple groups, see [Sol01, Asc04] and references therein.
+Theorem 1 (Classification of the finite simple group). Let G be a finite simple group. Then
+G is either:
+   • an element of one of the 18 infinite families.
+   • one out of 26 exceptions called sporadic groups.
+    Among the infinite families, one finds the sequences (Cp )p prime of cyclic groups of prime
+order and (An )n≥5 of alternating permutation groups. The 16 other families are the so-called
+finite simple groups of Lie type, and are grouped together according to their structure. For
+example, nine of these form the Chevalley groups:
+
+ (An (q))n≥1 , (Bn (q))n≥2 , (Cn (q))n≥3 , (Dn (q))n≥4 , G2 (q), F4 (q), E6 (q), E7 (q), E8 (q) ,
+                                                                                              (4)
+where q = pα is a positive power of a prime number p. The are four additional families of
+Steinberg groups, one of Suzuki groups and two of Ree groups (to which is appended the Tits
+group).
+   The 26 sporadic cases are the only finite simple groups which do not belong to any of
+the infinite families mentioned above. Some of them are relatively small (in terms of their
+
+
+
+                                               2
+order, that is, their cardinal as a set). The smallest is the Mathieu group M11 which has
+7920 elements. There are also a few mastodons. The next-to-biggest one is called the baby
+monster B, and it has around 4 × 1033 elements. It is nevertheless orders of magnitude
+smaller than the biggest one which is called the monster M, and whose order is:
+
+
+    |M| = 246 · 320 · 59 · 76 · 112 · 133 · 17 · 19 · 23 · 29 · 31 · 41 · 47 · 59 · 71 ∼ 8 × 1053 .   (5)
+
+The rise of the monster While studying 3-transposition groups (which led for example
+to the discovery of the sporadic groups Fi22 , Fi23 and Fi′24 ) [Fis71], Fischer provided evidence
+suggesting the existence of the simple finite group now known as the baby monster B. Even
+if the existence of the latter was only proved in 1977 by Leon and Sims [LS77], Fischer
+(in 1973, unpublished) and Griess [Gri76] predicted the monster group M as a simple finite
+group containing a double cover of B. Just as its baby, the monster was only proved to exist
+about a decade after it had been predicted. However, its conjectural properties were enough
+to compute its order, as well as others of its features.
+    Let G be a finite group, and let γ ∈ G. The conjugacy class of γ in G is the set
+
+                                   C(γ) = gγg −1 |g ∈ G .
+                                          
+                                                                                               (6)
+
+The conjugacy classes partition the group G. The monster, if any, was expected to have 194
+conjugacy classes.
+    A (complex linear finite-dimensional) representation of G is a pair (ρ, V ) where V is a
+finite-dimensional complex vector space, and ρ : G → GL(V ) is a group morphism. The
+group G is hence seen as a finite subgroup of the group of invertible n × n matrices acting
+on V . The dimension of V is by definition the dimension of the representation. Every group
+has a trivial representation (where V is a one-dimensional complex vector space and ρ is
+constant and equal to 1), and a regular representation, whose vector space is of dimension
+the order of the group, with a basis (eg )g∈G , and where ρ is the morphism assigning to each
+h ∈ G the matrix ρ(h) defined on the basis as:
+
+                                       ρ(h)eg = ehg , ∀g ∈ G .                                        (7)
+    Every representation of a finite group G is isomorphic to a direct sum of special rep-
+resentations called irreducibles. What that means, is that up to a change of basis in V ,
+one can assume ρ to be valued in block-diagonal matrices whose sizes are the dimensions of
+irreducible representations. There are as many irreducible representations of a group G as
+conjugacy classes in G. Needless to say, any piece of information concerning those irreducible
+representations, such as their dimension, is a big step forward in the understanding of G.
+See [Ser77] or [FH04] for a general introduction to representations.
+    Going back to the monster, under the assumption that the smallest non-trivial irreducible
+representation is 196883-dimensional (which was conjectured from group-theoretic consider-
+ations of Conway and Norton), the 194 irreducible dimensions were conjectured in 1978 by
+Fischer, Livingstone and Thorne through clever computer calculations. This 194-uplet is
+encoded in the Online Encyclopaedia of Integer Sequences (OEIS) as the sequence A001379.
+The first few terms are:
+
+              (rn )n=1..194 = (1, 196883, 21296876, 842609326, 18538750076, ...) .                    (8)
+
+
+2    Complex tori, rank-2 lattices and modularity
+Isomorphism classes of complex tori A lattice Λ in C is a subgroup of C isomorphic
+to Z2 such that the real vector space it generates is 2-dimensional (hence it is the whole
+complex plane). Equivalently, there exists ω1 , ω2 ∈ C× satisfying ω1 /ω2 ∈
+                                                                          / R, and such that
+
+                        Λ = Z · ω1 + Z · ω2 = {aω1 + bω2 |a, b ∈ Z} ⊂ C .                             (9)
+
+Let Λ(ω1 , ω2 ) be the lattice generated by ω1 and ω2 , shown in Figure 1.
+
+
+
+                                                    3
+                                   ω1′            ω1
+
+
+                                                0            ω2
+
+
+
+
+                           Figure 1: Two bases for the lattice Λτ .
+
+
+    A (compact one-dimensional) complex torus is a quotient C/Λ. Topologically C/Λ(ω1 , ω2 )
+is indeed the torus one obtains by gluing together the opposite sides of the parallelogram
+with vertices 0, ω1 and ω2 , with the same orientation. Gluing the first pair of edges yields a
+cylinder, and the second, a torus.
+    There is only one topological torus, meaning that any torus can be deformed into any other
+continuously, that is, without tearing the surface. These deformations are called homeomor-
+phisms. Complex isomorphism (also called conformal isomorphisms) are more constraining
+than homeomorphisms, since on top of being homeomorphisms, they must also preserve the
+angles at each point. Subsequently, there might be more than one complex isomorphism
+class of tori up to complex isomorphisms.
+    One can show that two complex tori C/Λ1 and C/Λ2 are conformally equivalent if and
+only if there exists an α ∈ C× such that Λ2 = αΛ1 . Hence one can assume (possibly after
+multiplying by ω2−1 ) that the lattice we consider is of the form Λτ = Λ(τ, 1) where τ = ω1 /ω2 .
+Moreover (possibly after exchanging τ and 1 and then multiplying by τ −1 ), one can assume
+that τ lies in the complex upper half-plane, also called the Poincaré plane and denoted H.
+    Hence we have defined a complex torus as an equivalence class of lattices in the complex
+plane, the equivalence relation being the multiplication by non-zero complex numbers. In
+each equivalence class there is a lattice of the form Λτ for some τ ∈ H.
+    It can still be that Λτ = Λτ ′ for two distinct τ, τ ′ ∈ H as in Figure 1, where the pairs
+(ω1 , ω2 ) and (ω1′ , ω2 ) both generate the same lattice. To tackle this issue, let us consider a
+lattice Λ = Λ(ω1 , ω2 ) = Λ(Ω1 , Ω2 ). Then there are Ai , Bi , ai , bi ∈ Z, for i ∈ {1, 2}, such that:
+                                    
+                                    
+                                      Ω1 = A1 ω1 + B1 ω2
+                                       Ω2 = A2 ω1 + B2 ω2
+                                    
+                                                                   ,                               (10)
+                                    
+                                       ω 1 = a 1 Ω1 + b 1 Ω2
+                                        ω 2 = a 2 Ω1 + b 2 Ω2
+                                    
+
+which leads to:
+                          
+                          
+                           A1 a1 + B1 a2     =     A2 b1 + B2 b2   =   1
+                            A1 b1 + B1 b2     =     A2 a1 + B2 b1   =   0
+                          
+                                                                             .                     (11)
+                           A1 a1 + B1 a2
+                                             =     A2 b1 + B2 b2   =   1
+                            A1 b1 + B1 b2     =     A2 a1 + B2 b1   =   0
+                          
+
+    We see that the quadruples (A1 , B1 , A2 , B2 ) and (a1 , b1 , a2 , b2 ) form matrices with integer
+coefficients which are mutually inverse (hence their determinant is ±1). In other words,
+changes of bases in a lattice form the group SL2 (Z).
+    Any basis of a lattice Λτ with τ ∈ H is of the form (aτ + b, cτ + d) for some quadruple
+(a, b, c, d) ∈ Z4 such that ad − bc = 1. Now:
+
+                     C/Λτ ≃ C/Λ(τ, 1) ≃ C/Λ(aτ + b, cτ + d) ≃ C/Λ aτ +b .                           (12)
+                                                                            cτ +d
+                                                                                                   
+                                                                                              a   b
+   Hence τ and τ ′ ∈ H are such that Λτ = Λτ ′ if and only if there exists M =                        ∈
+                                                                                              c   d
+
+
+
+                                                    4
+SL2 (Z) for which
+                                           aτ + b
+                                      M ·τ =        = τ′ ,                              (13)
+                                           cτ + d
+and complex tori modulo complex isomorphisms are in bijection with the orbits of the action
+of SL2 (Z) on H.
+    One can observe that −Id ∈ SL2 (Z) acts trivially on H, hence one should rather consider
+the modular group PSL2 (Z) obtained by identifying each matrix with its opposite in SL2 (Z),
+instead of SL2 (Z).
+
+The moduli space M1 We have seen that the natural action of the modular group on
+H is:                                            
+                                          a   b              aτ + b
+                                                      ·τ =          .                        (14)
+                                          c   d              cτ + d
+   This action behaves nicely, and in particular it is possible to choose a fundamental domain
+in H, that is, a closed subset of H which is connected and simply-connected (i.e it has only
+one component, and no hole), and which contains exactly one point of each orbit under
+the action of PSL2 (Z) (except maybe on its boundary). The iterates of this domain under
+PSL2 (Z) tile the upper-half plane H. The domain ∆ ⊂ H shown in Figure 2 is a usual choice.
+
+
+                    ∆                         H
+                                                                        cusp
+
+
+           ρ2               i     ρ
+
+                                                                               M1
+
+                        0
+                                                                  i
+                                1            1                                      ρ = ρ2
+(τ ∈ ∆) ⇔ |τ | ≥ 1 and −          ≤ Re(τ ) ≤
+                                2            2
+        Figure 2: A fundamental domain in H and the resulting quotient space.
+
+   The set of orbits M1 = H/PSL2 (Z) has a natural topology induced by the one of H, that
+one can visualize by gluing the two vertical sides of ∆ together (both going up), as well as
+the two arcs (ρ2 , i) and (ρ, i) (in that order, meaning that ρ = e2πi/3 is identified with ρ2 ).
+The resulting space has a cusp going to infinity, as well as two corners, but if one adds a
+point at the cusp so the surface closes there, and smoothens the latter at the corners, the
+resulting space is smooth and homeomorphic to a sphere. This space M1 is called the moduli
+space of complex tori as it is in bijection with isomorphism classes of complex tori. Actually
+M1 even inherits a complex structure from H.
+
+Modular functions and modular forms One may wonder if there are any complex
+functions on H invariant under the action of PSL2 (Z), that is, functions f such that:
+                                                             
+                                                       aτ + b
+                             f (τ ) = f (M · τ ) = f                                         (15)
+                                                       cτ + d
+
+for any M = Mat(a, b, c, d) ∈ PSL2 (Z). Since PSL2 (Z) is generated by the two matrices:
+                                                         
+                                   1 1                0 −1
+                             T =           and S =             ,                       (16)
+                                   1 0                1 0
+
+
+
+
+                                                      5
+meaning that any element in PSL2 (Z) can be written as a product of S’s and T ’s, the
+condition for f to be invariant under PSL2 (Z) becomes:
+                                                        
+                                                      −1
+                           f (τ + 1) = f (τ ) and f        = f (τ ) .            (17)
+                                                      τ
+
+Such a (meromorphic) function (in H and at the cusp) is called a modular function.
+    In practice, it is difficult to study modular functions directly, and relaxing some of the
+hypotheses in the definition of modular functions has proved very fruitful. It leads to the
+definition of modular forms.
+
+   A modular form f of weight 2k (for k ∈ N) is a holomorphic function (in H and at the
+cusp) such that:                                        
+                                             2k   aτ + b
+                            f (τ ) = (cτ + d) f                                    (18)
+                                                  cτ + d
+for any M = Mat(a, b, c, d) ∈ PSL2 (Z). The set Mk of modular forms of weight 2k is a
+complex vector space. Moreover, the product of two modular forms of respective weights 2k
+and 2l is a modular form of weight 2(k + l), thus
+                                             M
+                                       M=        Mk
+                                                k≥0
+
+is a ring with unit (which is the constant function equal to 1).
+    Non-trivial examples of modular forms can be constructed easily. For example, let k ∈
+N≥2 . Then the k-th Eisenstein series defined as:
+                                                  X         1
+                                  G2k (τ ) =                    .                        (19)
+                                                           ω 2k
+                                               ω∈Λτ \{0}
+
+is an example of a modular form of weight 2k.
+    The theory of modular forms proves that M is the polynomial ring in G4 and G6 :
+
+                                      M = C [G4 , G6 ] .                                 (20)
+
+    Since modular functions are not required to be holomorphic but only meromorphic, one
+can look for modular functions as quotients of modular forms of the same weight, on top of
+the elements of M0 which are of course modular functions, but only the constant ones by
+Equation 20. Since 12 is the smallest k for which the dimension of Mk is strictly bigger than
+1, the simplest non-trivial modular functions can be build out of elements of M12 . Klein’s
+J-invariant is defined as the following ratio of linearly independent elements of M12 :
+
+                                                     g2 (τ )3
+                              J(τ ) = 1728                         ,                     (21)
+                                             g2 (τ )3 − 27g3 (τ )2
+
+where g2 = 60G4 and g3 = 140G6 . It is hence is a modular function, and an important one
+since any modular function is a rational fraction of J. Equivalently one can say that the
+ring (field) of modular functions is C(J).
+
+q-expansions Both modular forms and functions must satisfy f (τ + 1) = f (τ ), and hence
+admit a Fourier decomposition in terms of q = e2πiτ . Under τ 7→ q(τ ), the upper half-plane
+H is mapped to the punctured unit disk, and of course any function f defined as a series of
+q is invariant under τ 7→ τ + 1.
+    It turns out that the coefficients of the Fourier series of some important modular objects
+(functions or forms) are integers. For example, let k ∈ N≥2 . Then:
+                                                          ∞
+                                                (2πi)2k X
+                       G2k (τ ) = 2ζ(2k) + 2                 σ2k−1 (n)q n ,              (22)
+                                               (2k − 1)! n=1
+
+
+
+                                                 6
+where σk (n) = d|n dk . The coefficients of the q-expansion of J are also integers, but it is
+                P
+not obvious to understand what they count. These coefficients, which are interesting already
+because of their definition, are listed in the sequence in referred to as A000521 in the OEIS.
+The first few terms are:
+          ∞
+          X                  1
+J(τ ) =          c(n)q n =     + 744 + 196884q + 21493760q 2 + 864299970q 3 + 20245856256q 4 + ...
+          n=−1
+                             q
+                                                                                         (23)
+    In the sequel, we will denote J˜ for the normalised J-function: J˜ = J − 744. More details
+concerning the theory of modular functions and modular forms can be found in [Mil97], and
+in the references therein.
+
+
+3    Monstrous Moonshine
+First observations and Thompson’s conjecture Even if the J-invariant and the
+monster group do not seem to be related at all at first glance, they actually are. This
+surprising correspondence has been dubbed the Monstrous Moonshine. In began in 1978
+with McKay’s famous observation that
+
+                                             c(2) = r1 + r2 ,                                 (24)
+
+where we keep the notations of the previous sections. Explicitly, Eq. 24 is:
+
+                                         196884 = 196883 + 1 ,                                (25)
+
+and it is the huge numbers involved which makes this equality thrilling, as it seems more
+difficult for it to be a mere coincidence. This first observation was then supplemented by
+Thompson in [Tho79a], who pointed out that:
+
+             c(3)    = r1        + r2      +     r3
+             c(4)    = 2r1       + 2r2     +     r3    +    r4
+                                                                                          ,   (26)
+             c(5)    = 3r1       + 3r2     +     r3    +   2r4   +   r5
+             c(6)    = 4r1       + 5r2     +    3r3    +   2r4   +   r5   +   r6   + r7
+
+and subsequently made the following conjecture.
+Conjecture 1 (Thompson’s
+                            conjecture). There
+                                               exists a somehow natural (♮) infinite-dimensional
+                            ♮
+                                L         ♮
+graded representation ρ♮ , V = i≥−1 Vi of the monster group such that each graded part
+Vi♮ is finite dimensional, and such that the generating series of the dimension of these graded
+parts is the q-expansion of the normalized J-invariant:
+                                                     
+                                   ˜ )=         dim Vi♮ q i .
+                                           X
+                                  J(τ                                                      (27)
+                                               i≥−1
+
+
+Conway-Norton’s Monstrous Moonshine Let (ρ, V ) be a representation of a finite
+group G. The character of (ρ, V ) is the complex valued function on G defined as:
+
+                                       χ(ρ,V ) : G    → C
+                                                                    .                         (28)
+                                                 g    7 → Tr (ρ(g))
+
+    Since ρ is a group morphism and since the trace is cyclically invariant, the character
+χ(ρ,V ) is constant on each conjugacy class of G. Such complex functions on G which are
+constant on the conjugacy classes are called class functions, hence we just saw that any
+character is a class function.
+    Let CC(G) be the set of conjugacy classes in G. The vector space of class functions on G
+is thus CCC(G) , and it is endowed with a natural hermitian product given by averaging over
+G. The following result is fundamental to the theory of characters of finite groups.
+
+
+
+                                                      7
+Theorem 2.     1. The characteristic functions of the conjugacy classes of G form an or-
+    thogonal basis of CCC(G) .
+  2. The characters of the irreducible representations of G form an orthonormal basis of
+     CCC(G) .
+   The transition matrix from the basis of characteristic functions to the basis of irreducible
+characters is called the character table of G. Computing the character table of a given finite
+group G is the holy grail of the character theory of G. Standard references on finite group
+theory and characters of finite groups are [Ser77] and [FH04].
+
+   Since the dimension of a representation is the trace of ρ(e), Thompson also suggested to
+study the series
+                                                          ∞
+                            X               
+                                                i    1 X
+                     T[g] =     Tr ρ♮ (g)|V ♮ q = +          Hn ([g])q n               (29)
+                                           i         q n=0
+                              i≥−1
+
+which are now known as McKay-Thompson series; there is one for each conjugacy class [g]
+of M. In Eq. 29, g ∈ M is any representative of [g]. The class-functions Hn are called the
+Head characters of M.
+    We already mentioned the calculation Fischer, Livingstone and Thorne performed in 1978.
+In fact, they did not only conjectured the dimensions of the irreducible representations of
+M but the whole character table of the latter. Building on this Conway and Norton then
+extended Thompson’s conjecture in [CN79] to the following.
+Conjecture 2 (Conway-Norton’s Monstrous    Moonshine). There exists a somehow natural
+                                                 ♮
+                                                    L ♮
+infinite-dimensional graded representation ρM , V =  Vi of the monster group, such that
+each graded part Vi♮ is finite dimensional, and such that for each conjugacy class [g] the
+McKay-Thompson series T[g] is the q-expansion of the normalized Hauptmodul of a subgroup
+Γ[g] of PSL2 (R) commensurable with PSL2 (Z).
+    This requires some explanations. Two subgroups G and H of PSL2 (R) are said to be
+commensurable if their intersection has finite index in both G and H. As an example of a
+group Γ[g] , when [g] = {e} one has Γ{e} = PSL2 (Z), the functions on H which are PSL2 (Z)-
+invariant are the modular functions, and we have seen that they can all be expressed as
+                                              ˜ This property of J,
+rational functions of J (or, equivalently, of J).                   ˜ together with the fact
+that it is normalised, makes it the normalised Hauptmodul for PSL2 (Z). Some subgroups of
+PSL2 (R) commensurable with PSL2 (Z) also have normalised Hauptmoduln defined in the
+same way: each modular function for that group is a rational function of the Hauptmodul.
+The groups for which this is the case are said to be of genus zero.
+
+    Conway and Norton not only made this conjecture of theirs, but also computed a con-
+vincing amount of evidence for it. Using Thompson’s work as well as the character table of
+M they were able to determine empirically all the groups that should appear in the corre-
+spondence (if valid). For example, the data produced by Thompson was enough for them
+to guess that the class of M denoted 2A would have to correspond to the Hecke congruence
+subgroup of level 2 of PSL2 (Z). In the notation 2A, 2 means that it is a conjugacy class of
+elements of order 2 and A distinguishes such classes; there is for instance another class of
+involutions judiciously called 2B.
+    Rather than the 194 expected McKay-Thompson series one naively expects, there are
+merely 172 different ones since for any g ∈ M, the classes [g] and [g −1 ] define the same series.
+Moreover, there are linear relations between the series which even lowers down to 163 the
+dimension of the space that the McKay-Thompson
+                                                     series
+                                                            generate.
+    Conway and Norton also computed Tr ρM (g)|V ♮ for all g ∈ M and i ≤ 10, and checked
+                                                    i
+that the functions
+                                    G →         C
+                                                                                             (30)
+                                                           
+                                     g 7→ Tr ρM (g)|V ♮
+                                                          i
+
+are indeed characters of representations of M.
+
+
+
+                                                8
+    It is in their article [CN79] that the term monstrous moonshine was first used to name
+this outlandish proposed correspondence between the J-invariant and the monster group M.
+
+The monster vertex operators algebra Even if the monster has been conjectured
+in the early 1970’s, its uniqueness was only proved in 1979 by Thompson [Tho79b] under
+some hypotheses (a complete proof was only provided in 1989 by Griess, Meierfrankenfeld and
+Segev [GMS89]) and its existence in 1982 by Griess [Gri82], who constructed it explicitly as
+the automorphism group of a 196884-dimensional commutative non-associative algebra now
+called the Griess algebra.
+    In 1979, Atkin, Fong and Smith performed a complicated computer calculation [Smi85]
+to show that the Head characters Hn defined in Eq. 29 were really characters of the monster.
+Using powerful results of finite group theory such as Brauer’s characterization of characters,
+they could reduce the infinite number of checks this conjecture demands, to a finite one.
+    At that time, Frenkel, Lepowsky and Meurman were developing a different approach
+to M which uses vertex operators representations of affine Lie algebras [FLM85]. It would
+take us too far to enter this construction in details, and instead we refer to [FLM88] for
+more on vertex operator algebras. This construction strongly relies on the existence of very
+symmetrical even unimodular lattices LE8 ≃ Z8 and Λ ≃ Z24 , respectively the root lattice
+of E8 and the Leech lattice (the latter was already a cornerstone of Griess’ construction
+of the monster). Both lattices are related to the q-expansion of J, and furthermore they
+lead to a particular vertex operator algebra whose automorphism group is exactly M. This
+monster vertex algebra is graded and the graded-dimension is exactly the q-expansions of
+ ˜ It contains a version of the Griess algebra as its second graded part. Hence the monster
+J.
+module whose existence had been confirmed by Atkin, Fong and Smith was then constructed
+explicitly.
+
+Borcherd’s proof of the monstrous moonshine Vertex algebras play a very cen-
+tral role in a specific field of theoretical physics called string theory. This theory first appeared
+under the name dual resonance theory as an attempt to explain strong interactions, which
+are responsible for the binding of the nucleons inside the nuclei of atoms, before being de-
+moted to the benefit of another theory called quantum chromodynamics. However, around
+1974 it was realized that string theory could be an interesting approach to quantum gravity.
+    In string theory, what is usually called a particle is a vibration mode of a tiny string
+which propagates through space-time. The geometry of the latter influences the vibration
+modes of the string, and vertex operators as well as chiral algebras (the physics counterpart
+of vertex operator algebras) encode this dependence. The monster vertex algebra of Frenkel,
+Lepowsky and Meurman can be interpreted in physics terms as the vertex operator algebra
+of a bosonic string theory in a specific toroidal space-time built out of the Leech lattice.
+The introduction of [FLM88] narrates the early years of string theory, and explains the links
+between string theory and the monstrous moonshine. For a glance into the physical ideas
+behind string theory a standard reference is the first chapter of the textbook [GSW87].
+    Using the no-ghost theorem of string theory, Borcherds defined and studied in [Bor92]
+the space of physical states of the string theory associated with the monster vertex operator
+algebra. He dubbed it the monster Lie algebra, and showed that it has the structure of a
+generalized Kac-Moody algebra. As such, the monster Lie algebra satisfies twisted denomi-
+nator identities which provides enough information on the McKay-Thompson series to fully
+determine them. This allowed Borcherds to conclude the proof of the monstrous moonshine
+conjecture of Conway and Norton, which contributed to his Fields medal award in 1998.
+    Borcherds’ proof and the tools he developed have shed much light both on the structure
+of M and on modular forms and functions. For instance, the Koike-Norton-Zagier formula
+                                                          c(mn)
+                                    Y
+                           p−1              (1 − pm q n )       = J(σ) − J(τ )                   (31)
+                             m,n∈Z, m>0
+
+discovered in the 1980’s appears naturally in Borcherds’ framework as the denominator
+identity for the monster Lie algebra. In Eq. 31, q = e2πiτ , p = e2πiσ and the c(n)’s are the
+coefficients of the q-expansion of J.
+
+
+
+                                                 9
+    More details and the history of the moonshine, its proof, applications and developments
+can be found in [Gan06] and [DGO15a]. The notes of Borcherds’ talk at the 1998 Interna-
+tional Congress of Mathematicians have been compiled in [Bor98], moreover Borcherds has
+written a short review of the monstrous moonshine in [Bor].
+
+
+Moonshine nowadays
+It turns out that 20 sporadic groups are subquotients of M, and the monstrous moonshine in-
+duces moonshines for this happy family. This led to a set of conjectures called the generalised
+moonshine by Norton [Nor87], The proof of which has been completed by Carnahan in 2012
+[Car12]. Robert Griess dubbed the remaining six sporadics which are not subquotients of M,
+the pariah groups [Gri82]. Whether these also admit some kind of moonshine was already
+asked in [CN79]. The pariah O’Nan O′ N has been shown to satisfy moonshine properties
+which connect it to arithmetic [DMO18] and extend to his subgroup J1 (Janko 1), another
+of the pariahs.
+    Other types of moonshines have also been discovered and studied, such as the Mathieu
+moonshine [EOT11] which is a correspondence between the elliptic genus of K3 surfaces
+and the Mathieu sporadic group M24 . The umbral moonshine correspondence [CDH12]
+generalizes the Mathieu moonshine and was proved in 2015 [DGO15b]. The reviews [Kac16]
+and [AC18] contain pedagogical introductions to these moonshines.
+    There are still a lot of unexplained exciting coincidences (also called moonshines) which
+relate sporadic groups to other fields in mathematics. For example, another famous observa-
+tion of McKay relates the possible orders of the result of the multiplication of two elements of
+the conjugacy class 2A in M, and the Dynkin diagram of the affine algebra Ê8 , as explained
+in [Con85]. Other hints let one hope for a link between the three largest sporadic groups
+(M, B and Fi′24 ) and the exceptional finite-dimensional semi-simple Lie algebras (E8 ,E7 and
+E6 ) [HM15].
+    Exceptional objects are fascinating, if anything because of their mere existence. Moon-
+shine correspondences hint to deep structures and patterns in mathematics and have already
+been generous sources of knowledge, though it would be peremptory to say they are fully
+understood. It is very likely that we are not done being surprised.
+
+    I’m thankful to A. Thomas and S. Tornier for their feedback and to R. Duque for his
+diligent proofreading.
+
+
+References
+[AC18]     V. Anagiannis and M. Cheng.            TASI lectures on Moonshine.            2018.
+           https://arxiv.org/abs/1807.00723.
+[AS04]     M. Aschbacher and S. Smith. The classification of quasithin groups. American
+           Mathematical Soc., 2004.
+[Asc04]    M. Aschbacher. The status of the classification of the finite simple groups. Notices
+           of the American Mathematical Society, 51(7):736–740, 2004.
+[Bor]      R. Borcherds. What is ... The Monster ? Notices of the AMS, 49(9):1076–1077.
+[Bor92]    R. Borcherds. Monstrous Moonshine and Monstrous Lie Superalgebras. Invent.
+           Math., 109:405–444, 1992.
+[Bor98]    R. Borcherds. What is moonshine? In Doc. Math. J. DMV. Extra Volume ICM
+           I, pages 607–615, 1998.
+[Bur11]    W. Burnside. Theory of groups of finite order. The University Press, 1911.
+[Car12]    S. Carnahan. Generalized moonshine IV: monstrous Lie algebras. 2012.
+           https://arxiv.org/abs/1208.6254.
+[Cay54]    A. Cayley. VII. On the theory of groups, as depending on the symbolic equation
+           θn= 1. The London, Edinburgh, and Dublin Philosophical Magazine and Journal
+           of Science, 7(42):40–47, 1854.
+
+
+
+                                              10
+[CDH12]    M. Cheng, J. Duncan, and J.                  Harvey.        Umbral     Moonshine.
+           https://arxiv.org/abs/1204.2779, 2012.
+[CN79]     J. Conway and S. Norton. Monstrous Moonshine. Bull. Lond. Math. Soc., 11:308–
+           339, 1979.
+[Con85]    J. Conway. A simple construction for the Fischer-Griess monster group. Inven-
+           tiones mathematicae, 79(3):513–540, 1985.
+[DGO15a] J. Duncan, M. Griffin, and K. Ono. Moonshine. Resea. Math. Sci., 2, 2015.
+[DGO15b] J. Duncan, M. Griffin, and K. Ono. Proof of the Umbral Moonshine Conjecture.
+         Resea. Math. Sci., 2, 2015.
+[DMO18] J. Duncan, M. Mertens, and K. Ono. O’Nan Moonshine and Arithmetic. 2018.
+        https://arxiv.org/abs/1702.03516.
+[EOT11]    T. Eguchi, H. Ooguri, and Y. Tachikawa. Notes on the K3 Surface and the
+           Mathieu group M 24. Experimental Mathematics, 20(1):91–96, 2011.
+[FH04]     W. Fulton and J. Harris. Representation Theory. Graduate Texts in Mathematics.
+           Springer-Verlag, 2004.
+[Fis71]    B. Fischer. Finite groups generated by 3-transpositions. Inventiones mathemat-
+           icae, 13(3):232–246, 1971.
+[FLM85]    I. Frenkel, J. Lepowsky, and A. Meurman. An E8 approach to F1 . In Finite
+           Groups - coming of Age, volume 45, pages 99–120. J. McKay, 1985.
+[FLM88]    I. Frenkel, J. Lepowsky, and A. Meurman. Vertex Operator Algebras and the
+           Monster. Pure and applied mathematics. Academic Press, Inc., 1988.
+[FT63]     W. Feit and J. Thompson. Solvability of groups of odd order. Pacific Journal of
+           Mathematics, 1963.
+[Gan06]    T. Gannon. Monstrous Moonshine: The First Twenty-Five Years. Bulletin of the
+           London Mathematical Society, 38(1):1–33, 2006.
+[GMS89]    R. Griess, U. Meierfrankenfeld, and Y. Segev. A uniqueness proof for the Monster.
+           Annals of Mathematics, pages 567–602, 1989.
+[gor]      The classification of finite simple groups I. Simple groups and local analysis.
+[Gri76]    R. Griess. The structure of the ÄúMonster Äù simple group. In Proceedings of
+                                           ’          ’
+           the Conference on Finite Groups, pages 113–118. Elsevier, 1976.
+[Gri82]    R. Griess. The Friendly Giant. Inventiones Mathematicae, 69(1):1–102, 1982.
+[GSW87]    M. Green, J. Schwarz, and E. Witten. Superstring theory: Volume 1, Introduction.
+           Cambridge Monographs on Mathematical Physics. Cambridge University Press,
+           1987.
+[HM15]     Y.-H.    He     and    J.   McKay.               Sporadic     and    Exceptional.
+           https://arxiv.org/abs/1505.06742, 2015.
+[Höl92]   O. Hölder. Die einfachen Gruppen im ersten und zweiten Hundert der Ord-
+           nungszahlen. Mathematische Annalen, 40(1):55–88, 1892.
+[Kac16]    S.    Kachru.         Elementary       introduction    to    Moonshine,      2016.
+           https://arxiv.org/abs/1605.00697.
+[LS77]     J. Leon and C. Sims. The existence and uniqueness of a simple group generated
+           by {3,4}-transpositions. Bull. Amer. Math. Soc., 83(5):1039–1040, 1977.
+[Mil97]    J.    Milne.           Modular    Functions   and     Modular              Forms.
+           https://www.jmilne.org/math/CourseNotes/MF.pdf, 1997.
+[Nor87]    S. Norton. Generalised Moonshine. In Proc. Symp. Pure Math., volume 47, pages
+           209–210, 1987.
+[Ser77]    J.-P. Serre. Linear Representations of Finite Groups. Graduate Texts in Mathe-
+           matics. Springer-Verlag, 1977.
+
+
+
+
+                                             11
+[Smi85]    S. Smith. On the Head Characters of the Monster Simple Group. In Finite
+           Groups - coming of Age, volume 45, pages 303–313. J. McKay, 1985.
+[Sol01]    R. Solomon. A Brief History of the Classification of the Finite Simple Groups.
+           Bull. Amer. Math. Soc., 38(3):315–352, 2001.
+[Syl72]    P. Sylow. Théorèmes sur les groupes de substitutions. Mathematische Annalen,
+           5(4):584–594, 1872.
+[Tho79a]   J. Thompson. Some Numerology between the Fischer-Griess Monster and the
+           Elliptic Modular Function. Bull. Lond. Math. Soc., 11:352–353, 1979.
+[Tho79b]   J. Thompson. Uniqueness of the Fischer-Griess Monster. Bull. Lond. Math. Soc.,
+           11:340–346, 1979.
+
+
+
+
+                                           12
+

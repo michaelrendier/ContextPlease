@@ -327,6 +327,18 @@ The engine does not decide the Riemann hypothesis; it computes the quantities na
 Key constants: D_STAR_SPEC=0.24600 (an input), D_STAR_TAUT=OMEGA_ZS/ln10 (zero gap BY CONSTRUCTION; reference only).
 "
 
+export CTX_NIGHTMARE_GROUP="
+nightmare_group -- The Nightmare Group: the Monster and its 70 siblings (Fermat's Monster). v0.1, confidence_floor=OPEN (Full Engine Protocol 2026-11-30, from Cody's listings fermat/h_hat_rb/monster/nightmare/riemann).
+71 = 1 + 70 holomorphic VOAs of central charge 24 (Schellekens): V-natural (V_1 = 0, Aut = Monster) and 70 siblings; cited tables: Schellekens Table 1 (arXiv hep-th/9205072; entry 62 = E8,2 B8,1), the 194 Monster degrees
+(OEIS A001379), Thompson's decompositions (Tatitscheff 1902.03118). Checked by computations that do not use them: dim V_1 = N and h^v/k = (N-24)/24 for 69/69; 24 lattice + 47 sibling entries; the 23 Niemeier
+root systems; Leech kissing 196560 from E4^3 - 720 Delta; character J + N so dim V_2 = 196884 for all; E8^3 lattice VOA character = j; |M| and its 15 primes from the sum of squared degrees; supersingular primes
+= genus-0 X_0^+(p); first five coefficients of j = sums of degrees; Heegner j values (e^(pi sqrt163) = 640320^3 + 744 - 7.5e-13); j mod 16 theorem (c7 = 15). SLOT MAP (new, defined from N alone): r = (N-24)/24 = the
+Coxeter number for lattice entries; siblings sit on residues 1 (entries 5-11), 11 (entry 56), 15 (entry 62, and V-natural at r=-1): all 16 residues reached, but every modulus up to 18 is: 16 not special. Fermat side:
+Fermat curves over F_p (Weil/Jacobi), exceptional primes, Fermat cubic = 27a (a_p three ways), near misses, Frey discriminant, CD norm fails at dim 16, Fermat does NOT define the primes (wiki 58 Correction A).
+RETRACTED (ACA-019): fermat_sedenion_test 'SIGNAL' = 1 hit of 97 vs 0; re-measured: tail 0.15, x10 tests, none. OPEN: 71 = complete Fermat map; Monster's existence forced (a theorem independent of Fermat).
+25 equations, 33 tests. Old code: FourthAgePapers/MonsterSiblings, FermatMonster (pointer added). Name collision: VAPMIP/skills/fermat_lattice.py is an ethics gate, unrelated.
+"
+
 export CTX_CLAY_MILLENNIUM="
 clay_millennium -- The seven Clay Millennium Problems: statement, label on every step, computations. v0.2 (Clean House 2026-11-29/30, ACA-012 to ACA-018). confidence_floor=OPEN.
 Per problem (maths.py, one paper each in paper/clay/<problem>/PAPER.md with a code flow chart; gallery gallery/clay_millennium, its OWN gallery apart from any repository):
