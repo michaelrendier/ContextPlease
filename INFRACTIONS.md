@@ -894,3 +894,9 @@ Now: the same text is kept in the source under RETRACTED notes; the live context
 - `rh_spectral_decomposition`: `The primes ARE the expansion of the universe.`; `This is the energy cost of the first gluon excitation above the vacuum`; `GAP = A_PI − D_STAR·ln10 — derived, not fitted.`
 - `riemann_hypothesis`: `'status': 'OPEN — two independent proofs, numerical verification'`; `'confidence': 'THEORETICAL — framework complete; domain proofs open.'`
 Now: the same text is kept in the source under RETRACTED banners; `riemann_hypothesis()` is rebuilt from RiemannHypothesisProof.
+
+### 2026-11-29 · `ValaQuenta/modules/clay_millennium` Yang–Mills part (ACA-013), original wording as it stood
+- `yang_mills_mass_gap` docstring: `Σ_RB derivation: 1. Yang-Mills is the facet of Σ_RB at σ=1 on a gauge bundle. 2. Geometric coupling G_p(1) = p^{-1} for each prime p. 3. The ground state energy is the minimum eigenvalue of Σ_RB at σ=1. 4. G_p(1) = p^{-1} > 0 for all primes p. 5. The elliptic potential ℘(x) > −∞ … 6. Minimum eigenvalue = ground state > 0 → mass gap Δ > 0.`
+- `What it CAN'T BE (Blue): A massless Yang-Mills vacuum (Δ = 0) would mean the minimum eigenvalue is zero. But zero coupling G_p(1) = 0 requires p → ∞ (no prime is infinite).`
+- return value: `'what_it_cant_be': 'Δ = 0 requires G_p(1) = 0, but p^{-1} > 0 for all primes.'`; `'validation': ['Lattice QCD: mass gap confirmed numerically. ESTABLISHED numerical.', …]`; tools: `display='Yang-Mills mass gap — min eigenvalue at σ=1 > 0'`, `radian_form='G_p(1) = p^{-1} > 0 for all primes → ground state > 0 → mass gap.'`
+Now: the same text is kept in the source under a RETRACTED banner; `yang_mills_mass_gap` is rebuilt from computed gauge theory.
