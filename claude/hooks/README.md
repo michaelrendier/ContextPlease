@@ -58,3 +58,21 @@ Live paths at the time of mirroring: `~/.claude/hooks/monad_observe.py`
 `~/.config/systemd/user/ptolemy-monad.{service,socket}` (daemon),
 `VAPMIP/PtolC/monad3_c.bin` (the packed store it ultimately feeds). Copied
 byte-identical (`md5sum` checked against the live file at copy time).
+
+---
+
+# sleeplock.sh — keep the computer awake whenever Claude Code is open (mirrored copy)
+
+Live copy: `~/.claude/hooks/sleeplock.sh`, wired into `~/.claude/settings.json` (`SessionStart` runs `start`, `SessionEnd` runs `stop`). This copy is the record, kept in sync by hand.
+
+**Purpose (Cody, 2026-11-30):** the machine must not go to sleep or idle while Claude Code is open, because background jobs (downloads, crawls, list builds) run on it.
+
+How it works: `start` finds the `claude` process by walking up the process tree and takes one detached `systemd-inhibit --what=idle:sleep --mode=block` whose payload is a loop watching that PID. The lock lasts exactly as long as that Claude Code process, and a hard kill releases it within about 30 seconds even though `SessionEnd` never fires. `stop` only removes dead pidfiles; `release` drops this process's lock by hand. Lock files are `~/.cache/claude/sleeplock/claude-<pid>.pid`.
+
+Two failures found and fixed, kept here as the record:
+1. **2026-11-28:** the loop watched `$PPID`, which for an async hook is the short-lived shell that starts the command, so the lock vanished within seconds. Fix: watch the `claude` process.
+2. **2026-11-30:** the lock was keyed by session id, so every `/clear` or resume inside one long-lived `claude` added another lock (three simulated starts made three extra locks on one process), and `SessionEnd` released the lock while Claude Code was still open. Fix: one lock per Claude Code **process**; `SessionEnd` no longer releases.
+
+Test (no real session needed): run a copy of `sleep` named `claude`, then `SLEEPLOCK_WATCH_PID=<its pid> SLEEPLOCK_POLL=1 bash sleeplock.sh start` three times with different session ids on stdin: `systemd-inhibit --list` shows one lock; `stop` keeps it; killing the fake process releases it. Measured 2026-11-30: 1 lock, 1 lock, 0 locks.
+
+Not covered: the lid. Cinnamon's power plugin (`csd-power`) handles lid-close itself (`lid-close-ac-action` is `nothing` here); a lock from this hook does not change that.
