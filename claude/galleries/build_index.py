@@ -17,14 +17,32 @@ INTER = [("Scaffold Gallery", "BulletCluster/scaffolds/gallery.html", "BulletClu
          ("Scaffold overlay report", "BulletCluster/scaffolds/overlay_report.html", "BulletCluster", "the shear image and the polarization image for each scaffold, side by side", 8765),
          ("Pillars of Creation shear field", "BulletCluster/scaffolds/overlays/viewers/Pillars_shear.html", "BulletCluster", "zoomable SVG: vector field over the whole composite with faint field lines", 8765),
          ("Crab Nebula polarization field", "BulletCluster/scaffolds/overlays/viewers/Crab_polarization.html", "BulletCluster", "zoomable SVG: harpoon vectors and field lines over the HST-covered area", 8765),
-         ("Equation Space Gallery", "SedenionSpectralRelativity/EquationSpace/gallery/equation_space_gallery.html", "SedenionSpectralRelativity", "the two equation catalogs with their sedenion locations; the F = ma tree; the units lattice; the Niemeier/Monster threshold and the prime race mod 16", 8766),
-         ("T32 Nilpotency Gallery", "ValaQuenta/gallery/t32_nilpotency/index.html", "ValaQuenta", "ValaQuenta engine 3: four interactive pages on the T32/GF(2) algebra: the square law (every word is nilpotent or an involutory unit, 128 | 128 at dimension 8), the detector w·𝟏, primes as Hyperwebster words with their control, and the zero-divisor pair matrix; each page checks its JavaScript port against the Python engine", 8791),
-         ("Hypergon Constructibility Gallery", "ValaQuenta/gallery/hypergon_constructibility/index.html", "ValaQuenta", "ValaQuenta engine 4: four interactive pages: the sixteen hypergons (Gauss–Wantzel round the sedenion ring), the Niemeier gap {1, 11, 15} with the Moonshine control, the n-ball and the Gamma function (peak at n = 5.2569, the circle at n = 2, the poles of Γ), and a 3D Cartesian frame with its OpenSCAD companion; each checks its JavaScript against the Python engines",  8792),
-         ("Box-Kite Gallery", "ValaQuenta/gallery/box_kite/index.html", "ValaQuenta", "ValaQuenta engine 5: five interactive pages: one box-kite as a rotatable octahedron, the 42 assessors as seven octahedra (e₀ at the eighth cube corner), the Fano plane and PG(3,2) with strut = a XOR b, the associator map (1848 of 4096 triples), the group 1344 = 8 × 168 and its non-split extension; plus an OpenSCAD printable octahedron", 8793),
-         ("ADD:SCALE:SIGN Gallery", "ValaQuenta/gallery/add_scale_sign/index.html", "ValaQuenta", "ValaQuenta engine 6: five interactive pages on the tier-0 group Aff(1, ℝ): two maps and their composites, the commutator [SCALE, ADD] = ADD walked on a number line, the fold and the two Smith charts, the Long Path of a word with its flip test, and an exact 18-element grid (5832 triples associate, 76 of 324 pairs commute); each page checks its JavaScript against the Python engine on load", 8794),
-         ("Bracketing and Firing Order Gallery", "ValaQuenta/gallery/bracketing_firing_order/index.html", "ValaQuenta", "ValaQuenta engine 7: five interactive pages: the evolving sedenion (a 16-component input and the vector after every step of a bracketing, firing order, firing order of brackets or bracketing of firing orders, in the operator and the element reading; Ĥ_RB's coupling is one item), every plan of one kind with the outputs that agree, a plan as a tree with numbered firing order, the counts to sixteen items (D contains A, B and C), and set membership (Recamán's flip, callable words, the jurisdiction check); each page checks its JavaScript against the Python engine on load", 8795),
-         ("Relativity Gallery", "ValaQuenta/gallery/relativity/index.html", "ValaQuenta", "ValaQuenta engine 8: four interactive pages: the four spaces and their jurisdictions (which operations are legal where, and the crossings), boosts and the Thomas-Wigner rotation on a Minkowski diagram, a Schwarzschild orbit and a bent light ray integrated live against 6πM/p and 4M/b, and the binary pulsar PSR B1913+16 decay against the published tables (the recorded 2σ gap shown as it is); each page checks its JavaScript against the Python engine on load", 8796),
-         ("Tier 8 Sedenion Gallery", "ValaQuenta/gallery/tier8_sedenion/index.html", "ValaQuenta", "ValaQuenta engine 9: four interactive pages measuring the claude.ai-era D-CS paper: the claim census (7 of 14 fail), the gain spectrum of a unit sedenion (octonions are normed, sedenions are not; the gnarl mean is not A_PI), the zero-divisor partners of e1+e10 (and the pair that was wrong), and the two appearances of A_PI that do not survive (the mean square of zeta grows like ln T; the de Sitter attractor is 1); each page checks its JavaScript against the Python engine on load", 8797)]
+         ("Equation Space Gallery", "SedenionSpectralRelativity/EquationSpace/gallery/equation_space_gallery.html", "SedenionSpectralRelativity", "the two equation catalogs with their sedenion locations; the F = ma tree; the units lattice; the Niemeier/Monster threshold and the prime race mod 16", 8766)]
+import importlib.util, re as _re, html as _html
+_VQ = os.path.join(ROOT, "ValaQuenta", "gallery")
+_VQPORT = {"hrb": 8790, "t32_nilpotency": 8791, "hypergon_constructibility": 8792, "box_kite": 8793, "add_scale_sign": 8794, "bracketing_firing_order": 8795, "relativity": 8796,
+           "tier8_sedenion": 8797, "pi_derivations": 8798, "circle_atlas": 8799, "inversion": 8800, "derivation_chain": 8801, "oblique_gear": 8802}
+def _vq_gallery_index():
+    spec = importlib.util.spec_from_file_location("vq_gallery_index", os.path.join(_VQ, "build_index.py")); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+def vq_entries():
+    """Every ValaQuenta engine gallery (NOT the Clay Millennium Problems gallery, which is a gallery of its own), read from the galleries' own index pages so that the list cannot drift."""
+    gi = _vq_gallery_index(); out = []
+    for d, n, name in gi.ENGINES:
+        title, sub, pages = gi.read(d)
+        sub = _re.sub(r"^ValaQuenta engines? [^.]*?(?:\)|[0-9a-z_]+)[.,]? (?=[A-Z])", "", sub)
+        out.append((title, f"ValaQuenta/gallery/{d}/index.html", "ValaQuenta", f"engine {n} ({name}): {len(pages)} pages. " + (sub[:240] + ("…" if len(sub) > 240 else "")), _VQPORT[d]))
+    return out
+INTER += vq_entries()
+def clay_cfg():
+    """The Clay Millennium Problems gallery: its own place on the central page, with one card per problem (statement and pages), read from the gallery's own index page. It is a ValaQuenta engine (clay_millennium) and belongs to no repository gallery page."""
+    s = open(os.path.join(_VQ, "clay_millennium", "index.html"), encoding="utf-8").read(); probs = []
+    for key, body in _re.findall(r'<section class="box" id="([a-z]+)">(.*?)</section>', s, _re.S):
+        t = _re.search(r"<h2>(.*?)</h2>", body, _re.S).group(1); st = _re.search(r'<div class="stmt">(.*?)</div>', body, _re.S).group(1)
+        pg = [(h, _re.sub(r"<[^>]+>", "", tt)) for h, tt in _re.findall(r'<a href="([^"]+\.html)"><b>(.*?)</b></a>', body, _re.S)]
+        probs.append(dict(key=key, title=_html.unescape(_re.sub(r"<[^>]+>", "", t)), statement=_html.unescape(_re.sub(r"</?(?:b|i|em|sub|sup|code|br)(?:\s[^>]*)?>", "", _re.sub(r"<a [^>]*>.*?</a>", "", st, flags=_re.S))).replace("  ", " ").strip(), pages=pg))
+    return dict(name="Clay Millennium Problems Gallery", page="ValaQuenta/gallery/clay_millennium/index.html", dir="ValaQuenta/gallery/clay_millennium/", port=8803, problems=probs,
+                blurb="The seven Clay Millennium Problems, each with the statement of the problem and its own interactive pages: Canvas 2D, no libraries, every number recomputed in the browser and compared with the Python engine. The engine is clay_millennium (version 0.2); each problem also has its own paper and code flow chart.")
+CLAY = clay_cfg()
 ATL = [("Riemann–Fermat Atlas", "the UNS space containing the Two Trees and the ζ pathway: sphere, wheels, springs, extinction flow, nodal ladder, heartbeat, prime pathway", "RiemannHypothesisProof/rhp/atlas_riemann_fermat/", "Riemann–Fermat Atlas Gallery"),
        ("Box-Kite Atlas (sedenion)", "the 42-vertex, 84-edge graph of the seven box-kites (seven disjoint octahedra; e₀ lies outside the geometry)", "ValaQuenta/gallery/box_kite/ (five pages: octahedron, the 42 as seven octahedra, Fano and PG(3,2), associator, group)", "Box-Kite Gallery"),
        ("Abrikosov Zero-Divisor-Tree Atlas", "the zero-divisor propagation T16…T512, radial tree", "AbrikosovTree/render/atlas_abrikosov_zd_tree/", "Abrikosov Atlas Gallery"),
@@ -33,7 +51,7 @@ ATL = [("Riemann–Fermat Atlas", "the UNS space containing the Two Trees and th
        ("Circle Atlas", "every viewport through which the mathematics meets a circle (TheInterface paper)", "FourthAgePapers/TheInterface (branch; no image set yet)", "")]
 def render(base, site, local, repos, inter, out_paths):
     cfg = dict(base=base, site=site, local=local, repos=repos, img=[dict(name=n, page=p, port=po, proprietary=pr) for n, p, po, pr in IMG],
-               inter=[dict(name=n, page=p, repo=r, blurb=b, port=po) for n, p, r, b, po in inter], atlases=[dict(name=n, maps=m, where=w, gallery=g) for n, m, w, g in ATL])
+               inter=[dict(name=n, page=p, repo=r, blurb=b, port=po) for n, p, r, b, po in inter], clay=CLAY, atlases=[dict(name=n, maps=m, where=w, gallery=g) for n, m, w, g in ATL])
     tpl = open(os.path.join(HERE, "index_template.html")).read().replace("/*CFG*/", json.dumps(cfg, ensure_ascii=False)).replace("%%FAVICON%%", fav).replace("%%CT_CSS%%", contact.CSS).replace("%%CT_TOP%%", contact.top()).replace("%%CT_BOTTOM%%", contact.bottom())
     for p in out_paths: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w").write(tpl)
 if __name__ == "__main__":

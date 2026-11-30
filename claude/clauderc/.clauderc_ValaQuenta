@@ -328,24 +328,18 @@ Key constants: D_STAR_SPEC=0.24600 (an input), D_STAR_TAUT=OMEGA_ZS/ln10 (zero g
 "
 
 export CTX_CLAY_MILLENNIUM="
-clay_millennium -- Clay Millennium Problems via Sigma_RB. v0.130.
-confidence_floor=THEORETICAL. Derives all 7 Clay problems as 'facet
-projections' of Sigma_RB (defined in h_rb_hat).
-Per-problem status: RH (rh_proof_stone/rh_proof_wiles_conjugate/
-rh_noether_balance_scan/rh_spectral_decomposition -> riemann_hypothesis:
-THEORETICAL, framework complete but deficiency-index/domain proof and
-Frey-curve bijection explicitly open); Yang-Mills mass gap
-(yang_mills_mass_gap: THEORETICAL, continuum-limit renormalization proof
-open, 0.000707 an unproven candidate scale); Navier-Stokes
-(navier_stokes_existence: THEORETICAL, blow-up-projection smoothness
-explicitly OPEN); P vs NP (p_vs_np: THEORETICAL, explicitly a 'structural
-argument, not a proof'); Hodge (hodge_conjecture: THEORETICAL,
-exhaustiveness for general varieties open); BSD (birch_swinnerton_dyer:
-ESTABLISHED for rank 0/1 -- correctly cites real Coates-Wiles,
-Gross-Zagier+Kolyvagin -- THEORETICAL/open for rank>=2); Poincare
-(poincare_conjecture: ESTABLISHED, the only genuinely SOLVED entry --
-Perelman 2003-2006 -- used post hoc to argue 'Sigma_RB geometry is
-correct', which is an asserted identification, not a derivation).
+clay_millennium -- The seven Clay Millennium Problems: statement, label on every step, computations. v0.2 (Clean House 2026-11-29/30, ACA-012 to ACA-018). confidence_floor=OPEN.
+Per problem (maths.py, one paper each in paper/clay/<problem>/PAPER.md with a code flow chart; gallery gallery/clay_millennium, its OWN gallery apart from any repository):
+Riemann (riemann_hypothesis: pi-factor symmetry, Hardy phase, Gram points, xi'/xi flow, Hadamard constant, Cayley equator, the RHP ledger 14/14; step 4, a self-adjoint operator
+whose spectrum is the zeros, OPEN). Yang-Mills (BPST instanton, one-loop running, 2D U(1) exact vs Monte Carlo, SU(2) lattice area law; continuum limit and mass gap OPEN).
+Navier-Stokes (2D Taylor-Green exact, Burgers by Hopf-Cole, 3D pseudo-spectral Taylor-Green with dE/dt=-2 nu Z; 3D regularity OPEN). P vs NP (seeded 3-SAT, DPLL tree, checking <= 3m literal
+evaluations vs finding, threshold, WalkSAT, landscape; P=NP OPEN). Hodge (Hodge numbers by the Jacobian ring vs the Chern-class Euler characteristic, rational Hodge classes of Fermat
+varieties by Galois orbits, E x E rank 3 or 4; 2<=k<=dim X-2 OPEN). BSD (a_p, L-function with the root number found from the cut-off independence, analytic ranks 0,1,2,3 of 11a3,
+37a1, 389a1, 5077a1, regulators from canonical heights, BSD quotient 1.000000000, 1.000000002, 1.0000052, 1.0000004; rank = analytic rank for every curve OPEN). Poincare (a THEOREM,
+Perelman, cited not recomputed: Todd-Coxeter group orders 1,5,12,8,24,48,120, the homology sphere has H_1=0 and order 120, round-sphere Ricci flow, an S2xS1 neckpinch).
+RETRACTED (kept, labelled, originals in ContextPlease/INFRACTIONS.md): every 'Sigma_RB derivation' (ACA-012 RH, 013 Yang-Mills, 014 Navier-Stokes, 015 P vs NP, 016 Hodge,
+017 BSD, 018 Poincare): no manifold/curve/L-value/instance was computed; 'one cycle per prime', 'Blue Euler product', 'Red/Blue define P and NP', 'validates the framework'. The old
+functions are *_before_2026_11_29. 44 equations; ~70 tests. The engine is based on Cody's work, not the Alpoge-Claude proof; no scope reminders in ValaQuenta (standing rule).
 "
 
 export CTX_CONSTANTS="
