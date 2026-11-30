@@ -20,3 +20,4 @@ claude/scratchpad/2026-11-17_ah919/
 *.uvfits
 *.ms/
 *.fitsidi
+.venv/
