@@ -112,7 +112,7 @@ groups = [g for g in groups if g["count"]] + ([dict(name="Other", blurb="", coun
 os.makedirs(OUT, exist_ok=True)
 fav = open(os.path.join(HERE, "favicon_datauri.txt")).read().strip(); open(os.path.join(OUT, "favicon.png"), "wb").write(base64.b64decode(fav.split(",", 1)[1]))
 data = dict(name=cfg["name"], tagline=cfg.get("tagline", ""), built=datetime.date.today().isoformat(), thumb_bright=bool(cfg.get("thumb_bright")), repo=os.path.basename(REPO), nav=nav_links(os.path.basename(REPO), cfg), groups=groups, items=items, port=cfg.get("port", 8800))
-tpl = open(os.path.join(HERE, "image_gallery_template.html")).read().replace("/*DATA*/", json.dumps(data, ensure_ascii=False)).replace("%%FAVICON%%", fav).replace("%%CT_CSS%%", contact.CSS).replace("%%CT_TOP%%", contact.top()).replace("%%CT_BOTTOM%%", contact.bottom()).replace("%%TITLE%%", cfg["name"])
+tpl = open(os.path.join(HERE, "image_gallery_template.html")).read().replace("/*DATA*/", json.dumps(data, ensure_ascii=False)).replace("%%VQNAV%%", "<!--vqnav--><nav class=\"vqnav\"><a href=\"https://michaelrendier.github.io/gallery/" + os.path.basename(REPO) + ".html\">\u2190 " + os.path.basename(REPO) + " (repository page)</a><a href=\"https://michaelrendier.github.io/\">All galleries</a></nav>").replace("%%FAVICON%%", fav).replace("%%CT_CSS%%", contact.CSS).replace("%%CT_TOP%%", contact.top()).replace("%%CT_BOTTOM%%", contact.bottom()).replace("%%TITLE%%", cfg["name"])
 open(os.path.join(OUT, cfg["slug"] + ".html"), "w").write(tpl)
 sh = os.path.join(OUT, "serve_gallery.sh")
 open(sh, "w").write(f'''#!/bin/bash
