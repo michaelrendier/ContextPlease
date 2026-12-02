@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Location | `/home/rendier/Documents/books/jeremy/` on the author's workstation (113 files, 356 MB). **Not part of any repository.** The directory name is that of the person who assembled the reading list; he is named only in the citation of that work (row L1 in §1) |
+| Location | `/home/rendier/Projects/ThePlace/Ainulindale/references/jeremy/` on the author's workstation (113 files, 356 MB). **Not part of any repository.** The directory name is that of the person who assembled the reading list; he is named only in the citation of that work (row L1 in §1) |
 | Repository copies | the two open-access arXiv papers only: `Ainulindale/references/library_convergence/` (sha256 matches the library files). Everything else is cited by path and hash, because of licence terms and size |
 | Cited from | `FourthAgePapers/addenda/addendum_VII_library_convergence.md`; [98](98_provenance_and_citations.md) §A.12; the First-Age documents in `Ainulindale/AgeFirst/` |
 | Last verified | 2026-11-13: every non-article file's title page read (text layer or OCR); the 65 articles' titles read; SHA-256 recorded for the books |

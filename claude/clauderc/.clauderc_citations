@@ -241,7 +241,7 @@ BUILT-AGAINST (NLP environment, second batch, 2026-10-17) | ConceptNet 5.7 + Num
 
 # =============================================================================
 # Ainulindale   (library convergence, wiki 134; added 2026-11-13)
-# Local library: /home/rendier/Documents/books/jeremy/  (not in any repo)
+# Local library: /home/rendier/Projects/ThePlace/Ainulindale/references/jeremy/  (not in any repo)
 # =============================================================================
 
 cited (Ainulindale/wiki/134_the_library.md, 2026-11-13) | H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska (2016), *The sphere packing problem in dimension 24*, arXiv:1603.06518
@@ -425,7 +425,7 @@ VERIFIED | Alcubierre 1994 CQG 11 L73 doi:10.1088/0264-9381/11/5/001 ; Sullivan 
 # --- 2026-11-22 personal library intake (author's request) ---
 VERIFIED | Sun Tzu, The Art of War (Giles) ; Machiavelli, The Prince
   | downloaded, public domain; see ContextPlease/claude/references/INDEX.md
-  | Ainulindale/media/add-reading/, ~/Documents/books/
+  | Ainulindale/media/add-reading/, ~/Documents/TheLibrary/
   | for the Monad's ingest (the Tao and the War corpus)
 - DSM-5 (APA 2013) 970pp; archive.org upload ia800707...info_munsha_DSM5; copy removed from my local_only dir 2026-11-22 (Cody holds his own at ~/Documents/DSM-5.pdf); copyrighted; do NOT commit to any repo. Fetched 2026-11-22 for Tone/recipe context.
 

@@ -412,7 +412,7 @@ Download checklist: [`references/CITATION_DOWNLOADS.md`](../references/CITATION_
 
 ### A.12 — The library: sphere packing, birdtracks, generating functions, and the Phillips articles
 
-Held in the local library (`/home/rendier/Documents/books/jeremy/`); inventory,
+Held in the local library (`/home/rendier/Projects/ThePlace/Ainulindale/references/jeremy/`); inventory,
 hashes and per-source status in [134](134_the_library.md). The two open-access
 papers are held in `Ainulindale/references/library_convergence/`.
 
