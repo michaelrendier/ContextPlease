@@ -1,0 +1,608 @@
+<!doctype html>
+
+<html lang="en-GB" class="is-header-fixed">
+
+<head>
+	<meta charset="UTF-8">
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+				
+	<title>BitTorrent’s Future? DHT, PEX and Magnet Links Explained | P2P Foundation</title>
+	
+	<meta name='robots' content='max-image-preview:large' />
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="dns-prefetch" href="//player.simplecast.com">
+<script defer src="https://rdata.online/collect.js" data-website-id="1faf3e11-797c-4733-90c3-c7f11a2592c5"></script>
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="P2P Foundation &raquo; Feed" href="https://blog.p2pfoundation.net/feed/" />
+<link rel="alternate" type="application/rss+xml" title="P2P Foundation &raquo; Comments Feed" href="https://blog.p2pfoundation.net/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="P2P Foundation &raquo; BitTorrent’s Future? DHT, PEX and Magnet Links Explained Comments Feed" href="https://blog.p2pfoundation.net/bittorrents-future-dht-pex-and-magnet-links-explained/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='p2p-translate-css' href='https://blog.p2pfoundation.net/wp-content/plugins/p2p-translate/p2p-translate.css' media='all' />
+<link rel='stylesheet' id='noticia-text-css' href='//fonts.googleapis.com/css?family=Noticia+Text:400,400italic,700,700italic&#038;subset=latin' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/bootstrap.min.css' media='all' />
+<link rel='stylesheet' id='fontello-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/fonts/fontello/css/fontello.css' media='all' />
+<link rel='stylesheet' id='prettify-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/google-code-prettify/prettify.css' media='all' />
+<link rel='stylesheet' id='uniform-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.uniform/uniform.default.css' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.magnific-popup/magnific-popup.css' media='all' />
+<link rel='stylesheet' id='fluidbox-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.fluidbox/fluidbox.css' media='all' />
+<link rel='stylesheet' id='mediaelement-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/mediaelement/mediaelementplayer.min.css' media='all' />
+<link rel='stylesheet' id='flexslider-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.flexslider/flexslider.css' media='all' />
+<link rel='stylesheet' id='selection-sharer-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/selection-sharer/selection-sharer.css' media='all' />
+<link rel='stylesheet' id='elastislide-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/js/responsive-image-gallery/elastislide.css' media='all' />
+<link rel='stylesheet' id='main-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/main.css' media='all' />
+<link rel='stylesheet' id='768-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/768.css' media='all' />
+<link rel='stylesheet' id='992-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/992.css' media='all' />
+<link rel='stylesheet' id='1200-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/1200.css' media='all' />
+<link rel='stylesheet' id='1400-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/1400.css' media='all' />
+<link rel='stylesheet' id='wp-fix-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/css/wp-fix.css' media='all' />
+<link rel='stylesheet' id='theme-style-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme-tender/style.css' media='all' />
+<link rel='stylesheet' id='readme-style-css' href='https://blog.p2pfoundation.net/wp-content/themes/readme/style.css?v=0.2.2&#038;ver=7.1.5' media='all' />
+<script id="jquery-core-js" src="https://blog.p2pfoundation.net/wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="https://blog.p2pfoundation.net/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script id="modernizr-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/modernizr.min.js"></script>
+<script id="readme-tender-main-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme-tender/main.js?v=0.2.2&#038;ver=7.1.5"></script>
+<link rel="canonical" href="https://blog.p2pfoundation.net/bittorrents-future-dht-pex-and-magnet-links-explained/" />
+<style>
+/* Fix image display */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.post-thumbnail img,
+.wp-post-image,
+.attachment-full,
+.attachment-large,
+.featured-image img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+/* Optimize rendering */
+img {
+    content-visibility: auto;
+}
+</style>
+
+<!--[if lt IE 9]>
+	<script src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/ie.js"></script>
+<![endif]-->
+
+		<style type="text/css">
+.author-info a:not(.button),
+.category-description a:not(.button),
+.entry-content a:not(.button) {
+    margin: 0 4px;
+    color: #333;
+    font-weight: bold;
+    border-bottom: 2px solid #ddd;
+}
+
+.author-info a:hover:not(.button),
+.category-description a:hover:not(.button),
+.entry-content a:hover:not(.button) {
+    border-bottom: 2px solid #333;
+}
+
+.author-info a:active:not(.button),
+.category-description a:active:not(.button),
+.entry-content a:active:not(.button) {
+    color: #aaa;
+}
+
+@media screen and (min-width: 521px) and (max-width: 768px) {
+    h4.author-name {
+        clear: both;
+    }
+    .with-sidebar {
+        width: 75%;
+    }
+    .sidebar {
+        width: 25%;
+    }
+}
+
+@media screen and (max-width: 991px) {
+.share.sharer-0 {
+    display: block !important;
+    position: absolute;
+    top: 10px;
+}
+}
+</style>
+<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><style>
+/* Make header logo fit in available space */
+.site-title img,
+h1.site-title img,
+.site-branding img,
+#logo img,
+.logo img {
+    width: 50px !important;
+    height: 50px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+}
+</style>
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-22413 single-format-standard wp-theme-readme wp-child-theme-readme-tender">
+
+    <div id="page" class="hfeed site">
+        <header id="masthead" class="site-header" role="banner">
+			<h1 class="site-title">
+											<a href="https://blog.p2pfoundation.net/" rel="home">
+								<img alt="P2P Foundation" src="//blog.p2pfoundation.net/wp-content/uploads/2017/08/p2pf.jpg">
+							</a>
+									</h1>
+			
+			
+			<nav id="primary-navigation" class="site-navigation primary-navigation" role="navigation">
+				<a class="menu-toggle toggle-link"></a>
+				
+				<div class="nav-menu">
+					<ul class="menu-default vs-nav"><li class="page_item page-item-53920"><a href="https://blog.p2pfoundation.net/about-2/">About</a></li><li class="page_item page-item-2"><a href="https://blog.p2pfoundation.net/about/">About us</a></li><li class="page_item page-item-53923"><a href="https://blog.p2pfoundation.net/alter-about/">Alter about</a></li><li class="page_item page-item-18055"><a href="https://blog.p2pfoundation.net/archives/">Archives</a></li><li class="page_item page-item-310"><a href="https://blog.p2pfoundation.net/contact/">Contact</a></li><li class="page_item page-item-53922"><a href="https://blog.p2pfoundation.net/cookie-policy/">Cookie Policy</a></li><li class="page_item page-item-20305"><a href="https://blog.p2pfoundation.net/donation/">Donate</a></li><li class="page_item page-item-40603"><a href="https://blog.p2pfoundation.net/events/">Events</a></li><li class="page_item page-item-60906"><a href="https://blog.p2pfoundation.net/financiallegal/">Financial/Legal</a></li><li class="page_item page-item-53921"><a href="https://blog.p2pfoundation.net/join-the-blog-team/">Join the P2PF Blog Team</a></li><li class="page_item page-item-54176"><a href="https://blog.p2pfoundation.net/latest-activities/">Latest Activities</a></li><li class="page_item page-item-1676"><a href="https://blog.p2pfoundation.net/mailing-list/">Mailing List</a></li><li class="page_item page-item-14701"><a href="https://blog.p2pfoundation.net/people/">People</a></li><li class="page_item page-item-49692"><a href="https://blog.p2pfoundation.net/privacy-policy/">Privacy policy</a></li></ul>
+				</div>
+			</nav>
+			
+			
+									<div class="search-container easing">
+							<a class="search-toggle toggle-link"></a>
+							
+							<div class="search-box">
+								<form class="search-form" role="search" method="get" action="https://blog.p2pfoundation.net/">
+									<label>
+										<span class="screen-reader-text">Search for:</span>
+										
+										<input type="search" name="s" id="search-field" placeholder="type and hit enter &#8230;">
+									</label>
+									
+									<input type="submit" class="search-submit" value="Search">
+								</form>
+							</div>
+						</div>
+								
+			
+			<div class="social-container">
+				<a class="social-toggle toggle-link"></a>
+				
+							<div class="textwidget"><ul class="social">
+<li><a target="_blank" class="facebook" href="https://www.facebook.com/P2PFoundation/"></a></li>
+<li><a target="_blank" class="twitter" href="https://twitter.com/P2P_Foundation"></a></li>
+<li><a target="_blank" class="google-plus" href="https://plus.google.com/117327906914230312044/posts"></a></li>
+<li><a target="_blank" class="youtube" href="https://www.youtube.com/user/P2PFoundation"></a></li>
+<li><a target="_blank" class="soundcloud" href="https://soundcloud.com/p2p_foundation"></a></li>
+<li><a target="_blank" class="rss" href="https://blog.p2pfoundation.net/feed/"></a></li>
+</ul></div>
+					</div>
+        </header>
+
+<div id="main" class="site-main">
+						<div id="primary" class="content-area with-sidebar">
+						<div id="content" class="site-content" role="main">
+							<div class="layout-fixed">
+								<article id="post-22413" class="post-22413 post type-post status-publish format-standard hentry category-p2p-development category-p2p-technology">
+									<header class="entry-header">
+										<div class="entry-meta">
+											<span class="cat-links">
+												<a href="https://blog.p2pfoundation.net/category/economy-and-business/p2p-development/" rel="category tag">P2P Development</a> <a href="https://blog.p2pfoundation.net/category/technology-2/p2p-technology/" rel="category tag">P2P Technology</a>											</span>
+										</div>
+										
+										
+																				<h1 class="entry-title" >BitTorrent’s Future? DHT, PEX and Magnet Links Explained</h1>
+										
+										
+										<div class="entry-meta">
+											<span class="entry-date">
+												<i class="pw-icon-clock"></i>
+												
+												<a href="https://blog.p2pfoundation.net/bittorrents-future-dht-pex-and-magnet-links-explained/" rel="bookmark">
+													<time class="entry-date" datetime="2012-02-13T04:34:10+00:00">February 13, 2012</time>
+												</a>
+											</span>
+											
+											<span class="comment-link">
+												<i class="pw-icon-comment"></i>
+												
+												<a href="https://blog.p2pfoundation.net/bittorrents-future-dht-pex-and-magnet-links-explained/#respond">0 Comment</a>											</span>
+											
+											<span class="byline">
+												<span class="author vcard">
+													<i class="pw-icon-user-outline"></i>
+													
+													<a class="url fn n" href="https://blog.p2pfoundation.net/author/p2p-foundation/" rel="author">P2P Foundation</a>
+												</span>
+											</span>
+											
+											<span class="read-time"><i class="pw-icon-bookmark-empty-1"></i><span class="eta"></span> read</span>
+										</div>
+										
+										<div class="share"></div>
+									</header>
+									
+									
+									<div class="entry-content">
+										<p><strong>Source: <a href="http://torrentfreak.com/bittorrents-future-dht-pex-and-magnet-links-explained-091120/">TorrentFreak</a></strong></p>
+<p>This week The Pirate Bay confirmed it would shut down its tracker for good, instead encouraging  the use of DHT, PEX and magnet links. This move confounded many BitTorrent enthusiasts, who although wishing to adapt, were confronted with hard to grasp terminology and technology. Time for some explaining.</p>
+<p>The Pirate Bay’s recent confirmation that they had <a href="http://torrentfreak.com/the-pirate-bay-tracker-shuts-down-for-good-091117/">closed down</a> their tracker since DHT and Peer Exchange have matured enough to take over, was coupled with the <a href="http://thepiratebay.org/blog/175">news</a> that they had added Magnet links to the site. This news has achieved its aim of stimulating discussion, but has also revealed that there is much confusion over how these technologies work. </p>
+<p>The key thing to understand is that nobody is being forced to use Magnet links or trackerless torrents. While these long-standing technologies may prove to be the future, they will co-exist with tracker-enabled torrenting for quite some time. For now, nobody will be forced to immediately change their existing downloading habits, although it may be wise to switch to a BitTorrent client that is compatible with these technologies.</p>
+<p>In an attempt to clear some of the mystique surrounding DHT, PEX and Magnet links we will walk through all three briefly, hoping to assure those who’ve become confused earlier this week.</p>
+<div align="center">
+<h5>DHT and PEX in action</h5>
+<p><img decoding="async" loading="lazy" src="http://torrentfreak.com/images/dht-pex.jpg" alt="dht pex" onerror="this.style.display='none'"></p>
+</div>
+<h4>DHT</h4>
+<p>Using DHT instead of trackers is one of the things The Pirate Bay is now trying to encourage, and torrent downloads that rely solely on this technology are often referred to as “<a href="http://torrentfreak.com/common-bittorrent-dht-myths-091024/">trackerless torrents.</a>” DHT is used to find the IP addresses of peers, mostly in addition to a tracker. It is enabled by default in clients such as uTorrent and Vuze and millions of people are already using it without knowing.</p>
+<p>DHT’s function is to find peers who are downloading the same files, but without communicating with a central BitTorrent tracker such as that previously operated by The Pirate Bay.</p>
+<p>DHT is by no means a new technology. A version debuted in the BitTorrent client Azureus in May 2005 and an alternative but incompatible version was added to Mainline BitTorrent a month later. There is, however, a plugin available for Azureus Vuze which allows it access to the Mainline DHT network used by uTorrent and other clients.</p>
+<h4>Peer Exchange (“PEX”)</h4>
+<p>Peer Exchange is yet another means of finding IP addresses. Rather than acting like a tracker, it leverages the knowledge of peers <em>you</em> are connected to, by asking them in turn for the addresses of peers <em>they</em> are connected to. Although it requires a “kick start”, PEX will often uncover more genuine peers than DHT or a tracker.</p>
+<h4>Magnet links</h4>
+<p>Traditionally, .torrent files are downloaded from torrent sites. A torrent client then calculates a torrent hash (a kind of fingerprint) based on the files it relates to, and seeks the addresses of peers from a tracker (or the DHT network) before connecting to those peers and downloading the desired content.</p>
+<p>Sites can save on bandwidth by calculating torrent hashes themselves and allowing them to be downloaded instead of .torrent files. Given the torrent hash – passed as a parameter within a Magnet link – clients immediately seek the addresses of peers and connect to them to download first the torrent file, and then the desired content.</p>
+<p>It is worth noting that BitTorrent can not ditch the .torrent format entirely and rely solely on Magnet links. The .torrent files hold crucial information that is needed to start the downloading process, and this information has to be available in the swarm. </p>
+<p><strong>Pirate Bay links cf. Mininova links:</strong> When the Magnet link specification first came out, in January last year it called for a particular format (“base32 encoded”). The links that EZTV, Mininova and ShareReactor have displayed for some time all conform to that original specification. In May of last year the specification was changed, in favor of “hex encoding”, and that is the format of the links being displayed by The Pirate Bay. Torrent clients should accept either format.</p>
+<h4>Compatible Clients</h4>
+<p>All the main torrent clients: uTorrent 1.8.5, Vuze 4.3.0.2, BitTorrent 6.3, BitComet 1.16, and Transmission 1.76 <a href="https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients#Features_I">(and others) support</a> Peer Exchange and DHT (via a plugin in the case of Vuze). Neither BitComet nor Transmission yet support Magnet links but Transmission is planning to include Magnet link support in the upcoming 1.8 release. Bearing in mind that no site, including The Pirate Bay, has yet abandoned support for traditional torrent files, there is plenty of time for support to be added.</p>
+<p>We hope that this article has cleared some of the smoke that was generated by The Pirate Bay’s announcements earlier this week. There is no need to panic, cry or be angry, and it’s not a problem if you’re still confused after reading this article. Torrents will still be available and aside from some extra downloading options thanks to sites that add Magnet links, nothing drastic will change in the near future.</p>
+<p><em>Props to ‘Adapa’ for contributing to this article.</em></p>
+										
+																				
+																			</div>
+									
+									
+																	</article>
+							</div>
+							
+							<div class="layout-fixed">
+											<aside class="read-next">
+				<div class="post-thumbnail no-featured-image" >
+					<header class="entry-header">
+						<div class="layout-fixed">
+							<h3>NEXT READING</h3>
+							
+							<div class="entry-meta">
+								<span class="cat-links">
+									<a href="https://blog.p2pfoundation.net/category/featured-content/featured-video/" rel="category tag">Featured Video</a> <a href="https://blog.p2pfoundation.net/category/economy-and-business/p2p-development/" rel="category tag">P2P Development</a> <a href="https://blog.p2pfoundation.net/category/commons/sharing/" rel="category tag">Sharing</a> <a href="https://blog.p2pfoundation.net/category/media/social-med/" rel="category tag">Social Media</a> <a href="https://blog.p2pfoundation.net/category/media/videos/" rel="category tag">Videos</a>								</span>
+							</div>
+							
+							
+							<h1 class="entry-title">
+								<a href="https://blog.p2pfoundation.net/video-of-the-day-design-for-social-innovation-and-sustainability/">Video of the Day: Design for Social Innovation and Sustainability</a>
+							</h1>
+							
+							
+							<div class="entry-meta">
+								<span class="entry-date">
+									<i class="pw-icon-clock"></i>
+									
+									<a href="https://blog.p2pfoundation.net/video-of-the-day-design-for-social-innovation-and-sustainability/" rel="bookmark">
+										<time class="entry-date" datetime="2012-02-13T04:34:10+00:00">February 13, 2012</time>
+									</a>
+								</span>
+								
+								
+								<span class="comment-link">
+									<i class="pw-icon-comment"></i>
+									
+																		<a href="https://blog.p2pfoundation.net/video-of-the-day-design-for-social-innovation-and-sustainability/">0 Comment</a>
+								</span>
+								
+								
+								<span class="byline">
+									<span class="author vcard">
+										<i class="pw-icon-user-outline"></i>
+										
+										<a class="url fn n" href="https://blog.p2pfoundation.net/author/p2p-foundation/" rel="author">P2P Foundation</a>
+									</span>
+								</span>
+								
+								<span class="read-time"><i class="pw-icon-bookmark-empty-1"></i><span class="eta"></span> read</span>
+							</div>
+						</div>
+					</header>
+				</div>
+			</aside>
+										
+								
+								<nav class="nav-single row">
+									<div class="nav-previous col-sm-6">
+										<h4>PREVIOUS POST</h4><a href="https://blog.p2pfoundation.net/video-of-the-day-design-for-social-innovation-and-sustainability/" rel="prev"><span class="meta-nav">&#8592;</span> Video of the Day: Design for Social Innovation and Sustainability</a>									</div>
+									
+									<div class="nav-next col-sm-6">
+										<h4>NEXT POST</h4><a href="https://blog.p2pfoundation.net/project-of-the-day-friends-of-wikileaks/" rel="next">Project of the Day: Friends of WikiLeaks <span class="meta-nav">&#8594;</span></a>									</div>
+								</nav>
+								
+								
+								
+
+<div id="comments" class="comments-area">
+		
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave A Comment</h3><form action="https://blog.p2pfoundation.net/wp-comments-post.php" method="post" id="commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comment <span class="required">*</span></label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required="required" /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="text" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required="required" /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="text" value="" size="30" maxlength="200" autocomplete="url" /></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='22413' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="bc31c9bc7e" /></p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="151"/><script>
+document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );
+</script>
+</p></form>	</div><!-- #respond -->
+	<p class="akismet_comment_form_privacy_notice">This site uses Akismet to reduce spam. <a href="https://akismet.com/privacy/" target="_blank" rel="nofollow noopener">Learn how your comment data is processed.</a></p></div>							</div>
+						</div>
+					</div>
+					
+	
+	<div id="secondary" class="widget-area sidebar" role="complementary">
+	<aside id="readmetenderauthorwidget-2" class="widget widget_readmetenderauthorwidget"><h3 class="widget-title">WRITTEN BY</h3>
+	<div class="author-bio">
+		<div class="author-img">
+			<a href="https://blog.p2pfoundation.net/author/p2p-foundation/">
+				<img alt='P2P Foundation' src='https://secure.gravatar.com/avatar/b37dd095ee809c90c0db6f2193a0302480ce2016eeee0bf4dd9f5aba63d6008b?s=192&#038;d=left&#038;r=pg' srcset='https://secure.gravatar.com/avatar/b37dd095ee809c90c0db6f2193a0302480ce2016eeee0bf4dd9f5aba63d6008b?s=384&#038;d=left&#038;r=pg 2x' class='avatar avatar-192 photo' height='192' width='192' loading='lazy' decoding='async'/>			</a>
+		</div>
+		
+		<div class="author-info">
+			<h4 class="author-name">P2P Foundation</h4>
+			
+			<p>
+				The P2P Foundation is a global network of researchers, activists, and citizens monitoring and promoting actions geared towards a transition to a Commons-based society. We are a decentralized, self-organized, globally distributed community building an information-commons ecosystem for the growing P2P/Commons movement. We examine both the digital and the material worlds, their freedoms and restrictions, scarcities and abundances. We are an incubator and catalyst, focusing on the "missing pieces" and the interconnectedness that can lead to a wider movement. <a href="https://p2pfoundation.net/">Find out more</a>.			</p>
+		</div>
+	</div>
+
+	</aside><aside id="search-3" class="widget widget_search"><h3 class="widget-title">Search</h3><form role="search" id="searchform" class="searchform" method="get" action="https://blog.p2pfoundation.net/">
+	<div>
+		<label class="screen-reader-text" for="s">Search for:</label>
+		
+		<input type="text" id="s" name="s" required="required" placeholder="type and hit enter ..." value="">
+		
+		<input type="submit" id="searchsubmit" style="display: none;" value="Search">
+	</div>
+</form></aside><aside id="categories-3" class="widget widget_categories"><h3 class="widget-title">Categories</h3><form action="https://blog.p2pfoundation.net" method="get"><label class="screen-reader-text" for="cat">Categories</label><select  name='cat' id='cat' class='postform'>
+	<option value='-1'>Select Category</option>
+	<option class="level-0" value="634">Campaigns</option>
+	<option class="level-0" value="1996">Channels (Streams)</option>
+	<option class="level-1" value="1997">&nbsp;&nbsp;&nbsp;Building the Open Source Circular Economy</option>
+	<option class="level-1" value="1998">&nbsp;&nbsp;&nbsp;Open Coops &amp; Sustainable Livelihoods</option>
+	<option class="level-1" value="1999">&nbsp;&nbsp;&nbsp;P2P Cultures and Politics</option>
+	<option class="level-0" value="544">Commons</option>
+	<option class="level-1" value="25">&nbsp;&nbsp;&nbsp;P2P Collaboration</option>
+	<option class="level-1" value="18">&nbsp;&nbsp;&nbsp;Peer Property</option>
+	<option class="level-1" value="215">&nbsp;&nbsp;&nbsp;Sharing</option>
+	<option class="level-0" value="1049">Commons Transition</option>
+	<option class="level-0" value="916">Cooperatives</option>
+	<option class="level-0" value="494">Culture &amp; Ideas</option>
+	<option class="level-1" value="45">&nbsp;&nbsp;&nbsp;Collective Intelligence</option>
+	<option class="level-1" value="176">&nbsp;&nbsp;&nbsp;Copyright/IP</option>
+	<option class="level-1" value="33">&nbsp;&nbsp;&nbsp;Open Content</option>
+	<option class="level-1" value="47">&nbsp;&nbsp;&nbsp;Open Models</option>
+	<option class="level-1" value="35">&nbsp;&nbsp;&nbsp;P2P Art and Culture</option>
+	<option class="level-1" value="13">&nbsp;&nbsp;&nbsp;P2P Bibliography</option>
+	<option class="level-1" value="36">&nbsp;&nbsp;&nbsp;P2P Books</option>
+	<option class="level-1" value="19">&nbsp;&nbsp;&nbsp;P2P Education</option>
+	<option class="level-1" value="44">&nbsp;&nbsp;&nbsp;P2P Lifestyles</option>
+	<option class="level-1" value="32">&nbsp;&nbsp;&nbsp;P2P Music</option>
+	<option class="level-1" value="3261">&nbsp;&nbsp;&nbsp;P2P Solidarity</option>
+	<option class="level-1" value="2">&nbsp;&nbsp;&nbsp;P2P Spirituality</option>
+	<option class="level-1" value="26">&nbsp;&nbsp;&nbsp;P2P Subjectivity</option>
+	<option class="level-1" value="132">&nbsp;&nbsp;&nbsp;Urban Commons</option>
+	<option class="level-0" value="1">Default</option>
+	<option class="level-0" value="492">Economy and Business</option>
+	<option class="level-1" value="37">&nbsp;&nbsp;&nbsp;Cognitive Capitalism</option>
+	<option class="level-1" value="52">&nbsp;&nbsp;&nbsp;Crowdfunding</option>
+	<option class="level-1" value="46">&nbsp;&nbsp;&nbsp;Crowdsourcing</option>
+	<option class="level-1" value="306">&nbsp;&nbsp;&nbsp;Ethical Economy</option>
+	<option class="level-1" value="187">&nbsp;&nbsp;&nbsp;Food and Agriculture</option>
+	<option class="level-1" value="38">&nbsp;&nbsp;&nbsp;Gift Economies</option>
+	<option class="level-1" value="130">&nbsp;&nbsp;&nbsp;Open Innovation</option>
+	<option class="level-1" value="40">&nbsp;&nbsp;&nbsp;P2P Business Models</option>
+	<option class="level-1" value="39">&nbsp;&nbsp;&nbsp;P2P Company Watch</option>
+	<option class="level-1" value="10">&nbsp;&nbsp;&nbsp;P2P Development</option>
+	<option class="level-1" value="126">&nbsp;&nbsp;&nbsp;P2P Energy</option>
+	<option class="level-1" value="3373">&nbsp;&nbsp;&nbsp;P2P Finance</option>
+	<option class="level-1" value="185">&nbsp;&nbsp;&nbsp;P2P Labor</option>
+	<option class="level-1" value="93">&nbsp;&nbsp;&nbsp;P2P Localization</option>
+	<option class="level-1" value="131">&nbsp;&nbsp;&nbsp;P2P Money</option>
+	<option class="level-0" value="495">Events</option>
+	<option class="level-1" value="257">&nbsp;&nbsp;&nbsp;Conferences</option>
+	<option class="level-1" value="393">&nbsp;&nbsp;&nbsp;Open Calls</option>
+	<option class="level-0" value="493">Featured Content</option>
+	<option class="level-1" value="483">&nbsp;&nbsp;&nbsp;Featured Book</option>
+	<option class="level-1" value="485">&nbsp;&nbsp;&nbsp;Featured Essay</option>
+	<option class="level-1" value="499">&nbsp;&nbsp;&nbsp;Featured Graphic</option>
+	<option class="level-1" value="4161">&nbsp;&nbsp;&nbsp;Featured Interview</option>
+	<option class="level-1" value="487">&nbsp;&nbsp;&nbsp;Featured Movement</option>
+	<option class="level-1" value="486">&nbsp;&nbsp;&nbsp;Featured Person</option>
+	<option class="level-1" value="489">&nbsp;&nbsp;&nbsp;Featured Podcast</option>
+	<option class="level-1" value="484">&nbsp;&nbsp;&nbsp;Featured Project</option>
+	<option class="level-1" value="488">&nbsp;&nbsp;&nbsp;Featured Tool</option>
+	<option class="level-1" value="491">&nbsp;&nbsp;&nbsp;Featured Trend</option>
+	<option class="level-1" value="490">&nbsp;&nbsp;&nbsp;Featured Video</option>
+	<option class="level-0" value="497">Media</option>
+	<option class="level-1" value="27">&nbsp;&nbsp;&nbsp;Podcasts</option>
+	<option class="level-1" value="6">&nbsp;&nbsp;&nbsp;Social Media</option>
+	<option class="level-1" value="24">&nbsp;&nbsp;&nbsp;Videos</option>
+	<option class="level-1" value="408">&nbsp;&nbsp;&nbsp;Visualisations</option>
+	<option class="level-0" value="628">Networks</option>
+	<option class="level-0" value="655">Open Access</option>
+	<option class="level-0" value="640">P2P Foundation</option>
+	<option class="level-1" value="3824">&nbsp;&nbsp;&nbsp;Commons Transition Primer</option>
+	<option class="level-1" value="2754">&nbsp;&nbsp;&nbsp;P2P Lab</option>
+	<option class="level-1" value="641">&nbsp;&nbsp;&nbsp;P2PF Articles</option>
+	<option class="level-1" value="642">&nbsp;&nbsp;&nbsp;P2PF network articles</option>
+	<option class="level-0" value="397">Politics</option>
+	<option class="level-1" value="384">&nbsp;&nbsp;&nbsp;Activism</option>
+	<option class="level-1" value="21">&nbsp;&nbsp;&nbsp;Anti-P2P</option>
+	<option class="level-1" value="34">&nbsp;&nbsp;&nbsp;Empire</option>
+	<option class="level-1" value="134">&nbsp;&nbsp;&nbsp;Open Government</option>
+	<option class="level-1" value="14">&nbsp;&nbsp;&nbsp;P2P Action Items</option>
+	<option class="level-1" value="4253">&nbsp;&nbsp;&nbsp;P2P Carework</option>
+	<option class="level-1" value="23">&nbsp;&nbsp;&nbsp;P2P Ecology</option>
+	<option class="level-1" value="16">&nbsp;&nbsp;&nbsp;P2P Gender Issues</option>
+	<option class="level-1" value="22">&nbsp;&nbsp;&nbsp;P2P Governance</option>
+	<option class="level-1" value="127">&nbsp;&nbsp;&nbsp;P2P Healthcare</option>
+	<option class="level-1" value="49">&nbsp;&nbsp;&nbsp;P2P Legal Dev.</option>
+	<option class="level-1" value="112">&nbsp;&nbsp;&nbsp;P2P Movements</option>
+	<option class="level-1" value="28">&nbsp;&nbsp;&nbsp;P2P Public Policy</option>
+	<option class="level-1" value="250">&nbsp;&nbsp;&nbsp;P2P Rights</option>
+	<option class="level-1" value="30">&nbsp;&nbsp;&nbsp;P2P Warfare</option>
+	<option class="level-1" value="9253">&nbsp;&nbsp;&nbsp;Surveillance</option>
+	<option class="level-0" value="496">Technology</option>
+	<option class="level-1" value="6479">&nbsp;&nbsp;&nbsp;Appropriate Technology</option>
+	<option class="level-1" value="1877">&nbsp;&nbsp;&nbsp;Blockchain</option>
+	<option class="level-1" value="42">&nbsp;&nbsp;&nbsp;Free Software</option>
+	<option class="level-1" value="43">&nbsp;&nbsp;&nbsp;Mobile Developments</option>
+	<option class="level-1" value="48">&nbsp;&nbsp;&nbsp;Open Hardware and Design</option>
+	<option class="level-1" value="51">&nbsp;&nbsp;&nbsp;Open Standards</option>
+	<option class="level-1" value="440">&nbsp;&nbsp;&nbsp;P2P Infrastructures</option>
+	<option class="level-1" value="41">&nbsp;&nbsp;&nbsp;P2P Manufacturing</option>
+	<option class="level-1" value="145">&nbsp;&nbsp;&nbsp;P2P Mapping</option>
+	<option class="level-1" value="211">&nbsp;&nbsp;&nbsp;P2P Research</option>
+	<option class="level-1" value="7">&nbsp;&nbsp;&nbsp;P2P Science</option>
+	<option class="level-1" value="207">&nbsp;&nbsp;&nbsp;P2P Software</option>
+	<option class="level-1" value="8">&nbsp;&nbsp;&nbsp;P2P Technology</option>
+	<option class="level-0" value="2324">The P2P Foundation Library</option>
+	<option class="level-1" value="3545">&nbsp;&nbsp;&nbsp;Patterns of Commoning</option>
+	<option class="level-1" value="2325">&nbsp;&nbsp;&nbsp;Techno-Utopianism Counterfeit and Real</option>
+	<option class="level-1" value="3175">&nbsp;&nbsp;&nbsp;The Communard Manifesto</option>
+	<option class="level-1" value="2319">&nbsp;&nbsp;&nbsp;The Desktop Regulatory State</option>
+	<option class="level-0" value="405">Theory</option>
+	<option class="level-1" value="31">&nbsp;&nbsp;&nbsp;Integral Theory</option>
+	<option class="level-1" value="17">&nbsp;&nbsp;&nbsp;P2P Epistemology</option>
+	<option class="level-1" value="20">&nbsp;&nbsp;&nbsp;P2P Hierarchy Theory</option>
+	<option class="level-1" value="3">&nbsp;&nbsp;&nbsp;P2P Theory</option>
+	<option class="level-1" value="15">&nbsp;&nbsp;&nbsp;Peer Production</option>
+</select>
+</form><script>
+( ( dropdownId ) => {
+	const dropdown = document.getElementById( dropdownId );
+	function onSelectChange() {
+		setTimeout( () => {
+			if ( 'escape' === dropdown.dataset.lastkey ) {
+				return;
+			}
+			if ( dropdown.value && parseInt( dropdown.value ) > 0 && dropdown instanceof HTMLSelectElement ) {
+				dropdown.parentElement.submit();
+			}
+		}, 250 );
+	}
+	function onKeyUp( event ) {
+		if ( 'Escape' === event.key ) {
+			dropdown.dataset.lastkey = 'escape';
+		} else {
+			delete dropdown.dataset.lastkey;
+		}
+	}
+	function onClick() {
+		delete dropdown.dataset.lastkey;
+	}
+	dropdown.addEventListener( 'keyup', onKeyUp );
+	dropdown.addEventListener( 'click', onClick );
+	dropdown.addEventListener( 'change', onSelectChange );
+})( "cat" );
+
+//# sourceURL=WP_Widget_Categories%3A%3Awidget
+</script>
+</aside><aside id="recent-comments-3" class="widget widget_recent_comments"><h3 class="widget-title">Recent Comments</h3><ul id="recentcomments"><li class="recentcomments"><span class="comment-author-link"><a href="http://www.integralpermaculture.wordpress.com" class="url" rel="ugc external nofollow">David MacLeod</a></span> on <a href="https://blog.p2pfoundation.net/history-modes-exchange-points-towards-emergence-p2p-mode-exchange/comment-page-1/#comment-1741699">The history of modes of exchange points towards the emergence of a P2P mode of exchange</a></li><li class="recentcomments"><span class="comment-author-link"><a href="http://www.diapraxis.com" class="url" rel="ugc external nofollow">Rosa</a></span> on <a href="https://blog.p2pfoundation.net/democracy-series-vorarlberg-civic-councils/comment-page-1/#comment-1741695">Democracy Series: Vorarlberg Civic Councils</a></li><li class="recentcomments"><span class="comment-author-link">John Cobey</span> on <a href="https://blog.p2pfoundation.net/free-the-vaccine-for-covid-19/comment-page-1/#comment-1741649">Free the Vaccine for Covid-19</a></li><li class="recentcomments"><span class="comment-author-link">Wojciech Dragan</span> on <a href="https://blog.p2pfoundation.net/the-financialization-of-life/comment-page-1/#comment-1741648">The Financialization of Life</a></li><li class="recentcomments"><span class="comment-author-link">Lotta Hedström</span> on <a href="https://blog.p2pfoundation.net/ecofeminism-to-escape-collapse/comment-page-1/#comment-1741632">Ecofeminism to Escape Collapse</a></li></ul></aside>
+		<aside id="recent-posts-2" class="widget widget_recent_entries">
+		<h3 class="widget-title">Recent Posts</h3>
+		<ul>
+											<li>
+					<a href="https://blog.p2pfoundation.net/the-pandemic-as-a-catalyst-for-institutional-innovation/">The Pandemic as a Catalyst for Institutional Innovation</a>
+									</li>
+											<li>
+					<a href="https://blog.p2pfoundation.net/awakening-to-an-ecology-of-the-commons/">Awakening to an Ecology of the Commons</a>
+									</li>
+											<li>
+					<a href="https://blog.p2pfoundation.net/how-contact-tracing-apps-can-foil-both-covid-19-and-big-brother/">How Contact Tracing Apps Can Foil Both COVID-19 and Big Brother</a>
+									</li>
+											<li>
+					<a href="https://blog.p2pfoundation.net/we-are-not-the-virus-we-are-the-kamikazes/">We Are Not the Virus. We Are the Kamikazes.</a>
+									</li>
+											<li>
+					<a href="https://blog.p2pfoundation.net/double-edge-theatre-art-commoning/">Double Edge Theatre: Art &#038; Commoning</a>
+									</li>
+					</ul>
+
+		</aside><aside id="media_image-3" class="widget widget_media_image"><div style="width: 308px" class="wp-caption alignnone"><a href="https://blog.p2pfoundation.net/exploring-offline-online-communities-procomuns-barcelona/2016/05/11" target="_blank"><img width="298" height="133" src="https://blog.p2pfoundation.net/wp-content/uploads/Golden-Nica-P2PF2.jpg" class="image wp-image-56638 aligncenter attachment-full size-full" alt="P2P Foundation: 2016 Prix Ars Golden Nica award for Digital Communities" style="max-width: 100%; height: auto;" decoding="async" loading="lazy" /></a><p class="wp-caption-text"><strong>P2P Foundation: 2016 Prix Ars Golden Nica award for Digital Communities</strong></p></div></aside></div></div>
+
+
+        <footer id="colophon" class="site-footer" role="contentinfo">
+									<div id="footer-sidebar" class="footer-sidebar widget-area layout-full" role="complementary">
+							<aside id="text-4" class="widget widget_text"><h3 class="widget-title">Admin</h3>			<div class="textwidget"><a href="https://blog.p2pfoundation.net/wp-login.php">Log in</a></div>
+		</aside>							
+							
+							<aside id="text-5" class="widget widget_text"><h3 class="widget-title">License</h3>			<div class="textwidget"><span style="color: #808080;">If no other source is specified, the contents of this blog are under a Creative Commons Attribution - Share Alike 3.0 Unported License.</span> <a href="http://p2pfoundation.net/P2P_Foundation:Copyright">Read the details...</a></div>
+		</aside>							
+							
+							<aside id="text-6" class="widget widget_text"><h3 class="widget-title">Privacy Policy</h3>			<div class="textwidget"><span style="color: #808080;">Click<a href="https://blog.p2pfoundation.net/privacy-policy"> here</a> for our Privacy Policy</span></div>
+		</aside>							
+							
+													</div>
+								
+			<div class="site-info">
+				<p>
+									</p>
+			</div>
+		</footer>
+	</div>
+    
+	
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/readme-tender/*","/wp-content/themes/readme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="p2p-translate-js-extra">
+var P2PTranslateConfig = {"endpoint":"https://translate.p2pfoundation.net/translate","source":"blog","postId":"22413","revision":"1539178010","storageKey":"p2pblog-translate-lang","isSingular":"1","contentSelectors":[".entry-content","article .entry-content","main article","#main article"]};
+//# sourceURL=p2p-translate-js-extra
+</script>
+<script id="p2p-translate-js" src="https://blog.p2pfoundation.net/wp-content/plugins/p2p-translate/p2p-translate.js"></script>
+<script id="pll_cookie_script-js-after">
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=en; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+
+//# sourceURL=pll_cookie_script-js-after
+</script>
+<script id="fastclick-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/fastclick.js"></script>
+<script id="fitvids-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.fitvids.js"></script>
+<script id="prettify-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/google-code-prettify/prettify.js"></script>
+<script id="validate-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.validate.min.js"></script>
+<script id="uniform-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.uniform/jquery.uniform.min.js"></script>
+<script id="imagesloaded-js" src="https://blog.p2pfoundation.net/wp-includes/js/imagesloaded.min.js"></script>
+<script id="isotope-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.isotope.min.js"></script>
+<script id="magnific-popup-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.magnific-popup/jquery.magnific-popup.min.js"></script>
+<script id="fluidbox-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.fluidbox/jquery.fluidbox.min.js"></script>
+<script id="mediaelement-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/mediaelement/mediaelement-and-player.min.js"></script>
+<script id="flexslider-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/jquery.flexslider/jquery.flexslider-min.js"></script>
+<script id="readingTime-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/readingTime.js"></script>
+<script id="share-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/share.min.js"></script>
+<script id="selection-sharer-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/selection-sharer/selection-sharer.js"></script>
+<script id="r-gallery-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/responsive-image-gallery/r-gallery.js"></script>
+<script id="socialstream-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/socialstream.jquery.js"></script>
+<script id="main-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/main.js"></script>
+<script id="wp-fix-js" src="https://blog.p2pfoundation.net/wp-content/themes/readme/js/wp-fix.js"></script>
+<script defer id="akismet-frontend-js" src="https://blog.p2pfoundation.net/wp-content/plugins/akismet/_inc/akismet-frontend.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a640eaa42e29d463',t:'MTc5NjI4MzU1Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a640eaa42e29d463',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
