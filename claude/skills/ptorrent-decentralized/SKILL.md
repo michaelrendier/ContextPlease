@@ -55,10 +55,10 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 - [PT] Bug: `Engine.seed()` with listing on writes SEED_LISTED for EVERY phonebook entry.
 
 ## 2b. Identity, ORCID, profile, chat: what exists
-**Two different things are both called VERIFIED:**
-- [PT] `releases/web/ptorrentd/orcid_login.py`: OAuth authorization-code sign-in with the researcher's OWN ORCID client; stored `method: orcid_oauth`; access token discarded; kept in `profile/identity.json`, which the profile form cannot write. This proves control of the iD, TO THIS DAEMON ONLY.
-- [PT] `core/python/ptorrent_core/identity.py` `verify_public()`: marks VERIFIED after the iD resolves on pub.orcid.org (`method: public_api`). Anyone can type someone else's iD: it proves the record exists, not control. The core capability gate (contact fields, seeding above CLEAR, voting, Level 3) uses this identity. **A hole: must not count as verified between machines.**
-- [PT] Nothing today proves a verified iD to ANOTHER daemon: a peer's ORCID is treated as a claim (`peers.py`).
+**Official verification (built 2026-12-03, PTorrent web-api 3861a13, local):**
+- [PT] `releases/web/ptorrentd/orcid_login.py`: authorization-code sign-in, scope `openid` with a nonce; the signed ID token is checked by `core/python/ptorrent_core/orcid_token.py` (ORCID's JWKS; iss, aud, nonce, exp); the record must show `verified-email` and no deactivation; stored `method: orcid_openid`. `IdentityManager.accept_official` is the only way the core becomes VERIFIED; `verify_public()` leaves CLAIMED; older methods are demoted on load.
+- [PT] Not built: showing the token to ANOTHER daemon. A peer's ORCID is still a claim (`peers.py`).
+- Marks under the presence light: envelope (email verified), ORCID's own iD icon (orcid.org/assets/vectors/orcid.logo.icon.svg, unaltered, linked).
 - [ORCID, read from orcid.org/.well-known/openid-configuration 2026-12-02] issuer https://orcid.org, scope `openid`, ID tokens signed RS256, public keys at /oauth/jwks. [PROPOSED, UNTESTED] a daemon shows an ORCID-signed ID token bound to its signing key (nonce = key fingerprint) that any peer verifies itself, with no server. To establish first from ORCID's documentation and a real sign-in: nonce is returned, token lifetime, and how to check `aud` when every researcher has their own client id.
 
 **Profile.** [PT] `profile.py`: only email is required; `public_view()` = fields marked public, never contact fields; `verified_view()` adds the contact fields the owner ticked. No code serves `verified_view()` to a peer yet. Email proof: `emailverify.py` (mailed one-time link, 24 h; ORCID public-email cross-check).
