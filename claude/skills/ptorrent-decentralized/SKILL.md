@@ -18,6 +18,14 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 - Internal chat is part of the decentralized service, as are ORCID verification and the related identity machinery.
 - Core of the work: FIND who is online, LIST what they seed, DOWNLOAD it from them.
 
+## 0b. Rulings (Cody, 2026-12-02/03): these override anything below
+- **ORCID VERIFICATION COMES FROM ORCID. Official ORCID verification only**: ORCID's own OAuth/OpenID sign-in and its signed ID token (ORCID's record for the verified email). "The iD exists" is NOT verification: `identity.verify_public()` must never grant VERIFIED. Only after official verification: the ORCID icon and access to ORCID-gated communication.
+- Email verification is in house. Icons near the online light: envelope if email verified, ORCID icon if ORCID verified; absent otherwise.
+- Verified-ORCID researchers see the contact fields other online users chose to share, without being friends.
+- Public seeds/data with no password need NO identity and no interaction: anonymity is the point. This is research data for researchers and students.
+- "Message requests": anonymous people may send one single message, up to 500 characters.
+- Fake profiles and bots are a LATER project. Do not argue them into this design.
+
 ## 1. How BitTorrent does it
 **Content identity.** Info-hash = SHA-1 of the bencoded `info` dict [BEP 3]; v2 uses SHA-256 and a per-file merkle root of 16 KiB blocks, so identical files have the same root [BEP 52]. A magnet link carries the hash (+ optional name, tracker, `x.pe` peer address); the metadata is then fetched from peers in 16 KiB blocks and checked against the hash [BEP 9].
 
@@ -60,7 +68,7 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 |---|---|---|
 | no profile with verified ORCID (incl. anonymous) | public profile, public seeds; NO contact info | download public seeds; attempt internal chat |
 | verified ORCID | the above + contact fields the owner ticked to share | the above |
-How "verified" is proved to the owner's daemon is the unsolved part above; until it is, treat every remote viewer as unverified.
+Follow the ORCID ID token pathway: the viewer's daemon presents the ORCID-signed token and the owner's daemon checks it against ORCID's keys (not yet built; token example lifetime 600 s).
 
 **Chat.** [PT] `peers.py`: daemon to daemon, no relay; Ed25519 signatures, X25519 + AES-256-GCM; keys pinned at friend approval; text only, 4000 chars; unreachable messages queued 14 days then EXPIRED; no forward secrecy; plain-text logs on each side. Presence ONLINE/PASSIVE/OFFLINE (`presence.py`). **Only approved friends can send** (unknown key 401); a request needs the sender to have an email and an address.
 [PROPOSED] a "chat attempt" call open to non-friends: signed by the sender's daemon key, so it needs no email; lands in a requests tray the owner accepts, ignores or blocks; nothing else opens until accepted; rate, size and queue caps (existing: 30 requests/10 min, 100 waiting). Both sides must be reachable or the reply cannot arrive (NAT, section 3).
