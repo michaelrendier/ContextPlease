@@ -14,6 +14,8 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 - [CODY] A torrent-like service with no central server. "This is going to have little to do with swarm piece swapping."
 - [CODY] Email is the primary identifier of users (names collide).
 - [CODY] Two independent users must see each other's seeds; for now both run on their own localhost. The X1 is deliberately not linked to his account.
+- A viewer WITHOUT a User Profile with a verified ORCID can see a profile but NO contact information. They may ATTEMPT to speak to that person through the internal chat.
+- Internal chat is part of the decentralized service, as are ORCID verification and the related identity machinery.
 - Core of the work: FIND who is online, LIST what they seed, DOWNLOAD it from them.
 
 ## 1. How BitTorrent does it
@@ -44,6 +46,25 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 - [PT] `spec/ptorrent-chain-v1.md` has ANNOUNCE/SEED/UNSEED, `get_seeders`, and lists DHT peer discovery as future work.
 - [PT] Bug: `Engine.seed()` with listing on writes SEED_LISTED for EVERY phonebook entry.
 
+## 2b. Identity, ORCID, profile, chat: what exists
+**Two different things are both called VERIFIED:**
+- [PT] `releases/web/ptorrentd/orcid_login.py`: OAuth authorization-code sign-in with the researcher's OWN ORCID client; stored `method: orcid_oauth`; access token discarded; kept in `profile/identity.json`, which the profile form cannot write. This proves control of the iD, TO THIS DAEMON ONLY.
+- [PT] `core/python/ptorrent_core/identity.py` `verify_public()`: marks VERIFIED after the iD resolves on pub.orcid.org (`method: public_api`). Anyone can type someone else's iD: it proves the record exists, not control. The core capability gate (contact fields, seeding above CLEAR, voting, Level 3) uses this identity. **A hole: must not count as verified between machines.**
+- [PT] Nothing today proves a verified iD to ANOTHER daemon: a peer's ORCID is treated as a claim (`peers.py`).
+- [ORCID, read from orcid.org/.well-known/openid-configuration 2026-12-02] issuer https://orcid.org, scope `openid`, ID tokens signed RS256, public keys at /oauth/jwks. [PROPOSED, UNTESTED] a daemon shows an ORCID-signed ID token bound to its signing key (nonce = key fingerprint) that any peer verifies itself, with no server. To establish first from ORCID's documentation and a real sign-in: nonce is returned, token lifetime, and how to check `aud` when every researcher has their own client id.
+
+**Profile.** [PT] `profile.py`: only email is required; `public_view()` = fields marked public, never contact fields; `verified_view()` adds the contact fields the owner ticked. No code serves `verified_view()` to a peer yet. Email proof: `emailverify.py` (mailed one-time link, 24 h; ORCID public-email cross-check).
+
+**Visibility rule** [CODY + existing code]:
+| viewer | sees | may |
+|---|---|---|
+| no profile with verified ORCID (incl. anonymous) | public profile, public seeds; NO contact info | download public seeds; attempt internal chat |
+| verified ORCID | the above + contact fields the owner ticked to share | the above |
+How "verified" is proved to the owner's daemon is the unsolved part above; until it is, treat every remote viewer as unverified.
+
+**Chat.** [PT] `peers.py`: daemon to daemon, no relay; Ed25519 signatures, X25519 + AES-256-GCM; keys pinned at friend approval; text only, 4000 chars; unreachable messages queued 14 days then EXPIRED; no forward secrecy; plain-text logs on each side. Presence ONLINE/PASSIVE/OFFLINE (`presence.py`). **Only approved friends can send** (unknown key 401); a request needs the sender to have an email and an address.
+[PROPOSED] a "chat attempt" call open to non-friends: signed by the sender's daemon key, so it needs no email; lands in a requests tray the owner accepts, ignores or blocks; nothing else opens until accepted; rate, size and queue caps (existing: 30 requests/10 min, 100 waiting). Both sides must be reachable or the reply cannot arrive (NAT, section 3).
+
 ## 3. BitTorrent altered for .ptorrent [PROPOSED]
 | BitTorrent | .ptorrenting |
 |---|---|
@@ -57,7 +78,7 @@ Read the source before extending a claim. Do not fill a gap with a guess; say it
 | pieces from many peers | resumable ranged download from one provider, whole-file hash checked |
 | NAT-PMP/UPnP, hole punch | same need; not built |
 
-Parts: (1) public unsigned catalog: SEEDING + TLP:CLEAR only; (2) public ranged download of exactly those hashes; (3) daemon exchange with expiry of silent daemons; (4) keyword search over the local merged index; (5) first contact: LAN announce, starter list, add by address; (6) a public listener serving ONLY the public calls, never `/api`; (7) rate and size limits on anonymous callers; (8) the downloader records custody and respects TLP/disclosure holds.
+Parts: (0) public profile call returning `public_view()` only; chat attempts; peer-checkable ORCID proof. Then (1) public unsigned catalog: SEEDING + TLP:CLEAR only; (2) public ranged download of exactly those hashes; (3) daemon exchange with expiry of silent daemons; (4) keyword search over the local merged index; (5) first contact: LAN announce, starter list, add by address; (6) a public listener serving ONLY the public calls, never `/api`; (7) rate and size limits on anonymous callers; (8) the downloader records custody and respects TLP/disclosure holds.
 Whether to join the real Mainline DHT, or run our own, is OPEN.
 
 **Pages app.** A web page cannot take part as a daemon; it shows what the viewer's own daemon collected. `/peer` sends no CORS headers [PT].
@@ -65,7 +86,7 @@ Whether to join the real Mainline DHT, or run our own, is OPEN.
 **Localhost.** 127.0.0.1 never leaves a machine. Two machines need a LAN or Tailscale address between daemons; each user still browses on localhost. Two daemons on one machine with separate `--engine` and `--port` can test the logic.
 
 ## 4. Open decisions (ASK, do not choose)
-1. What an anonymous searcher sees of a seeder: email, or name + verified mark. `profile.py` says contact fields are never public; his email-as-identifier rule pulls the other way.
+1. DECIDED 2026-12-02: unverified viewers get the profile without contact information (so no email). Still open: what distinguishes two users with the same name for such a viewer (proposed: daemon key fingerprint, plus ORCID iD if the owner made it public).
 2. `seed_listing` default versus §0.
 3. Is email verification required to seed, or only for the mark.
 4. "ONLY other users' seeds" on Pages: a page, or the whole app.
