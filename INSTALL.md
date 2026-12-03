@@ -1,0 +1,52 @@
+# Installing ContextPlease
+
+ContextPlease runs inside its own virtual environment. **Do not use the system Python**: on the author's machine it has numpy 2.x in `~/.local` shadowing the
+apt numpy 1.x, so scientific imports crash. Everything below uses the `.venv`.
+
+Linux / macOS:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install --upgrade pip
+.venv/bin/pip install -r requirements.txt
+# this repository imports ValaQuenta (the code root):
+.venv/bin/pip install -e ../ValaQuenta
+```
+
+Windows (PowerShell):
+
+```powershell
+py -3 -m venv .venv
+.venv\Scripts\pip install -r requirements.txt
+# this repository imports ValaQuenta (the code root):
+.venv\Scripts\pip install -e ..\ValaQuenta
+```
+
+Check: `.venv/bin/python -c "import sys; print(sys.prefix)"` prints a path ending in `.venv`.
+
+`requirements.txt` lists what this repository's own code imports, with the version tested in the root environment (`ValaQuenta/.venv`, which holds every
+package any engine needs). If an import is reported missing, install it in `ValaQuenta/.venv` first (`ValaQuenta/tools/vq_venv_sync.py`), then here.
+
+<!-- system-software:begin -->
+## System software (not Python)
+
+Programs this repository's own files call, found by scanning its source (`ValaQuenta/tools/repo_venv.py`). Install them with the system package manager; they are not pip packages.
+
+| software | command | here | install |
+|---|---|---|---|
+| Blender (renders, headless `blender -b -P`) | `blender` | installed | `sudo apt install blender` |
+| FFmpeg (audio/video) | `ffmpeg` | installed | `sudo apt install ffmpeg` |
+| ImageMagick (`convert`, `montage`) | `convert` | installed | `sudo apt install imagemagick` |
+| librsvg (`rsvg-convert`, SVG to PNG) | `rsvg-convert` | installed | `sudo apt install librsvg2-bin` |
+| Firefox (headless screenshots, viewing the galleries) | `firefox` | installed | `sudo apt install firefox` |
+| eSpeak (speech) | `espeak` | installed | `sudo apt install espeak` |
+| SoX (audio) | `sox` | installed | `sudo apt install sox` |
+| OpenSCAD (3D models) | `openscad` | installed | `sudo apt install openscad` |
+| poppler-utils (PDF text and images) | `pdftotext` | installed | `sudo apt install poppler-utils` |
+| Pandoc | `pandoc` | installed | `sudo apt install pandoc` |
+| a C compiler (gcc, make) for the C code | `gcc` | installed | `sudo apt install build-essential` |
+| git | `git` | installed | `sudo apt install git` |
+| GitHub CLI (`gh`) | `gh` | installed | `sudo apt install gh` |
+| curl | `curl` | installed | `sudo apt install curl` |
+| Jupyter (installed in the .venv by pip; notebooks are executed with nbconvert) | `jupyter` | installed | pip (in the .venv) |
+<!-- system-software:end -->
