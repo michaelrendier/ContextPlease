@@ -1,0 +1,230 @@
+diff --git a/gallery/ValaQuenta.html b/gallery/ValaQuenta.html
+index 3613b25..8e97fa1 100644
+--- a/gallery/ValaQuenta.html
++++ b/gallery/ValaQuenta.html
+@@ -1,6 +1,6 @@
+-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ValaQuenta gallery</title><link rel="icon" href="/assets/favicon.png"><style>:root{--bg:#f4f6fb;--fg:#1b2033;--mut:#5a6483;--card:#fff;--line:#d9deee;--acc:#3b5bdb}@media(prefers-color-scheme:dark){:root{--bg:#0d1020;--fg:#e6e9f5;--mut:#98a2c3;--card:#161b33;--line:#2a3257;--acc:#8fa6ff}}
++<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ValaQuenta galleries</title><link rel="icon" href="/assets/favicon.png"><style>:root{--bg:#f4f6fb;--fg:#1b2033;--mut:#5a6483;--card:#fff;--line:#d9deee;--acc:#3b5bdb}@media(prefers-color-scheme:dark){:root{--bg:#0d1020;--fg:#e6e9f5;--mut:#98a2c3;--card:#161b33;--line:#2a3257;--acc:#8fa6ff}}
+ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}main{max-width:900px;margin:0 auto;padding:22px 16px}h1{margin:0 0 4px}.sub{color:var(--mut)}a{color:var(--acc)}
+ .hero{width:100%;max-height:360px;object-fit:cover;border-radius:12px;border:1px solid var(--line);margin:12px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0}
+ .btn{display:inline-block;background:var(--acc);color:#fff;border-radius:8px;padding:6px 14px;text-decoration:none;margin:6px 8px 0 0}.btn.o{background:none;color:var(--acc);border:1px solid var(--acc)}</style><style id="ct-css">.ct-bar,.ct-foot{font:13px/1.5 system-ui,sans-serif;color:#c9d1ff;background:#151a33;padding:6px 16px;display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;justify-content:center}
+ .ct-foot{margin-top:28px;padding:14px 16px;border-top:1px solid #2a3257;flex-direction:column;gap:4px;text-align:center}.ct-bar a,.ct-foot a{color:#9fb3ff;text-decoration:none}.ct-bar a:hover,.ct-foot a:hover{text-decoration:underline}
+-.ct-bar b{color:#e6e9f5;font-weight:600}.ct-orcid{display:inline-block;width:14px;height:14px;border-radius:50%;background:#a6ce39;color:#fff;font:700 9px/14px sans-serif;text-align:center;margin-right:4px;vertical-align:-2px}.ct-sep{opacity:.4}</style></head><body><!--ct--><div class="ct-bar"><b>Michael Rendier</b><a href="mailto:the.wandering.god@gmail.com">✉ the.wandering.god@gmail.com</a><span class="ct-sep">·</span><a href="https://facebook.com/rendier" target="_blank" rel="noopener">Facebook</a><span class="ct-sep">·</span><a href="https://orcid.org/0009-0007-7239-6760" target="_blank" rel="noopener"><span class="ct-orcid">iD</span>ORCID 0009-0007-7239-6760</a></div><main><h1>ValaQuenta: gallery</h1><p class="sub">A Heavy Mathematics Derivation Engine</p><img class="hero" src="/assets/headers/ValaQuenta.jpg" alt=""><div class="card">No images have been generated for this repository yet. This page is its gallery: it grows as the repository does.</div><a class="btn o" href="https://github.com/michaelrendier/ValaQuenta" target="_blank" rel="noopener">ValaQuenta on GitHub</a><a class="btn o" href="/">All repositories</a></main><!--ct--><footer class="ct-foot"><div><b>Cody Michael Allison (Michael Rendier)</b></div><div><a href="mailto:the.wandering.god@gmail.com">✉ the.wandering.god@gmail.com</a><span class="ct-sep">·</span><a href="https://facebook.com/rendier" target="_blank" rel="noopener">Facebook</a><span class="ct-sep">·</span><a href="https://orcid.org/0009-0007-7239-6760" target="_blank" rel="noopener"><span class="ct-orcid">iD</span>ORCID 0009-0007-7239-6760</a></div><div>All repositories: <a href="https://github.com/michaelrendier" target="_blank" rel="noopener">github.com/michaelrendier</a> · <a href="https://michaelrendier.github.io/" target="_blank" rel="noopener">michaelrendier.github.io</a></div></footer></body></html>
+\ No newline at end of file
++.ct-bar b{color:#e6e9f5;font-weight:600}.ct-orcid{display:inline-block;width:14px;height:14px;border-radius:50%;background:#a6ce39;color:#fff;font:700 9px/14px sans-serif;text-align:center;margin-right:4px;vertical-align:-2px}.ct-sep{opacity:.4}</style></head><body><!--ct--><div class="ct-bar"><b>Michael Rendier</b><a href="mailto:the.wandering.god@gmail.com">✉ the.wandering.god@gmail.com</a><span class="ct-sep">·</span><a href="https://facebook.com/rendier" target="_blank" rel="noopener">Facebook</a><span class="ct-sep">·</span><a href="https://orcid.org/0009-0007-7239-6760" target="_blank" rel="noopener"><span class="ct-orcid">iD</span>ORCID 0009-0007-7239-6760</a></div><main><h1>ValaQuenta: galleries</h1><p class="sub">A Heavy Mathematics Derivation Engine</p><img class="hero" src="/assets/headers/ValaQuenta.jpg" alt=""><div class="card"><b>ValaQuenta engine galleries (every engine, its flow chart and its pages)</b><br><a class="btn" href="/ValaQuenta/gallery/index.html">Open</a></div><div class="card"><b>Clay Millennium Problems (a gallery of its own)</b><br><a class="btn" href="/ValaQuenta/gallery/clay_millennium/index.html">Open</a></div><a class="btn o" href="https://github.com/michaelrendier/ValaQuenta" target="_blank" rel="noopener">ValaQuenta on GitHub</a><a class="btn o" href="/">All repositories</a></main><!--ct--><footer class="ct-foot"><div><b>Cody Michael Allison (Michael Rendier)</b></div><div><a href="mailto:the.wandering.god@gmail.com">✉ the.wandering.god@gmail.com</a><span class="ct-sep">·</span><a href="https://facebook.com/rendier" target="_blank" rel="noopener">Facebook</a><span class="ct-sep">·</span><a href="https://orcid.org/0009-0007-7239-6760" target="_blank" rel="noopener"><span class="ct-orcid">iD</span>ORCID 0009-0007-7239-6760</a></div><div>All repositories: <a href="https://github.com/michaelrendier" target="_blank" rel="noopener">github.com/michaelrendier</a> · <a href="https://michaelrendier.github.io/" target="_blank" rel="noopener">michaelrendier.github.io</a></div></footer></body></html>
+\ No newline at end of file
+diff --git a/index.html b/index.html
+index eab991a..9dec095 100644
+--- a/index.html
++++ b/index.html
+@@ -42,7 +42,7 @@ python3 build_index.py                                  # this index
+ <h3 class="lo">Ports (each gallery can also run alone from its own launcher)</h3><table id="ports" class="lo"></table>
+ </main>
+ <script>
+-const CFG={"base": "/", "site": "/", "local": false, "repos": [{"name": "VAPMIP", "description": "Virtual Action Potential Monad Information Propagation: Teaching the Maths to speak English.", "pushed": "2026-11-21", "header": "VAPMIP.jpg", "galleries": 2, "visibility": "PUBLIC"}, {"name": "ValaQuenta", "description": "A Heavy Mathematics Derivation Engine", "pushed": "2026-11-21", "header": "ValaQuenta.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "Ainulindale", "description": "This started out as a 'peresistent memory' for Gemini.  In order to create memory, it turns out that in order to create actual memory, i needed to create a program capable of thought...as it seems that memory is simply The Pathway takein by Thought away from Birth...", "pushed": "2026-11-21", "header": "Ainulindale.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "RiemannHypothesisProof", "description": "Some maths i tripped over while stumbling around in the dark.", "pushed": "2026-11-21", "header": "RiemannHypothesisProof.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "FourthAgePapers", "description": "One Paper per Claim. One Engine per paper. Jupyter Notebooks included along side. One Wiki Page Per Claim.", "pushed": "2026-11-21", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "SedenionSpectralRelativity", "description": "Using the Sedenion Braketing and Firing Order Engine to explore relationships to the Emmy Noether Sedenion, in multiple 'spectrums'....", "pushed": "2026-11-21", "header": "SedenionSpectralRelativity.jpg", "galleries": 2, "visibility": "PUBLIC"}, {"name": "GenerationalLineage", "description": "The Generational Lineage Engine — the decomposition line (descent, free) and the Emerger (ascent, work); operator/number/process factoring against the two trees", "pushed": "2026-11-21", "header": "", "galleries": 1, "visibility": "PUBLIC"}, {"name": "AbrikosovTree", "description": "The Un-Extinctable (Extinguishable?) Bulk. The Primes are the leaves that can not fall off the tree.", "pushed": "2026-11-21", "header": "AbrikosovTree.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "BulletCluster", "description": "Interogation of every telescope worth of data that resolved the Bullet Cluster for Ptychography of the Shape of the Space, not a map of where 'stuff' is. Hypercomplex Turbulent Flow. Two Surface Ripples interacting.", "pushed": "2026-11-21", "header": "BulletCluster.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "UniversalSynth", "description": "A sonification engine for mathematics", "pushed": "2026-11-13", "header": "UniversalSynth.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "PtolemyDesktop", "description": "Using my Monad: Virtual Action Potential MonadIn formation Propagation model ( https://github.com/michaelrendier/VAPMIP ) to create a new type of AI Research Assistant Composting Desktop. Everything runs through the Monad.", "pushed": "2026-11-17", "header": "PtolemyDesktop.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "PTorrent", "description": "A corpus distribution protocol for on-device knowledge seeding. BitTorrent-inspired. GNU GPL v3.", "pushed": "2026-10-18", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "TeleGraviScope", "description": "Create a localized disruption to a gravitational 'bubble' to create an Earth Based Gravitational Lense Telescope.", "pushed": "2026-06-01", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "AISensoryServer", "description": "A (currently) Android sensory bank based off the Samsung Galaxy A51 5G sensors and cameras, using Phyphox to do the hard work of sensor communications and dumping a \"Current State\" file...which can be poled by any AI given access.  1 entry per sensor with it's always current value.", "pushed": "2026-05-26", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "Ptolemy2", "description": "the last version of Ptolemy before i started having Claude help...", "pushed": "2026-09-29", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "TuringStack", "description": "My Exploit Research Repository, seeded with UDEO, breaking of Modular Form (One Way) Encryption of Sha-1", "pushed": "2026-10-15", "header": "TuringStack.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ArdaQuenta", "description": "A simple display engine for multiple view points to equations concurrently", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "DeriveCancerDrugs", "description": "The Potential exists to derive molecular complexes from the Cancer itself to treat the specific type of Cancer.", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ContextPlease", "description": "Manual Transmission context continuity", "pushed": "2026-11-21", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "SemanticWordEngine", "description": "DEPRECATED, superseded by VAPMIP (github.com/michaelrendier/VAPMIP). I map the meaning of words onto the smallest irreducable parts of mathematics.  The Primes.  I use the Riemann Zeta Function, (what it is), Fermat's Last Theorem (what it can not be) and the Noether Current (what it means), to identify the actual conceptual meanings of every…", "pushed": "2026-10-17", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "POE", "description": "Ptolemy On Everything", "pushed": "2026-10-21", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "MedicineIsAlwaysFree", "description": "My work over 20 some odd years of using phytocannabinoids in Food and Topicals as Medicine.", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "MultiplicationMatrixExplorer", "description": "A 1 step at a time multiplication 'addition matrix' explorer. in example: two 10 digit numbers resulting in a 10 row by 20 column matrix.", "pushed": "2026-11-20", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ZorkMapper", "description": "a mapping utility for infocom z machine games.", "pushed": "2026-11-18", "header": "", "galleries": 0, "visibility": "PUBLIC"}], "img": [{"name": "Abrikosov Atlas Gallery", "page": "AbrikosovTree/image_gallery/Abrikosov_Atlas_Gallery.html", "port": 8767, "proprietary": false}, {"name": "Ainulindalë Gallery", "page": "Ainulindale/image_gallery/Ainulindale_Gallery.html", "port": 8768, "proprietary": false}, {"name": "Riemann–Fermat Atlas Gallery", "page": "RiemannHypothesisProof/image_gallery/Riemann_Fermat_Atlas_Gallery.html", "port": 8769, "proprietary": false}, {"name": "Generational Lineage Gallery", "page": "GenerationalLineage/image_gallery/Generational_Lineage_Gallery.html", "port": 8770, "proprietary": false}, {"name": "Sedenion Spectral Relativity Gallery", "page": "SedenionSpectralRelativity/image_gallery/Sedenion_Spectral_Relativity_Gallery.html", "port": 8771, "proprietary": false}, {"name": "VAPMIP Gallery", "page": "VAPMIP/image_gallery/VAPMIP_Gallery.html", "port": 8772, "proprietary": true}, {"name": "Holcus 16D Paths Gallery", "page": "VAPMIP/holcus_paths_gallery/Holcus_16D_Paths_Gallery.html", "port": 8773, "proprietary": true}], "inter": [{"name": "Equation Space Gallery", "page": "SedenionSpectralRelativity/EquationSpace/gallery/equation_space_gallery.html", "repo": "SedenionSpectralRelativity", "blurb": "the two equation catalogs with their sedenion locations; the F = ma tree; the units lattice; the Niemeier/Monster threshold and the prime race mod 16", "port": 8766}, {"name": "T32 Nilpotency Gallery", "page": "ValaQuenta/gallery/t32_nilpotency/index.html", "repo": "ValaQuenta", "blurb": "ValaQuenta engine 3: four interactive pages on the T32/GF(2) algebra: the square law (every word is nilpotent or an involutory unit, 128 | 128 at dimension 8), the detector w·𝟏, primes as Hyperwebster words with their control, and the zero-divisor pair matrix; each page checks its JavaScript port against the Python engine", "port": 8791}], "atlases": [{"name": "Riemann–Fermat Atlas", "maps": "the UNS space containing the Two Trees and the ζ pathway: sphere, wheels, springs, extinction flow, nodal ladder, heartbeat, prime pathway", "where": "RiemannHypothesisProof/rhp/atlas_riemann_fermat/", "gallery": "Riemann–Fermat Atlas Gallery"}, {"name": "Box-Kite Atlas (sedenion)", "maps": "the 42-vertex, 84-edge glued graph of the seven box-kites, joined only at e₀", "where": "ValaQuenta/modules/box_kite/ (functions; no image set yet)", "gallery": ""}, {"name": "Abrikosov Zero-Divisor-Tree Atlas", "maps": "the zero-divisor propagation T16…T512, radial tree", "where": "AbrikosovTree/render/atlas_abrikosov_zd_tree/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Abrikosov CD-Tower Lattice Atlas", "maps": "the Two Trees on each Cayley–Dickson plane ℝ→𝕊→T₈₁₉₂", "where": "AbrikosovTree/render/atlas_abrikosov_cd_lattice/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Abrikosov CD-Tower UNS Atlas", "maps": "the same planes in native (UNS) coordinates", "where": "AbrikosovTree/render/atlas_abrikosov_cd_uns/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Circle Atlas", "maps": "every viewport through which the mathematics meets a circle (TheInterface paper)", "where": "FourthAgePapers/TheInterface (branch; no image set yet)", "gallery": ""}]};const $=id=>document.getElementById(id);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
++const CFG={"base": "/", "site": "/", "local": false, "repos": [{"name": "VAPMIP", "description": "Virtual Action Potential Monad Information Propagation: Teaching the Maths to speak English.", "pushed": "2026-11-27", "header": "VAPMIP.jpg", "galleries": 2, "visibility": "PUBLIC"}, {"name": "ValaQuenta", "description": "A Heavy Mathematics Derivation Engine", "pushed": "2026-11-27", "header": "ValaQuenta.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "Ainulindale", "description": "This started out as a 'peresistent memory' for Gemini.  In order to create memory, it turns out that in order to create actual memory, i needed to create a program capable of thought...as it seems that memory is simply The Pathway takein by Thought away from Birth...", "pushed": "2026-11-27", "header": "Ainulindale.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "RiemannHypothesisProof", "description": "Some maths i tripped over while stumbling around in the dark.", "pushed": "2026-11-27", "header": "RiemannHypothesisProof.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "FourthAgePapers", "description": "One Paper per Claim. One Engine per paper. Jupyter Notebooks included along side. One Wiki Page Per Claim.", "pushed": "2026-11-27", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "SedenionSpectralRelativity", "description": "Using the Sedenion Braketing and Firing Order Engine to explore relationships to the Emmy Noether Sedenion, in multiple 'spectrums'....", "pushed": "2026-11-27", "header": "SedenionSpectralRelativity.jpg", "galleries": 2, "visibility": "PUBLIC"}, {"name": "GenerationalLineage", "description": "The Generational Lineage Engine — the decomposition line (descent, free) and the Emerger (ascent, work); operator/number/process factoring against the two trees", "pushed": "2026-11-27", "header": "", "galleries": 1, "visibility": "PUBLIC"}, {"name": "AbrikosovTree", "description": "The Un-Extinctable (Extinguishable?) Bulk. The Primes are the leaves that can not fall off the tree.", "pushed": "2026-11-21", "header": "AbrikosovTree.jpg", "galleries": 1, "visibility": "PUBLIC"}, {"name": "BulletCluster", "description": "Interogation of every telescope worth of data that resolved the Bullet Cluster for Ptychography of the Shape of the Space, not a map of where 'stuff' is. Hypercomplex Turbulent Flow. Two Surface Ripples interacting.", "pushed": "2026-11-27", "header": "BulletCluster.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "UniversalSynth", "description": "A sonification engine for mathematics", "pushed": "2026-11-13", "header": "UniversalSynth.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "PtolemyDesktop", "description": "Using my Monad: Virtual Action Potential MonadIn formation Propagation model ( https://github.com/michaelrendier/VAPMIP ) to create a new type of AI Research Assistant Composting Desktop. Everything runs through the Monad.", "pushed": "2026-11-27", "header": "PtolemyDesktop.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "PTorrent", "description": "A corpus distribution protocol for on-device knowledge seeding. BitTorrent-inspired. GNU GPL v3.", "pushed": "2026-10-18", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "TeleGraviScope", "description": "Create a localized disruption to a gravitational 'bubble' to create an Earth Based Gravitational Lense Telescope.", "pushed": "2026-06-01", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "AISensoryServer", "description": "A (currently) Android sensory bank based off the Samsung Galaxy A51 5G sensors and cameras, using Phyphox to do the hard work of sensor communications and dumping a \"Current State\" file...which can be poled by any AI given access.  1 entry per sensor with it's always current value.", "pushed": "2026-05-26", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "Ptolemy2", "description": "the last version of Ptolemy before i started having Claude help...", "pushed": "2026-09-29", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ArdaQuenta", "description": "A simple display engine for multiple view points to equations concurrently", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "DeriveCancerDrugs", "description": "The Potential exists to derive molecular complexes from the Cancer itself to treat the specific type of Cancer.", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ContextPlease", "description": "Manual Transmission context continuity", "pushed": "2026-11-27", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "TuringStack", "description": "My Exploit Research Repository, seeded with UDEO, breaking of Modular Form (One Way) Encryption of Sha-1", "pushed": "2026-11-27", "header": "TuringStack.jpg", "galleries": 0, "visibility": "PUBLIC"}, {"name": "SemanticWordEngine", "description": "DEPRECATED, superseded by VAPMIP (github.com/michaelrendier/VAPMIP). I map the meaning of words onto the smallest irreducable parts of mathematics.  The Primes.  I use the Riemann Zeta Function, (what it is), Fermat's Last Theorem (what it can not be) and the Noether Current (what it means), to identify the actual conceptual meanings of every…", "pushed": "2026-10-17", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "POE", "description": "Ptolemy On Everything", "pushed": "2026-10-21", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "MedicineIsAlwaysFree", "description": "My work over 20 some odd years of using phytocannabinoids in Food and Topicals as Medicine.", "pushed": "2026-10-15", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "MultiplicationMatrixExplorer", "description": "A 1 step at a time multiplication 'addition matrix' explorer. in example: two 10 digit numbers resulting in a 10 row by 20 column matrix.", "pushed": "2026-11-20", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "michaelrendier", "description": "Profile README", "pushed": "2026-11-21", "header": "", "galleries": 0, "visibility": "PUBLIC"}, {"name": "ZorkMapper", "description": "a mapping utility for infocom z machine games.", "pushed": "2026-11-18", "header": "", "galleries": 0, "visibility": "PUBLIC"}], "img": [{"name": "Abrikosov Atlas Gallery", "page": "AbrikosovTree/image_gallery/Abrikosov_Atlas_Gallery.html", "port": 8767, "proprietary": false}, {"name": "Ainulindalë Gallery", "page": "Ainulindale/image_gallery/Ainulindale_Gallery.html", "port": 8768, "proprietary": false}, {"name": "Riemann–Fermat Atlas Gallery", "page": "RiemannHypothesisProof/image_gallery/Riemann_Fermat_Atlas_Gallery.html", "port": 8769, "proprietary": false}, {"name": "Generational Lineage Gallery", "page": "GenerationalLineage/image_gallery/Generational_Lineage_Gallery.html", "port": 8770, "proprietary": false}, {"name": "Sedenion Spectral Relativity Gallery", "page": "SedenionSpectralRelativity/image_gallery/Sedenion_Spectral_Relativity_Gallery.html", "port": 8771, "proprietary": false}, {"name": "VAPMIP Gallery", "page": "VAPMIP/image_gallery/VAPMIP_Gallery.html", "port": 8772, "proprietary": true}, {"name": "Holcus 16D Paths Gallery", "page": "VAPMIP/holcus_paths_gallery/Holcus_16D_Paths_Gallery.html", "port": 8773, "proprietary": true}], "inter": [{"name": "Equation Space Gallery", "page": "SedenionSpectralRelativity/EquationSpace/gallery/equation_space_gallery.html", "repo": "SedenionSpectralRelativity", "blurb": "the two equation catalogs with their sedenion locations; the F = ma tree; the units lattice; the Niemeier/Monster threshold and the prime race mod 16", "port": 8766}, {"name": "T32 Nilpotency Gallery", "page": "ValaQuenta/gallery/t32_nilpotency/index.html", "repo": "ValaQuenta", "blurb": "ValaQuenta engine 3: four interactive pages on the T32/GF(2) algebra: the square law (every word is nilpotent or an involutory unit, 128 | 128 at dimension 8), the detector w·𝟏, primes as Hyperwebster words with their control, and the zero-divisor pair matrix; each page checks its JavaScript port against the Python engine", "port": 8791}], "atlases": [{"name": "Riemann–Fermat Atlas", "maps": "the UNS space containing the Two Trees and the ζ pathway: sphere, wheels, springs, extinction flow, nodal ladder, heartbeat, prime pathway", "where": "RiemannHypothesisProof/rhp/atlas_riemann_fermat/", "gallery": "Riemann–Fermat Atlas Gallery"}, {"name": "Box-Kite Atlas (sedenion)", "maps": "the 42-vertex, 84-edge glued graph of the seven box-kites, joined only at e₀", "where": "ValaQuenta/modules/box_kite/ (functions; no image set yet)", "gallery": ""}, {"name": "Abrikosov Zero-Divisor-Tree Atlas", "maps": "the zero-divisor propagation T16…T512, radial tree", "where": "AbrikosovTree/render/atlas_abrikosov_zd_tree/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Abrikosov CD-Tower Lattice Atlas", "maps": "the Two Trees on each Cayley–Dickson plane ℝ→𝕊→T₈₁₉₂", "where": "AbrikosovTree/render/atlas_abrikosov_cd_lattice/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Abrikosov CD-Tower UNS Atlas", "maps": "the same planes in native (UNS) coordinates", "where": "AbrikosovTree/render/atlas_abrikosov_cd_uns/", "gallery": "Abrikosov Atlas Gallery"}, {"name": "Circle Atlas", "maps": "every viewport through which the mathematics meets a circle (TheInterface paper)", "where": "FourthAgePapers/TheInterface (branch; no image set yet)", "gallery": ""}]};const $=id=>document.getElementById(id);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+ if(location.protocol==="file:"&&CFG.local)$("warn").hidden=false;
+ $("intro").innerHTML=CFG.local?"One entry point to every gallery of the repositories. Image galleries are built from the images each repository generates; interactive galleries are single pages. Everything is local: this page and the galleries are served from <code>127.0.0.1</code> only.":"The repositories of Michael Rendier, with a gallery page for every one of them, and one searchable catalog of every generated image. Galleries grow with their repositories.";
+ if(!CFG.local)document.querySelectorAll(".lo").forEach(e=>e.hidden=true);
+diff --git a/repos.json b/repos.json
+index f36b31b..379364a 100644
+--- a/repos.json
++++ b/repos.json
+@@ -2,7 +2,7 @@
+  {
+   "name": "VAPMIP",
+   "description": "Virtual Action Potential Monad Information Propagation: Teaching the Maths to speak English.",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-11-30",
+   "header": "VAPMIP.jpg",
+   "galleries": 2,
+   "visibility": "PUBLIC"
+@@ -10,15 +10,15 @@
+  {
+   "name": "ValaQuenta",
+   "description": "A Heavy Mathematics Derivation Engine",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-12-01",
+   "header": "ValaQuenta.jpg",
+-  "galleries": 0,
++  "galleries": 2,
+   "visibility": "PUBLIC"
+  },
+  {
+   "name": "Ainulindale",
+   "description": "This started out as a 'peresistent memory' for Gemini.  In order to create memory, it turns out that in order to create actual memory, i needed to create a program capable of thought...as it seems that memory is simply The Pathway takein by Thought away from Birth...",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-12-02",
+   "header": "Ainulindale.jpg",
+   "galleries": 1,
+   "visibility": "PUBLIC"
+@@ -26,7 +26,7 @@
+  {
+   "name": "RiemannHypothesisProof",
+   "description": "Some maths i tripped over while stumbling around in the dark.",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-12-01",
+   "header": "RiemannHypothesisProof.jpg",
+   "galleries": 1,
+   "visibility": "PUBLIC"
+@@ -34,7 +34,7 @@
+  {
+   "name": "FourthAgePapers",
+   "description": "One Paper per Claim. One Engine per paper. Jupyter Notebooks included along side. One Wiki Page Per Claim.",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-11-30",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+@@ -42,7 +42,7 @@
+  {
+   "name": "SedenionSpectralRelativity",
+   "description": "Using the Sedenion Braketing and Firing Order Engine to explore relationships to the Emmy Noether Sedenion, in multiple 'spectrums'....",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-12-01",
+   "header": "SedenionSpectralRelativity.jpg",
+   "galleries": 2,
+   "visibility": "PUBLIC"
+@@ -50,7 +50,7 @@
+  {
+   "name": "GenerationalLineage",
+   "description": "The Generational Lineage Engine — the decomposition line (descent, free) and the Emerger (ascent, work); operator/number/process factoring against the two trees",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-11-30",
+   "header": "",
+   "galleries": 1,
+   "visibility": "PUBLIC"
+@@ -58,7 +58,7 @@
+  {
+   "name": "AbrikosovTree",
+   "description": "The Un-Extinctable (Extinguishable?) Bulk. The Primes are the leaves that can not fall off the tree.",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-11-30",
+   "header": "AbrikosovTree.jpg",
+   "galleries": 1,
+   "visibility": "PUBLIC"
+@@ -66,7 +66,7 @@
+  {
+   "name": "BulletCluster",
+   "description": "Interogation of every telescope worth of data that resolved the Bullet Cluster for Ptychography of the Shape of the Space, not a map of where 'stuff' is. Hypercomplex Turbulent Flow. Two Surface Ripples interacting.",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-12-02",
+   "header": "BulletCluster.jpg",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+@@ -74,7 +74,7 @@
+  {
+   "name": "UniversalSynth",
+   "description": "A sonification engine for mathematics",
+-  "pushed": "2026-11-13",
++  "pushed": "2026-11-30",
+   "header": "UniversalSynth.jpg",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+@@ -82,15 +82,31 @@
+  {
+   "name": "PtolemyDesktop",
+   "description": "Using my Monad: Virtual Action Potential MonadIn formation Propagation model ( https://github.com/michaelrendier/VAPMIP ) to create a new type of AI Research Assistant Composting Desktop. Everything runs through the Monad.",
+-  "pushed": "2026-11-17",
++  "pushed": "2026-11-30",
+   "header": "PtolemyDesktop.jpg",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "PTorrent",
+-  "description": "A corpus distribution protocol for on-device knowledge seeding. BitTorrent-inspired. GNU GPL v3.",
+-  "pushed": "2026-10-18",
++  "name": "SemanticWordEngine",
++  "description": "DEPRECATED, superseded by VAPMIP (github.com/michaelrendier/VAPMIP). I map the meaning of words onto the smallest irreducable parts of mathematics.  The Primes.  I use the Riemann Zeta Function, (what it is), Fermat's Last Theorem (what it can not be) and the Noether Current (what it means), to identify the actual conceptual meanings of every…",
++  "pushed": "2026-11-28",
++  "header": "",
++  "galleries": 0,
++  "visibility": "PUBLIC"
++ },
++ {
++  "name": "ArdaQuenta",
++  "description": "A simple display engine for multiple view points to equations concurrently",
++  "pushed": "2026-11-29",
++  "header": "",
++  "galleries": 0,
++  "visibility": "PUBLIC"
++ },
++ {
++  "name": "Ptolemy2",
++  "description": "the last version of Ptolemy before i started having Claude help...",
++  "pushed": "2026-11-28",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+@@ -112,26 +128,26 @@
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "Ptolemy2",
+-  "description": "the last version of Ptolemy before i started having Claude help...",
+-  "pushed": "2026-09-29",
++  "name": "RedPages",
++  "description": "A central location for data sets used by PTorrent http://github.com/michaelrendier/PTorrent",
++  "pushed": "2026-11-29",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "TuringStack",
+-  "description": "My Exploit Research Repository, seeded with UDEO, breaking of Modular Form (One Way) Encryption of Sha-1",
+-  "pushed": "2026-10-15",
+-  "header": "TuringStack.jpg",
++  "name": "PTorrent",
++  "description": "A corpus distribution protocol for on-device knowledge seeding. BitTorrent-inspired. GNU GPL v3.",
++  "pushed": "2026-12-02",
++  "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "ArdaQuenta",
+-  "description": "A simple display engine for multiple view points to equations concurrently",
+-  "pushed": "2026-10-15",
+-  "header": "",
++  "name": "TuringStack",
++  "description": "My Exploit Research Repository, seeded with UDEO, breaking of Modular Form (One Way) Encryption of Sha-1",
++  "pushed": "2026-11-30",
++  "header": "TuringStack.jpg",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+  },
+@@ -146,15 +162,15 @@
+  {
+   "name": "ContextPlease",
+   "description": "Manual Transmission context continuity",
+-  "pushed": "2026-11-21",
++  "pushed": "2026-11-30",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "SemanticWordEngine",
+-  "description": "DEPRECATED, superseded by VAPMIP (github.com/michaelrendier/VAPMIP). I map the meaning of words onto the smallest irreducable parts of mathematics.  The Primes.  I use the Riemann Zeta Function, (what it is), Fermat's Last Theorem (what it can not be) and the Noether Current (what it means), to identify the actual conceptual meanings of every…",
+-  "pushed": "2026-10-17",
++  "name": "MultiplicationMatrixExplorer",
++  "description": "A 1 step at a time multiplication 'addition matrix' explorer. in example: two 10 digit numbers resulting in a 10 row by 20 column matrix.",
++  "pushed": "2026-11-30",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
+@@ -176,9 +192,9 @@
+   "visibility": "PUBLIC"
+  },
+  {
+-  "name": "MultiplicationMatrixExplorer",
+-  "description": "A 1 step at a time multiplication 'addition matrix' explorer. in example: two 10 digit numbers resulting in a 10 row by 20 column matrix.",
+-  "pushed": "2026-11-20",
++  "name": "michaelrendier",
++  "description": "Profile README",
++  "pushed": "2026-11-21",
+   "header": "",
+   "galleries": 0,
+   "visibility": "PUBLIC"
