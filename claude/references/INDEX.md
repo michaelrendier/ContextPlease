@@ -161,3 +161,6 @@ Earlier downloads recorded elsewhere: `Ainulindale/references/` (permutation pap
 
 ## decentralized_torrenting (2026-12-02)
 See decentralized_torrenting/SOURCES.md: 7 articles, BitTorrent BEPs, Transmission 4.0.5 (cited, not copied here). Cited by skill ptorrent-decentralized / PTorrent.
+
+## google_identity (2026-12-02)
+Google OpenID discovery document, native-app and OpenID Connect pages (developers.google.com). Cited by PTorrent google_login.py.

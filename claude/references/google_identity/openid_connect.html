@@ -1,0 +1,5256 @@
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html 
+      lang="en"
+      dir="ltr">
+  <head>
+    <meta name="google-signin-client-id" content="721724668570-nbkv1cfusk7kk4eni4pjvepaus73b13t.apps.googleusercontent.com"><meta name="google-signin-scope"
+          content="profile email https://www.googleapis.com/auth/developerprofiles https://www.googleapis.com/auth/developerprofiles.award https://www.googleapis.com/auth/devprofiles.full_control.firstparty"><meta property="og:site_name" content="Google for Developers">
+    <meta property="og:type" content="website"><meta charset="utf-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+
+    <link rel="manifest" href="/_pwa/developers/manifest.json"
+          crossorigin="use-credentials">
+    <link rel="preconnect" href="//www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="//fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="//www.google-analytics.com" crossorigin><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Google+Sans:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap">
+      <link rel="stylesheet"
+            href="//fonts.googleapis.com/css2?family=Material+Icons&family=Material+Symbols+Outlined&display=block"><link rel="stylesheet" href="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/css/app.css">
+      <link rel="shortcut icon" href="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/favicon-new.png">
+    <link rel="apple-touch-icon" href="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/touchicon-180-new.png"><link rel="canonical" href="https://developers.google.com/identity/openid-connect/openid-connect"><link rel="search" type="application/opensearchdescription+xml"
+            title="Google for Developers" href="https://developers.google.com/s/opensearch.xml">
+      <link rel="alternate" hreflang="en"
+          href="https://developers.google.com/identity/openid-connect/openid-connect" /><link rel="alternate" hreflang="x-default" href="https://developers.google.com/identity/openid-connect/openid-connect" /><link rel="alternate" hreflang="ar"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=ar" /><link rel="alternate" hreflang="bn"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=bn" /><link rel="alternate" hreflang="zh-Hans"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=zh-cn" /><link rel="alternate" hreflang="zh-Hant"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=zh-tw" /><link rel="alternate" hreflang="fa"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=fa" /><link rel="alternate" hreflang="fr"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=fr" /><link rel="alternate" hreflang="de"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=de" /><link rel="alternate" hreflang="he"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=he" /><link rel="alternate" hreflang="hi"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=hi" /><link rel="alternate" hreflang="id"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=id" /><link rel="alternate" hreflang="it"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=it" /><link rel="alternate" hreflang="ja"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=ja" /><link rel="alternate" hreflang="ko"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=ko" /><link rel="alternate" hreflang="pl"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=pl" /><link rel="alternate" hreflang="pt-BR"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=pt-br" /><link rel="alternate" hreflang="ru"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=ru" /><link rel="alternate" hreflang="es-419"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=es-419" /><link rel="alternate" hreflang="th"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=th" /><link rel="alternate" hreflang="tr"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=tr" /><link rel="alternate" hreflang="vi"
+          href="https://developers.google.com/identity/openid-connect/openid-connect?hl=vi" /><link rel="alternate" type="text/markdown" href="https://developers.google.com/identity/openid-connect/openid-connect.md.txt"><title>OpenID Connect &nbsp;|&nbsp; Sign in with Google &nbsp;|&nbsp; Google for Developers</title>
+
+<meta property="og:title" content="OpenID Connect &nbsp;|&nbsp; Sign in with Google &nbsp;|&nbsp; Google for Developers"><meta property="og:url" content="https://developers.google.com/identity/openid-connect/openid-connect"><meta property="og:image" content="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/opengraph/blue.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675"><meta property="og:locale" content="en"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    
+    "headline": "OpenID Connect"
+  }
+</script><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Google Identity",
+      "item": "https://developers.google.com/identity"
+    },{
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sign in with Google",
+      "item": "https://developers.google.com/identity/siwg"
+    },{
+      "@type": "ListItem",
+      "position": 3,
+      "name": "OpenID Connect",
+      "item": "https://developers.google.com/identity/openid-connect/openid-connect"
+    }]
+  }
+  </script>
+  
+
+  
+
+  
+
+
+    </head>
+  <body class="color-scheme--light"
+        template="page"
+        theme="blue"
+        type="article"
+        
+        
+        
+        layout="docs"
+        
+        
+        
+        
+        
+          
+            concierge='closed'
+          
+        
+        display-toc
+        pending>
+  
+    <devsite-progress type="indeterminate" id="app-progress"></devsite-progress>
+  
+  
+    <a href="#main-content" class="skip-link button">
+      
+      Skip to main content
+    </a>
+    <section class="devsite-wrapper">
+      <devsite-cookie-notification-bar></devsite-cookie-notification-bar>
+        <devsite-header role="banner">
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-header--inner" data-nosnippet>
+  <div class="devsite-top-logo-row-wrapper-wrapper">
+    <div class="devsite-top-logo-row-wrapper">
+      <div class="devsite-top-logo-row">
+        <button type="button" id="devsite-hamburger-menu"
+          class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+          data-category="Site-Wide Custom Events"
+          data-label="Navigation menu button"
+          visually-hidden
+          aria-label="Open menu">
+        </button>
+        
+<div class="devsite-product-name-wrapper">
+
+  
+    
+  
+
+
+
+  
+  
+  <span class="devsite-product-name">
+    <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             devsite-has-google-wordmark">
+    
+    
+    
+      
+      
+        
+  <a href="https://developers.google.com/identity"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Upper Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="Google Identity"
+      
+    >
+    
+          <svg class="devsite-google-wordmark"
+       xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 148 48">
+    <title>Google</title>
+    <path class="devsite-google-wordmark-svg-path" d="M19.58,37.65c-9.87,0-18.17-8.04-18.17-17.91c0-9.87,8.3-17.91,18.17-17.91c5.46,0,9.35,2.14,12.27,4.94l-3.45,3.45c-2.1-1.97-4.93-3.49-8.82-3.49c-7.21,0-12.84,5.81-12.84,13.02c0,7.21,5.64,13.02,12.84,13.02c4.67,0,7.34-1.88,9.04-3.58c1.4-1.4,2.32-3.41,2.66-6.16H19.58v-4.89h16.47c0.18,0.87,0.26,1.92,0.26,3.06c0,3.67-1.01,8.21-4.24,11.44C28.93,35.9,24.91,37.65,19.58,37.65z M61.78,26.12c0,6.64-5.1,11.53-11.36,11.53s-11.36-4.89-11.36-11.53c0-6.68,5.1-11.53,11.36-11.53S61.78,19.43,61.78,26.12z M56.8,26.12c0-4.15-2.96-6.99-6.39-6.99c-3.43,0-6.39,2.84-6.39,6.99c0,4.11,2.96,6.99,6.39,6.99C53.84,33.11,56.8,30.22,56.8,26.12z M87.25,26.12c0,6.64-5.1,11.53-11.36,11.53c-6.26,0-11.36-4.89-11.36-11.53c0-6.68,5.1-11.53,11.36-11.53C82.15,14.59,87.25,19.43,87.25,26.12zM82.28,26.12c0-4.15-2.96-6.99-6.39-6.99c-3.43,0-6.39,2.84-6.39,6.99c0,4.11,2.96,6.99,6.39,6.99C79.32,33.11,82.28,30.22,82.28,26.12z M112.09,15.29v20.7c0,8.52-5.02,12.01-10.96,12.01c-5.59,0-8.95-3.76-10.22-6.81l4.41-1.83c0.79,1.88,2.71,4.1,5.81,4.1c3.8,0,6.16-2.36,6.16-6.77v-1.66h-0.18c-1.14,1.4-3.32,2.62-6.07,2.62c-5.76,0-11.05-5.02-11.05-11.49c0-6.51,5.28-11.57,11.05-11.57c2.75,0,4.93,1.22,6.07,2.58h0.18v-1.88H112.09z M107.64,26.16c0-4.06-2.71-7.03-6.16-7.03c-3.49,0-6.42,2.97-6.42,7.03c0,4.02,2.93,6.94,6.42,6.94C104.93,33.11,107.64,30.18,107.64,26.16z M120.97,3.06v33.89h-5.07V3.06H120.97z M140.89,29.92l3.93,2.62c-1.27,1.88-4.32,5.11-9.61,5.11c-6.55,0-11.28-5.07-11.28-11.53c0-6.86,4.77-11.53,10.71-11.53c5.98,0,8.91,4.76,9.87,7.34l0.52,1.31l-15.42,6.38c1.18,2.31,3.01,3.49,5.59,3.49C137.79,33.11,139.58,31.84,140.89,29.92zM128.79,25.77l10.31-4.28c-0.57-1.44-2.27-2.45-4.28-2.45C132.24,19.04,128.66,21.31,128.79,25.77z"/>
+  </svg>Identity
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+  </span>
+
+</div>
+        <div class="devsite-top-logo-row-middle">
+          <div class="devsite-header-upper-tabs">
+            
+              
+              
+  <devsite-tabs class="upper-tabs">
+
+    <nav class="devsite-tabs-wrapper" aria-label="Upper tabs">
+      
+        
+          <tab class="devsite-dropdown
+    
+    devsite-active
+    
+    ">
+  
+    <a href="https://developers.google.com/identity/siwg"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/siwg"
+    
+       track-type="nav"
+       track-metadata-position="nav - authentication"
+       track-metadata-module="primary nav"
+       aria-label="Authentication, selected" 
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Authentication"
+         
+           track-name="authentication"
+         
+       >
+    Authentication
+  
+    </a>
+    
+      <button
+         aria-haspopup="menu"
+         aria-expanded="false"
+         aria-label="Dropdown menu for Authentication"
+         track-type="nav"
+         track-metadata-eventdetail="https://developers.google.com/identity/siwg"
+         track-metadata-position="nav - authentication"
+         track-metadata-module="primary nav"
+         
+          
+            data-category="Site-Wide Custom Events"
+          
+            data-label="Tab: Authentication"
+          
+            track-name="authentication"
+          
+        
+         class="devsite-tabs-dropdown-toggle devsite-icon devsite-icon-arrow-drop-down"></button>
+    
+  
+  <div class="devsite-tabs-dropdown" role="menu" aria-label="submenu" hidden>
+    <div class="devsite-tabs-dropdown-content">
+      
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/siwg"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/siwg"
+                     track-metadata-position="nav - authentication"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Sign In with Google
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/verification/authentication-policy-compliance"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/verification/authentication-policy-compliance"
+                     track-metadata-position="nav - authentication"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      App Verification
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/passkeys"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/passkeys"
+                     track-metadata-position="nav - authentication"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Passkeys
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/credential-sharing"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/credential-sharing"
+                     track-metadata-position="nav - authentication"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Credential sharing
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/samples"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/samples"
+                     track-metadata-position="nav - authentication"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Samples
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</tab>
+        
+      
+        
+          <tab class="devsite-dropdown
+    
+    
+    
+    ">
+  
+    <a href="https://developers.google.com/identity/protocols/oauth2"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2"
+    
+       track-type="nav"
+       track-metadata-position="nav - authorization"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Authorization"
+         
+           track-name="authorization"
+         
+       >
+    Authorization
+  
+    </a>
+    
+      <button
+         aria-haspopup="menu"
+         aria-expanded="false"
+         aria-label="Dropdown menu for Authorization"
+         track-type="nav"
+         track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2"
+         track-metadata-position="nav - authorization"
+         track-metadata-module="primary nav"
+         
+          
+            data-category="Site-Wide Custom Events"
+          
+            data-label="Tab: Authorization"
+          
+            track-name="authorization"
+          
+        
+         class="devsite-tabs-dropdown-toggle devsite-icon devsite-icon-arrow-drop-down"></button>
+    
+  
+  <div class="devsite-tabs-dropdown" role="menu" aria-label="submenu" hidden>
+    <div class="devsite-tabs-dropdown-content">
+      
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/protocols/oauth2"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2"
+                     track-metadata-position="nav - authorization"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Account Authorization
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/protocols/oauth2/production-readiness/policy-compliance"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2/production-readiness/policy-compliance"
+                     track-metadata-position="nav - authorization"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      App verification to use Google Authorization APIs
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/account-linking"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/account-linking"
+                     track-metadata-position="nav - authorization"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Account Linking
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/protocols/oauth2/resources/best-practices"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2/resources/best-practices"
+                     track-metadata-position="nav - authorization"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Resources
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</tab>
+        
+      
+        
+          <tab class="devsite-dropdown
+    
+    
+    
+    ">
+  
+    <a href="https://developers.google.com/identity/sign-in/ios/start-integrating"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/sign-in/ios/start-integrating"
+    
+       track-type="nav"
+       track-metadata-position="nav - cross-platform"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Cross-platform"
+         
+           track-name="cross-platform"
+         
+       >
+    Cross-platform
+  
+    </a>
+    
+      <button
+         aria-haspopup="menu"
+         aria-expanded="false"
+         aria-label="Dropdown menu for Cross-platform"
+         track-type="nav"
+         track-metadata-eventdetail="https://developers.google.com/identity/sign-in/ios/start-integrating"
+         track-metadata-position="nav - cross-platform"
+         track-metadata-module="primary nav"
+         
+          
+            data-category="Site-Wide Custom Events"
+          
+            data-label="Tab: Cross-platform"
+          
+            track-name="cross-platform"
+          
+        
+         class="devsite-tabs-dropdown-toggle devsite-icon devsite-icon-arrow-drop-down"></button>
+    
+  
+  <div class="devsite-tabs-dropdown" role="menu" aria-label="submenu" hidden>
+    <div class="devsite-tabs-dropdown-content">
+      
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developer.android.com/identity"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developer.android.com/identity"
+                     track-metadata-position="nav - cross-platform"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Implement identity for Android ⍈
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developer.chrome.com/docs/identity"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developer.chrome.com/docs/identity"
+                     track-metadata-position="nav - cross-platform"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Implement identity for Web ⍈
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/sign-in/ios/start-integrating"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/sign-in/ios/start-integrating"
+                     track-metadata-position="nav - cross-platform"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Implement identity for iOS
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/identity/protocols/risc"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/protocols/risc"
+    
+       track-type="nav"
+       track-metadata-position="nav - cross-account protection (risc)"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Cross-Account Protection (RISC)"
+         
+           track-name="cross-account protection (risc)"
+         
+       >
+    Cross-Account Protection (RISC)
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab class="devsite-dropdown
+    
+    
+    
+    ">
+  
+    <a href="https://developers.google.com/identity/protocols/oauth2/policies"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2/policies"
+    
+       track-type="nav"
+       track-metadata-position="nav - policies"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Policies"
+         
+           track-name="policies"
+         
+       >
+    Policies
+  
+    </a>
+    
+      <button
+         aria-haspopup="menu"
+         aria-expanded="false"
+         aria-label="Dropdown menu for Policies"
+         track-type="nav"
+         track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2/policies"
+         track-metadata-position="nav - policies"
+         track-metadata-module="primary nav"
+         
+          
+            data-category="Site-Wide Custom Events"
+          
+            data-label="Tab: Policies"
+          
+            track-name="policies"
+          
+        
+         class="devsite-tabs-dropdown-toggle devsite-icon devsite-icon-arrow-drop-down"></button>
+    
+  
+  <div class="devsite-tabs-dropdown" role="menu" aria-label="submenu" hidden>
+    <div class="devsite-tabs-dropdown-content">
+      
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://developers.google.com/identity/protocols/oauth2/policies"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://developers.google.com/identity/protocols/oauth2/policies"
+                     track-metadata-position="nav - policies"
+                     track-metadata-module="tertiary nav"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      OAuth 2.0 Policy
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</tab>
+        
+      
+    </nav>
+
+  </devsite-tabs>
+
+            
+           </div>
+          
+<devsite-search
+    enable-signin
+    enable-search
+    enable-suggestions
+      enable-query-completion
+    
+    enable-search-summaries
+    project-name="Sign in with Google"
+    tenant-name="Google for Developers"
+    project-scope="/identity/siwg"
+    url-scoped="https://developers.google.com/s/results/identity/siwg"
+    
+    
+    
+    >
+  <form class="devsite-search-form" action="https://developers.google.com/s/results" method="GET">
+    <div class="devsite-search-container">
+      <button type="button"
+              search-open
+              class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+              
+              aria-label="Open search"></button>
+      <div class="devsite-searchbox">
+        <input
+          aria-activedescendant=""
+          aria-autocomplete="list"
+          
+          aria-label="Search"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="off"
+          class="devsite-search-field devsite-search-query"
+          name="q"
+          
+          placeholder="Search"
+          role="combobox"
+          type="text"
+          value=""
+          >
+          <div class="devsite-search-image material-icons" aria-hidden="true">
+            
+              <svg class="devsite-search-ai-image" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_6641_386)">
+                    <path d="M19.6 21L13.3 14.7C12.8 15.1 12.225 15.4167 11.575 15.65C10.925 15.8833 10.2333 16 9.5 16C7.68333 16 6.14167 15.375 4.875 14.125C3.625 12.8583 3 11.3167 3 9.5C3 7.68333 3.625 6.15 4.875 4.9C6.14167 3.63333 7.68333 3 9.5 3C10.0167 3 10.5167 3.05833 11 3.175C11.4833 3.275 11.9417 3.43333 12.375 3.65L10.825 5.2C10.6083 5.13333 10.3917 5.08333 10.175 5.05C9.95833 5.01667 9.73333 5 9.5 5C8.25 5 7.18333 5.44167 6.3 6.325C5.43333 7.19167 5 8.25 5 9.5C5 10.75 5.43333 11.8167 6.3 12.7C7.18333 13.5667 8.25 14 9.5 14C10.6667 14 11.6667 13.625 12.5 12.875C13.35 12.1083 13.8417 11.15 13.975 10H15.975C15.925 10.6333 15.7833 11.2333 15.55 11.8C15.3333 12.3667 15.05 12.8667 14.7 13.3L21 19.6L19.6 21ZM17.5 12C17.5 10.4667 16.9667 9.16667 15.9 8.1C14.8333 7.03333 13.5333 6.5 12 6.5C13.5333 6.5 14.8333 5.96667 15.9 4.9C16.9667 3.83333 17.5 2.53333 17.5 0.999999C17.5 2.53333 18.0333 3.83333 19.1 4.9C20.1667 5.96667 21.4667 6.5 23 6.5C21.4667 6.5 20.1667 7.03333 19.1 8.1C18.0333 9.16667 17.5 10.4667 17.5 12Z" fill="#5F6368"/>
+                  </g>
+                <defs>
+                <clipPath id="clip0_6641_386">
+                <rect width="24" height="24" fill="white"/>
+                </clipPath>
+                </defs>
+              </svg>
+            
+          </div>
+          <div class="devsite-search-shortcut-icon-container" aria-hidden="true">
+            <kbd class="devsite-search-shortcut-icon">/</kbd>
+          </div>
+      </div>
+    </div>
+  </form>
+  <button type="button"
+          search-close
+          class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+          
+          aria-label="Close search"></button>
+</devsite-search>
+
+        </div>
+
+        
+
+          
+
+          
+
+          
+
+          
+
+          
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es"
+        >Español</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="id"
+        >Indonesia</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="it"
+        >Italiano</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pl"
+        >Polski</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="vi"
+        >Tiếng Việt</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="tr"
+        >Türkçe</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ru"
+        >Русский</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="he"
+        >עברית</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ar"
+        >العربيّة</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fa"
+        >فارسی</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="hi"
+        >हिंदी</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="bn"
+        >বাংলা</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="th"
+        >ภาษาไทย</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_tw"
+        >中文 – 繁體</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+
+          
+
+        
+
+        
+          <devsite-user 
+                        
+                        
+                          enable-profiles
+                        
+                        
+                          fp-auth
+                        
+                        id="devsite-user">
+            
+              
+              <span class="button devsite-top-button" aria-hidden="true" visually-hidden>Sign in</span>
+            
+          </devsite-user>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="devsite-collapsible-section
+    ">
+    <div class="devsite-header-background">
+      
+        
+          <div class="devsite-product-id-row"
+           >
+            <div class="devsite-product-description-row">
+              
+                
+                <div class="devsite-product-id">
+                  
+                  
+                  
+                    <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/identity/siwg"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Lower Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="Sign in with Google"
+      
+    >
+    
+          Sign in with Google
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+                </div>
+                
+              
+              
+            </div>
+            
+          </div>
+          
+        
+      
+      
+        <div class="devsite-doc-set-nav-row">
+          
+          
+            
+            
+  <devsite-tabs class="lower-tabs">
+
+    <nav class="devsite-tabs-wrapper" aria-label="Lower tabs">
+      
+        
+          <tab  class="devsite-active">
+            
+    <a href="https://developers.google.com/identity/siwg"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/siwg"
+    
+       track-type="nav"
+       track-metadata-position="nav - sign in with google"
+       track-metadata-module="primary nav"
+       aria-label="Sign in with Google, selected" 
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Sign in with Google"
+         
+           track-name="sign in with google"
+         
+       >
+    Sign in with Google
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/identity/verification/authentication-policy-compliance"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/verification/authentication-policy-compliance"
+    
+       track-type="nav"
+       track-metadata-position="nav - app verification"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: App Verification"
+         
+           track-name="app verification"
+         
+       >
+    App Verification
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/identity/passkeys"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/passkeys"
+    
+       track-type="nav"
+       track-metadata-position="nav - passkeys"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Passkeys"
+         
+           track-name="passkeys"
+         
+       >
+    Passkeys
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/identity/credential-sharing"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/credential-sharing"
+    
+       track-type="nav"
+       track-metadata-position="nav - credential sharing"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Credential Sharing"
+         
+           track-name="credential sharing"
+         
+       >
+    Credential Sharing
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://developers.google.com/identity/samples"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://developers.google.com/identity/samples"
+    
+       track-type="nav"
+       track-metadata-position="nav - samples"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Samples"
+         
+           track-name="samples"
+         
+       >
+    Samples
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+    </nav>
+
+  </devsite-tabs>
+
+          
+          
+        </div>
+      
+    </div>
+  </div>
+
+</div>
+
+
+
+  
+
+  
+</devsite-header>
+        <devsite-book-nav scrollbars >
+          
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-book-nav-filter"
+     >
+  <span class="filter-list-icon material-icons" aria-hidden="true"></span>
+  <input type="text"
+         placeholder="Filter"
+         
+         aria-label="Type to filter"
+         role="searchbox">
+  
+  <span class="filter-clear-button hidden"
+        data-title="Clear filter"
+        aria-label="Clear filter"
+        role="button"
+        tabindex="0"></span>
+</div>
+
+<nav class="devsite-book-nav devsite-nav nocontent" data-nosnippet
+     aria-label="Side menu">
+  <div class="devsite-mobile-header">
+    <button type="button"
+            id="devsite-close-nav"
+            class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+            data-category="Site-Wide Custom Events"
+            data-label="Close navigation"
+            aria-label="Close navigation">
+    </button>
+    <div class="devsite-product-name-wrapper">
+
+  
+    
+  
+
+
+  
+      <span class="devsite-product-name">
+        
+        
+        <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             devsite-has-google-wordmark">
+    
+    
+    
+      
+      
+        
+  <a href="https://developers.google.com/identity"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Upper Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="Google Identity"
+      
+    >
+    
+          <svg class="devsite-google-wordmark"
+       xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 148 48">
+    <title>Google</title>
+    <path class="devsite-google-wordmark-svg-path" d="M19.58,37.65c-9.87,0-18.17-8.04-18.17-17.91c0-9.87,8.3-17.91,18.17-17.91c5.46,0,9.35,2.14,12.27,4.94l-3.45,3.45c-2.1-1.97-4.93-3.49-8.82-3.49c-7.21,0-12.84,5.81-12.84,13.02c0,7.21,5.64,13.02,12.84,13.02c4.67,0,7.34-1.88,9.04-3.58c1.4-1.4,2.32-3.41,2.66-6.16H19.58v-4.89h16.47c0.18,0.87,0.26,1.92,0.26,3.06c0,3.67-1.01,8.21-4.24,11.44C28.93,35.9,24.91,37.65,19.58,37.65z M61.78,26.12c0,6.64-5.1,11.53-11.36,11.53s-11.36-4.89-11.36-11.53c0-6.68,5.1-11.53,11.36-11.53S61.78,19.43,61.78,26.12z M56.8,26.12c0-4.15-2.96-6.99-6.39-6.99c-3.43,0-6.39,2.84-6.39,6.99c0,4.11,2.96,6.99,6.39,6.99C53.84,33.11,56.8,30.22,56.8,26.12z M87.25,26.12c0,6.64-5.1,11.53-11.36,11.53c-6.26,0-11.36-4.89-11.36-11.53c0-6.68,5.1-11.53,11.36-11.53C82.15,14.59,87.25,19.43,87.25,26.12zM82.28,26.12c0-4.15-2.96-6.99-6.39-6.99c-3.43,0-6.39,2.84-6.39,6.99c0,4.11,2.96,6.99,6.39,6.99C79.32,33.11,82.28,30.22,82.28,26.12z M112.09,15.29v20.7c0,8.52-5.02,12.01-10.96,12.01c-5.59,0-8.95-3.76-10.22-6.81l4.41-1.83c0.79,1.88,2.71,4.1,5.81,4.1c3.8,0,6.16-2.36,6.16-6.77v-1.66h-0.18c-1.14,1.4-3.32,2.62-6.07,2.62c-5.76,0-11.05-5.02-11.05-11.49c0-6.51,5.28-11.57,11.05-11.57c2.75,0,4.93,1.22,6.07,2.58h0.18v-1.88H112.09z M107.64,26.16c0-4.06-2.71-7.03-6.16-7.03c-3.49,0-6.42,2.97-6.42,7.03c0,4.02,2.93,6.94,6.42,6.94C104.93,33.11,107.64,30.18,107.64,26.16z M120.97,3.06v33.89h-5.07V3.06H120.97z M140.89,29.92l3.93,2.62c-1.27,1.88-4.32,5.11-9.61,5.11c-6.55,0-11.28-5.07-11.28-11.53c0-6.86,4.77-11.53,10.71-11.53c5.98,0,8.91,4.76,9.87,7.34l0.52,1.31l-15.42,6.38c1.18,2.31,3.01,3.49,5.59,3.49C137.79,33.11,139.58,31.84,140.89,29.92zM128.79,25.77l10.31-4.28c-0.57-1.44-2.27-2.45-4.28-2.45C132.24,19.04,128.66,21.31,128.79,25.77z"/>
+  </svg>Identity
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+      </span>
+    
+
+</div>
+  </div>
+
+  <div class="devsite-book-nav-wrapper">
+    <div class="devsite-mobile-nav-top">
+      
+        <ul class="devsite-nav-list">
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/identity/siwg"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              devsite-nav-active"
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Authentication"
+      
+        track-name="authentication"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Authentication"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Authentication
+   </span>
+    
+  
+  </a>
+  
+
+  
+    <ul class="devsite-nav-responsive-tabs devsite-nav-has-menu
+               ">
+      
+<li class="devsite-nav-item">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Authentication"
+      
+        track-name="authentication"
+      
+    >
+  
+    <span class="devsite-nav-text" tooltip menu="Authentication">
+      More
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          menu="Authentication">
+    </span>
+    
+  
+  </span>
+  
+
+</li>
+
+    </ul>
+  
+              
+                <ul class="devsite-nav-responsive-tabs">
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/identity/siwg"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              devsite-nav-active"
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Sign in with Google"
+      
+        track-name="sign in with google"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Sign in with Google"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip menu="_book">
+      Sign in with Google
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/identity/verification/authentication-policy-compliance"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: App Verification"
+      
+        track-name="app verification"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: App Verification"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      App Verification
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/identity/passkeys"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Passkeys"
+      
+        track-name="passkeys"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Passkeys"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Passkeys
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/identity/credential-sharing"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Credential Sharing"
+      
+        track-name="credential sharing"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Credential Sharing"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Credential Sharing
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/identity/samples"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Samples"
+      
+        track-name="samples"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Samples"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Samples
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/identity/protocols/oauth2"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Authorization"
+      
+        track-name="authorization"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Authorization"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Authorization
+   </span>
+    
+  
+  </a>
+  
+
+  
+    <ul class="devsite-nav-responsive-tabs devsite-nav-has-menu
+               ">
+      
+<li class="devsite-nav-item">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Authorization"
+      
+        track-name="authorization"
+      
+    >
+  
+    <span class="devsite-nav-text" tooltip menu="Authorization">
+      More
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          menu="Authorization">
+    </span>
+    
+  
+  </span>
+  
+
+</li>
+
+    </ul>
+  
+              
+            </li>
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/identity/sign-in/ios/start-integrating"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Cross-platform"
+      
+        track-name="cross-platform"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cross-platform"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cross-platform
+   </span>
+    
+  
+  </a>
+  
+
+  
+    <ul class="devsite-nav-responsive-tabs devsite-nav-has-menu
+               ">
+      
+<li class="devsite-nav-item">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Cross-platform"
+      
+        track-name="cross-platform"
+      
+    >
+  
+    <span class="devsite-nav-text" tooltip menu="Cross-platform">
+      More
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          menu="Cross-platform">
+    </span>
+    
+  
+  </span>
+  
+
+</li>
+
+    </ul>
+  
+              
+            </li>
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/identity/protocols/risc"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Cross-Account Protection (RISC)"
+      
+        track-name="cross-account protection (risc)"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cross-Account Protection (RISC)"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cross-Account Protection (RISC)
+   </span>
+    
+  
+  </a>
+  
+
+  
+              
+            </li>
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/identity/protocols/oauth2/policies"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Policies"
+      
+        track-name="policies"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Policies"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Policies
+   </span>
+    
+  
+  </a>
+  
+
+  
+    <ul class="devsite-nav-responsive-tabs devsite-nav-has-menu
+               ">
+      
+<li class="devsite-nav-item">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Policies"
+      
+        track-name="policies"
+      
+    >
+  
+    <span class="devsite-nav-text" tooltip menu="Policies">
+      More
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          menu="Policies">
+    </span>
+    
+  
+  </span>
+  
+
+</li>
+
+    </ul>
+  
+              
+            </li>
+          
+          
+          
+        </ul>
+      
+    </div>
+    
+      <div class="devsite-mobile-nav-bottom">
+        
+          
+          <ul class="devsite-nav-list" menu="_book">
+            <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Sign in with Google</span>
+      </div></li>
+
+  <li class="devsite-nav-item"><a href="/identity/siwg"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Overview</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-expandable"><div class="devsite-expandable-nav">
+      <a class="devsite-nav-toggle" aria-hidden="true"></a><div class="devsite-nav-title devsite-nav-title-no-path" tabindex="0" role="button">
+        <span class="devsite-nav-text" tooltip>Case studies</span>
+      </div><ul class="devsite-nav-section"><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Overview</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/pinterest"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Pinterest</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/reddit"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Reddit</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/iron-company"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Iron Company</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/ebay"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>eBay</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/vikatan"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Vikatan</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/the-news-minute"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>The News Minute</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/lokmat"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Lokmat</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/the-times-of-india"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>The Times of India</span></a></li><li class="devsite-nav-item"><a href="/identity/sign-in/case-studies/jagran-new-media"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Jagran New Media</span></a></li></ul></div></li>
+
+  <li class="devsite-nav-item"><a href="/identity/siwg/security-bundle"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Security bundle</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/protocols/oauth2/native-app#cross-account-protection"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Cross-Account Protection</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/protocols/oauth2/policies"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>OAuth 2.0 policies</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/siwg/best-practices"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Best practices</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/branding-guidelines"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Branding guidelines</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Codelabs</span>
+      </div></li>
+
+  <li class="devsite-nav-item"><a href="https://codelabs.developers.google.com/sign-in-with-google-android#0"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Sign in with Google for Android</span></a></li>
+
+  <li class="devsite-nav-item"><a href="https://codelabs.developers.google.com/codelabs/sign-in-with-google-button#0"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Sign in with Google button for Web</span></a></li>
+
+  <li class="devsite-nav-item"><a href="https://codelabs.developers.google.com/codelabs/google-one-tap#0"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>One Tap prompt for Web</span></a></li>
+
+  <li class="devsite-nav-item"><a href="https://codelabs.developers.google.com/codelabs/sign-in-with-google-ios#0"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Sign in with Google for iOS</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Protocols</span>
+      </div></li>
+
+  <li class="devsite-nav-item"><a href="/identity/openid-connect/openid-connect"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>OpenID Connect (OIDC)</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/openid-connect/reference"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>OIDC API reference</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Supported platforms</span>
+      </div></li>
+
+  <li class="devsite-nav-item"><a href="https://developer.android.com/identity/sign-in/credential-manager-siwg"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Android</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/sign-in/ios/start-integrating"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>iOS</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/identity/gsi/web/guides/get-google-api-clientid"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Web</span></a></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Early Access Features</span>
+      </div></li>
+
+  <li class="devsite-nav-item
+           devsite-nav-beta"><a href="/identity/siwg/eap"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Security bundle</span><span class="devsite-nav-icon material-icons"
+        data-icon="beta"
+        data-title="Beta"
+        aria-hidden="true"></span></a></li>
+          </ul>
+        
+        
+          
+    
+      
+      <ul class="devsite-nav-list" menu="Authentication"
+          aria-label="Side menu" hidden>
+        
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/siwg"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Sign In with Google"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Sign In with Google
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/verification/authentication-policy-compliance"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: App Verification"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      App Verification
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/passkeys"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Passkeys"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Passkeys
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/credential-sharing"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Credential sharing"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Credential sharing
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/samples"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Samples"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Samples
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+      </ul>
+    
+  
+    
+      
+      <ul class="devsite-nav-list" menu="Authorization"
+          aria-label="Side menu" hidden>
+        
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/protocols/oauth2"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Account Authorization"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Account Authorization
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/protocols/oauth2/production-readiness/policy-compliance"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: App verification to use Google Authorization APIs"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      App verification to use Google Authorization APIs
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/account-linking"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Account Linking"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Account Linking
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/protocols/oauth2/resources/best-practices"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Resources"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Resources
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+      </ul>
+    
+  
+    
+      
+      <ul class="devsite-nav-list" menu="Cross-platform"
+          aria-label="Side menu" hidden>
+        
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="https://developer.android.com/identity"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Implement identity for Android ⍈"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Implement identity for Android ⍈
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="https://developer.chrome.com/docs/identity"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Implement identity for Web ⍈"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Implement identity for Web ⍈
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/sign-in/ios/start-integrating"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Implement identity for iOS"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Implement identity for iOS
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+      </ul>
+    
+  
+    
+  
+    
+      
+      <ul class="devsite-nav-list" menu="Policies"
+          aria-label="Side menu" hidden>
+        
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/identity/protocols/oauth2/policies"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: OAuth 2.0 Policy"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      OAuth 2.0 Policy
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+      </ul>
+    
+  
+        
+        
+          
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+        
+      </div>
+    
+  </div>
+</nav>
+          
+        </devsite-book-nav>
+      
+      <section id="gc-wrapper">
+        <main role="main" id="main-content" class="devsite-main-content"
+            
+              has-book-nav
+              has-sidebar
+            >
+          <div class="devsite-sidebar">
+            <div class="devsite-sidebar-content">
+                
+                <devsite-toc class="devsite-nav"
+                            role="navigation"
+                            aria-label="On this page"
+                            depth="2"
+                            scrollbars
+                            data-nosnippet
+                  ></devsite-toc>
+                <devsite-recommendations-sidebar class="nocontent devsite-nav" data-nosnippet>
+                </devsite-recommendations-sidebar>
+            </div>
+          </div>
+          <devsite-content>
+            
+              
+
+
+
+
+
+
+
+
+
+
+<article class="devsite-article">
+  
+  
+  
+  
+  
+
+  <div class="devsite-article-meta nocontent" role="navigation" data-nosnippet>
+    
+    
+    <ul class="devsite-breadcrumb-list"
+  
+    aria-label="Breadcrumb">
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Home
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/products"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="2"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="2"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Products
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/identity"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="3"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="3"
+      
+        track-metadata-eventdetail="Google Identity"
+      
+    >
+    
+          Google Identity
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://developers.google.com/identity/siwg"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="4"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="4"
+      
+        track-metadata-eventdetail="Sign in with Google"
+      
+    >
+    
+          Sign in with Google
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+    
+      
+    <devsite-thumb-rating position="header">
+    </devsite-thumb-rating>
+  
+    
+  </div>
+  
+    <devsite-feedback
+  position="header"
+  project-name="Sign in with Google"
+  product-id="5186570"
+  bucket="Identity guides"
+  context="External devsite feedback"
+  version="t-devsite-webserver-20261112-r00-rc00.481796205399988031"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="header"
+  class="nocontent"
+  data-nosnippet
+  
+  
+  
+    project-icon="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/touchicon-180-new.png"
+  
+  
+  
+  >
+
+  <button>
+  
+    
+    Send feedback
+  
+  </button>
+</devsite-feedback>
+  
+    <h1 class="devsite-page-title" tabindex="-1">
+      OpenID Connect<devsite-actions hidden data-nosnippet><devsite-feature-tooltip
+      ack-key="AckCollectionsBookmarkTooltipDismiss"
+      analytics-category="Site-Wide Custom Events"
+      analytics-action-show="Callout Profile displayed"
+      analytics-action-close="Callout Profile dismissed"
+      analytics-label="Create Collection Callout"
+      class="devsite-page-bookmark-tooltip nocontent"
+      data-nosnippet
+      dismiss-button="true"
+      id="devsite-collections-dropdown"
+      
+      dismiss-button-text="Dismiss"
+
+      
+      close-button-text="Got it">
+
+    
+    
+      <devsite-bookmark></devsite-bookmark>
+    
+
+    <span slot="popout-heading">
+      
+      Stay organized with collections
+    </span>
+    <span slot="popout-contents">
+      
+      Save and categorize content based on your preferences.
+    </span>
+  </devsite-feature-tooltip>
+    <devsite-llm-tools></devsite-llm-tools></devsite-actions>
+  
+      
+    </h1>
+  <div class="devsite-page-title-meta"><devsite-view-release-notes></devsite-view-release-notes></div>
+  
+
+  <devsite-toc class="devsite-nav"
+    depth="2"
+    devsite-toc-embedded
+    >
+  </devsite-toc>
+  <div class="devsite-article-body clearfix
+  ">
+
+  
+    
+      <devsite-key-takeaways-panel role="region" aria-labelledby="key-takeaways-panel-title">
+  <div class="devsite-key-takeaways-panel-header" aria-labelledby="key-takeaways-panel-title" aria-expanded="false" role="button" tabindex="0">
+    
+    <img src="/_static/images/icons/spark.svg" alt="Spark icon" />
+    <div class="devsite-key-takeaways-panel-title">
+      
+      <h2 class="no-link hide-from-toc" id="key-takeaways-panel-title" data-tooltip="Generated with AI">Page Summary</h2>
+    </div>
+    <span
+      class="material-icons devsite-key-takeaways-panel-toggle-button" aria-hidden="true"></span>
+  </div>
+  <div class="devsite-key-takeaways-panel-content">
+    <devsite-feedback
+      product-id="5123748"
+      bucket="8963846920012181156"
+      disable-product-feedback>
+      <button
+        class="button-flat button-primary devsite-key-takeaways-report-button"
+        
+        data-title="Report Key Takeaways!"
+        
+        aria-label="Report Key Takeaways!">
+        <span
+          class="material-icons"
+          
+          aria-label="Report Key Takeaways!"
+          >outlined_flag</span
+        >
+      </button>
+    </devsite-feedback>
+    <ul class="devsite-key-takeaways-panel-list">
+      
+        <li>
+          <p>Google&#39;s OAuth 2.0 APIs support authentication and authorization, conforming to the OpenID Connect specification and are OpenID Certified.</p>
+
+        </li>
+      
+        <li>
+          <p>To use Google&#39;s OAuth 2.0 for user login, you must set up a project in the Google Cloud Console to obtain credentials, set a redirect URI, and customize the user consent screen.</p>
+
+        </li>
+      
+        <li>
+          <p>Authenticating a user involves obtaining and validating an ID token, commonly done through a &quot;server&quot; or &quot;implicit&quot; flow.</p>
+
+        </li>
+      
+        <li>
+          <p>You can obtain additional user profile information and access other Google APIs by including relevant scopes in the authentication request and using the userinfo endpoint with an access token.</p>
+
+        </li>
+      
+        <li>
+          <p>Google provides a Discovery document at a well-known URI containing configuration details and endpoint URIs for its OpenID Connect service.</p>
+
+        </li>
+      
+    </ul>
+  </div>
+</devsite-key-takeaways-panel>
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p><a href="https://openid.net/certification/" class="attempt-right"><img src="/static/identity/images/OpenID_Certified.png" alt="Google's OpenID Connect endpoint is OpenID Certified."></a></p>
+
+<p>Google&#39;s OAuth 2.0 APIs can be used for both authentication and authorization.
+This document describes our OAuth 2.0 implementation for authentication, which
+conforms to the <a href="https://openid.net/connect/">OpenID Connect</a> specification, and
+is <a href="https://openid.net/certification/">OpenID Certified</a>. The documentation
+found in <a href="/identity/protocols/oauth2">Using OAuth 2.0 to Access Google APIs</a>
+also applies to this service. If you want to explore this protocol
+interactively, we recommend the
+<a href="https://developers.google.com/oauthplayground/">Google OAuth 2.0 Playground</a>.
+To get help on
+<a href="https://stackoverflow.com/questions/tagged/google-oauth" title="Stack Overflow: google-oauth tag">Stack Overflow</a>,
+tag your questions with &#39;google-oauth&#39;.</p>
+<aside class="note"><strong>Note:</strong><span> <a href="/identity/gsi/web" class="attempt-right"><img src="/static/identity/images/btn_google_signin_light_normal_web.png" alt="Sign in with Google"></a>
+To provide a &quot;Sign-in with Google&quot; button for your website, use
+<a href="/identity/gsi/web">Google Identity Services</a>, our sign-in client library built
+on the OpenID Connect protocol. This library provides OpenID Connect formatted
+ID Tokens. Android apps should use the
+<a href="https://developer.android.com/training/sign-in/credential-manager">Credential Manager API</a>
+to implement the Sign in with Google flow.</span></aside>
+<p><a id="registeringyourapp"></a></p>
+
+<h2 id="appsetup" data-text="Setting up OAuth 2.0" tabindex="-1">Setting up OAuth 2.0</h2>
+
+<p>Before your application can use Google&#39;s OAuth 2.0 authentication system for
+user login, you must set up a project in the
+<a href="https://console.developers.google.com/auth/overview">Google Cloud Console</a> to obtain OAuth
+2.0 credentials, set a redirect URI, and (optionally) customize the branding
+information that your users see on the user-consent screen. You can also use the
+Cloud Console to create a service account, enable billing, set
+up filtering, and do other tasks. For more details, see the
+<a href="/console/help">Google Cloud Console Help</a>.</p>
+
+<h3 id="getcredentials" data-text="Obtain OAuth 2.0 credentials" tabindex="-1">Obtain OAuth 2.0 credentials</h3>
+
+<p>You need OAuth 2.0 credentials, including a client ID and client secret, to
+authenticate users and gain access to Google&#39;s APIs.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p>To view the client ID and client secret for a given OAuth 2.0 credential, click the following
+text: <span class="replaceable-credential" data-devsite-credential-type="oauth">Select
+credential</span>. In the window that opens, choose your project and the credential you want, then
+click <b>View</b>.</p>
+
+
+<p>Or, view your client ID and client secret from the <b><a href="https://console.developers.google.com/auth/clients">Clients page</a></b> in
+Cloud Console:</p>
+<ol>
+<li>Go to the <a href="https://console.developers.google.com/auth/clients">Clients page</a>.</li>
+<li>Click the name of your client or the edit (<i class="material-icons" aria-hidden="true" translate="no">create</i>) icon.
+Your client ID and secret are at the top of the page.</li>
+</ol>
+
+
+<h3 id="setredirecturi" data-text="Set a redirect URI" tabindex="-1">Set a redirect URI</h3>
+
+<p>The redirect URI that you set in the Cloud Console determines
+where Google sends responses to your
+<a href="#sendauthrequest">authentication requests</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p>To create, view, or edit the redirect URIs for a given OAuth 2.0 credential, do the
+following:</p>
+<ol>
+  <li>Go to the <a href="https://console.developers.google.com/auth/clients">Clients page</a>.</li>
+  <li>Click on the client.</li>
+  <li>View or edit the redirect URIs.</li>
+</ol>
+<p>If there is no listed client in the Clients page, then your project has
+no OAuth credentials. To create one, click <b>Create client</b>.</p>
+
+<h3 id="consentpageexperience" data-text="Customize the user consent screen" tabindex="-1">Customize the user consent screen</h3>
+
+<p>For your users, the OAuth 2.0 authentication experience includes a consent
+screen that describes the information that the user is releasing and the terms
+that apply. For example, when the user logs in, they might be asked to give your
+app access to their email address and basic account information. You request
+access to this information using the <a href="#scope-param"><code translate="no" dir="ltr">scope</code></a> parameter, which
+your app includes in its <a href="#sendauthrequest">authentication request</a>. You can
+also use scopes to request access to other Google APIs.</p>
+
+<p>The user consent screen also presents branding information such as your product
+name, logo, and a homepage URL. You control the branding information in the Cloud Console.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p>To enable your project's consent screen:</p>
+<ol>
+  <li>Open the <a href="https://console.developers.google.com/auth/branding">Branding page</a> in the
+  Google Cloud Console.</li>
+  <li>If prompted, select a project, or create a new one.</li>
+  <li>Fill out the form and click <b>Save</b>.</li>
+</ol>
+
+<p>The following consent dialog shows what a user would see when a combination of
+OAuth 2.0 and Google Drive scopes are present in the request. (This generic
+dialog was generated using the
+<a href="https://developers.google.com/oauthplayground/">Google OAuth 2.0 Playground</a>,
+so it does not include branding information that would be set in the Cloud Console.)</p>
+
+<figure>
+  <img src="/static/identity/protocols/oauth2/images/examples/scope-authorization.png"
+       alt="Example of a consent page"
+       class="screenshot">
+  <figcaption><b>Figure 1.</b> Consent page screenshot</figcaption>
+</figure>
+
+<h2 id="accessingtheservice" data-text="Accessing the service" tabindex="-1">Accessing the service</h2>
+
+<p>Google and third parties provide libraries that you can use to take care of many
+of the implementation details of authenticating users and gaining access to
+Google APIs. Examples include <a href="/identity/gsi/web">Google Identity Services</a> and
+the <a href="#libraries">Google client libraries</a>, which are available for a variety of
+platforms.</p>
+<aside class="note"><strong>Note:</strong><span> Given the security implications of getting the implementation correct, we
+strongly encourage you to take advantage of a pre-written library or service.
+Authenticating users properly is important to their and your safety and
+security, and using well-debugged code written by others is generally a best
+practice. For more information, see <a href="#libraries">Client libraries</a>.</span></aside>
+<p>If you choose not to use a library, follow the instructions in the remainder of
+this document, which describes the HTTP request flows that underlie the
+available libraries.</p>
+
+<h2 id="authenticatingtheuser" data-text="Authenticating the user" tabindex="-1">Authenticating the user</h2>
+
+<p>Authenticating the user involves obtaining an ID token and validating it.
+<a href="https://openid.net/specs/openid-connect-core-1_0.html#IDToken">ID tokens</a> are a
+standardized feature of <a href="https://openid.net/connect/">OpenID Connect</a> designed
+for use in sharing identity assertions on the Internet.</p>
+
+<p>The most commonly used approaches for authenticating a user and obtaining an ID
+token are called the &quot;server&quot; flow and the &quot;implicit&quot; flow. The server flow
+allows the backend server of an application to verify the identity of the person
+using a browser or mobile device. The implicit flow is used when a client-side
+application (typically a JavaScript app running in the browser) needs to access
+APIs directly instead of using its backend server.</p>
+
+<p>This document describes how to perform the server flow for authenticating the
+user. The implicit flow is significantly more complicated because of security
+risks in handling and using tokens on the client side. If you need to implement
+an implicit flow, we highly recommend using
+<a href="/identity/gsi/web">Google Identity Services</a>.</p>
+
+<h3 id="server-flow" data-text="Server flow" tabindex="-1">Server flow</h3>
+
+<p>Make sure you <a href="#appsetup">set up your app in the Cloud Console</a>
+to enable it to use these protocols and authenticate your users. When a user
+tries to sign in with Google, you need to:</p>
+
+<ol>
+<li><a href="#createxsrftoken">Create an anti-forgery state token</a></li>
+<li><a href="#sendauthrequest">Send an authentication request to Google</a></li>
+<li><a href="#confirmxsrftoken">Confirm the anti-forgery state token</a></li>
+<li><a href="#exchangecode">Exchange <code translate="no" dir="ltr">code</code> for access token and ID token</a></li>
+<li><a href="#obtainuserinfo">Obtain user information from the ID token</a></li>
+<li><a href="#authuser">Authenticate the user</a></li>
+</ol>
+
+<h4 id="createxsrftoken" data-text="1. Create an anti-forgery state token" tabindex="-1">1. Create an anti-forgery state token</h4>
+
+<p>You must protect the security of your users by preventing request forgery
+attacks. The first step is creating a unique session token that holds state
+between your app and the user&#39;s client. You later match this unique session
+token with the authentication response returned by the Google OAuth Login
+service to verify that the user is making the request and not a malicious
+attacker. These tokens are often referred to as cross-site request forgery
+(<a href="https://en.wikipedia.org/wiki/Cross-site_request_forgery">CSRF</a>) tokens.</p>
+
+<p>One good choice for a state token is a string of 30 or so characters constructed
+using a high-quality random-number generator. Another is a hash generated by
+signing some of your session state variables with a key that is kept secret on
+your backend.</p>
+
+<p>The following code demonstrates generating unique session tokens.</p>
+<div><devsite-selector data-ds-scope="code-sample">
+<section><h3 id="php" data-text="PHP" tabindex="-1">PHP</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-php-client">Google APIs client library for PHP</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="PHP"><code translate="no" dir="ltr"><span class="devsite-syntax-x">// Create a state token to prevent request forgery.</span>
+<span class="devsite-syntax-x">// Store it in the session for later validation.</span>
+<span class="devsite-syntax-x">$state = bin2hex(random_bytes(128/8));</span>
+<span class="devsite-syntax-x">$app['session']-&gt;set('state', $state);</span>
+<span class="devsite-syntax-x">// Set the client ID, token state, and application name in the HTML while</span>
+<span class="devsite-syntax-x">// serving it.</span>
+<span class="devsite-syntax-x">return $app['twig']-&gt;render('index.html', array(</span>
+<span class="devsite-syntax-x">    'CLIENT_ID' =&gt; CLIENT_ID,</span>
+<span class="devsite-syntax-x">    'STATE' =&gt; $state,</span>
+<span class="devsite-syntax-x">    'APPLICATION_NAME' =&gt; APPLICATION_NAME</span>
+<span class="devsite-syntax-x">));</span>
+</code></pre></devsite-code></section>
+<section><h3 id="java" data-text="Java" tabindex="-1">Java</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-java-client">Google APIs client library for Java</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="Java"><code translate="no" dir="ltr"><span class="devsite-syntax-c1">// Create a state token to prevent request forgery.</span>
+<span class="devsite-syntax-c1">// Store it in the session for later validation.</span>
+<span class="devsite-syntax-n">String</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">state</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-o">=</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-k">new</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">BigInteger</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-mi">130</span><span class="devsite-syntax-p">,</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-k">new</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">SecureRandom</span><span class="devsite-syntax-p">()).</span><span class="devsite-syntax-na">toString</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-mi">32</span><span class="devsite-syntax-p">);</span>
+<span class="devsite-syntax-n">request</span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">session</span><span class="devsite-syntax-p">().</span><span class="devsite-syntax-na">attribute</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"state"</span><span class="devsite-syntax-p">,</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">state</span><span class="devsite-syntax-p">);</span>
+<span class="devsite-syntax-c1">// Read index.html into memory, and set the client ID,</span>
+<span class="devsite-syntax-c1">// token state, and application name in the HTML before serving it.</span>
+<span class="devsite-syntax-k">return</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-k">new</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">Scanner</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-k">new</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">File</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"index.html"</span><span class="devsite-syntax-p">),</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s">"UTF-8"</span><span class="devsite-syntax-p">)</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">useDelimiter</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"\\A"</span><span class="devsite-syntax-p">).</span><span class="devsite-syntax-na">next</span><span class="devsite-syntax-p">()</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">replaceAll</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"[{]{2}\\s*CLIENT_ID\\s*[}]{2}"</span><span class="devsite-syntax-p">,</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">CLIENT_ID</span><span class="devsite-syntax-p">)</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">replaceAll</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"[{]{2}\\s*STATE\\s*[}]{2}"</span><span class="devsite-syntax-p">,</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">state</span><span class="devsite-syntax-p">)</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">replaceAll</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"[{]{2}\\s*APPLICATION_NAME\\s*[}]{2}"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-n">APPLICATION_NAME</span><span class="devsite-syntax-p">);</span>
+</code></pre></devsite-code></section>
+<section><h3 id="python" data-text="Python" tabindex="-1">Python</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-python-client">Google APIs client library for Python</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="Python"><code translate="no" dir="ltr"><span class="devsite-syntax-c1"># Create a state token to prevent request forgery.</span>
+<span class="devsite-syntax-c1"># Store it in the session for later validation.</span>
+<span class="devsite-syntax-n">state</span> <span class="devsite-syntax-o">=</span> <span class="devsite-syntax-n">hashlib</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">sha256</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-n">os</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">urandom</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-mi">1024</span><span class="devsite-syntax-p">))</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">hexdigest</span><span class="devsite-syntax-p">()</span>
+<span class="devsite-syntax-n">session</span><span class="devsite-syntax-p">[</span><span class="devsite-syntax-s1">'state'</span><span class="devsite-syntax-p">]</span> <span class="devsite-syntax-o">=</span> <span class="devsite-syntax-n">state</span>
+<span class="devsite-syntax-c1"># Set the client ID, token state, and application name in the HTML while</span>
+<span class="devsite-syntax-c1"># serving it.</span>
+<span class="devsite-syntax-n">response</span> <span class="devsite-syntax-o">=</span> <span class="devsite-syntax-n">make_response</span><span class="devsite-syntax-p">(</span>
+    <span class="devsite-syntax-n">render_template</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s1">'index.html'</span><span class="devsite-syntax-p">,</span>
+                    <span class="devsite-syntax-n">CLIENT_ID</span><span class="devsite-syntax-o">=</span><span class="devsite-syntax-n">CLIENT_ID</span><span class="devsite-syntax-p">,</span>
+                    <span class="devsite-syntax-n">STATE</span><span class="devsite-syntax-o">=</span><span class="devsite-syntax-n">state</span><span class="devsite-syntax-p">,</span>
+                    <span class="devsite-syntax-n">APPLICATION_NAME</span><span class="devsite-syntax-o">=</span><span class="devsite-syntax-n">APPLICATION_NAME</span><span class="devsite-syntax-p">))</span>
+</code></pre></devsite-code></section>
+</devsite-selector></div>
+<h4 id="sendauthrequest" data-text="2. Send an authentication request to Google" tabindex="-1">2. Send an authentication request to Google</h4>
+
+<p>The next step is forming an HTTPS <code translate="no" dir="ltr">GET</code> request with the appropriate URI
+parameters. Note the use of HTTPS rather than HTTP in all the steps of this
+process; HTTP connections are refused. You should retrieve the base URI from the
+<a href="#discovery">Discovery document</a> using the <code translate="no" dir="ltr">authorization_endpoint</code> metadata
+value. The following discussion assumes the base URI is
+<code translate="no" dir="ltr">https://accounts.google.com/o/oauth2/v2/auth</code>.</p>
+
+<p>For a basic request, specify the following parameters:</p>
+
+<ul>
+<li><code translate="no" dir="ltr">client_id</code>, which you obtain from the Cloud Console <a href="https://console.developers.google.com/auth/clients">Clients page</a>.</li>
+<li><code translate="no" dir="ltr">response_type</code>, which in a basic authorization code flow request should be
+<code translate="no" dir="ltr">code</code>. (Read more at <a href="#response-type"><code translate="no" dir="ltr">response_type</code></a>.)</li>
+<li><code translate="no" dir="ltr">scope</code>, which in a basic request should be <code translate="no" dir="ltr">openid email</code>. (Read more at
+<a href="#scope-param"><code translate="no" dir="ltr">scope</code></a>.)</li>
+<li><code translate="no" dir="ltr">redirect_uri</code> should be the HTTP endpoint on your server that will receive
+the response from Google. The value must exactly match one of the authorized
+redirect URIs for the OAuth 2.0 client, which you configured in the Cloud Console Credentials page. If this value
+doesn&#39;t match an authorized URI, the request will fail with a
+<code translate="no" dir="ltr">redirect_uri_mismatch</code> error.</li>
+<li><code translate="no" dir="ltr">state</code> should include the value of the anti-forgery unique session token,
+as well as any other information needed to recover the context when the user
+returns to your application, e.g., the starting URL. (Read more at
+<a href="#state-param"><code translate="no" dir="ltr">state</code></a>.)</li>
+<li><code translate="no" dir="ltr">nonce</code> is a random value generated by your app that enables replay
+protection when present.</li>
+<li><code translate="no" dir="ltr">login_hint</code> can be the user&#39;s email address or the <code translate="no" dir="ltr">sub</code> string, which is
+equivalent to the user&#39;s Google ID. If you don&#39;t provide a <code translate="no" dir="ltr">login_hint</code> and
+the user is logged in, the consent screen includes a request for approval to
+release the user&#39;s email address to your app. (Read more at
+<a href="#login-hint"><code translate="no" dir="ltr">login_hint</code></a>.)</li>
+<li>Use the <code translate="no" dir="ltr">hd</code> parameter to optimize the OpenID Connect flow for users of a
+particular domain associated with a Google Workspace or Cloud organization
+(read more at <a href="#hd-param"><code translate="no" dir="ltr">hd</code></a>).</li>
+</ul>
+<aside class="note"><strong>Note:</strong><span> These are some of the most commonly used parameters. For a complete list,
+plus more details about all the parameters, see
+<a href="#authenticationuriparameters">Authentication URI parameters</a>.</span></aside>
+<p>Here is an example of a complete OpenID Connect authentication URI, with line
+breaks and spaces for readability:</p>
+
+<div></div><devsite-code><pre translate="no" dir="ltr" is-upgraded>
+https://accounts.google.com/o/oauth2/v2/auth?
+ response_type=code&amp;
+ client_id=<var translate="no">424911365001.apps.googleusercontent.com</var>&amp;
+ scope=openid<var translate="no">%20email</var>&amp;
+ redirect_uri=<var translate="no">https%3A//developers.google.com/oauthplayground</var>&amp;
+ state=<var translate="no">security_token%3D138r5719ru3e1%26url%3Dhttps%3A%2F%2Foauth2-login-demo.example.com%2FmyHome</var>&amp;
+ login_hint=<var translate="no">jsmith@example.com</var>&amp;
+ nonce=<var translate="no">0394852-3190485-2490358</var>&amp;
+ hd=<var translate="no">example.com</var></pre></devsite-code>
+
+<p>Users are required to give consent if your app requests any new information
+about them, or if your app requests account access that they have not previously
+approved.</p>
+
+<h4 id="confirmxsrftoken" data-text="3. Confirm anti-forgery state token" tabindex="-1">3. Confirm anti-forgery state token</h4>
+
+<p>The response is sent to the <code translate="no" dir="ltr">redirect_uri</code> that you specified in the
+<a href="#sendauthrequest">request</a>. All responses are returned in the query string:</p>
+
+<div></div><devsite-code><pre translate="no" dir="ltr" is-upgraded>
+https://developers.google.com/oauthplayground?state=<var translate="no">security_token%3D138r5719ru3e1%26url%3Dhttps%3A%2F%2Foa2cb.example.com%2FmyHome</var>&amp;code=<var translate="no">4/P7q7W91a-oMsCeLvIaQm6bTrgtp7</var>&amp;scope=openid%20email%20https://www.googleapis.com/auth/userinfo.email</pre></devsite-code>
+
+<p>Per RFC 6749, clients MUST ignore unrecognized response parameters. On the
+server, you must confirm that the <code translate="no" dir="ltr">state</code> received from Google matches the
+session token you created in <a href="#createxsrftoken">Step 1</a>. This round-trip
+verification helps to verify that the user, not a malicious script, is making
+the request.</p>
+
+<p>The following code demonstrates confirming the session tokens that you created
+in Step 1:</p>
+<div><devsite-selector data-ds-scope="code-sample">
+<section><h3 id="php_1" data-text="PHP" tabindex="-1">PHP</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-php-client">Google APIs client library for PHP</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="PHP"><code translate="no" dir="ltr"><span class="devsite-syntax-x">// Ensure that there is no request forgery going on, and that the user</span>
+<span class="devsite-syntax-x">// sending us this connect request is the user that was supposed to.</span>
+<span class="devsite-syntax-x">if ($request-&gt;get('state') != ($app['session']-&gt;get('state'))) {</span>
+<span class="devsite-syntax-x">  return new Response('Invalid state parameter', 401);</span>
+<span class="devsite-syntax-x">}</span>
+</code></pre></devsite-code></section>
+<section><h3 id="java_1" data-text="Java" tabindex="-1">Java</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-java-client">Google APIs client library for Java</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="Java"><code translate="no" dir="ltr"><span class="devsite-syntax-c1">// Ensure that there is no request forgery going on, and that the user</span>
+<span class="devsite-syntax-c1">// sending us this connect request is the user that was supposed to.</span>
+<span class="devsite-syntax-k">if</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-o">!</span><span class="devsite-syntax-n">request</span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">queryParams</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"state"</span><span class="devsite-syntax-p">).</span><span class="devsite-syntax-na">equals</span><span class="devsite-syntax-p">(</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-n">request</span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">session</span><span class="devsite-syntax-p">().</span><span class="devsite-syntax-na">attribute</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"state"</span><span class="devsite-syntax-p">)))</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">{</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-n">response</span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">status</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-mi">401</span><span class="devsite-syntax-p">);</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-k">return</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-n">GSON</span><span class="devsite-syntax-p">.</span><span class="devsite-syntax-na">toJson</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s">"Invalid state parameter."</span><span class="devsite-syntax-p">);</span>
+<span class="devsite-syntax-p">}</span>
+</code></pre></devsite-code></section>
+<section><h3 id="python_1" data-text="Python" tabindex="-1">Python</h3><p>You must download the
+<a href="https://github.com/googleapis/google-api-python-client">Google APIs client library for Python</a>
+to use this sample.</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="Python"><code translate="no" dir="ltr"><span class="devsite-syntax-c1"># Ensure that the request is not a forgery and that the user sending</span>
+<span class="devsite-syntax-c1"># this connect request is the expected user.</span>
+<span class="devsite-syntax-k">if</span> <span class="devsite-syntax-n">request</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">args</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">get</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s1">'state'</span><span class="devsite-syntax-p">,</span> <span class="devsite-syntax-s1">''</span><span class="devsite-syntax-p">)</span> <span class="devsite-syntax-o">!=</span> <span class="devsite-syntax-n">session</span><span class="devsite-syntax-p">[</span><span class="devsite-syntax-s1">'state'</span><span class="devsite-syntax-p">]:</span>
+  <span class="devsite-syntax-n">response</span> <span class="devsite-syntax-o">=</span> <span class="devsite-syntax-n">make_response</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-n">json</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">dumps</span><span class="devsite-syntax-p">(</span><span class="devsite-syntax-s1">'Invalid state parameter.'</span><span class="devsite-syntax-p">),</span> <span class="devsite-syntax-mi">401</span><span class="devsite-syntax-p">)</span>
+  <span class="devsite-syntax-n">response</span><span class="devsite-syntax-o">.</span><span class="devsite-syntax-n">headers</span><span class="devsite-syntax-p">[</span><span class="devsite-syntax-s1">'Content-Type'</span><span class="devsite-syntax-p">]</span> <span class="devsite-syntax-o">=</span> <span class="devsite-syntax-s1">'application/json'</span>
+  <span class="devsite-syntax-k">return</span> <span class="devsite-syntax-n">response</span>
+</code></pre></devsite-code></section>
+</devsite-selector></div>
+<h4 id="exchangecode" data-text="4. Exchange code for access token and ID token" tabindex="-1">4. Exchange <code translate="no" dir="ltr">code</code> for access token and ID token</h4>
+
+<p>The response includes a <code translate="no" dir="ltr">code</code> parameter, a one-time authorization code that
+your server can exchange for an access token and ID token. Your server makes
+this exchange by sending an HTTPS <code translate="no" dir="ltr">POST</code> request. The <code translate="no" dir="ltr">POST</code> request is sent to
+the token endpoint, which you should retrieve from the
+<a href="#discovery">Discovery document</a> using the <code translate="no" dir="ltr">token_endpoint</code> metadata value. The
+following discussion assumes the endpoint is
+<code translate="no" dir="ltr">https://oauth2.googleapis.com/token</code>. The request must include the following
+parameters in the <code translate="no" dir="ltr">POST</code> body:</p>
+
+<table class="responsive">
+  <thead>
+    <tr>
+      <th colspan="2">Fields</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code translate="no" dir="ltr">code</code></td>
+      <td>The authorization code that is returned from
+        <a href="#sendauthrequest">the initial request</a>.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">client_id</code></td>
+      <td>The client ID that you obtain from the Cloud Console
+        <a href="https://console.developers.google.com/auth/clients">Clients page</a>, as described in
+        <a href="#getcredentials">Obtain OAuth 2.0 credentials</a>.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">client_secret</code></td>
+      <td>The client secret that you obtain from the Cloud Console
+        <a href="https://console.developers.google.com/auth/clients">Clients page</a>, as described in
+        <a href="#getcredentials">Obtain OAuth 2.0 credentials</a>.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">redirect_uri</code></td>
+      <td>An authorized redirect URI for the given <code translate="no" dir="ltr">client_id</code> specified in the
+        Cloud Console
+        <a href="https://console.developers.google.com/auth/clients">Clients page</a>, as described in
+        <a href="#setredirecturi">Set a redirect URI</a>.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">grant_type</code></td>
+      <td>This field must contain a value of <code translate="no" dir="ltr">authorization_code</code>,
+        <a href="https://tools.ietf.org/html/rfc6749#section-4.1.3">
+          as defined in the OAuth 2.0 specification</a>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The actual request might look like the following example:</p>
+
+<div></div><devsite-code><pre translate="no" dir="ltr" is-upgraded>
+POST /token HTTP/1.1
+Host: oauth2.googleapis.com
+Content-Type: application/x-www-form-urlencoded
+
+code=<var translate="no">4/P7q7W91a-oMsCeLvIaQm6bTrgtp7</var>&amp;
+client_id=<var translate="no">your-client-id</var>&amp;
+client_secret=<var translate="no">your-client-secret</var>&amp;
+redirect_uri=<var translate="no">https%3A//developers.google.com/oauthplayground</var>&amp;
+grant_type=authorization_code</pre></devsite-code>
+
+<p>A successful response to this request contains the following fields in a JSON
+array:</p>
+
+<table class="responsive">
+  <thead>
+    <tr>
+      <th colspan="2">Fields</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code translate="no" dir="ltr">access_token</code></td>
+      <td>A token that can be sent to a Google API.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">expires_in</code></td>
+      <td>The remaining lifetime of the access token in seconds.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">id_token</code></td>
+      <td>A <a href="https://tools.ietf.org/html/rfc7519">JWT</a> that contains
+        identity information about the user that is digitally signed by Google.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">scope</code></td>
+      <td>The scopes of access granted by the <code translate="no" dir="ltr">access_token</code> expressed as a list of
+        space-delimited, case-sensitive strings.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">token_type</code></td>
+      <td>Identifies the type of token returned. At this time, this field always has the value
+        <a href="https://tools.ietf.org/html/rfc6750"><code translate="no" dir="ltr">Bearer</code></a>.
+      </td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">refresh_token</code></td>
+      <td>(optional)
+        <p>This field is only present if the
+          <a href="#access-type-param"><code translate="no" dir="ltr">access_type</code></a> parameter was set to
+          <code translate="no" dir="ltr">offline</code> in the <a href="#sendauthrequest">authentication request</a>.
+          For details, see <a href="#refresh-tokens">Refresh tokens</a>.</p></td>
+    </tr>
+  </tbody>
+</table>
+<aside class="note"><strong>Note:</strong><span> There is a limit to the number of tokens per Google user account, and any
+authentication request exceeding this limit might quietly invalidate an
+outstanding refresh token. For details, see
+<a href="/identity/protocols/oauth2#expiration">Token expiration</a>.</span></aside>
+<h4 id="obtainuserinfo" data-text="5. Obtain user information from the ID token" tabindex="-1">5. Obtain user information from the ID token</h4>
+
+<p>An ID Token is a <a href="https://tools.ietf.org/html/rfc7519">JWT</a> (JSON Web Token),
+that is, a cryptographically signed Base64-encoded JSON object. Normally, it is
+critical that you <a href="#validatinganidtoken">validate an ID token</a> before you use
+it, but since you are communicating directly with Google over an
+intermediary-free HTTPS channel and using your client secret to authenticate
+yourself to Google, you can be confident that the token you receive really comes
+from Google and is valid. If your server passes the ID token to other components
+of your app, it is extremely important that the other components
+<a href="#validatinganidtoken">validate the token</a> before using it.</p>
+
+<p>Since most API libraries combine the validation with the work of decoding the
+base64url-encoded values and parsing the JSON within, you will probably end up
+validating the token anyway as you access the claims in the ID token.</p>
+
+<h5 id="an-id-tokens-payload" data-text="An ID token's payload" tabindex="-1">An ID token's payload</h5>
+
+<p>An ID token is a JSON object containing a set of name/value pairs. Here&#39;s an
+example, formatted for readability:</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="JSON"><code translate="no" dir="ltr"><span class="devsite-syntax-p">{</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"iss"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://accounts.google.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"azp"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"1234987819200.apps.googleusercontent.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"aud"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"1234987819200.apps.googleusercontent.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"sub"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"10769150350006150715113082367"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"at_hash"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"HK6E_P6Dh8Y93mRNtsDB1Q"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"hd"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"example.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"email"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"jsmith@example.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"email_verified"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"true"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"iat"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-mi">1353601026</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"exp"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-mi">1353604926</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-nt">"nonce"</span><span class="devsite-syntax-p">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"0394852-3190485-2490358"</span>
+<span class="devsite-syntax-p">}</span>
+</code></pre></devsite-code><aside class="warning"><strong>Warning:</strong><span> When implementing your account management system, you <strong>shouldn&#39;t</strong> use
+the <code translate="no" dir="ltr">email</code> field in the ID token as a unique identifier for a user. Always use
+the <code translate="no" dir="ltr">sub</code> field as it is unique to a Google Account even if the user changes
+their email address.</span></aside>
+<p>Google ID Tokens may contain the following fields (known as <em>claims</em>):</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Claim</th>
+      <th>Provided</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code translate="no" dir="ltr">aud</code></td>
+      <td>always</td>
+      <td>The audience that this ID token is intended for. It must be one of the OAuth 2.0 client
+        IDs of your application.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">exp</code></td>
+      <td>always</td>
+      <td>Expiration time on or after which the ID token must not be accepted. Represented in
+        Unix epoch time (integer seconds).</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">iat</code></td>
+      <td>always</td>
+      <td>The time the ID token was issued. Represented in Unix epoch time (integer seconds).</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">iss</code></td>
+      <td>always</td>
+      <td>The Issuer Identifier for the Issuer of the response. Always
+        <code translate="no" dir="ltr">https://accounts.google.com</code> or <code translate="no" dir="ltr">accounts.google.com</code> for Google
+        ID tokens.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">sub</code></td>
+      <td>always</td>
+      <td>An identifier for the user, unique among all Google Accounts and never reused. A Google
+        Account can have multiple email addresses at different points in time, but the
+        <code translate="no" dir="ltr">sub</code> value is never changed. Use <code translate="no" dir="ltr">sub</code> within your application
+        as the unique-identifier key for the user. Maximum length of 255 case-sensitive ASCII
+        characters.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">amr</code></td>
+      <td></td>
+      <td>A JSON array of strings that identify the authentication methods used to sign in to
+        a Google Account. If present, includes one or more of these possible
+        <a href="https://www.iana.org/assignments/authentication-method-reference-values/authentication-method-reference-values.xhtml">[IANA.AMR]</a>
+        values:
+        <ul>
+          <li><code translate="no" dir="ltr">hwk</code> a hardware key was used</li>
+          <li><code translate="no" dir="ltr">mfa</code> Multi-factor authentication was completed</li>
+          <li><code translate="no" dir="ltr">pwd</code> a Password was used</li>
+          <li><code translate="no" dir="ltr">sms</code> an SMS message was used for verification</li>
+          <li><code translate="no" dir="ltr">swk</code> a Software key such as a Passkey was used</li>
+          <li><code translate="no" dir="ltr">tel</code> a phone call was used for verification</li>
+        </ul>
+        Present only when the <a href="#amr-param"><code translate="no" dir="ltr">amr</code></a> claim is included in the
+        authentication request and enabled in
+        <a href="/identity/siwg/security-bundle#setup">settings</a>.
+      </td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">auth_time</code></td>
+      <td></td>
+      <td>The time user authentication took place, a JSON number representing the number of
+        seconds that have elapsed since the Unix epoch (January 1, 1970, 00:00:00 UTC). Provided
+        when the <a href="#auth-time-param"><code translate="no" dir="ltr">auth_time</code></a> claim is included in the
+        authentication request and enabled in
+        <a href="/identity/siwg/security-bundle#setup">settings</a>.
+      </td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">at_hash</code></td>
+      <td></td>
+      <td>Access token hash. Provides validation that the access token is tied to the identity
+        token. If the ID token is issued with an <code translate="no" dir="ltr">access_token</code> value in the server
+        flow, this claim is always included. This claim can be used as an alternate mechanism to
+        protect against cross-site request forgery attacks, but if you follow
+        <a href="#createxsrftoken">Step 1</a> and <a href="#confirmxsrftoken">Step 3</a> it is not
+        necessary to verify the access token.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">azp</code></td>
+      <td></td>
+      <td>The <code translate="no" dir="ltr">client_id</code> of the authorized presenter. This claim is only needed when
+        the party requesting the ID token is not the same as the audience of the ID token. This
+        may be the case at Google for hybrid apps where a web application and Android app have a
+        different OAuth 2.0 <code translate="no" dir="ltr">client_id</code> but share the same Google APIs project.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">email</code></td>
+      <td></td>
+      <td>The user's email address. Provided only if you included the <code translate="no" dir="ltr">email</code> scope in
+        your request. The value of this claim may not be unique to this account and could change
+        over time, therefore you shouldn't use this value as the primary identifier to link to
+        your user record. You also can't rely on the domain of the <code translate="no" dir="ltr">email</code> claim to
+        identify users of Google Workspace or Cloud organizations; use the <code translate="no" dir="ltr">hd</code> claim
+        instead.
+        <aside class="warning"><b>Warning:</b> Don't use the <code translate="no" dir="ltr">email</code> field as a unique
+          identifier for a user. Always use the <code translate="no" dir="ltr">sub</code> field.
+        </aside>
+      </td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">email_verified</code></td>
+      <td></td>
+      <td>True if the user's email address has been verified; otherwise false.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">family_name</code></td>
+      <td></td>
+      <td>The user's surname(s) or last name(s). Might be provided when a
+        <a href="#id_token-name"><code translate="no" dir="ltr">name</code></a> claim is present.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">given_name</code></td>
+      <td></td>
+      <td>The user's given name(s) or first name(s). Might be provided when a
+        <a href="#id_token-name"><code translate="no" dir="ltr">name</code></a> claim is present.</td>
+    </tr>
+    <tr id="id_token-hd">
+      <td><code translate="no" dir="ltr">hd</code></td>
+      <td></td>
+      <td>The domain associated with the Google Workspace or Cloud organization of the user.
+        Provided only if the user belongs to a Google Cloud organization. You must check this
+        claim when restricting access to a resource to only members of certain domains. The
+        absence of this claim indicates that the account does not belong to a Google hosted
+        domain.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">locale</code></td>
+      <td></td>
+      <td>The user's locale, represented by a
+        <a href="https://tools.ietf.org/html/bcp47">BCP 47</a> language tag.
+        Might be provided when a <a href="#id_token-name"><code translate="no" dir="ltr">name</code></a> claim is
+        present.</td>
+    </tr>
+    <tr id="id_token-name">
+      <td><code translate="no" dir="ltr">name</code></td>
+      <td></td>
+      <td>The user's full name, in a displayable form. Might be provided when:
+        <ul>
+          <li>The request scope included the string "profile"</li>
+          <li>The ID token is returned from a token refresh</li>
+        </ul>
+        <p>When <code translate="no" dir="ltr">name</code> claims are present, you can use them to update your app's user
+          records. Note that this claim is never guaranteed to be present.</p></td>
+    </tr>
+    <tr id="id_token-nonce">
+      <td><code translate="no" dir="ltr">nonce</code></td>
+      <td></td>
+      <td>The value of the <code translate="no" dir="ltr">nonce</code> supplied by your app in the authentication request.
+        You should protect against replay attacks by presenting this value only once.</td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">picture</code></td>
+      <td></td>
+      <td>The URL of the user's profile picture. Might be provided when:
+        <ul>
+          <li>The request scope included the string "profile"</li>
+          <li>The ID token is returned from a token refresh</li>
+        </ul>
+        <p>When <code translate="no" dir="ltr">picture</code> claims are present, you can use them to update your app's
+          user records. Note that this claim is never guaranteed to be present.</p></td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">profile</code></td>
+      <td></td>
+      <td>The URL of the user's profile page. Might be provided when:
+        <ul>
+          <li>The request scope included the string "profile"</li>
+          <li>The ID token is returned from a token refresh</li>
+        </ul>
+        <p>When <code translate="no" dir="ltr">profile</code> claims are present, you can use them to update your app's
+          user records. Note that this claim is never guaranteed to be present.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="authuser" data-text="6. Authenticate the user" tabindex="-1">6. Authenticate the user</h4>
+
+<p>After obtaining user information from the ID token, you should query your app&#39;s
+user database. If the user already exists in your database, you should start an
+application session for that user if all login requirements are met by the
+Google API response.</p>
+
+<p>If the user does not exist in your user database, you should redirect the user
+to your new-user sign-up flow. You may be able to auto-register the user based
+on the information you receive from Google, or at the very least you may be able
+to pre-populate many of the fields that you require on your registration form.
+In addition to the information in the ID token, you can get additional
+<a href="#obtaininguserprofileinformation">user profile information</a> at our user profile
+endpoints.</p>
+
+<h2 id="advancedtopics" data-text="Advanced topics" tabindex="-1">Advanced topics</h2>
+
+<p>The following sections describe the Google OAuth 2.0 API in greater detail. This
+information is intended for developers with advanced requirements around
+authentication and authorization.</p>
+
+<h3 id="offlineaccess" data-text="Access to other Google APIs" tabindex="-1">Access to other Google APIs</h3>
+
+<p>One of the advantages of using OAuth 2.0 for authentication is that your
+application can get permission to use other Google APIs on behalf of the user
+(such as YouTube, Google Drive, Calendar, or Contacts) at the same time as you
+authenticate the user. To do this, include the other scopes that you need in the
+<a href="#sendauthrequest">authentication request</a> that you send to Google. For example,
+to add user&#39;s age group to your authentication request, pass a scope parameter
+of <code translate="no" dir="ltr">openid email https://www.googleapis.com/auth/profile.agerange.read</code>. The
+user is prompted appropriately on the <a href="#consentpageexperience">consent screen</a>.
+The access token that you receive back from Google will let your application
+access all the APIs related to the scopes of access you requested and were
+granted.</p>
+<aside class="note"><strong>Note:</strong><span> If your application is asking for many scopes, the consent screen contains
+many lines of text. The more scopes your application requests, the less likely
+it is that the user will consent, so your application should ask only for the
+scopes it needs.</span></aside>
+<h3 id="refresh-tokens" data-text="Refresh tokens" tabindex="-1">Refresh tokens</h3>
+
+<p>In your request for API access you can request a refresh token to be returned
+during the <a href="#exchangecode"><code translate="no" dir="ltr">code</code> exchange</a>. A refresh token provides your app
+continuous access to Google APIs while the user is not present in your
+application. To request a refresh token, add set the
+<a href="#access-type-param"><code translate="no" dir="ltr">access_type</code></a> parameter to <code translate="no" dir="ltr">offline</code> in your
+<a href="#sendauthrequest">authentication request</a>.</p>
+
+<p>Considerations:</p>
+
+<ul>
+<li>Be sure to store the refresh token safely and permanently, because you can
+only obtain a refresh token the first time that you perform the code
+exchange flow.</li>
+<li>There are limits on the number of refresh tokens that are issued: one limit
+per client/user combination, and another per user across all clients. If
+your application requests too many refresh tokens, it may run into these
+limits, in which case older refresh tokens stop working.</li>
+</ul>
+
+<p>For more information, see
+<a href="/identity/protocols/oauth2/web-server#offline">Refreshing an access token (offline access)</a>.</p>
+
+<h3 id="re-consent" data-text="Prompting re-consent" tabindex="-1">Prompting re-consent</h3>
+
+<p>You can prompt the user to re-authorize your app by setting the
+<a href="#prompt"><code translate="no" dir="ltr">prompt</code></a> parameter to <code translate="no" dir="ltr">consent</code> in your
+<a href="#sendauthrequest">authentication request</a>. When <code translate="no" dir="ltr">prompt=consent</code> is included,
+the consent screen is displayed every time your app requests authorization of
+scopes of access, even if all scopes were previously granted to your Google APIs
+project. For this reason, include <code translate="no" dir="ltr">prompt=consent</code> only when necessary.</p>
+
+<p>For more about the <code translate="no" dir="ltr">prompt</code> parameter, see <a href="#prompt"><code translate="no" dir="ltr">prompt</code></a> in the
+<a href="#authenticationuriparameters">Authentication URI parameters</a> table.</p>
+
+<h3 id="authenticationuriparameters" data-text="Authentication URI parameters" tabindex="-1">Authentication URI parameters</h3>
+
+<p>The following table gives more complete descriptions of the parameters accepted
+by Google&#39;s OAuth 2.0 authentication API.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Required</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code translate="no" dir="ltr">client_id</code></td>
+      <td>(Required)</td>
+      <td>The client ID string that you obtain from the
+        Cloud Console
+        <a href="https://console.developers.google.com/auth/clients">Clients page</a>, as described in
+        <a href="#getcredentials">Obtain OAuth 2.0 credentials</a>.</td>
+    </tr>
+    <tr id="nonce-param">
+      <td><code translate="no" dir="ltr">nonce</code></td>
+      <td>(Required)</td>
+      <td>A random value generated by your app that enables replay protection.</td>
+    </tr>
+    <tr id="response-type">
+      <td><code translate="no" dir="ltr">response_type</code></td>
+      <td>(Required)</td>
+      <td>If the value is <code translate="no" dir="ltr">code</code>, launches a
+        <a href="https://openid.net/specs/openid-connect-basic-1_0.html">Basic authorization code flow</a>,
+        requiring a <code translate="no" dir="ltr">POST</code> to the token endpoint to obtain the tokens. If the value is
+        <code translate="no" dir="ltr">token id_token</code> or <code translate="no" dir="ltr">id_token token</code>, launches an
+        <a href="https://openid.net/specs/openid-connect-implicit-1_0.html">Implicit flow</a>,
+        requiring the use of JavaScript at the redirect URI to retrieve tokens from the
+        <a href="https://datatracker.ietf.org/doc/html/rfc3986#section-3">URI <code translate="no" dir="ltr">#fragment</code> identifier</a>.</td>
+    </tr>
+    <tr id="redirect">
+      <td><code translate="no" dir="ltr">redirect_uri</code></td>
+      <td>(Required)</td>
+      <td>Determines where the response is sent. The value of this parameter must exactly match
+        one of the authorized redirect values that you set in the
+        Cloud Console
+        <a href="https://console.developers.google.com/auth/clients">Clients page</a> (including the HTTP or HTTPS scheme,
+        case, and trailing '/', if any).</td>
+    </tr>
+    <tr id="scope-param">
+      <td><code translate="no" dir="ltr">scope</code></td>
+      <td>(Required)</td>
+      <td><p>The scope parameter must begin with the <code translate="no" dir="ltr">openid</code> value and then include
+        the <code translate="no" dir="ltr">profile</code> value, the <code translate="no" dir="ltr">email</code> value, or both.</p>
+        <p>If the <code translate="no" dir="ltr">profile</code> scope value is present, the ID token might (but is not
+          guaranteed to) include the user's default <code translate="no" dir="ltr">profile</code> claims.</p>
+        <p>If the <code translate="no" dir="ltr">email</code> scope value is present, the ID token includes
+          <code translate="no" dir="ltr">email</code> and <code translate="no" dir="ltr">email_verified</code> claims.</p>
+        <p>In addition to these OpenID-specific scopes, your scope argument can also include other
+          scope values. All scope values must be space-separated. For example, if you wanted
+          per-file access to a user's Google Drive, your scope parameter might be
+          <code translate="no" dir="ltr">openid profile email https://www.googleapis.com/auth/drive.file</code>.</p>
+        <p>For information about available scopes, see
+          <a href="/identity/protocols/oauth2/scopes">OAuth 2.0 Scopes for Google APIs</a> or the
+          documentation for the Google API you would like to use.</p></td>
+    </tr>
+    <tr id="state-param">
+      <td><code translate="no" dir="ltr">state</code></td>
+      <td>(Optional, but strongly recommended)</td>
+      <td><p>An opaque string that is round-tripped in the protocol; that is to say, it is
+        returned as a URI parameter in the Basic flow, and in the URI <code translate="no" dir="ltr">#fragment</code>
+        identifier in the Implicit flow.</p>
+        <p>The <code translate="no" dir="ltr">state</code> can be useful for correlating requests and responses.
+          Because your <code translate="no" dir="ltr">redirect_uri</code> can be guessed, using a <code translate="no" dir="ltr">state</code> value
+          can increase your assurance that an incoming connection is the result of an
+          authentication request initiated by your app. If you
+          <a href="#createxsrftoken">generate a random string</a> or encode the hash of some
+          client state (e.g., a cookie) in this <code translate="no" dir="ltr">state</code> variable, you can validate
+          the response to verify that the request and response originated in the same browser. This
+          provides protection against attacks such as cross-site request forgery.</p></td>
+    </tr>
+    <tr id="access-type-param">
+      <td><code translate="no" dir="ltr">access_type</code></td>
+      <td>(Optional)</td>
+      <td>The allowed values are <code translate="no" dir="ltr">offline</code> and <code translate="no" dir="ltr">online</code>. The effect is
+        documented in
+        <a href="/identity/protocols/oauth2/web-server#offline">Offline Access</a>; if an access
+        token is being requested, the client does not receive a refresh token unless a value of
+        <code translate="no" dir="ltr">offline</code> is specified.</td>
+    </tr>
+    <tr id="claims">
+      <td><code translate="no" dir="ltr">claims</code></td>
+      <td>(Optional)</td>
+      <td>The
+        <a href="https://openid.net/specs/openid-connect-core-1_0.html#ClaimsParameter">
+        claims parameter</a> is used to specify one or more optional fields to include in the
+        userinfo endpoint or authentication request ID token response types. The value is a JSON
+        object containing the response type and requested claims. The following claim requests
+        are accepted by Google servers:
+        <table class="responsive">
+          <tr>
+            <th colspan=2>Claim requests</th>
+          </tr>
+          <tr id="amr-param">
+            <td><code translate="no" dir="ltr">amr</code></td>
+            <td>Request the method used when the user was last authenticated. To return
+              <code translate="no" dir="ltr">amr</code> as a field in the ID token response, include the
+              <code translate="no" dir="ltr">claims</code> request parameter:
+              <code translate="no" dir="ltr">claims={"id_token":{"amr":{"essential":true}}}</code>
+              Must be enabled in <a href="/identity/siwg/security-bundle#setup">settings</a>.
+            </td>
+          </tr>
+          <tr id="auth-time-param">
+            <td><code translate="no" dir="ltr">auth_time</code></td>
+            <td>Request the time when the user was last authenticated. To return
+              <code translate="no" dir="ltr">auth_time</code> as a field in the ID token response, include the
+              <code translate="no" dir="ltr">claims</code> request parameter:
+              <code translate="no" dir="ltr">claims={"id_token":{"auth_time":{"essential":true}}}</code>
+              Must be enabled in <a href="/identity/siwg/security-bundle#setup">settings</a>.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">display</code></td>
+      <td>(Optional)</td>
+      <td>An ASCII string value for specifying how the authorization server displays the
+        authentication and consent user interface pages. The following values are specified, and
+        accepted by the Google servers, but don't have any effect on protocol flow behavior:
+        <code translate="no" dir="ltr">page</code>, <code translate="no" dir="ltr">popup</code>, <code translate="no" dir="ltr">touch</code>, and <code translate="no" dir="ltr">wap</code>.</td>
+    </tr>
+    <tr>
+      <td id="hd-param"><code translate="no" dir="ltr">hd</code></td>
+      <td>(Optional)</td>
+      <td><p>Streamline the login process for accounts owned by a Google Cloud organization. By
+        including the Google Cloud organization domain (for example, <var translate="no">mycollege.edu</var>),
+        you can indicate that the account selection UI should be optimized for accounts at that
+        domain. To optimize for Google Cloud organization accounts generally instead of just one
+        Google Cloud organization domain, set a value of an asterisk (<code translate="no" dir="ltr">*</code>):
+        <code translate="no" dir="ltr">hd=*</code>.</p>
+        <p>Don't rely on this UI optimization to control who can access your app, as client-side
+          requests can be modified. Be sure to <a href="#validatinganidtoken">validate</a> that
+          the <a href="#obtainuserinfo">returned ID token</a> has an <code translate="no" dir="ltr">hd</code> claim value
+          that matches what you expect (e.g. <var translate="no">mycolledge.edu</var>). Unlike the request
+          parameter, the ID token <code translate="no" dir="ltr">hd</code> claim is contained within a security token from
+          Google, so the value can be trusted.</p></td>
+    </tr>
+    <tr>
+      <td><code translate="no" dir="ltr">include_granted_scopes</code></td>
+      <td>(Optional)</td>
+      <td>If this parameter is provided with the value <code translate="no" dir="ltr">true</code>, and
+        the authorization request is granted, the authorization will include
+        any previous authorizations granted to this user/application
+        combination for other scopes; see
+        <a href="/identity/protocols/oauth2/web-server#incrementalAuth">
+          Incremental authorization</a>.
+        <p>Note that you cannot do incremental authorization with the
+          Installed App flow.</p>
+      </td>
+    </tr>
+    <tr id="login-hint">
+      <td><code translate="no" dir="ltr">login_hint</code></td>
+      <td>(Optional)</td>
+      <td>When your app knows which user it is trying to authenticate, it can provide this
+        parameter as a hint to the authentication server. Passing this hint suppresses the account
+        chooser and either pre-fills the email box on the sign-in form, or selects the proper
+        session (if the user is using
+        <a href="https://support.google.com/accounts/answer/1721977">multiple sign-in</a>),
+        which can help you avoid problems that occur if your app logs in the wrong user account.
+        The value can be either an email address or the <code translate="no" dir="ltr">sub</code> string, which is
+        equivalent to the user's Google ID.</td>
+    </tr>
+    <tr id="prompt">
+      <td><code translate="no" dir="ltr">prompt</code></td>
+      <td>(Optional)</td>
+      <td>A space-delimited list of string values that specifies whether the authorization server
+        prompts the user for reauthentication and consent. The possible values are:
+        <ul>
+          <li><code translate="no" dir="ltr">none</code>
+            <p>The authorization server does not display any authentication or user consent
+              screens; it will return an error if the user is not already authenticated and has
+              not pre-configured consent for the requested scopes. You can use <code translate="no" dir="ltr">none</code>
+              to check for existing authentication and/or consent.</p></li>
+          <li><code translate="no" dir="ltr">consent</code>
+            <p>The authorization server prompts the user for consent before returning information
+              to the client.</p></li>
+          <li><code translate="no" dir="ltr">select_account</code>
+            <p>The authorization server prompts the user to select a user account. This allows a
+              user who has multiple accounts at the authorization server to select amongst the
+              multiple accounts that they may have current sessions for.</p></li>
+        </ul>
+        <p>If no value is specified and the user has not previously authorized access, then the
+          user is shown a consent screen.</p></td>
+    </tr>
+    <tr id="hl-param">
+      <td><code translate="no" dir="ltr">hl</code></td>
+      <td>(Optional)</td>
+      <td>A <a href="https://tools.ietf.org/html/bcp47">BCP 47</a> language tag used to specify
+        the display language for the sign-in, account chooser, and consent screens. If this
+        parameter is not provided, the language defaults to the user's Google Account or browser
+        settings. For example, to request the UI in British English, set the parameter to
+        <code translate="no" dir="ltr">en-GB</code>.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="validatinganidtoken" data-text="Validating an ID token" tabindex="-1">Validating an ID token</h3>
+
+<p>You need to validate all ID tokens on your server unless you know that they came
+directly from Google. For example, your server must verify as authentic any ID
+tokens it receives from your client apps.</p>
+
+<p>The following are common situations where you might send ID tokens to your
+server:</p>
+
+<ul>
+<li>Sending ID tokens with requests that need to be authenticated. The ID tokens
+tell you the particular user making the request and for which client that ID
+token was granted.</li>
+</ul>
+
+<p>ID tokens are sensitive and can be misused if intercepted. You must ensure that
+these tokens are handled securely by transmitting them only over HTTPS and only
+using POST data or within request headers. If you store ID tokens on your
+server, you must also store them securely.</p>
+
+<p>One thing that makes ID tokens useful is that fact that you can pass them around
+different components of your app. These components can use an ID token as a
+lightweight authentication mechanism authenticating the app and the user. But
+before you can use the information in the ID token or rely on it as an assertion
+that the user has authenticated, you <strong>must</strong> validate it.</p>
+
+<p>Validation of an ID token requires several steps:</p>
+
+<ol>
+<li>Verify that the ID token is properly signed by the issuer. Google-issued
+tokens are signed using one of the certificates found at the URI specified
+in the <code translate="no" dir="ltr">jwks_uri</code> metadata value of the <a href="#discovery">Discovery document</a>.</li>
+<li>Verify that the value of the <code translate="no" dir="ltr">iss</code> claim in the ID token is equal to
+<code translate="no" dir="ltr">https://accounts.google.com</code> or <code translate="no" dir="ltr">accounts.google.com</code>.</li>
+<li>Verify that the value of the <code translate="no" dir="ltr">aud</code> claim in the ID token is equal to your
+app&#39;s client ID.</li>
+<li>Verify that the expiry time (<code translate="no" dir="ltr">exp</code> claim) of the ID token has not passed.</li>
+<li>If you specified a <a href="#hd-param">hd parameter</a> value in the request, verify
+that the ID token has a <code translate="no" dir="ltr">hd</code> claim that matches an accepted domain
+associated with a Google Cloud organization.</li>
+</ol>
+
+<p>Steps 2 to 5 involve only string and date comparisons which are quite
+straightforward, so we won&#39;t detail them here.</p>
+
+<p>The first step is more complex, and involves cryptographic signature checking.
+For <em>debugging</em> purposes, you can use Google&#39;s <code translate="no" dir="ltr">tokeninfo</code> endpoint to compare
+against local processing implemented on your server or device. Suppose your ID
+token&#39;s value is <code translate="no" dir="ltr">XYZ123</code>. Then you would dereference the URI
+<code translate="no" dir="ltr">https://oauth2.googleapis.com/tokeninfo?id_token=<var translate="no">XYZ123</var></code>.
+If the token signature is valid, the response would be the JWT payload in its
+decoded JSON object form.</p>
+
+<p>The <code translate="no" dir="ltr">tokeninfo</code> endpoint is useful for debugging but for production purposes,
+retrieve Google&#39;s public keys from the keys endpoint and perform the validation
+locally. You should retrieve the keys URI from the
+<a href="#discovery">Discovery document</a> using the <code translate="no" dir="ltr">jwks_uri</code> metadata value. Requests
+to the debugging endpoint may be throttled or otherwise subject to intermittent
+errors.</p>
+
+<p>Since Google changes its public keys only infrequently, you can cache them using
+the cache directives of the HTTP response and, in the vast majority of cases,
+perform local validation much more efficiently than by using the <code translate="no" dir="ltr">tokeninfo</code>
+endpoint. This validation requires retrieving and parsing certificates, and
+making the appropriate cryptographic calls to check the signature. Fortunately,
+there are well-debugged libraries available in a wide variety of languages to
+accomplish this (see <a href="https://jwt.io/">jwt.io</a>).</p>
+
+<h3 id="obtaininguserprofileinformation" data-text="Obtaining user profile information" tabindex="-1">Obtaining user profile information</h3>
+
+<p>To obtain additional profile information about the user, you can use the access
+token (which your application receives during the
+<a href="#authenticatingtheuser">authentication flow</a>) and the
+<a href="https://openid.net/specs/openid-connect-core-1_0.html">OpenID Connect</a>
+standard:</p>
+
+<ol>
+<li><p>To be OpenID-compliant, you must include the
+<a href="/identity/protocols/oauth2/scopes#openid_connect"><code translate="no" dir="ltr">openid profile</code></a> scope
+values in your <a href="#sendauthrequest">authentication request</a>.</p>
+
+<p>If you want the user&#39;s email address to be included, you can specify an
+additional scope value of
+<a href="/identity/protocols/oauth2/scopes#openid-connect"><code translate="no" dir="ltr">email</code></a>. To specify both
+<code translate="no" dir="ltr">profile</code> and <code translate="no" dir="ltr">email</code>, you can include the following parameter in your
+authentication request URI:</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded><code translate="no" dir="ltr">scope=openid%20profile%20email
+</code></pre></devsite-code></li>
+<li><p>Add your access token to the authorization header and make an HTTPS <code translate="no" dir="ltr">GET</code>
+request to the userinfo endpoint, which you should retrieve from the
+<a href="#discovery">Discovery document</a> using the <code translate="no" dir="ltr">userinfo_endpoint</code> metadata
+value. The userinfo response includes information about the user, as
+described in
+<a href="https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims"><code translate="no" dir="ltr">OpenID Connect Standard Claims</code></a>
+and the <code translate="no" dir="ltr">claims_supported</code> metadata value of the Discovery document. Users
+or their organizations may choose to supply or withhold certain fields, so
+you might not get information for every field for your authorized scopes of
+access.</p></li>
+</ol>
+
+
+<h2 id="discovery" data-text="The Discovery document" tabindex="-1">The Discovery document</h2>
+<p>The OpenID Connect protocol requires the use of multiple endpoints for authenticating users,
+  and for requesting resources including tokens, user information, and public keys.</p>
+<p>To simplify implementations and increase flexibility, OpenID Connect allows the use of a
+  "Discovery document," a JSON document found at a well-known location containing key-value pairs
+  which provide details about the OpenID Connect provider's configuration, including the URIs of the
+  authorization, token, revocation, userinfo, and public-keys endpoints.
+  The Discovery document for Google's OpenID Connect service may be retrieved from:</p>
+<div></div><devsite-code><pre translate="no" dir="ltr" is-upgraded>https://accounts.google.com/.well-known/openid-configuration</pre></devsite-code>
+<p>To use Google's OpenID Connect services, you should hard-code the Discovery-document URI
+  (<code translate="no" dir="ltr">https://accounts.google.com/.well-known/openid-configuration</code>) into your application.
+  Your application fetches the document, applies caching rules in the response, then retrieves
+  endpoint URIs from it as needed. For example, to authenticate a user, your code would retrieve the
+  <code translate="no" dir="ltr">authorization_endpoint</code> metadata value
+  (<code translate="no" dir="ltr">https://accounts.google.com/o/oauth2/v2/auth</code> in the example below)
+  as the base URI for authentication requests that are sent to Google.</p>
+<p>Here is an example of such a document; the field names are those specified in
+  <a href="https://openid.net/specs/openid-connect-discovery-1_0.html#ProviderMetadata">OpenID Connect Discovery 1.0</a>
+  (refer to that document for their meanings).
+  The values are purely illustrative and might change, although they are copied from a recent
+  version of the actual Google Discovery document:</p>
+<div></div><devsite-code><pre class="devsite-click-to-copy" translate="no" dir="ltr" is-upgraded syntax="JavaScript"><span class="devsite-syntax-p">{</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"issuer"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://accounts.google.com"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"authorization_endpoint"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://accounts.google.com/o/oauth2/v2/auth"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"device_authorization_endpoint"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://oauth2.googleapis.com/device/code"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"token_endpoint"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://oauth2.googleapis.com/token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"userinfo_endpoint"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://openidconnect.googleapis.com/v1/userinfo"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"revocation_endpoint"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://oauth2.googleapis.com/revoke"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"jwks_uri"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-s2">"https://www.googleapis.com/oauth2/v3/certs"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"response_types_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"code"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"id_token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"code token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"code id_token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"token id_token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"code token id_token"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"none"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"subject_types_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"public"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"id_token_signing_alg_values_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"RS256"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"scopes_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"openid"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"email"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"profile"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"token_endpoint_auth_methods_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"client_secret_post"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"client_secret_basic"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"claims_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"aud"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"email"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"email_verified"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"exp"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"family_name"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"given_name"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"iat"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"iss"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"locale"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"name"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"picture"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"sub"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">],</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-s2">"code_challenge_methods_supported"</span><span class="devsite-syntax-o">:</span><span class="devsite-syntax-w"> </span><span class="devsite-syntax-p">[</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"plain"</span><span class="devsite-syntax-p">,</span>
+<span class="devsite-syntax-w">    </span><span class="devsite-syntax-s2">"S256"</span>
+<span class="devsite-syntax-w">  </span><span class="devsite-syntax-p">]</span>
+<span class="devsite-syntax-p">}</span></pre></devsite-code>
+<p>You may be able to avoid an HTTP round-trip by caching the values from the Discovery document.
+  Standard HTTP caching headers are used and should be respected.</p>
+
+<h2 id="libraries" data-text="Client libraries" tabindex="-1">Client libraries</h2>
+
+<p>The following client libraries make implementing OAuth 2.0 simpler by
+integrating with popular frameworks:</p>
+
+<ul>
+<li><a href="https://github.com/googleapis/google-api-java-client">Google APIs Client Library for Java</a></li>
+<li><a href="https://github.com/googleapis/google-api-python-client">Google APIs Client Library for Python</a></li>
+<li><a href="/api-client-library/dotnet/guide/aaa_oauth">Google APIs Client Library for .NET</a></li>
+<li><a href="https://github.com/googleapis/google-api-ruby-client">Google APIs Client Library for Ruby</a></li>
+<li><a href="https://github.com/googleapis/google-api-php-client">Google APIs Client Library for PHP</a></li>
+<li><a href="https://code.google.com/archive/p/gwt-oauth2/">OAuth 2.0 Library for Google Web Toolkit</a></li>
+<li><a href="https://github.com/google/gtm-oauth2">Google Toolbox for Mac OAuth 2.0 Controllers</a></li>
+</ul>
+
+<h2 id="oidc-compliance" data-text="OpenID Connect compliance" tabindex="-1">OpenID Connect compliance</h2>
+
+<p>Google&#39;s OAuth 2.0 authentication system supports the
+<a href="https://openid.net/specs/openid-connect-core-1_0.html#ServerMTI">required features</a>
+of the
+<a href="https://openid.net/specs/openid-connect-core-1_0.html">OpenID Connect Core</a>
+specification. Any client which is designed to work with OpenID Connect should
+interoperate with this service (with the exception of the
+<a href="https://openid.net/specs/openid-connect-core-1_0.html#RequestObject">OpenID Request Object</a>).</p>
+  
+
+  
+</div>
+
+  
+    
+      <devsite-recommendations display="in-page" hidden yield>
+      </devsite-recommendations>
+    
+    
+      
+    <devsite-thumb-rating position="footer">
+    </devsite-thumb-rating>
+  
+       
+         <devsite-feedback
+  position="footer"
+  project-name="Sign in with Google"
+  product-id="5186570"
+  bucket="Identity guides"
+  context="External devsite feedback"
+  version="t-devsite-webserver-20261112-r00-rc00.481796205399988031"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="footer"
+  class="nocontent"
+  data-nosnippet
+  
+  
+  
+    project-icon="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/touchicon-180-new.png"
+  
+  
+  
+  >
+
+  <button>
+  
+    
+    Send feedback
+  
+  </button>
+</devsite-feedback>
+       
+    
+    
+      <devsite-recommendations id="recommendations-link" yield></devsite-recommendations>
+    
+  
+
+  <div class="devsite-floating-action-buttons"></div></article>
+
+
+<devsite-content-footer class="nocontent" data-nosnippet>
+  <p>Except as otherwise noted, the content of this page is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 License</a>, and code samples are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 License</a>. For details, see the <a href="https://developers.google.com/site-policies">Google Developers Site Policies</a>. Java is a registered trademark of Oracle and/or its affiliates.</p>
+  <p>Last updated 2026-11-19 UTC.</p>
+</devsite-content-footer>
+
+
+<devsite-notification
+>
+</devsite-notification>
+
+
+  
+<div class="devsite-content-data">
+  
+    
+    
+    <template class="devsite-thumb-rating-feedback">
+      <devsite-feedback
+  position="thumb-rating"
+  project-name="Sign in with Google"
+  product-id="5186570"
+  bucket="Identity guides"
+  context="External devsite feedback"
+  version="t-devsite-webserver-20261112-r00-rc00.481796205399988031"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="thumb-rating"
+  class="nocontent"
+  data-nosnippet
+  
+  
+  
+    project-icon="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/touchicon-180-new.png"
+  
+  
+  
+  >
+
+  <button>
+  
+    Need to tell us more?
+  
+  </button>
+</devsite-feedback>
+    </template>
+  
+  
+    <template class="devsite-content-data-template">
+      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-11-19 UTC."],[],[]]
+    </template>
+  
+</div>
+            
+          </devsite-content>
+        </main>
+        <devsite-footer-promos class="devsite-footer">
+          
+            
+
+<nav class="devsite-footer-promos nocontent"
+     aria-label="Promotions"
+     data-nosnippet>
+  <ul class="devsite-footer-promos-list">
+    
+    <li class="devsite-footer-promo">
+      <a href="//github.com/googlesamples"
+         class="devsite-footer-promo-title gc-analytics-event"
+         data-category="Site-Wide Custom Events"
+       
+         
+         data-label="Footer Promo Link (index 1)"
+       
+       >
+        
+        
+        <picture>
+          
+          <img class="devsite-footer-promo-icon"
+                src="/static/site-assets/logo-github.svg"
+                loading="lazy"
+                alt="GitHub">
+        </picture>
+        
+        <span class="devsite-footer-promo-label">
+          GitHub
+        </span>
+      </a>
+      <div class="devsite-footer-promo-description">Fork our samples and try them yourself</div>
+    </li>
+    
+    <li class="devsite-footer-promo">
+      <a href="//stackoverflow.com/questions/tagged/google-oauth"
+         class="devsite-footer-promo-title gc-analytics-event"
+         data-category="Site-Wide Custom Events"
+       
+         
+         data-label="Footer Promo Link (index 2)"
+       
+       >
+        
+        
+        <picture>
+          
+          <img class="devsite-footer-promo-icon"
+                src="/static/site-assets/logo-stack-overflow.svg"
+                loading="lazy"
+                alt="Stack Overflow">
+        </picture>
+        
+        <span class="devsite-footer-promo-label">
+          Stack Overflow
+        </span>
+      </a>
+      <div class="devsite-footer-promo-description">Ask a question under the google-oauth tag</div>
+    </li>
+    
+    <li class="devsite-footer-promo">
+      <a href="//googledevelopers.blogspot.com/search/?query=oauth"
+         class="devsite-footer-promo-title gc-analytics-event"
+         data-category="Site-Wide Custom Events"
+       
+         
+         data-label="Footer Promo Link (index 3)"
+       
+       >
+        
+        
+        <picture>
+          
+          <img class="devsite-footer-promo-icon"
+                src="/static/site-assets/developers_64dp.png"
+                loading="lazy"
+                alt="Blog">
+        </picture>
+        
+        <span class="devsite-footer-promo-label">
+          Blog
+        </span>
+      </a>
+      <div class="devsite-footer-promo-description">The latest news on the Google Developers blog</div>
+    </li>
+    
+  </ul>
+</nav>
+
+          
+        </devsite-footer-promos>
+        <devsite-footer-linkboxes class="devsite-footer">
+          
+            
+<nav class="devsite-footer-linkboxes nocontent"
+     aria-label="Footer links"
+     data-nosnippet>
+  
+  <ul class="devsite-footer-linkboxes-list">
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Product Info</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/terms"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Terms of Service
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/terms/api-services-user-data-policy"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            APIs User Data Policy
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/identity/branding-guidelines"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+              
+              
+            
+          
+            Branding Guidelines
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Stack Overflow</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://stackoverflow.com/questions/tagged/google-identity"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Google Identity
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//stackoverflow.com/questions/tagged/google-signin"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            Sign In With Google
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://stackoverflow.com/questions/tagged/google-oauth"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+          
+            Google OAuth 2.0 and OpenID Connect
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//stackoverflow.com/questions/tagged/account-linking"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            >
+            
+              
+              
+            
+          
+            Google Account Linking
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Build</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developer.android.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            >
+            
+          
+            Android
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://developer.chrome.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            >
+            
+          
+            Chrome
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://firebase.google.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            >
+            
+          
+            Firebase
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://aistudio.google.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            >
+            
+          
+            Google AI Studio
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://antigravity.google/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            >
+            
+          
+            Google Antigravity
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://cloud.google.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 6)"
+            >
+            
+          
+            Google Cloud
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="https://play.google.com/console/about/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 7)"
+            >
+            
+          
+            Google Play
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/products"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 8)"
+            >
+            
+              
+              
+            
+          
+            View all
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+  </ul>
+  
+</nav>
+          
+        </devsite-footer-linkboxes>
+        <devsite-footer-utility class="devsite-footer">
+          
+            
+
+<div class="devsite-footer-utility nocontent" data-nosnippet>
+  
+  
+  <nav class="devsite-footer-sites" aria-label="Other Google Developers websites">
+    <a href="https://developers.google.com/"
+       class="devsite-footer-sites-logo-link gc-analytics-event"
+       data-category="Site-Wide Custom Events"
+       data-label="Footer Google Developers Link">
+      <picture>
+        
+        <img class="devsite-footer-sites-logo"
+             src="https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/lockup-google-for-developers.svg"
+             loading="lazy"
+             alt="Google Developers">
+      </picture>
+    </a>
+    <ul class="devsite-footer-sites-list">
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//developer.android.com"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Android Link"
+         
+         >
+          Android
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//developer.chrome.com/home"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Chrome Link"
+         
+         >
+          Chrome
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//firebase.google.com"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Firebase Link"
+         
+         >
+          Firebase
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//cloud.google.com"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Google Cloud Platform Link"
+         
+         >
+          Google Cloud Platform
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="//ai.google.dev/"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer Google AI Link"
+         
+         >
+          Google AI
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="/products"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Footer All products Link"
+         
+         >
+          All products
+        </a>
+      </li>
+      
+    </ul>
+  </nav>
+  
+
+  
+  <nav class="devsite-footer-utility-links" aria-label="Utility links">
+    
+    <ul class="devsite-footer-utility-list">
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="/terms/site-terms"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Terms link"
+         >
+          Terms
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//policies.google.com/privacy"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Privacy link"
+         >
+          Privacy
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 glue-cookie-notification-bar-control">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="#"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Manage cookies link"
+         
+           aria-hidden="true"
+         >
+          Manage cookies
+        </a>
+        
+      </li>
+      
+    </ul>
+    
+    
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es"
+        >Español</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="id"
+        >Indonesia</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="it"
+        >Italiano</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pl"
+        >Polski</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="vi"
+        >Tiếng Việt</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="tr"
+        >Türkçe</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ru"
+        >Русский</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="he"
+        >עברית</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ar"
+        >العربيّة</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fa"
+        >فارسی</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="hi"
+        >हिंदी</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="bn"
+        >বাংলা</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="th"
+        >ภาษาไทย</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_tw"
+        >中文 – 繁體</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+  </nav>
+</div>
+          
+        </devsite-footer-utility>
+        <devsite-panel>
+          
+        </devsite-panel>
+        
+          <devsite-concierge
+  
+  
+    data-info-panel
+  
+  
+    data-ai-panel
+  
+  
+  
+  
+    data-api-explorer-panel
+  >
+</devsite-concierge>
+        
+      </section>
+      </section>
+    <devsite-sitemask></devsite-sitemask>
+    <devsite-snackbar></devsite-snackbar>
+    <devsite-tooltip ></devsite-tooltip>
+    <devsite-heading-link></devsite-heading-link>
+    <devsite-analytics>
+      
+        <script type="application/json" analytics>[{&#34;dimensions&#34;: {&#34;dimension3&#34;: false, &#34;dimension1&#34;: &#34;Signed out&#34;, &#34;dimension5&#34;: &#34;en&#34;, &#34;dimension4&#34;: &#34;Sign in with Google&#34;, &#34;dimension11&#34;: false, &#34;dimension6&#34;: &#34;en&#34;}, &#34;gaid&#34;: &#34;UA-24532603-1&#34;, &#34;metrics&#34;: {&#34;ratings_value&#34;: &#34;metric1&#34;, &#34;ratings_count&#34;: &#34;metric2&#34;}, &#34;purpose&#34;: 1}]</script>
+<script type="application/json" tag-management>{&#34;at&#34;: &#34;True&#34;, &#34;ga4&#34;: [{&#34;id&#34;: &#34;G-272J68FCRF&#34;, &#34;purpose&#34;: 1}], &#34;ga4p&#34;: [{&#34;id&#34;: &#34;G-272J68FCRF&#34;, &#34;purpose&#34;: 1}], &#34;gtm&#34;: [{&#34;id&#34;: &#34;GTM-T98GCPGN&#34;, &#34;purpose&#34;: 1}], &#34;parameters&#34;: {&#34;internalUser&#34;: &#34;False&#34;, &#34;language&#34;: {&#34;machineTranslated&#34;: &#34;False&#34;, &#34;requested&#34;: &#34;en&#34;, &#34;served&#34;: &#34;en&#34;}, &#34;pageType&#34;: &#34;article&#34;, &#34;projectName&#34;: &#34;Sign in with Google&#34;, &#34;signedIn&#34;: &#34;False&#34;, &#34;tenant&#34;: &#34;developers&#34;, &#34;recommendations&#34;: {&#34;sourcePage&#34;: &#34;&#34;, &#34;sourceType&#34;: 0, &#34;sourceRank&#34;: 0, &#34;sourceIdenticalDescriptions&#34;: 0, &#34;sourceTitleWords&#34;: 0, &#34;sourceDescriptionWords&#34;: 0, &#34;experiment&#34;: &#34;&#34;}, &#34;experiment&#34;: {&#34;ids&#34;: &#34;&#34;}}}</script>
+      
+    </devsite-analytics>
+    
+      <devsite-badger></devsite-badger>
+    
+    
+    
+    
+    
+<script nonce="4oHDxViDMGD3fTyJOGFvO3MxCoSvAf">
+  
+  (function(d,e,v,s,i,t,E){d['GoogleDevelopersObject']=i;
+    t=e.createElement(v);t.async=1;t.src=s;E=e.getElementsByTagName(v)[0];
+    E.parentNode.insertBefore(t,E);})(window, document, 'script',
+    'https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/js/app_loader.js', '[1,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217","https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers","https://developers-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/developers/manifest.json","https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/favicon-new.png","https://fonts.googleapis.com/css?family=Google+Sans:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"AIzaSyAP-jjEJBzmIyKR4F-3XITp8yM9T1gEEI8","AIzaSyB6xiKGDR5O3Ak2okS4rLkauxGUG7XP0hg","developers.google.com","AIzaSyAQk0fBONSGUqCNznf6Krs82Ap1-NV6J4o","AIzaSyCCxcqdrZ_7QMeLCRY20bh_SXdAYqy70KY",null,null,null,["Concierge__enable_concierge_restricted","MiscFeatureFlags__enable_markdown_accept_header","Concierge__enable_devsite_llm_tools","Experiments__reqs_query_experiments","MiscFeatureFlags__fix_lower_breadcrumbs","Profiles__enable_release_notes_notifications","Profiles__enable_profile_collections","Profiles__enable_public_developer_profiles","DevPro__enable_vertex_credit_card","DevPro__enable_google_payments","MiscFeatureFlags__enable_explain_this_code","Cloud__enable_cloudx_experiment_ids","MiscFeatureFlags__enable_variable_operator_index_yaml","Profiles__enable_completecodelab_endpoint","CloudShell__cloud_code_overflow_menu","SignIn__enable_l1_signup_flow","Analytics__enable_devpro_interaction_logging","Profiles__enable_join_program_group_endpoint","Profiles__enable_recognition_badges","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","MiscFeatureFlags__enable_firebase_utm","BookNav__enable_tenant_cache_key","Cloud__enable_cloud_shell","MiscFeatureFlags__enable_appearance_cookies","Profiles__enable_user_type","Cloud__enable_free_trial_server_call","DevPro__enable_enterprise","Profiles__enable_completequiz_endpoint","TpcFeatures__enable_unmirrored_page_left_nav","Search__enable_dynamic_content_confidential_banner","DevPro__remove_eu_tax_intake_form","Search__enable_page_map","Significatio__enable_by_tenant","Concierge__enable_concierge","MiscFeatureFlags__gdp_dashboard_reskin_enabled","Profiles__enable_awarding_url","Search__enable_ai_search_summaries_restricted","Cloud__fast_free_trial","DevPro__enable_google_payments_buyflow","Concierge__enable_actions_menu","DevPro__enable_devpro_offers","Concierge__enable_key_takeaways","Home__enable_chatbot","Profiles__enable_stripe_subscription_management","Profiles__enable_purchase_prompts","AIStudioInteractionsToggle__interactions_are_default","Profiles__enable_complete_playlist_endpoint","MiscFeatureFlags__developers_footer_image","DevPro__enable_google_one_card","TpcFeatures__proxy_prod_host","Profiles__enable_developer_profiles_callout","Search__enable_ai_search_summaries","MiscFeatureFlags__enable_view_transitions","MiscFeatureFlags__enable_project_variables","MiscFeatureFlags__developers_footer_dark_image","Profiles__enable_developer_profile_pages_as_content","DevPro__enable_firebase_workspaces_card","MiscFeatureFlags__remove_cross_domain_tracking_params","Cloud__enable_cloud_dlp_service","CloudShell__cloud_shell_button","MiscFeatureFlags__enable_md_servepath_rendering","Profiles__enable_targeted_hero","DevPro__enable_g1_ineligible_redirect","ProgramGroups__enable_auto_enroll","MiscFeatureFlags__enable_explicit_template_dependencies","Profiles__enable_page_saving","DevPro__enable_cloud_innovators_plus","Profiles__enable_developer_profile_benefits_ui_redesign","Cloud__enable_legacy_calculator_redirect","MiscFeatureFlags__enable_variable_operator","EngEduTelemetry__enable_engedu_telemetry","Cloud__cache_serialized_dynamic_content","DevPro__enable_code_assist","Cloud__enable_cloud_shell_fte_user_flow","Search__enable_ai_eligibility_checks","Search__enable_suggestions_from_borg","Analytics__enable_clearcut_logging","Concierge__enable_key_takeaways_new_ui","DevPro__enable_developer_subscriptions","DevPro__enable_credits_banner","DevPro__enable_free_benefits","Profiles__enable_auto_apply_credits","DevPro__enable_nvidia_credits_card","MiscFeatureFlags__enable_framebox_badge_methods","Profiles__require_profile_eligibility_for_signin","Concierge__enable_pushui","DevPro__enable_g1_integration","Profiles__enable_dashboard_curated_recommendations","Profiles__enable_playlist_community_acl","DevPro__enable_embed_profile_creation","Profiles__enable_callout_notifications","DevPro__enable_devsite_captcha","Concierge__enable_remove_info_panel_tags","Search__enable_ai_search_summaries_for_all"],null,null,"AIzaSyBLEMok-5suZ67qRPzx0qUtbnLmyT_kCVE","https://developerscontentserving-pa.clients6.google.com","AIzaSyCM4QpTRSqP5qI4Dvjt4OAScIN8sOUlO-k","https://developerscontentsearch-pa.clients6.google.com",1,4,null,"https://developerprofiles-pa.clients6.google.com",[1,"developers","Google for Developers","developers.google.com",null,"developers-dot-devsite-v2-prod.appspot.com",null,null,[1,1,[1],null,null,null,null,null,null,null,null,[1],null,null,null,null,null,null,[1],[1,null,null,[1,20],"/recommendations/information"],null,null,null,[1,1,1],[1,1,null,1,1,null,null,["/meridian"]],[1,null,null,null,null,null,null,["/admob","/ad-manager/mobile-ads-sdk","/ml-kit"]],null,[null,["/meridian","/youtube/devices/"]],1,null,[1]],null,[null,null,null,null,null,null,"/images/lockup-new.svg","/images/touchicon-180-new.png",null,null,null,null,1,null,null,null,null,null,null,null,null,1,null,null,null,"/images/lockup-dark-theme-new.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[6,1,14,15,20,22,23,29,32,36],null,[[null,null,null,[3,7,10,2,39,17,4,32,24,11,12,13,34,15,25],null,null,[1,[["docType","Choose a content type",[["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"],["Guide",null,null,null,null,null,null,null,null,"Guide"],["Sample",null,null,null,null,null,null,null,null,"Sample"]]],["product","Choose a product",[["Android",null,null,null,null,null,null,null,null,"Android"],["ARCore",null,null,null,null,null,null,null,null,"ARCore"],["ChromeOS",null,null,null,null,null,null,null,null,"ChromeOS"],["Firebase",null,null,null,null,null,null,null,null,"Firebase"],["Flutter",null,null,null,null,null,null,null,null,"Flutter"],["Assistant",null,null,null,null,null,null,null,null,"Google Assistant"],["GoogleCloud",null,null,null,null,null,null,null,null,"Google Cloud"],["GoogleMapsPlatform",null,null,null,null,null,null,null,null,"Google Maps Platform"],["GooglePay",null,null,null,null,null,null,null,null,"Google Pay & Google Wallet"],["GooglePlay",null,null,null,null,null,null,null,null,"Google Play"],["Tensorflow",null,null,null,null,null,null,null,null,"TensorFlow"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"AI and Machine Learning"],["Data",null,null,null,null,null,null,null,null,"Data"],["Enterprise",null,null,null,null,null,null,null,null,"Enterprise"],["Gaming",null,null,null,null,null,null,null,null,"Gaming"],["Mobile",null,null,null,null,null,null,null,null,"Mobile"],["Web",null,null,null,null,null,null,null,null,"Web"]]]]]],[1,1],null,1],[[["UA-24532603-1"],["UA-22084204-5"],null,null,["UA-24532603-5"],["GTM-T98GCPGN"],null,[["G-272J68FCRF"],null,null,[["G-272J68FCRF",2]]],[["UA-24532603-1",2]],null,[["UA-24532603-5",2]],[["GTM-T98GCPGN",2]],1],[[13,10],[11,8],[3,2],[14,11],[5,4],[12,9],[4,3],[16,13],[1,1],[15,12],[6,5]],[[1,1],[2,2]]],null,4,null,null,null,null,null,null,null,null,null,null,null,null,null,"developers.devsite.google",null,null,null,null,null,[]],null,"pk_live_5170syrHvgGVmSx9sBrnWtA5luvk9BwnVcvIi7HizpwauFG96WedXsuXh790rtij9AmGllqPtMLfhe2RSwD6Pn38V00uBCydV4m",1,1,"https://developerscontentinsights-pa.clients6.google.com","AIzaSyCg-ZUslalsEbXMfIo9ZP8qufZgo3LSBDU","AIzaSyDxT0vkxnY_KeINtA4LSePJO-4MAZPMRsE","https://developers.clients6.google.com",["https://codeassist.google.com","https://code-assist-free-tier.corp.google.com","https://pay.google.com","https://pay-merchant-console-autopush-qual.corp.google.com","https://pay-merchant-console-dev.corp.google.com","https://pay-merchant-console-preprod-qual.corp.google.com"],null,"AIzaSyBQom12tzI-rybN7Sf-KfeL4nwm-Rf7PmI\n",null,null,"https://developers.googleapis.com"]')
+  
+</script>
+
+    <devsite-a11y-announce></devsite-a11y-announce>
+  </body>
+</html>
