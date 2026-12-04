@@ -1,0 +1,5 @@
+seed dust        basin  5034 | kitchen: basin holds 80.7% of the context's neighbours, kept ~357, food 50.0%..72.9% | road   : basin holds 72.3% of the context's neighbours, kept ~401, food  2.8%.. 9.1%
+seed idea        basin  3400 | kitchen: basin holds 33.6% of the context's neighbours, kept ~156, food 28.1%..75.9% | road   : basin holds 42.1% of the context's neighbours, kept ~232, food  2.7%..11.0%
+seed government  basin  4831 | kitchen: basin holds 11.8% of the context's neighbours, kept ~ 57, food  5.0%..34.8% | road   : basin holds 42.5% of the context's neighbours, kept ~234, food  2.9%.. 8.2%
+seed dog         basin  5006 | kitchen: basin holds 57.2% of the context's neighbours, kept ~261, food 42.3%..66.5% | road   : basin holds 61.6% of the context's neighbours, kept ~340, food  3.0%.. 8.2%
+seed powder      basin  2133 | kitchen: basin holds 69.9% of the context's neighbours, kept ~308, food 71.1%..80.2% | road   : basin holds 33.1% of the context's neighbours, kept ~182, food  4.6%..12.5%

@@ -1,0 +1,18 @@
+ring 1:    200 words, food share 10.0%
+ring 2:   4834 words, food share 11.6%
+ring 3:  27829 words, food share 1.9%
+rings 1+2 (the basin tested): 5034 words, food share 11.6%; 'cheese' in ring 2
+kitchen box pasta dinner           kept  366  food  50.0%  cheese kept  powder -     first: dish, food, salad, soup, chicken, steak, pizza, bread, dessert, sandwich
+kitchen oven recipe sauce          kept  353  food  55.8%  cheese kept  powder kept  first: soup, marinade, dish, mixture, cake, juice, bread, chicken, pie, potato
+kitchen spoon bowl flour           kept  319  food  69.9%  cheese kept  powder kept  first: sugar, butter, salt, olive oil, milk, vinegar, egg yolk, mixture, egg, cheese
+kitchen pan butter milk            kept  384  food  72.1%  cheese kept  powder kept  first: olive oil, sugar, flour, cheese, salt, egg, sauce, cream, onion, bread
+kitchen spice dish meal            kept  365  food  72.9%  cheese kept  powder kept  first: food, salad, soup, sauce, bread, vegetable, chicken, meat, wine, pasta
+road    road wind truck            kept  394  food   2.8%  cheese -     powder -     first: boat, traffic, water, tree, car, highway, vehicle, bus, train, street
+road    desert storm car           kept  432  food   2.8%  cheese -     powder -     first: water, weather, area, snow, land, sea, village, tree, field, traffic
+road    construction street air    kept  361  food   3.3%  cheese -     powder -     first: building, area, traffic, road, neighborhood, water, highway, Sky, environment, floor
+road    field tractor soil         kept  375  food   9.1%  cheese -     powder -     first: tree, area, land, ground, water, farmland, forest, grass, car, ICE
+road    mine rock lung             kept  444  food   7.0%  cheese -     powder -     first: tank, bone, skin, debris, bomb, Grenade, skull, tree, metal, Shell
+
+random triples (199, drawn from all words within 3 rings): food share median 2.1%, middle 90% = 0.0% .. 62.5%
+every kitchen above every road: True (lowest kitchen 50.0%, highest road 9.1%)
+kitchen contexts above the random 95th percentile: 3 of 5;  road contexts below the random 5th percentile: 0 of 5
