@@ -1,0 +1,369 @@
+== simA.lsp: 0
+== simN.lsp: 200
+0.184	smoke
+0.180	soot
+0.155	dirt
+0.149	debris
+0.147	particle
+0.146	fume
+0.141	ash
+0.137	mud
+0.137	sand
+0.132	smog
+0.131	pollutant
+0.120	carbon dioxide
+0.120	silt
+0.117	vapor
+0.117	carbon monoxide
+0.117	cloud
+0.114	pollen
+0.114	sulfur dioxide
+0.112	gas
+0.112	moisture
+0.111	nitrogen oxide
+0.109	pollution
+0.108	ozone
+0.108	dioxide
+0.107	snow
+0.105	waste
+0.104	water vapor
+0.103	grime
+0.102	emission
+0.100	particulates
+0.099	fog
+0.099	powder
+0.098	Haze
+0.098	chemical
+0.097	sediment
+0.096	acid rain
+0.095	lint
+0.094	water
+0.093	metal
+0.092	asbestos
+0.091	gravel
+0.091	soil
+0.091	Garbage
+0.090	allergen
+0.089	exhaust
+0.088	contaminant
+0.088	paint
+0.087	blood
+0.086	pesticide
+0.086	mist
+0.086	steam
+0.085	residue
+0.085	Sewage
+0.084	nitrogen
+0.084	air pollution
+0.083	noise
+0.083	ICE
+0.082	sulfur
+0.082	humidity
+0.081	radiation
+0.080	bacteria
+0.080	contamination
+0.080	toxin
+0.079	grease
+0.079	salt
+0.077	spore
+0.077	lava
+0.076	Liquid
+0.076	heat
+0.075	substance
+0.075	rubble
+0.075	air
+0.075	oxygen
+0.075	wind
+0.075	dioxin
+0.074	nitrous oxide
+0.074	radioactivity
+0.074	droplet
+0.074	weed
+0.074	methane
+0.073	Coal
+0.073	hydrocarbon
+0.073	trash
+0.072	material
+0.072	mite
+0.072	arsenic
+0.072	sludge
+0.072	wastewater
+0.072	oil
+0.071	fiber
+0.071	rock
+0.071	odor
+0.071	Concrete
+0.071	mildew
+0.070	PCBs
+0.070	insulation
+0.070	uranium
+0.069	insect
+0.069	fluid
+0.069	plutonium
+0.069	muck
+0.069	plastic
+0.069	brick
+0.068	ore
+0.068	mold
+0.068	rubbish
+0.067	vegetation
+0.067	flour
+0.066	sweat
+0.066	sunlight
+0.066	rust
+0.066	fuel
+0.066	foam
+0.066	hair
+0.066	sawdust
+0.066	cyanide
+0.066	mercury
+0.065	leaf
+0.065	stone
+0.065	grass
+0.065	poison
+0.064	cement
+0.064	stain
+0.064	rain
+0.064	bug
+0.064	groundwater
+0.064	light
+0.064	vibration
+0.064	dust storm
+0.064	layer
+0.063	glass
+0.062	compost
+0.062	storm
+0.062	tar
+0.062	smell
+0.062	acid
+0.062	sugar
+0.061	flame
+0.061	litter
+0.060	object
+0.060	ground water
+0.060	Shell
+0.060	tile
+0.060	clay
+0.060	virus
+0.060	hot air
+0.060	fragment
+0.060	grain
+0.059	food
+0.059	rubber
+0.059	carbon
+0.059	manure
+0.059	aerosol
+0.059	spill
+0.058	skin
+0.058	wax
+0.058	rainfall
+0.058	germ
+0.058	clutter
+0.058	shrapnel
+0.058	mineral
+0.057	plume
+0.057	urine
+0.057	gunpowder
+0.057	plaster
+0.057	fat
+0.057	pigment
+0.057	temperature
+0.056	asphalt
+0.056	mulch
+0.056	cold
+0.056	wood
+0.056	algae
+0.056	shard
+0.056	mosquito
+0.055	nutrient
+0.055	explosive
+0.055	egg
+0.055	cloth
+0.055	resin
+0.055	fertilizer
+0.055	toxic waste
+0.055	droppings
+0.054	crumb
+0.054	mixture
+0.054	precipitation
+0.054	congestion
+0.054	meteorite
+0.054	tree
+0.054	alcohol
+0.053	bubble
+0.053	earth
+0.053	chocolate
+0.053	tear gas
+0.053	milk
+0.053	oxide
+0.053	meat
+0.053	protein
+0.053	wave
+0.053	spray
+== simV.lsp: 166
+0.136	sprinkle
+0.125	coat
+0.092	brush
+0.079	spray
+0.079	drizzle
+0.079	wipe
+0.078	rub
+0.076	wash
+0.076	bake
+0.073	moisten
+0.073	baste
+0.071	scrape
+0.070	Invert
+0.069	clean
+0.069	rinse
+0.069	Toss
+0.069	dry
+0.065	grease
+0.063	wet
+0.063	glaze
+0.063	Cook
+0.063	wrap
+0.061	kiss
+0.060	shake
+0.060	scrub
+0.060	FRY
+0.059	chop
+0.058	scatter
+0.058	remove
+0.058	paint
+0.058	marinate
+0.057	prick
+0.057	swirl
+0.057	Polish
+0.056	Spoon
+0.056	blend
+0.056	eat
+0.056	melt
+0.056	grill
+0.055	pat
+0.054	disinfect
+0.054	whip
+0.054	mop
+0.054	shave
+0.054	Garnish
+0.053	broil
+0.053	boil
+0.053	saute
+0.053	grab
+0.053	pour
+0.053	whisk
+0.052	fold
+0.052	go over
+0.052	skim
+0.052	douse
+0.051	soak
+0.051	roast
+0.051	shovel
+0.051	overcook
+0.051	speckle
+0.051	pinch
+0.050	warm
+0.050	shrug
+0.050	dredge
+0.050	grind
+0.050	refrigerate
+0.050	thicken
+0.050	dot
+0.049	sear
+0.049	decorate
+0.049	scan
+0.049	sift
+0.049	shove
+0.048	taper
+0.048	get rid of
+0.048	steam
+0.048	inspect
+0.048	dump
+0.048	burn
+0.048	drain
+0.048	discard
+0.048	caramelize
+0.048	Hug
+0.048	rearrange
+0.047	tilt
+0.047	fertilize
+0.047	dip
+0.047	repaint
+0.047	get up
+0.046	spin
+0.046	stir
+0.046	trim
+0.046	freeze
+0.046	paste
+0.046	cling to
+0.046	linger over
+0.046	reheat
+0.046	sparkle
+0.045	flatten
+0.045	hang
+0.045	defrost
+0.045	put on
+0.045	Peel
+0.045	haul
+0.045	loosen
+0.044	chop off
+0.044	preheat
+0.044	thaw
+0.044	spit
+0.044	mash
+0.044	scour
+0.044	get on
+0.043	scrap
+0.043	go somewhere
+0.043	rip
+0.043	cut out
+0.043	rot
+0.043	rake
+0.043	replant
+0.043	tuck
+0.043	retrieve
+0.043	take care of
+0.043	dig
+0.043	stack
+0.043	examine
+0.043	Pierce
+0.042	drape
+0.042	get into
+0.042	shear
+0.042	jog
+0.042	chill
+0.042	step on
+0.042	char
+0.042	wipe away
+0.042	clean out
+0.042	flip
+0.042	whack
+0.042	glisten
+0.042	scoop
+0.042	dig out
+0.042	comb
+0.042	shoo
+0.042	scratch
+0.041	fly over
+0.041	contaminate
+0.041	go through
+0.041	carve
+0.041	turn to
+0.041	resemble
+0.041	bathe
+0.041	chew
+0.041	glue
+0.041	dip into
+0.041	pelt
+0.041	shred
+0.041	delude
+0.041	roll up
+0.041	clear out
+0.041	go back to
+0.040	chisel
+0.040	Purify
+0.040	break into
+0.040	turn away
+0.040	pry
+0.040	evaporate
+0.040	refine

@@ -1,0 +1,14 @@
+== simN.lsp: 44450 head words in the file
+  ring  1:    200 new   total    200     0.4% of the file
+  ring  2:   4834 new   total   5034    11.3% of the file
+  ring  3:  27829 new   total  32863    73.9% of the file
+  ring  4:  11080 new   total  43943    98.9% of the file
+  ring  5:     47 new   total  43990    99.0% of the file
+  first ring: flour 1, sugar 1, sawdust 1, chocolate 1, Garlic 2, cake 2, sprinkle 4
+== simV.lsp: 6193 head words in the file
+  ring  1:    166 new   total    166     2.7% of the file
+  ring  2:   3805 new   total   3971    64.1% of the file
+  ring  3:   1740 new   total   5711    92.2% of the file
+  ring  4:     30 new   total   5741    92.7% of the file
+  ring  5:      1 new   total   5742    92.7% of the file
+  first ring: sprinkle 1
