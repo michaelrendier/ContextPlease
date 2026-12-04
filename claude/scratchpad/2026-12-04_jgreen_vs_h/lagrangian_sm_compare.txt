@@ -1,0 +1,16 @@
+== bias_conventions {'mu2=+1 (as coded)': 1.4142135623730951, 'mu2=-1 (docstring convention, as coded)': None, 'reading': "hat for mu^2 > 0; the docstring's mu^2 < 0 gives a bowl, no brim"}
+== comparison_table [{'name': 'L_SM', 'role': 'the measured theory of the fundamental interactions', 'form': 'L_gauge + L_fermion + L_Higgs + L_Yukawa', 'gauge_group': 'SU(3)×SU(2)×U(1), non-Abelian structure constants', 'free_parameters': 19, 'status': 'ESTABLISHED (form from symmetry + content + renormalisability; numbers measured)'}, {'name': 'L_NN / L_vap (VAPMIP, SMNNIP)', 'role': 'information propagation; claimed term-for-term isomorphic to L_SM', 'form': '(2/π)∮[L_kin + L_mat + (1/φ)L_bias + L_coup] r dr dθ', 'gauge_group': 'ℝ,ℂ,ℍ,𝕆 strata; Abelian single layer as coded', 'free_parameters': 4, 'status': 'THEORETICAL', 'measured': {'degree_of_gauge_kinetic': {'SM': {'A': 4.0}, 'NN': {'A': 2.0}}, 'degree_o
+== lio_integrand {'sigma': array([0. , 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1. ]), 'product': array([0.36787944, 0.36787944, 0.36787944, 0.36787944, 0.36787944,
+       0.36787944, 0.36787944, 0.36787944, 0.36787944, 0.36787944,
+       0.36787944]), 'constant': True, 'value': 0.36787944117144233, 'min_J': array([0.36787944, 0.40656966, 0.44932896, 0.4965853 , 0.54881164,
+       0.60653066, 0.54881164, 0.4965853 , 0.44932896, 0.40656966,
+       0.36787944]), 'min_peaks_at': 0.5}
+== lnn_terms {'kinetic': -0.00023750000000000003, 'matter': 0.00010512500000000002, 'bias': 0.2584875, 'coupling': -0.01915905365124674}
+== measured_exponents {'gauge kinetic': {'SM': {'A': 4.0}, 'NN': {'A': 2.0}}, 'matter (fermion-gauge)': {'SM': {'psi': 2.0, 'A': 1.0}, 'NN': {'psi': 2.0, 'A': 2.0}}, 'bias / Higgs potential': {'SM': {'identical_to_NN_as_coded_for_mu2_positive': True, 'max_difference': 5.551115123125783e-17}, 'NN': {'same_numbers': True}}, 'coupling (Yukawa)': {'SM': {'psi': 2.0, 'h': 1.0}, 'NN': {'psi': 1.0, 'beta': 1.0}}}
+== one_over_phi_on_bias {'integrand': 0.23919607134875323, 'integrand_with_1_over_phi_on_bias': 0.14046263201574172, 'applied': False, 'bias_term': 0.2584875}
+== parameters_NN {'names': ['g_coup', 'hbar_nn', 'mu_sq', 'lam', 'vev (declared; not used by polar_lagrangian)', 'layer', 'total_layers', 'algebra', 'phi (constant 1/phi in L_coup)'], 'count_free_numbers': 4, 'note': 'four numbers enter polar_lagrangian: g, hbar_NN, mu^2, lambda (plus the integer layer and the algebra stratum).'}
+== seagull_correspondence {'ratio_min': np.float64(2.6666666666666656), 'ratio_max': np.float64(2.6666666666666683), 'expected': 2.6666666666666665, 'n_components': 3}
+== sm_fermion_gauge ERR TypeError sm_fermion_gauge() missing 3 required positional arguments: 'psi', 'A', and 'g'
+== sm_gauge_static ERR TypeError sm_gauge_static() missing 2 required positional arguments: 'A' and 'g'
+== sm_higgs_potential_term ERR TypeError sm_higgs_potential_term() missing 3 required positional arguments: 'rho', 'mu2', and 'lam'
+== sm_yukawa ERR TypeError sm_yukawa() missing 4 required positional arguments: 'psi_L', 'psi_R', 'h', and 'y'

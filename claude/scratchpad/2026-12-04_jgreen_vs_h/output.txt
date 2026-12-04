@@ -1,0 +1,20 @@
+A. operator form, 200 random draws, primes 2,3,5, sigma=1/2
+  Re<H,J_green> max 2.2e-16   |H|^2+|J_green|^2 = 4|X|^2 max error 3.3e-15   X = (H+J_green)/2 error 7.1e-17   i*J_green self-adjoint error 0.0e+00
+  full complex inner product |<H,J_green>|/(|H||J_green|): median 0.039  max 0.275   (imaginary part up to 0.55)
+
+B. the engine's own sigma_rb_evaluate (x=1.3, p=0.7)
+  sigma=0.25 sum=+17.616782  difference=-0.146275  difference/sum=-0.008303181675
+  sigma=0.5  sum=+9.157166  difference=-0.076034  difference/sum=-0.008303181675
+  sigma=1.0  sum=+3.198576  difference=-0.026558  difference/sum=-0.008303181675
+  sigma=2.0  sum=+0.825313  difference=-0.006853  difference/sum=-0.008303181675
+  spread of difference/sum across sigma: 3.4e-16  -> sigma cancels: red and blue energies do not depend on the prime
+
+C. perturb the operator (double E_red, flip E_blue); which facet outputs change?
+  (the perturbation did reach the operator: total_red now +14.0708)
+  facet_fermat                 unchanged   confidence label: ESTABLISHED
+  facet_general_relativity     unchanged   confidence label: ESTABLISHED
+  facet_navier_stokes          unchanged   confidence label: THEORETICAL
+  facet_noether_current        CHANGED   confidence label: ESTABLISHED
+  facet_quantum_mechanics      unchanged   confidence label: ESTABLISHED
+  facet_riemann_zeta           unchanged   confidence label: THEORETICAL
+  facet_yang_mills             unchanged   confidence label: THEORETICAL

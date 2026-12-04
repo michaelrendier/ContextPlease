@@ -164,3 +164,6 @@ See decentralized_torrenting/SOURCES.md: 7 articles, BitTorrent BEPs, Transmissi
 
 ## google_identity (2026-12-02)
 Google OpenID discovery document, native-app and OpenID Connect pages (developers.google.com). Cited by PTorrent google_login.py.
+
+## youtube_O7_YUh7aiOk (2026-12-04)
+Astrum (Alex McColgan), "This Quantum Theory Sounded Impossible. We Just Proved It." https://www.youtube.com/watch?v=O7_YUh7aiOk — automatic captions, youtube_O7_YUh7aiOk/transcript.txt. Magnetar 1E 1547.0-5408, vacuum birefringence. The underlying paper has not been read.
