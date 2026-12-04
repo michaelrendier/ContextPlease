@@ -167,3 +167,5 @@ Google OpenID discovery document, native-app and OpenID Connect pages (developer
 
 ## youtube_O7_YUh7aiOk (2026-12-04)
 Astrum (Alex McColgan), "This Quantum Theory Sounded Impossible. We Just Proved It." https://www.youtube.com/watch?v=O7_YUh7aiOk — automatic captions, youtube_O7_YUh7aiOk/transcript.txt. Magnetar 1E 1547.0-5408, vacuum birefringence. The underlying paper has not been read.
+
+Papers behind the video (read 2026-12-04): Stewart, Dinh Thi, Younes, Lower, Baring, Negro et al., "Vacuum birefringence and the polarized X-ray emission from a radio magnetar", arXiv:2509.19446v5 (Nature version doi 10.1038/s41586-026-10859-z is paywalled and was not read); Taverna, Turolla, Marra et al., "The long quest for vacuum birefringence in magnetars: 1E 1547.0-5408 and the elusive smoking gun", arXiv:2601.15452v3. PDFs kept locally in youtube_O7_YUh7aiOk/ (not committed).
