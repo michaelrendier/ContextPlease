@@ -1,0 +1,11 @@
+dust     200 neighbours; first 20: smoke 0.184, soot 0.180, dirt 0.155, debris 0.149, particle 0.147, fume 0.146, ash 0.141, mud 0.137, sand 0.137, smog 0.132, pollutant 0.131, carbon dioxide 0.120, silt 0.120, vapor 0.117, carbon monoxide 0.117, cloud 0.117, pollen 0.114, sulfur dioxide 0.114, gas 0.112, moisture 0.112
+powder   200 neighbours; first 20: chili powder 0.206, salt 0.202, paprika 0.194, cayenne pepper 0.191, lemon juice 0.187, flour 0.182, sugar 0.175, mustard 0.173, cornstarch 0.169, paste 0.166, vinegar 0.164, pepper 0.163, brown sugar 0.162, oregano 0.162, cumin 0.162, cayenne 0.161, pepper sauce 0.160, baking powder 0.159, flake 0.159, nutmeg 0.157
+cheese   254 neighbours; first 20: onion 0.270, tomato 0.253, butter 0.239, goat cheese 0.233, Garlic 0.225, bread 0.223, Parmesan 0.219, potato 0.219, mushroom 0.219, sour cream 0.217, mozzarella 0.216, sausage 0.215, parsley 0.205, ham 0.205, olive oil 0.204, milk 0.203, meat 0.203, pepper 0.203, sugar 0.202, sauce 0.200
+ketchup  200 neighbours; first 20: mustard 0.235, soy sauce 0.233, chili sauce 0.227, mayonnaise 0.225, lime juice 0.204, lemon juice 0.193, vinegar 0.192, Worcestershire sauce 0.189, brown sugar 0.183, coconut milk 0.182, buttermilk 0.177, sour cream 0.174, hoisin sauce 0.173, orange juice 0.172, chicken stock 0.168, tomato paste 0.167, peanut butter 0.166, wine vinegar 0.163, cider vinegar 0.161, chutney 0.161
+  dust    -> powder   rank 32 of 200, score 0.099
+  powder  -> dust     rank 106 of 200, score 0.099
+  powder  -> cheese   rank 68 of 200, score 0.115
+  cheese  -> powder   rank 196 of 254, score 0.115
+  dust    -> cheese   not listed
+  dust    -> ketchup  not listed
+  powder  -> ketchup  rank 132 of 200, score 0.087

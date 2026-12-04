@@ -1,0 +1,22 @@
+synsets 117659, with at least one link 109745
+basins among linked synsets: 4637; sizes: largest 3437, median 4; basins of 100+ synsets: 179
+12 largest (attractor, size): person.n.01 3437, change.v.01 2134, biology.n.01 1785, activity.n.01 1611, condition.n.01 1567, medicine.n.01 1468, law.n.01 1337, quality.n.01 1202, asterid_dicot_genus.n.01 1100, chemistry.n.01 1084, device.n.01 1062, fabric.n.01 1051
+  dust.n.01      attractor dust.n.01              basin size      3  lexname noun.substance
+  powder.n.01    attractor cheese.n.01            basin size    125  lexname noun.substance
+  catsup.n.01    attractor dish.n.02              basin size    454  lexname noun.food
+  debris.n.01    attractor mineral.n.01           basin size    550  lexname noun.substance
+  soil.n.02      attractor soil.n.02              basin size     52  lexname noun.substance
+  dirt.n.02      attractor dirtiness.n.01         basin size      9  lexname noun.state
+  smoke.n.01     attractor physical_phenomenon.n.01 basin size    227  lexname noun.phenomenon
+
+can the 19-vector name the neighbourhood?  (leave-one-out accuracy)
+  link-flow basin      19-vector 8.6%   shuffled vectors 3.0%   always-biggest 3.1%
+  lexicographer file   19-vector 35.8%   shuffled vectors 11.8%   always-biggest 12.4%
+
+dust.n.01: 55 synsets within 3 links.  examples: chalk_dust.n.01, fallout.n.01, particulate.n.01, material.n.01, abrasive.n.01, adhesive_material.n.01, aggregate.n.02, ammunition.n.02, animal_material.n.01, atom.n.02, ballast.n.01, bedding_material.n.01, bimetal.n.01, builder.n.01, chemical.n.01, coloring_material.n.01, composite_material.n.01, conductor.n.02
+  in the 19 counts, 5137 synsets tie at or above the cut for 'nearest 55'; they contain 14 of the 55 neighbours (25.5%); precision 0.273%; chance precision 0.047%
+
+trace: the uphill walk (synset(links))
+  powder.n.01(1) > solid.n.01(9) > food.n.02(22) > cheese.n.01(30)
+  catsup.n.01(1) > condiment.n.01(20) > sauce.n.01(52) > dish.n.02(146)
+  debris.n.01(2) > rubbish.n.01(4) > waste.n.01(12) > material.n.01(52) > mineral.n.01(133)

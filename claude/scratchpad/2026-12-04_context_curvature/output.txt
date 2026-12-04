@@ -1,0 +1,37 @@
+WordNet.bin: 117659 synsets; rows with learned counts: 0; distinct 19-vectors: 1276
+  dust     dust.n.01 1020000000000000000 | debris.n.01 1010000000000000000 | dust.n.03 1010000000000000000 | dust.v.01 1000000000010000000 | dust.v.02 1000000000000000000 | dust.v.03 1000000000000000000 | scatter.v.03 1030000000000000000
+  ketchup  catsup.n.01 1000000000000000000
+  powder   powder.n.01 1000000000000000000 | gunpowder.n.01 1000000000000000000 | powder.n.03 2030000000000000000 | powderize.v.02 1000000000000010000 | powder.v.02 1010000000000000000
+  dried    dry.v.01 1040000000001000000 | dry.v.02 1020000000000000000 | dried.s.01 0000000000000001000 | dried.s.02 0000000000000001000
+
+A. 19 counts.  cosine to dust.n.01, and the share of 2000 random nouns that are at least as close
+  dust.n.01        cos=+1.000   random nouns >= this: 6.8%
+  powder.n.01      cos=+0.447   random nouns >= this: 66.3%
+  catsup.n.01      cos=+0.447   random nouns >= this: 66.3%
+
+   context = sum of 19-vectors.  start [ketchup] cos=+0.447 gamma=-0.9049
+   + powder.n.01                        cos=+0.447 change=+0.000 gamma=-0.8184   one random noun changes it at least as much upward: 66.5%
+   + dry.v.01                           cos=+0.976 change=+0.529 gamma=-0.4675   one random noun changes it at least as much upward: 3.5%
+   + dry.v.01, powder.n.01              cos=+0.965 change=+0.518 gamma=-0.4157   one random noun changes it at least as much upward: 3.5%
+   order of the words changes the sum: False
+
+B. relation targets: undirected graph over the same 19 relations
+  random nouns: median 9 steps from dust.n.01; unreachable 0.0%
+  dust     debris.n.01            steps=5   random nouns this close or closer: 1.6%
+  dust     dust.n.03              steps=3   random nouns this close or closer: 0.1%
+  dust     dust.v.01              steps=8   random nouns this close or closer: 29.8%
+  dust     dust.v.02              steps=12   random nouns this close or closer: 98.6%
+  dust     dust.v.03              steps=10   random nouns this close or closer: 83.4%
+  dust     scatter.v.03           steps=14   random nouns this close or closer: 100.0%
+  powder   powder.n.01            steps=6   random nouns this close or closer: 4.9%
+  powder   gunpowder.n.01         steps=5   random nouns this close or closer: 1.6%
+  powder   powder.n.03            steps=7   random nouns this close or closer: 11.3%
+  powder   powderize.v.02         steps=9   random nouns this close or closer: 61.1%
+  powder   powder.v.02            steps=11   random nouns this close or closer: 94.7%
+  ketchup  catsup.n.01            steps=9   random nouns this close or closer: 61.1%
+  dried    dry.v.01               steps=8   random nouns this close or closer: 29.8%
+  dried    dry.v.02               steps=8   random nouns this close or closer: 29.8%
+  dried    dried.s.01             steps=10   random nouns this close or closer: 83.4%
+  dried    dried.s.02             steps=unreachable
+  path dust.n.01 -> powder.n.01 : dust.n.01 > particulate.n.01 > material.n.01 > substance.n.01 > matter.n.03 > solid.n.01 > powder.n.01
+  path dust.n.01 -> catsup.n.01 : dust.n.01 > particulate.n.01 > material.n.01 > rind.n.01 > peel.n.02 > lemon_peel.n.01 > lemon_oil.n.01 > flavorer.n.01 > condiment.n.01 > catsup.n.01

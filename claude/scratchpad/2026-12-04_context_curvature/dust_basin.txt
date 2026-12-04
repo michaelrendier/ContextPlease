@@ -1,0 +1,12 @@
+dust.n.01: fine powdery material such as dry earth or pollen that can be blown about in the air
+  same synset (synonyms): ['dust'] | also_sees/similar: []
+  is 'powder' a synonym of any sense of dust? False
+  verb senses of dust that mention powder: []
+powder.n.01: a solid substance in the form of tiny loose particles; a solid that has been pulverized
+
+can-be-a-powder, three sources: kinds of powder 0; compound names ending in powder/dust 34; noun definitions using powder/powdered/powdery/dust 158
+  kinds: 
+  compounds: Dover's_powder, Goa_powder, Rochelle_powder, Seidlitz_powder, angel_dust, aspirin_powder, baby_powder, baking_powder, bath_powder, bleaching_powder, built-soap_powder, carob_powder, chalk_dust, chili_powder, cocoa_powder, cosmic_dust, curry_powder, diamond_dust, dusting_powder, face_powder, five_spice_powder, gold_dust, headache_powder, hell_dust, insect_powder, interplanetary_dust, milk_powder, radioactive_dust, smokeless_powder, soap_powder, talcum_powder, toilet_powder, tooth_powder, washing_powder
+
+cheese senses reached by any of the three: none | compound with cheese: none
+  cheese entries whose definition mentions grat/dry/powder: [('cheese_sauce.n.01', 'white sauce with grated cheese'), ('grated_cheese.n.01', 'hard or semihard cheese grated')]
