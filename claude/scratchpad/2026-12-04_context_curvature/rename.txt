@@ -1,0 +1,12 @@
+no context (dust's own order): smoke, soot, dirt, debris, particle, fume, ash, mud   | dirt rank 3, sand rank 9, powder rank 32
+road    road                     picks   6: water, tree, air, grass, ICE, soil                             dirt -  sand -  powder -
+road    road wind truck          picks  40: water, tree, air, ICE, soil, gas, rain                         dirt -  sand 23  powder -
+road    desert storm car         picks  33: water, snow, tree, cloud, air, rain, wind                      dirt -  sand 22  powder -
+road    construction street air  picks  60: water, pollution, tree, wind, moisture, cloud, soil            dirt 42  sand 25  powder -
+road    field tractor soil       picks  79: tree, water, grass, ICE, earth, wood, fertilizer               dirt 12  sand 11  powder -
+road    mine rock lung           picks  61: skin, debris, tree, metal, Shell, water, gas                   dirt 15  sand 11  powder -
+kitchen box pasta dinner         picks  21: food, meat, egg, chocolate, milk, flour, crumb                 dirt -  sand -  powder -
+kitchen oven recipe sauce        picks  24: mixture, Liquid, meat, egg, oil, salt, milk                    dirt -  sand -  powder 12
+kitchen spoon bowl flour         picks  25: sugar, salt, milk, mixture, egg, chocolate, meat               dirt -  sand -  powder 11
+kitchen pan butter milk          picks  31: sugar, flour, salt, egg, meat, Liquid, chocolate               dirt -  sand -  powder 13
+kitchen spice dish meal          picks  22: food, meat, milk, egg, chocolate, sugar, flour                 dirt -  sand -  powder 12
