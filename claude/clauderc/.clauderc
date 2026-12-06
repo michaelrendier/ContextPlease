@@ -41,6 +41,17 @@ export CLAUDE_MEMORY="/home/rendier/.claude/projects/-home-rendier-Projects-TheP
 # session start; Claude is to IGNORE it and use this instead, one dated
 # subdirectory per piece of work, each with a README.md.
 export CLAUDE_SCRATCH="/home/rendier/Projects/ThePlace/ContextPlease/claude/scratchpad"
+
+# ── YOGA MACHINE (2026-11-28) — this ~/.clauderc is the YOGA live copy, not the X1 Carbon's. ──────────────────
+# Its mirror lives in ContextPlease/claude/yoga/, NEVER over ContextPlease/claude/.clauderc* (those are X1 Carbon's).
+# Yoga Claude's own working files live in ThePlace/.claude/ and are mirrored into ContextPlease/claude/yoga/.
+export CLAUDE_MACHINE="yoga"
+export CLAUDE_YOGA_DIR="$PROJ/.claude"
+export CLAUDE_SCRATCH="$CLAUDE_YOGA_DIR/scratchpad"          # Yoga's scratchpad; mirrored to ContextPlease/claude/yoga/scratchpad
+# /tmp SHIM: Claude Code's own temp root (task outputs, harness scratchpad) goes to persistent storage, not /tmp.
+# Use this env var ONLY. A /tmp/claude-1000 SYMLINK was tried 2026-11-28 and Claude Code refuses it ("task output
+# swap refused (tasks dir moved or linked)"); it killed a running apt job and disabled the shell for that session.
+export CLAUDE_CODE_TMPDIR="$CLAUDE_YOGA_DIR/tmp"
 scratch() { mkdir -p "$CLAUDE_SCRATCH/$(date +%F)_$1" && cd "$CLAUDE_SCRATCH/$(date +%F)_$1"; }
 
 # ============================================================
@@ -433,3 +444,28 @@ export BIN_MATHS_OLD="$PTORRENT_BINS/dirty/monad_mathematics.bin"   # POISONED, 
 export BIN_PHYSICS_OLD="$PTORRENT_BINS/dirty/monad_physics.bin"   # POISONED, moved to dirty 2026-10-17; new sanitised bin: BIN_PHYSICS_NEW
 # others in $PTORRENT_BINS/clean: monad_english(36.7M) englishwordnet foundations meaning python c war sedenion, phone_* (adb pulls); dirty/: wordnet (POLLUTED, PDF OCR), sedenion burn stages, phone_20260601_*
 # the fetched page TEXT behind these bins was not found on disk (2026-10-17); re-fetch needs the Mozilla UA rule.
+
+# ── ANDROID SDK (Yoga, 2026-11-28) — command-line suite only, no IDE ─────────────────────────────────────────────
+# Installed: platforms 35/34/28, build-tools 35.0.0/34.0.0, NDK 27.2.12479018, CMake 3.22.1/3.18.1, platform-tools,
+# emulator + system-images;android-35;google_apis;x86_64 (KVM: rendier is in group kvm). Versions from PTorrent's gradle files
+# (compileSdk 35, AGP 8.2.2, Gradle 8.2, ndkVersion 27.2.12479018). sdkmanager is deprecated in cmdline-tools 23 in favour of `android sdk`.
+export ANDROID_HOME="$HOME/Android/Sdk"
+export ANDROID_SDK_ROOT="$ANDROID_HOME"
+export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.2.12479018"
+export JAVA_HOME="/usr/lib/jvm/java-17-openjdk-amd64"
+case ":$PATH:" in *":$ANDROID_HOME/platform-tools:"*) ;; *) export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH";; esac
+export PTOLEMY_SEEDER_APKS="$HOME/Android/apks/PtolemySeeder"      # README.md there; current.apk = phone's v9.0 (2026-11-28)
+
+# ── IDENTITY (from the X1's ~/.bashrc, 2026-11-28; public value, also in the repository READMEs) ─────────────────────
+# The variable name is misspelled "ORCHID" ON PURPOSE (the code reads it): never correct it. Only its value is ever front-facing.
+export ORCHID_ID="0009-0007-7239-6760"
+export PTOL_RESEARCHER_ORCID="$ORCHID_ID"
+
+# ── LEAN (Yoga, 2026-11-28): elan installed with --no-modify-path, so ~/.bashrc and ~/.profile are untouched; PATH from here.
+[ -f "$HOME/.elan/env" ] && . "$HOME/.elan/env"
+
+# ── THE RED PAGES (2026-11-28): PTorrent's multi-user dataset list. Repo + its GitHub wiki cloned at $REDPAGES/wiki (ignored by the repo).
+export REDPAGES="$PROJ/RedPages"
+
+# ── ACA pages (2026-11-28): aca_repo_page.py names the model that wrote a generated page from this variable.
+export ACA_MODEL="Claude Opus 5.5, claude-opus-5-5"

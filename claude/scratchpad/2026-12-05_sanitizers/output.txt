@@ -1,0 +1,23 @@
+PASS control
+PASS hyphen
+PASS spaces
+PASS teiheader
+PASS tags
+PASS urls
+PASS citations
+PASS menus
+PASS sentence
+PASS latin_abbr+sentence
+PASS greek_sent
+PASS words4
+PASS numbers
+PASS latex
+PASS mathlines
+PASS py_lines
+PASS c_lines
+
+--- on your own files (first 400,000 characters)
+Julius Caesar corpus: Gaius Julius Caesa chars 400,000 -> tags removed 224,309; non-empty lines 1,243; menus rule drops 9; usage sentences 923
+     samples: ['Mittuntur etiam ad eas civitates legati quae sunt citerioris Hispaniae finitimae Aquitania', 'Quorum adventu magna cum auctoritate et magna [cum] hominum multitudine bellum gerere cona']
+Prime Directive III: Ptolemy's War Corpu chars 400,000 -> tags removed 399,999; non-empty lines 5,574; menus rule drops 3,561; usage sentences 2,560
+     samples: ['Throughout Europe, there were non-Jews who took grave risks to help their Jewish neighbors', 'For example, they found hiding places for Jews, procured false papers that offered protect']

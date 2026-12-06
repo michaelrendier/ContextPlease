@@ -1,0 +1,10 @@
+Standard Model
+  alpha1 meets alpha2 at 1.03e+13 GeV   1/alpha = 42.41
+  alpha1 meets alpha3 at 2.43e+14 GeV   1/alpha = 40.35
+  alpha2 meets alpha3 at 9.71e+16 GeV   1/alpha = 47.02
+  where 1 and 2 meet: 1/alpha = 42.41, 42.41, 36.83  -> strong coupling misses by -5.58
+with supersymmetry (MSSM, from M_Z)
+  alpha1 meets alpha2 at 2.01e+16 GeV   1/alpha = 24.33
+  alpha1 meets alpha3 at 2.12e+16 GeV   1/alpha = 24.27
+  alpha2 meets alpha3 at 2.30e+16 GeV   1/alpha = 24.31
+  where 1 and 2 meet: 1/alpha = 24.33, 24.33, 24.24  -> strong coupling misses by -0.09
