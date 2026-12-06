@@ -1,0 +1,1965 @@
+                                                   Vacuum birefringence and the polarized
+                                                    X-ray emission from a radio magnetar
+
+                                               Rachael E. Stewart 1*† , Hoa Dinh Thi 2*† , George Younes 3,4*,
+                                               Marcus E. Lower 5*, Matthew G. Baring 2*, Michela Negro 6 ,
+arXiv:2509.19446v5 [astro-ph.HE] 17 Aug 2026
+
+
+
+
+                                                  Fernando Camilo 7 , Joel B. Coley 8 , Teruaki Enoto 9 ,
+                                                Alice K. Harding 10 , Wynn C. G. Ho 11 , Chin-Ping Hu 12 ,
+                                                   Philip Kaaret 13 , Paul Scholz 14 , Alex Van Kooten 1 ,
+                                                                  Zorawar Wadiasingh 15,3
+                                               1
+                                                 Department of Physics, George Washington University, 725 21st Street
+                                                          NW, Washington DC, 20052, District of Columbia, USA.
+                                                  2
+                                                    Department of Physics and Astronomy, Rice University, 6100 Main
+                                                                    Street, Houston, 77251, Texas, USA.
+                                                 3
+                                                   Astrophysics Science Division, NASA Goddard Space Flight Center,
+                                                          8800 Greenbelt Road, Greenbelt, 20771, Maryland, USA.
+                                                   4
+                                                     Center for Space Sciences and Technology, University of Maryland
+                                                      Baltimore County, 1000 Hilltop Cir, Baltimore County, 21250,
+                                                                              Maryland, USA.
+                                               5
+                                                 Centre for Astrophysics and Supercomputing, Swinburne University of
+                                                      Technology, PO Box 218, Hawthorn, 3122, Victoria, Australia.
+                                               6
+                                                 Department of Physics and Astronomy, Louisiana State University, 202
+                                                            Nicholson Hall, Baton Rouge, 70803, Louisiana, USA.
+                                                 7
+                                                   South African Radio Astronomy Observatory, Liesbeek House, River
+                                                                   Park, Cape Town, 7700, South Africa.
+                                                        8
+                                                          Department of Physics and Astronomy, Howard University,
+                                                 Washington, DC 20059, USA; CRESST/Mail Code 661, Astroparticle
+                                                  Physics Laboratory, NASA Goddard Space Flight Center, Greenbelt,
+                                                                              MD 20771, USA.
+                                                          9
+                                                            Department of Physics, Kyoto University, Kyoto, Japan.
+                                                 10
+                                                    Theoretical Division, Los Alamos National Laboratory, Los Alamos,
+                                                                         87545, New Mexico, USA.
+                                                     11
+                                                        Department of Physics and Astronomy, Haverford College, 370
+                                                          Lancaster Avenue, Haverford, 19041, Pennsylvania, USA.
+
+
+                                                                                 1
+   12
+     Department of Physics, National Changhua University of Education,
+               No. 1, Jinde Rd., Changhua, 500207, Taiwan.
+   13
+      NASA Marshall Space Flight Center, Huntsville, 35812, AL, USA.
+   14
+      Department of Physics and Astronomy, York University, 4700 Keele
+                 Street, Toronto, MJ3 1P3, ON, Canada.
+    15
+       Department of Astronomy, University of Maryland, College Park,
+                             20742, MD, USA.
+
+
+        *Corresponding author(s). E-mail(s): raestewart@gwu.edu;
+    hoa.dinh@rice.edu; george.a.younes@nasa.gov; mlower@swin.edu.au;
+                             baring@rice.edu;
+             †
+               These authors contributed equally to this work.
+
+
+
+                               Summary paragraph
+Magnetars are isolated neutron stars with exceptionally strong surface fields exceed-
+ing 1014 G [1]. Their bright X-ray emission probes physical regimes in which quantum
+electrodynamic (QED) influences radiation propagation [2–4]. Strong magnetic fields
+induce polarization-dependent refractive indices in the vacuum [5, 6]; such vacuum
+birefringence (VB) remains a long-standing but unconfirmed prediction of QED. Here,
+we report phase- and energy-resolved polarization measurements of the radio-emitting
+magnetar 1E 1547.0−5408 obtained by coordinating X-ray and radio observations
+from the Imaging X-ray Polarimetry Explorer (IXPE), the Neutron Star Interior
+Composition ExploreR (NICER), and the Parkes/Murriyang observatory. We detect
+large polarization degrees (PD) in the thermally-dominant soft X-ray band, reaching
+phase-averaged values of 65% at 2 keV before substantially decreasing between 2–4
+keV. At certain rotational phases, the 2–3 keV PD rises to nearly 80% while remain-
+ing high (≳ 40%) throughout the radio beam crossing. The phase-dependent X-ray
+and radio polarization angles are both consistent with the rotating vector model,
+suggesting that the emission geometries track the star’s large-scale magnetic field.
+Collectively, these characteristics challenge standard surface emission models using
+non-refractive propagation of light to infinity. VB-governed magnetospheric propa-
+gation can naturally explain the X-ray polarization signals. Our results represent
+a significant advance in probing this hallmark prediction of QED, opening a new
+cosmic window into superstrong-field quantum physics, thereby motivating further
+observational and theoretical studies concentrating on this domain.
+
+
+
+
+                                         2
+    Magnetars [1, 7, 8], a class of isolated neutron stars (NS), possess the strongest
+known magnetic fields in the observable universe (Bsurface ∼ 1014−15 G), surpassing
+the typical field strength of young, rotation-powered pulsars by 1–3 orders of mag-
+nitude. The decay of these magnetic fields powers persistent, high-luminosity X-ray
+emission, which typically peaks between 0.5 keV and 10 keV and reaches LX ≳ 1035
+erg s−1 (see e.g. [9] for a review). With magnetic field strengths that far exceed the
+quantum electrodynamic (QED) critical field Bcr = 4.4 × 1013 G, magnetars are widely
+recognized as promising astrophysical laboratories for testing exotic, non-linear QED
+processes in the strong B-field regime [10, 11].
+    One such prediction is vacuum birefringence (VB), wherein intense magnetic fields
+– comparable to those of magnetars – substantially modify the refractive indices of
+photon polarization eigenmodes and render them disparate: different polarizations
+propagate at different speeds [12–14]. This property is a direct consequence of the
+polarization of the quantum vacuum, and its constituent virtual electron-positron
+pairs, by the electromagnetic field [5, 6], and remains an unverified prediction of QED.
+Indirect evidence consistent with the action of VB has been reported both in labora-
+tory contexts [15] and in astrophysical settings [16–18], while direct measurements in
+either of these settings have remained challenging [11, 16, 19–21]. Together, these com-
+plementary approaches provide important progress toward testing this fundamental
+physics prediction and offer promising avenues for further advances.
+    The influence of VB in magnetar magnetospheres is expected to strongly enhance
+the polarization signature of soft X-ray photons emerging from their surfaces. These
+photons are predicted to undergo differential phase shifts depending on their two polar-
+ization modes – ordinary (O mode) and extraordinary (X mode). If k represents a
+photon’s momentum vector, the O mode (∥) has an electric field vector approximately
+in the k - B plane, and the X mode (⊥) has its electric field perpendicular to this
+plane. VB decouples the polarization eigenmodes out to altitudes of ∼ 30 − 300 stellar
+radii [22], leading to a tight correlation of their polarization vectors with the magneto-
+spheric field morphology. The result is that VB enhances the net linear polarization of
+surface emission, potentially producing polarization degrees (PDs) approaching 100%
+under ideal viewing geometries [3, 22, 23]. Inside magnetar atmospheres, the com-
+bined influence of vacuum and plasma birefringence allows photons to convert between
+polarization modes [2, 21]. This mode conversion is most efficient at a QED vacuum
+resonance (VR) energy (typically around a few keV) that depends on the hydro-
+genic plasma density, the local field strength and light propagation direction, and
+acts to depolarize the net PD emerging from the surface. Consequently, one expects
+a rotational-phase-averaged high PD away from the VR energy and significant PD
+reduction near it due to increased mode mixing.
+    1E 1547.0−5408 is a canonical magnetar with a spin period of 2.09 s and a surface
+equatorial magnetic field strength of ≈ 2.2 × 1014 G [24]. It is currently in a persistently
+bright X-ray state, exhibiting a typical magnetar spectrum – a soft thermal-like com-
+ponent prominent in the ≲10 keV band, and a hard X-ray tail dominating at higher
+energies [25, 26]. The broadband 0.5–70 keV spectrum is best fit with either a double
+blackbody (BB) thermal contribution and a non-thermal power-law (PL) model or a
+single BB and double PL model [25, 26]. The pulse shape at all energies is virtually
+
+
+
+                                             3
+sinusoidal, with minimal contribution from higher harmonics. The root-mean-squared
+(RMS) pulsed fraction [27] is notably large compared to the rest of the magnetar
+population – it also exhibits a strong energy-dependence with a value of ∼ 30% at
+2 keV that steadily increases to 42% around 6 keV, before decreasing monotonically
+towards 20% at energies > 10 keV [25, 26]. These spectral and timing characteristics
+likely indicate the presence of a thermal hot spot on the surface dominating the softest
+energies of the spectrum up to ∼ 6 keV, whereafter emission of magnetospheric origin
+overtakes the spectrum’s surface contribution and alters the pulse properties [25, 26].
+    1E 1547.0−5408 is also unique among the magnetar population as a persistent radio
+pulsar [28]. It emits broad radio pulses at the spin-period of the magnetar, spanning
+approximately 25% of the source duty cycle (Methods), unusually wide among the
+young, isolated NS population. The pulses are also highly polarized and display a
+characteristic S-shaped swing in the linear polarization position angle [28], indicative of
+the viewing line-of-sight crossing the radio emission cone [29]. These properties hint at
+a nearly-aligned rotator, with an observer line-of-sight at a small angle to the rotation
+axis that samples open magnetic field lines proximate to the polar cap (Methods).
+    This richness of information offered by the combined X-ray + radio data motivated
+a deep simultaneous observing campaign with the Imaging X-ray Polarimetry Explorer
+(IXPE), the Neutron star Interior Composition ExploreR (NICER), and Murriyang,
+the 64 m Parkes radio telescope, which was carried out between March 26, 2025 UTC
+03:01:52 and April 5, 2025 UTC 00:26:53. Our ultimate goal is to study in detail
+the soft (2–8 keV) X-ray polarimetric properties of the source as afforded by IXPE
+and to place it in context of the geometrical constraints achievable through the radio
+observations. Hence, all of the observations were coordinated to optimize simultaneous
+coverage between the instruments, particularly with IXPE (see Methods for full details
+of the observations).
+    The IXPE data reveal an energy and phase-averaged 2–8 keV PD of about 46 ± 4%
+(1σ uncertainty; here and throughout the rest of the text) with a polarization angle
+(PA) of −76° ± 3° (Figure 1) with a statistical significance of ∼ 10.5σ above the
+minimum detectable polarization value for the 99% confidence level (MDP99 ). This is
+the largest such PD in the population of six IXPE-observed magnetars [11, 30, 31].
+The PD also displays strong energy dependence, achieving a maximum at 59 ± 5%
+in the softest energy band of 2–3 keV before decreasing to 37 ± 5% in the 3–4 keV
+range. The PA of the two bands, on the other hand, remain consistent with that of
+the energy-integrated measurement. In the hard part of the energy range (4–8 keV),
+we measure a PD of 40 ± 11%, and slightly shifted PA of −86° ± 8°, a detection at
+only the 3.5σ significance level, mainly due to its lower signal-to-noise. Notably, the
+PD of the softest energy range is at least a factor of 2.5 larger than the corresponding
+values measured in the rest of the population [31].
+    Using a phase-coherent timing ephemeris that covers our full observing campaign,
+we phase-fold the X-ray (intensity and polarization) and radio data, after correcting
+for propagation through the ionized interstellar medium to ensure absolute alignment
+between the two wavelengths (see Methods). The PD is most prominent in the softer
+part of the spectrum (Figure 2). It modulates moderately with phase, reaching a peak
+of 74 ± 11% in the 2–4 keV range and a minimum of about 34 ± 8%; the former occurs
+
+
+
+                                            4
+close to the X-ray pulse minimum and away from the radio pulse, in contrast to the
+latter. Note that the PD reaches 82 ± 15% in the 2–3 keV range and a minimum of
+42 ± 12%: see Extended Figure 6. The PA displays a sinusoidal modulation between
+a maximum of −51° ± 6° and a minimum of −97° ± 9°. Interestingly, the overall
+modulation is comparable in amplitude and shape to that observed in the radio band,
+albeit leading by a phase offset of around 0.3. Notably, a similar phase offset is observed
+in the intensities, but now with the X-ray peak trailing the radio one.
+     A spectro-polarimetric analysis of the IXPE+NICER phase-averaged spectrum
+reveals that the emission in the soft 1–8 keV X-ray band is best described by a BB
+component with a temperature kT = 0.72 ± 0.01 keV and a relatively small emitting
+area R2 = 1.07 ± 0.05 km2 (see Methods), assuming a source distance of 4.5 kpc
+[32]. In accentuating the model-independent polarization results presented above, we
+find that the phase-averaged BB polarization Q and U spectra are best modeled by
+a linearly decreasing PD from 65 ± 8% at 2 keV at a rate of −15 ± 2% keV−1 , and
+a constant PA of −67°+4   −7 . We do not find evidence for any trend of changing PA or
+PD at the upper-end of the IXPE energy band (≳ 4 keV), as hinted at (albeit at a
+low significance) in our model-independent analysis. This is likely due to the fact that
+the 2–8 keV IXPE source spectrum is heavily dominated by the 2–4 keV range, which
+contributes the most photons; indeed, adding a second component to the spectrum is
+not statistically justified, and, when included, remains unconstrained (see Methods).
+     The modest phase-averaged PD measured for most magnetars in the soft, 2–3 keV
+X-ray band [≲ 20%, 31] has so far been interpreted as evidence for the presence of
+a condensed surface [18, 33]. The much higher PD we measure in 1E 1547.0−5408
+challenges such a scenario for this source. Indeed, given the high surface temperature
+reported here and elsewhere [25, 26] and a dipole field strength of ≈ 2 × 1014 G [24],
+magnetic condensation is unlikely for 1E 1547.0−5408 [34]. Phase-averaged polariza-
+tion degrees approaching ∼ 40% may be attainable in a pure magnetized atmosphere
+without invoking additional effects, but reproducing values of ≈ 65% is non-trivial
+[4]. More challenging for such models are the extreme phase-resolved PDs (≈ 70–80%
+in the 2–4 keV band; Figure 2) and the absence of strong depolarization near the
+radio pulse phase. While we detect a minimum X-ray PD during the radio pulse, it
+remains comparatively high at ≈ 30–40%, whereas substantial depolarization would
+be expected when sampling open field lines [35]. Together, these properties highlight
+tensions with standard surface and atmospheric models and suggest that additional
+physical processes influencing the propagation of polarized radiation through the
+magnetosphere may be at play.
+     The observed S-shaped sweep of the radio PA across the time and frequency aver-
+aged 2.5–4.0 GHz profile (Figure 2, top panel) is consistent with the rotating vector
+model (RVM) for a dipolar magnetic field geometry [36], and is well fit by this model,
+yielding a nearly aligned rotator viewed close to the spin axis (Extended Figure 5); see
+Figure 3 for a schematic of the geometry. We recover a magnetic and spin axes that
+are offset by α = 3.4°+1.3
+                        −1.2 , along with the angle between the spin axis and our line of
+sight of ζ = 7.5°−2.6 . Under the simplifying assumption that the open field lines above
+                 +3.0
+
+the polar cap are fully illuminated, this combination of the magnetic and viewing
+geometry along with the high pulse duty cycle suggest the radio emission originates
+
+
+                                            5
+around 692+654
+            −400 km above the NS surface (Methods). This height is less than 1% of
+the light cylinder, indicating that the absolute radio pulse phase accurately describes
+a magnetic pole crossing.
+    The X-ray PA evolution can likewise be adequately described within the RVM
+formalism (see Methods and Figure 7), indicating that the X-ray polarization fol-
+lows a geometrical modulation consistent with the large-scale magnetic field structure.
+Although the constraints are weaker than in the radio due to the lower signal-to-noise,
+the inferred geometric parameters are broadly consistent with those obtained from
+the radio analysis at the ∼ 2.5σ level, while not uniquely constraining the geometry
+[37]. In particular, the allowed parameter space remains large, with only a limited
+region overlapping the radio-derived constraints [37]. Differences between the radio
+and X-ray solutions, including phase offsets in the intensity and polarization profiles,
+suggest that the signals in the two bands originate from different locations relative to
+the magnetic axis of the star, and may arise from distinct emission altitudes or from
+deviations from a purely dipolar field configuration (see Methods).
+    The decrease in PD within the narrow energy range of 2–4 keV is notable. A
+separate, and differently polarized component contributing to the BB emission is
+not evident in the spectral and timing properties of the source which argue for the
+same thermal component dominating these energies. This behavior is most naturally
+attributed to mode conversion close to VR [2, 21]. Given the B-field strength of
+1E 1547.0−5408, and assuming a hydrogen atmosphere, mode conversion becomes effi-
+cient at energies ≳ 2 keV. At energies ≳ 4 keV, the interpretation becomes less robust
+due to the reduced signal-to-noise ratio. Nevertheless, the 4–8 keV (and 4–5 keV; see
+Methods) band shows a tentative deviation from the trend observed at lower energies.
+Deeper IXPE observations will be essential to clarifying the polarimetric behavior in
+this regime.
+    The exceptionally high polarization degrees reaching 65 ± 8% at 2 keV and rising
+to 82 ± 15% at certain rotational phases, the absence of strong depolarization near
+the radio pulse phase, the observed decrease in polarization in the 2–4 keV range,
+and the coherent, RVM-like evolution of the polarization angle across both X-ray and
+radio bands present a coherent observational picture. These elements, taken together,
+cannot be easily reconciled with the broad sampling of magnetic field directions rep-
+resented in standard atmospheric models for extended surface X-ray hotspot locales.
+The signal properties are naturally interpreted in scenarios where the propagation of
+polarized radiation is influenced by quantum electrodynamic effects operating in the
+magnetosphere. In particular, the combination of high polarization fractions and mod-
+est PA modulation suggests that the polarization direction remains closely coupled
+to the large-scale magnetic field geometry over extended distances. Within this con-
+text, magnetospheric VB provides a natural physical mechanism to account for the
+observed polarization behavior.
+    To illustrate the VB interpretation, we performed simulations of the X-ray inten-
+sity and polarization properties using the MAGTHOMSCATT radiative transfer code
+(see Methods) [38–40]. Within this adopted modeling framework, configurations that
+include magnetospheric VB provide a markedly improved description of the phase-
+resolved I, Q, U polarization data compared to models that neglect it (see Methods
+
+
+
+                                           6
+and Figure 8): non-refractive propagation yields notably stronger phase-dependent
+variations in Stokes Q and U than are present in the data. Constrained by pulse phase
+offsets between the radio and X-ray signals (see Figure 2), the best fit model indicates
+that the centroid of the X-ray hotspot is offset from the magnetic pole; see the dia-
+gram in Figure 3. While these results are model-dependent, they provide additional
+support for the interpretation that magnetospheric propagation effects play a key role
+in shaping the observed polarization signatures in 1E 1547.0−5408.
+    The combined X-ray and radio observational results presented here highlight the
+growing capability to probe QED effects in the extreme magnetic field environments
+of magnetars. Future X-ray polarimetric observations, particularly at lower energies
+where even higher polarization degrees may be expected, will be essential for fur-
+ther advancing this effort. Continued observations by IXPE, prospects afforded by
+future soft X-ray polarimetric missions such as GoSOX [41], together with laboratory
+and collider-based experiments, will enable increasingly stringent tests of the most
+fundamental predictions of quantum electrodynamics.
+
+References
+ [1] Kouveliotou, C. et al. An X-ray pulsar with a superstrong magnetic field in the
+     soft γ -ray repeater SGR1806 - 20. Nature 393, 235–237 (1998).
+
+ [2] Lai, D. & Ho, W. C. Polarized X-Ray Emission from Magnetized Neutron Stars:
+     Signature of Strong-Field Vacuum Polarization. Physical Review Letters 91,
+     071101 (2003).
+
+ [3] van Adelsberg, M. & Perna, R. Soft X-ray polarization in thermal magnetar
+     emission. MNRAS 399, 1523–1533 (2009).
+
+ [4] Taverna, R., Turolla, R., Suleimanov, V., Potekhin, A. Y. & Zane, S. X-ray
+     spectra and polarization from magnetar candidates. MNRAS 492, 5057–5074
+     (2020).
+
+ [5] Heisenberg, W. & Euler, H. Folgerungen aus der Diracschen Theorie des
+     Positrons. Zeitschrift fur Physik 98, 714–732 (1936).
+
+ [6] Schwinger, J. On Gauge Invariance and Vacuum Polarization. Physical Review
+     82, 664–679 (1951).
+
+ [7] Duncan, R. C. & Thompson, C. Formation of very strongly magnetized neutron
+     stars - Implications for gamma-ray bursts. ApJL 392, L9–L13 (1992).
+
+ [8] Paczynski, B. GB 790305 as a very strongly magnetized neutron star. actaa 42,
+     145–153 (1992).
+
+ [9] Kaspi, V. M. & Beloborodov, A. M. Magnetars. Annual Review of Astronomy
+     and Astrophysics 55, 261–301 (2017).
+
+
+
+                                           7
+[10] Harding, A. K. & Lai, D. Physics of strongly magnetized neutron stars. Reports
+     on Progress in Physics 69, 2631–2708 (2006).
+
+[11] Taverna, R. & Turolla, R. X-ray Polarization from Magnetar Sources. Galaxies
+     12, 6 (2024).
+
+[12] Adler, S. L. Photon splitting and photon dispersion in a strong magnetic field.
+     Annals of Physics 67, 599–647 (1971).
+
+[13] Tsai, W.-Y. & Erber, T. Propagation of photons in homogeneous magnetic fields:
+     Index of refraction. Physical Review D 12, 1132–1137 (1975).
+
+[14] Pavlov, G. G. & Gnedin, Y. N. Vacuum Polarization by a Magnetic Field and its
+     Astrophysical Manifestations. Astrophysics Space Physics Research 3, 197 (1984).
+
+[15] Adam, J. et al. Measurement of e+ e− Momentum and Angular Distributions
+     from Linearly Polarized Photon Collisions. Physical Review Letters 127, 052302
+     (2021).
+
+[16] Ho, W. C. G., Lai, D., Potekhin, A. Y. & Chabrier, G. Atmospheres and Spectra
+     of Strongly Magnetized Neutron Stars. III. Partially Ionized Hydrogen Models.
+     ApJ 599, 1293–1301 (2003).
+
+[17] Mignani, R. P. et al. Evidence for vacuum birefringence from the first optical-
+     polarimetry measurement of the isolated neutron star RX J1856.5-3754. MNRAS
+     465, 492–500 (2017).
+
+[18] Taverna, R. et al. Polarized x-rays from a magnetar. Science 378, 646–650 (2022).
+
+[19] Ho, W. C. G. & Lai, D. Atmospheres and spectra of strongly magnetized neutron
+     stars - II. The effect of vacuum polarization. MNRAS 338, 233–252 (2003).
+
+[20] Ejlli, A. et al. The PVLAS experiment: A 25 year effort to measure vacuum
+     magnetic birefringence. Physics Reports 871, 1–74 (2020).
+
+[21] Lai, D. IXPE detection of polarized X-rays from magnetars and photon mode
+     conversion at QED vacuum resonance. Proceedings of the National Academy of
+     Science 120, e2216534120 (2023).
+
+[22] Heyl, J. S., Shaviv, N. J. & Lloyd, D. The high-energy polarization-limiting radius
+     of neutron star magnetospheres - I. Slowly rotating neutron stars. MNRAS 342,
+     134–144 (2003).
+
+[23] Heyl, J. S. & Shaviv, N. J. Polarization evolution in strong magnetic fields.
+     MNRAS 311, 555–564 (2000).
+
+[24] Camilo, F., Ransom, S. M., Halpern, J. P. & Reynolds, J. 1E 1547.0-5408: A
+
+
+
+                                           8
+    Radio-emitting Magnetar with a Rotation Period of 2 Seconds. ApJL 666, L93–
+    L96 (2007).
+
+[25] Coti Zelati, F. et al. The long-term enhanced brightness of the magnetar 1E
+     1547.0-5408. A&A 633, A31 (2020).
+
+[26] Lower, M. E. et al. The 2022 High-energy Outburst and Radio Disappearing Act
+     of the Magnetar 1E 1547.0-5408. ApJ 945, 153 (2023).
+
+[27] Bildsten, L. et al. Observations of Accreting Pulsars. ApJs 113, 367–408 (1997).
+
+[28] Camilo, F., Reynolds, J., Johnston, S., Halpern, J. P. & Ransom, S. M. The
+     Magnetar 1E 1547.0-5408: Radio Spectrum, Polarimetry, and Timing. ApJ 679,
+     681–686 (2008).
+
+[29] Zeng, S., Philippov, A., Juno, J., Beloborodov, A. M. & Popova, E. Origin of
+     Pulsed Radio Emission from Magnetars. ApJL 996, L20 (2026).
+
+[30] Stewart, R. et al. X-Ray Polarization of the Magnetar 1E 1841-045. ApJL 985,
+     L35 (2025).
+
+[31] Rigoselli, M. et al. IXPE Detection of Highly Polarized X-Rays from the Magnetar
+     1E 1841-045. ApJL 985, L34 (2025).
+
+[32] Tiengo, A. et al. The Dust-scattering X-ray Rings of the Anomalous X-ray Pulsar
+     1E 1547.0-5408. ApJ 710, 227–235 (2010).
+
+[33] Heyl, J. et al. The detection of polarized X-ray emission from the magnetar 1E
+     2259+586. MNRAS 527, 12219–12231 (2024).
+
+[34] Medin, Z. & Lai, D. Condensed surfaces of magnetic neutron stars, thermal
+     surface emission, and particle acceleration above pulsar polar caps. MNRAS 382,
+     1833–1852 (2007).
+
+[35] Dinh Thi, H., Baring, M. G., Hu, K., Harding, A. K. & Barchas, J. A. Monte
+     Carlo Simulations of Polarized Radiative Transfer in Neutron Star Atmospheres.
+     ApJ 992, 188 (2025).
+
+[36] Radhakrishnan, V. & Cooke, D. J. Magnetic Poles and the Polarization Structure
+     of Pulsar Radiation. Astrophysical Letters 3, 225 (1969).
+
+[37] Li, B.-P., Gao, Z.-F., Ma, W.-Q. & Zhang, W.-F. Probing the Origin of Mag-
+     netar X-ray Polarization Diversity: A Multi-wavelength Geometrical Study of 1E
+     1547.0-5408 and 1E 2259+586. arXiv e-prints arXiv:2604.10477 (2026).
+
+[38] Barchas, J. A., Hu, K. & Baring, M. G. Polarized Radiation Transfer in Neutron
+     Star Surface Layers. MNRAS 500, 5369–5392 (2021).
+
+
+
+                                         9
+[39] Hu, K., Baring, M. G., Barchas, J. A. & Younes, G. Intensity and Polarization
+     Characteristics of Extended Neutron Star Surface Regions. ApJ 928, 82 (2022).
+
+[40] Dinh Thi, H. et al. Pulsed, Polarized X-ray Emission from Neutron Star Surfaces:
+     the Effects of Vacuum Birefringence in the Magnetosphere. ApJ 1000, 73 (2026).
+
+[41] Marshall, H. L. et al. O’Dell, S. L., Gaskin, J. A. & Pareschi, G. (eds) The
+     Globe Orbiting Soft X-ray (GOSoX) polarimeter concept study. (eds O’Dell, S. L.,
+     Gaskin, J. A. & Pareschi, G.) Optics for EUV, X-Ray, and Gamma-Ray Astron-
+     omy X, Vol. 11822 of Society of Photo-Optical Instrumentation Engineers (SPIE)
+     Conference Series, 118220O (2021).
+
+
+1 Tables
+
+                      Model Parameter              Value ± 1σ
+                         NH (cm−2 )            3.67 × 1022 (fixed)
+                        PD at 1 keV                0.80 ± 0.08
+                           PDslope                 0.15 ± 0.02
+                      PA at 1 keV (deg)               −67+4−7
+                      PAslope (deg/keV)               −4 ± 4
+                        BB kT (keV)               0.720 ± 0.005
+                          R2 (km2 )                1.07 ± 0.05
+                        CNICER Obs 1                1.0 (fixed)
+                        CNICER Obs 2               1.08 ± 0.05
+                        CNICER Obs 3               1.05 ± 0.05
+                        CNICER Obs 4               1.01 ± 0.05
+                            CDU1                   0.80 ± 0.03
+                            CDU2                   0.80 ± 0.03
+                            CDU3                   0.76 ± 0.03
+                      Total Fit Statistic    1798.80 with 1511 d.o.f.
+                      Table 1 Spectral and polarimetric parameters
+                      for the best fit model, a single absorbed
+                      (column density, NH ) blackbody (BB) with
+                      linearly varying polarization degree (PD) and
+                      angle (PA). A multiplicative cross-calibration
+                      uncertainty (labeled as Cinstrument ) is also
+                      added to the model to track instrumental
+                      calibration difference across the four NICER
+                      observations and the three IXPE detector units
+                      (DUs). All uncertainties are calculated at the
+                      68.3% confidence level (1σ). The fit statistic
+                      employs a combination of the C-stat and Chi-
+                      Squared statistics used for NICER and IXPE,
+                      respectively. Blackbody emitting radius (R2 ) is
+                      derived adopting a distance of 4.5 kpc [32].
+
+
+
+
+                                            10
+2 Figures
+
+
+                                                                    0.7
+                                          2-3 keV
+                                                                           45°
+                           0.6            3-4 keV 60°               0.6
+
+
+
+
+                                                                            Polarization Fraction
+                                          4-8 keV                   0.5
+                                          2-8 keV
+                           0.4            MDP 99%                   0.4
+                                          75°
+                                                                    0.3
+
+                           0.2                                      0.2
+
+                                                                    0.1
+                                    90°
+                    U/I
+
+
+
+
+                           0.0
+
+
+
+                          −0.2
+                                       -75°
+
+
+                          −0.4
+
+                                                   -60°
+                          −0.6
+                                                                    -45°
+
+
+                                     −0.6       −0.4      −0.2        0.0
+                                                 Q/I
+
+Fig. 1 Background-subtracted and phase-averaged polarization measurements of 1E 1547.0−5408.
+We display the PD in 4 energy bands, 2–3, 3–4, 4–8, and 2–8 keV. Contours show the 68.3% (1σ)
+confidence regions for Stokes Q/I and U/I (polarization degree and angle are shown in the radial and
+polar lines, respectively). The stars display the corresponding minimum detectable polarization at
+the 99% confidence level (MDP99 ) for each energy bin. The 2–8 keV energy-integrated polarization
+characteristics are shown in dark blue. Notably, the energy-integrated PD (dark blue) is 46% and the
+2–3 keV PD (magenta) reaches 59%. The PD decreases substantially in the energy range 3–4 keV.
+The PD remains high at 40% in the 4–8 keV band, yet it suffers from a considerably lower signal-to-
+noise ratio (S/N). The PA does not exhibit strong variation across energy.
+
+
+
+
+                                                11
+                                                                      a                                                                                                              f
+
+
+
+
+     (deg)
+
+
+
+
+                                                                                                                   (deg)
+                                                                 50                                                                                                            50
+
+                                                                100                                                                                                           100
+                                                                      b                                                                                                              g
+                                                                100                                                                                                           100
+     Flux (mJy)
+
+
+
+
+                                                                                                                   Flux (mJy)
+                                                                 50                                    Intensity                                                               50                                    Intensity
+                                                                                                       Linear                                                                                                        Linear
+                                                                  0                                    Circular                                                                 0                                    Circular
+
+                                                                1.75
+                                                                     c                                                                                                        1.75
+                                                                                                                                                                                     h
+     Polarization Angle Polarization Degree Normalized Counts
+
+
+
+
+                                                                                                                   Polarization Angle Polarization Degree Normalized Counts
+                                                                1.50                                                                                                          1.50
+                                                                1.25                                                                                                          1.25
+                                                                1.00                                                                                                          1.00
+                                                                0.75                              2.0-4.0 keV PP                                                              0.75                              2.0-8.0 keV PP
+                                                                0.50                                                                                                          0.50
+                                                                 1.0
+                                                                     d                                                                                                         0.8
+                                                                                                                                                                                   i
+                                                                 0.8                                                                                                           0.6
+                                                                 0.6
+                                                                                                                                                                               0.4
+                                                                 0.4
+                                                                                                  2.0-4.0 keV PD                                                               0.2                              2.0-8.0 keV PD
+                                                                 0.2                              MDP 99%                                                                                                       MDP 99%
+                                                                 0.0                                                                                                           0.0
+                                                                  20
+                                                                     e                                                                                                         20
+                                                                                                                                                                                    j
+                                                                 40                                                                                                            40
+                                                                                                                                                                               60
+                                                                 60
+                                                                                                                                                                               80
+                                                                 80                             Radio                                                                                                         Radio
+                                                                                                2.0-4.0 keV PA                                                                100                             2.0-8.0 keV PA
+                                                                1000.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00                                                               1200.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00
+                                                                                 Phase (cycles)                                                                                                Phase (cycles)
+
+
+
+Fig. 2 Phase-resolved radio and X-ray polarization characteristics of 1E 1547.0−5408. The upper-
+most row shows the radio polarization angle (two cycles shown for clarity). The second row displays
+the radio intensity curve (black) along with the total linear radio polarization (orange) as well as the
+circular radio polarization (blue). All of the shown radio data are averaged across our three Murriyang
+observations. The bottom three rows show the IXPE intensity, polarization degree, and polarization
+angle pulse profiles, respectively. The radio PA is also displayed in the bottom panel for ease of com-
+parison to the X-ray PA. The IXPE pulse profiles are displayed according to two energy bands: 2–4
+keV (left column) and 2–8 keV (right column). The shaded curves overlaying the polarization degree
+panels depict the MDP99 at each corresponding phase bin. The vertical colored bands highlight the
+binning used for the IXPE phase-resolved polarization analysis.
+
+
+
+
+                                                                                                               12
+                     Ω
+
+                                      µB
+                                             To observer                 Ω
+                                                                                    µB
+                      ζ
+                     α           β                                           φm      θm
+
+
+
+
+                                 φ0
+               Stellar equator
+
+
+
+
+Fig. 3 Illustration of a rotating NS with a dipole magnetic field geometry described by the rotating
+vector model. The magnetic axis µB inclined from spin axis Ω by an angle α and an observer viewing
+angle from the spin axis ζ. The magnetic meridian is defined at a reference phase ϕ0 (on left), for which
+the spin and magnetic axes and the observer line of sight (l.o.s.) are coplanar. The emission radio cone
+(medium blue) is centered around µB and its intersection with the observer l.o.s. is indicated by the
+red line. Our best-fit wedge-shaped hot spot corresponding to the light curves in Figure 8 is depicted
+in blue in the inset on the right. The hotspot extent on the NS surface in the inset is constrained by
+a defined magnetic co-latitudes 0 ≤ θm ≤ 17° and longitudes ϕm ranging from the meridian to 120°.
+
+
+
+3 Methods
+3.1 X-ray Spectro-polarimetric Analysis
+We performed spectro-polarimetric analysis of the 0.5–12 keV NICER and 2–8 keV
+IXPE spectral data using Xspec version 12.15.0 to investigate the nature of the source
+emission. For the NICER (IXPE) spectra, we grouped each spectral bin with a min-
+imum of 5 (30) counts per bin and accordingly performed statistical fits with the
+W-statistic (Chi-squared) via c-stat (chi) within Xspec. While the energy chan-
+nels typically contain substantially more counts than these minimum thresholds, the
+adopted grouping ensures that the lowest and highest energy bins remain in the appro-
+priate statistical regime for each instrument. Given the source’s low S/N at energies
+≲ 2 keV, we froze the column density (NH ) to a value of 3.67 × 1022 cm−2 as reported
+by Ref. [26]; we adopted the Wilm solar abundances [42] and Verner cross-sections
+[43] to preserve consistency with the previous analysis. Finally, our spectral model-
+ing imposes a constant between each telescope to track cross-instrument calibration
+uncertainties (see Table 1).
+    We simultaneously fit the NICER SCORPEON background model with the source
+spectra. While fitting, we fix the trapped-electron component normalizations to 0 since
+they negligibly contribute to the fitted background. The background models reveal
+that the NICER source spectra is background-dominated below ≈ 1.4 keV and above
+
+
+
+                                                   13
+≈ 7 keV. Likewise, the background dominates the IXPE spectra above ≈ 6 keV,
+limiting the statistics of the higher energy contributions.
+    Historically, the broadband spectrum has been well described using either a
+2BB+PL or a BB+2PL fit [25, 26]. However, the source data’s limited statistics con-
+strain the detectability of the hot BB or PL components which emerge at ≳ 6 keV.
+We performed an F-test for a single and double BB model and found an F-statistic
+value of 2.47 and associated probability of 0.09. While the F-test favors including the
+second BB component, the 2BB best fit model yields physically unrealistic values. We
+thus reject the extra component in favor of a single absorbed BB model for this par-
+ticular data set, with a total-fit statistic of 1798.80/1511 d.o.f (see Extended Figure
+2-3). Additionally, we favor applying a linear polarization component to the model
+with a total fit statistic of 1798.80/1511 d.o.f. compared to 1946.38 for a power-law
+component and 1840.09 for a constant component for 1513 d.o.f. A single absorbed
+power-law model yielded largely unphysical parameters and thus was rejected.
+    A significant detection was found in the 4–8 keV band of the model-independent
+analysis (Figure 1). However, the high-energy component possesses large uncertain-
+ties, impeding comparisons to the 2–3 and 3–4 keV behavior and in discerning trends
+in the energy-resolved polarization characteristics. We further investigated the high-
+energy component by subdividing the energy bands to 4–5 keV and 5–8 keV, similar
+to the analysis presented in [44]. We analyzed these bins comparatively using a model-
+independent approach in ixpeobssim and a model-dependent approach in Xspec
+wherein each energy bin was fit according to an absorbed BB model with a con-
+stant polarization component. We fixed the BB model parameters to their best-fit
+value obtained from the energy-integrated NICER+IXPE spectral fits. This bin-by-bin
+spectro-polarimetric approach is standard practice in IXPE analyses and effectively
+yields model-independent polarization measurements. The Xspec error contours were
+obtained by Monte Carlo sampling of the best-fit parameter confidence levels and
+transforming the resulting distributions into Stokes Q-U space. The ixpeobssim and
+Xspec analyses yield a PD of approximately 50 ± 10% and 48 ± 15% respectively, and
+the ixpeobssim analysis reveals that the 4–5 keV band exhibits a statistically signif-
+icant detection at the ∼ 5.5σ level (see Extended Data Figure 1). While the 4–5 keV
+values appear to deviate from the lower-energy trend, their large uncertainties remain
+consistent with the 2–3 and 3–4 keV bands. The 2–4 keV band dominates the observed
+counts while the 4–8 keV band contributes ∼ 10%, possibly explaining why the linear
+polarization model fits the 2–8 keV data well. A deeper exposure is required to con-
+strain the data above 5 keV, where there may likely be a contribution from another
+spectral component [25, 26].
+    We use the Goodman-Weare MCMC method within Xspec with 10 walkers drawn
+from a multidimensional gaussian centered on the best-fit parameters. Three chains
+of 50000 simulated spectral fits were generated (totaling at 150000) with the first
+5000 steps from each chain burned. The resulting posterior distributions were used to
+generate 1- and 2-D corner plots and assess parameter correlations, shown in Extended
+Figure 4. We used Xspec’s standard uniform priors for each model parameter, which
+sufficiently sampled the full physically-motivated parameter space apart from the PA
+slope where we expanded the prior limits from ±5°/keV to ±30°/keV.
+
+
+
+                                          14
+3.2 Radio Polarization Analysis
+Assuming the radio emission from 1E 1547.0−5408 originates from above the polar cap
+of a dipole magnetic field component [e.g., 29], we can use the rotating vector model
+to constrain the magnetic and viewing geometry of the magnetar [36]. The linear PA
+sweep can be described as
+
+                                              sin α sin(ϕ − ϕ0 )
+                  tan(ψ − ψ0 ) =                                           ,        (1)
+                                    sin ζ cos α − cos ζ sin α cos(ϕ − ϕ0 )
+
+where ψ0 is the PA at the inflection point of the RVM swing, ϕ is the rotation phase
+of the magnetar, ϕ0 is the phase at which the PA inflection occurs, α is the magnetic
+inclination angle and ζ = α + β is the viewing angle between the spin-axis and our line
+of sight, which is the product of the magnetic inclination angle and impact param-
+eter (β ). Note that the PA swing of the RVM is inverted, i.e ψobs = −ψRVM in the
+observer reference frame [45]. We fit the RVM to the average profile obtained from
+combining our three concurrent Murriyang observations using the bilby Bayesian
+inference library [46] as an interface to the dynesty nested sampling algorithm [47],
+and a Gaussian likelihood of the form
+                                n                 h (d − µ(θ))2 i
+                                Y        1            i
+                     L(d|θ) =                 exp  −              ,                 (2)
+                                                        2σi2
+                                     p
+                                i       2πσi2
+
+where d is the data (corresponding to the PA), µ(θ) is the RVM with model param-
+eters given by θ, and σ is the uncertainty on the PA. Note, we modified the formal
+uncertainties on the PA by adding in an additional error in quadrature term (EQUAD)
+as σ 2 = σψ2 + σEQUAD to account for potential underestimation of the PA uncertain-
+ties due to uncorrected systematic effects. We assumed priors on α and ζ that were
+uniform in solid angle, i.e where (π (θ) ∝ sin θ). Standard uniform priors were used for
+ϕ0 and ψ0 . Our prior bounds for each parameter were set between 0° < π (α) < 180°,
+0° < π (ζ ) < 180°, 270° < π (ϕ0 ) < 360° and −90° < π (ψ0 ) < 0°. Note, the restricted
+prior range on ϕ0 is required to break a symmetry in the RVM that results from the
+unknown rotational direction (prograde or retrograde) of the magnetar. The resulting
+one- and two-dimensional posterior distributions are displayed in Extended Figure 5.
+    Our recovered values of α = 3.4°+1.3
+                                       −1.2 and ζ = 7.5°−2.6 (equating to β = 4.2°−1.5 )
+                                                         +3.0                      +1.7
+
+indicate 1E 1547.0−5408 is an aligned rotator, viewed almost pole-on. This geometry
+is seemingly in tension with the previously reported values of α = 160° and β = 14°
+[28]. However, it can be largely explained by the covariance between the magnetic and
+viewing angles due to the unknown spin direction of the magnetar, and a potential
+usage of the incorrect PA sign convention in their RVM fit. Re-fitting the PA swing
+of the 2007 observation analyzed by Ref. [28], we obtained values of α = 10.2°+3.9  −3.5
+and ζ = 17.7°+6.7
+               −6.1 , for a magnetic impact angle of β = 7.5°−2.6 . This updated fit is
+                                                               +2.9
+
+consistent with our 2025 measurement to within the 68–95% confidence intervals.
+When the incorrect PA sign convention is used, we obtain similarly large values of
+α = 169.7°+3.5
+            −4.0 and ζ = 162.2°−7.0 to those of Ref. [28].
+                               +6.1
+
+
+
+
+                                             15
+     An estimate of the radio emission height can be inferred from a combination of the
+profile phase width (W ) and the measured magnetic/viewing geometry. Assuming a
+filled emission cone, the beam-opening angle (ρ) can be computed as [48]
+
+                       cos ρ = cos α cos ζ + sin α sin ζ cos(W/2).                    (3)
+
+The opening angle is related to the emission height (hem ) via [49]
+                                           r
+                                               π hem
+                                     ρ=3             ,                                (4)
+                                                2P c
+
+where P is the magnetar rotation period and c is the vacuum speed of light. Typically
+the value of W is taken to be either the profile width at the 10% or 50% (i.e W10
+or W50 ) levels. However, given the breadth of the pulse peak of 1E 1547.0−5408
+(Figure 2), after iterating over different on-pulse window sizes, we settled on the 1.5%
+profile width of W = W1.5 = 142°. Combining this value with our measurements of α
+and ζ , we obtain hem = 692+654
+                              −400 km.
+   This is broadly consistent with emission heights inferred for rotation-powered
+pulsars [50], yet substantially lower than those deduced for other magnetars [51, 52].
+
+3.3 X-ray Polarization Angle Modeling
+We model the X-ray PA swing using the RVM following the same formalism adopted
+for the radio analysis (Equation 1). The data are restricted to the 2–4 keV energy
+band, where the signal-to-noise ratio is highest (see Figure 1).
+     We performed a Bayesian inference of the RVM parameters with the ensemble
+sampler emcee [53]. Following previous IXPE analyses of X-ray pulsars [e.g., 54], we
+used the wrapped-angle likelihood of [55]. This likelihood is specifically designed to
+handle the non-Gaussian uncertainties inherent to PA measurements and remains
+statistically valid in the presence of low–signal-to-noise data points. The phase-resolved
+PA profile is binned into 15 rotational bins. We used the same priors as the radio
+RVM fits, albeit with extended prior ranges on ψ0 and ϕ0 of −180° < π (ψ0 ) < 0° and
+0° < π (ϕ0 ) < 360°.
+     The RVM provides an adequate description of the data, with χ2 = 12.8 for 11 d.o.f.
+   2
+(χν = 1.16). The resulting posterior distributions are shown in Extended Figure 7.
+Given the lower photon statistics compared to the radio data, the X-ray constraints
+are broader, particularly for the viewing angle ζ = 69°+25°−23° (Extended Figure 7). The
+inferred geometric parameters are broadly consistent with those obtained from the
+radio RVM fit at the ∼ 2.5σ level; however, the X-ray data do not uniquely constrain
+the geometry. In particular, the allowed parameter space remains large, with only a
+limited region overlapping the radio-derived constraints. Within these uncertainties,
+we recover a small magnetic inclination angle, α = 18° ± 4° (68% confidence interval),
+consistent with a quasi-aligned geometry. To assess the robustness of this result, we
+repeated the analysis using phase bins ranging from 8 to 16, obtaining consistent pos-
+terior distributions in all cases. We further validated our findings using an unbinned
+likelihood formalism [56], which yielded fully consistent parameter estimates. We note
+
+
+                                           16
+that recent Bayesian RVM modeling of the X-ray PA swing in 1E 1547.0−5408, utiliz-
+ing priors that are informed by the radio best-fit parameters, returns posteriors that
+are fully compatible with the radio-inferred geometry, that of a quasi-aligned rotator
+[37].
+    We find a large and statistically significant difference between the X-ray and radio
+fit for ϕ0 amounting to ∆ϕ0 ≈ 80°. This may be attributed to several contributing
+factors. For uniform cone emission, the radio ϕ0 marks the rotational phase at which
+the magnetic axis is closest to the line of sight, which arises at the meridional plane
+where the spin axis, magnetic axis and observer’s line of sight are coplanar. In contrast,
+the X-ray surface spot for, e.g., the wedge case, need not be uniform in magnetic
+longitude and with a centroid that is offset from the pole. Such an angular displacement
+between the X-ray and radio emission locales is forced by the phase lag in the respective
+intensity peaks. The ∆ϕ0 value likely receives an additional contribution from the
+distinct altitudes at which the polarization vectors are realized in the two wavebands.
+Our radio analysis suggests emission heights of order 50–100 stellar radii, whereas the
+polarization-limiting radius inferred for the X-ray emission likely lies at only a few
+tens of stellar radii (see Section 3.4 below). This could be further impacted by any
+toroidal twists to the field morphology at the respective altitudes.
+    The reference position angle ψ0 inferred from the X-ray RVM fit differs from the
+radio value by ≈ 15°, corresponding to a fractional difference of ≲20%. For a symmetric
+radio cone, the parameter ψ0 corresponds to the projected orientation of the spin axis
+on the plane of the sky, modulo an additive constant associated with the dominant
+polarization eigenmode. For an ideal RVM in a pure dipole geometry, similar emission
+heights, and no propagation effects, the radio and X-ray reference PAs should either
+be identical if the two emissions are dominated by the same polarization mode or offset
+by 90° if they are not. The observed difference is modest enough to suggest that the
+radio and X rays are indeed dominated by the same polarization mode. It is likely that
+its non-zero value could be the imprint of magnetospheric field twists. The principal
+signature of twists is that they will rotate the PA (i.e., angle ψ0 ) due to the presence
+of a toroidal field component. Given somewhat distinct emission heights for the two
+wavebands, modest variance in PA is expected [57, 58].
+    In conclusion, the ability for the RVM to adequately describe the X-ray PA and
+the radio one provides an important consistency check for the VB interpretation. In
+the presence of strong QED birefringence, the X-ray polarization vector is expected to
+adiabatically track the local magnetic field direction out to the polarization-limiting
+radius, beyond which it becomes fixed. This naturally produces an RVM-like PA swing.
+The observed similarity between the X-ray and radio PA morphologies supports a
+scenario in which the large-scale dipolar field geometry, perhaps combined with a
+moderate contribution from twists, governs the polarization in both bands, with VB
+acting to preserve this imprint in the X-ray signal.
+
+3.4 Interpreting the X-ray Intensity and Polarization Signals
+To model the anisotropy and polarization characteristics of X-ray emission observed
+for 1E 1547.0−5408, we employed MAGTHOMSCATT [35, 38–40], a Monte Carlo
+radiative transfer simulation that treats polarized scattering transport in magnetized
+
+
+                                           17
+NS atmospheres. At any point on the surface removed from the magnetic pole, the
+emergent radiation is highly polarized (≳ 80%); see Ref. [35] for details on the angu-
+lar distributions of local anisotropy and polarization. General relativistic (GR) light
+bending and redshifting are included: herein we adopted a compactness value of 0.425
+for a NS radius of RNS = 12 km and mass of MNS ≈ 1.7M⊙ . The influences of VB dur-
+ing magnetospheric propagation are encoded and can be switched on or off, as desired
+[40]. Mode conversion at the VR deeper in the atmosphere is not incorporated; we
+only model the softest energy band of 2 − 3 keV, where the impact of VR is expected
+to be relatively insignificant.
+    The simulation is versatile in treating local atmospheric magnetic field directions
+in GR dipole geometry, allowing for modeling various hot-spot configurations. We
+explored various values of the hot-spot area A and found that the conclusion about VB
+was not dependent on our specific choice of A. Thus, we restrict the discussion here to
+A = ABB cases only, where ABB = 13 km2 is the inferred BB emission area from the
+best spectral fit. Different hot-spot configurations, both circular and non-circular, were
+considered. For circular hot spots, an area of ABB corresponds to a half-opening angle
+of θcap ≈ 10°. For non-circular ones, we assume a wedge for simplicity. The inclination
+angle α ranged from 0° (aligned rotator) to 90° (orthogonal rotator) in increments of
+2°. The viewing angle ζ ranged from 0° to 180°, divided into 180 bins.
+    Among all cases considered, the best fit to the intensity (χ2 /dof = 33.9/30), Stokes
+Q/I (χ2 /dof = 19.0/4), and U/I (χ2 /dof = 10.9/4) data correspond to an offset non-
+circular configuration, represented by a wedge with magnetic co-latitudes spanning
+0 ≤ θm ≤ 17° and longitudes ranging from the meridian to 120° (see the blue region in
+Figure 3). This was obtained for (α, ζ ) = (0°, 1.5°) with the inclusion of magnetospheric
+VB; see the blue curves in Extended Figure 8. We note that the dominant contribution
+to the χ2 values in the Q/I and U/I fits comes from the 7th phase bin (ϕ = 0.875),
+which is only slightly above the 99% MDP. The (α, ζ ) values inferred through our
+modeling approximately support the aligned geometry inferred by the radio intensity
+and the radio RVM, yet are discrepant with the X-ray RVM best-fit results. A detailed
+discussion of these differences is beyond the scope of this work; they may reflect a
+combination of non-dipolar field structure, and distinct emission altitudes for the X-ray
+and radio signals.
+    The Q/I and U/I traces without VB (Extended Figure 8, orange curves) show
+strong variations when compared to the VB-on case, a consequence of the convolu-
+tion of disparate magnetic field directions on the stellar surface in conjunction with
+non-refractive propagation through the magnetosphere. This VB-off scenario does
+not provide an adequate fit to the data (panel b, χ2 /dof = 106.8/4, and panel c,
+χ2 /dof = 95.6/4). We also show in panel (d) the best case among the VB-off models
+corresponding to a pole-centered circular hot spot (red). This too does not ade-
+quately reproduce the observed polarization data, and the corresponding geometry
+(α, ζ = 2°, 20.5°) is inconsistent with that inferred in the radio. Hence, within our
+adopted atmospheric modeling framework, the inclusion of magnetospheric VB pro-
+vides a better description of the X-ray intensity and polarization measurements in
+1E 1547.0−5408.
+
+
+
+
+                                           18
+     This inference of the likely action of VB in the magnetosphere can be made regard-
+less of which polarization eigenmode (O-mode, as in MAGTHOMSCATT, or X-mode,
+as in [2, 3, 59, 60]) emerges in dominance from the atmosphere. Using the wedge con-
+figuration (Extended Figure 8), we tested this by performing simulations where the
+polarization degree was presumed uniform across the surface and ΠX = IX /(IX + IO )
+was allowed to float as a free parameter on the interval [0, 1]. We found that the fits to
+the Q/I and U/I data were poor when 0.2 ≲ ΠX ≲ 0.8, for both VB on and off, while
+fits for ΠX < 0.2 (O-mode dominance) and for ΠX > 0.8 (X-mode dominance) worked
+well only with VB on (and equally so), and poorly with VB off. This exploration will
+be detailed in a future study.
+
+4 Extended Data
+
+
+          0.8
+                       IXPEOBSSIM                                   XSPEC
+                          2-3 keV60°           45°                                     45°
+                                                                        60°
+          0.6             3-4 keV
+                          4-5 keV
+          0.4         75° 2-8 keV                             75°
+
+          0.2
+                90°                                     90°
+          0.0
+   U/I
+
+
+
+
+                                               0.1                                     0.1
+          0.2                                  0.2                                     0.2
+                  -75°                         0.3        -75°                         0.3
+          0.4                                  0.4                                     0.4
+                                               0.5                                     0.5
+          0.6               -60°               0.6                  -60°               0.6
+                                          -45° 0.7                                -45° 0.7
+          0.8
+                0.8 0.6 0.4 0.2 0.0                    0.8 0.6 0.4 0.2 0.0
+                        Q/I                                    Q/I
+Extended Data Figure 1 A comparative study between model-independent Stokes Q and U
+polarization characteristics obtained through using IXPEOBSSIM (left) and through applying a
+polconst*bbodyrad spectral model in Xspec (right) at four energy bins: 2–3 keV, 3–4 keV, 4–5 keV,
+and 2–8 keV. The resulting PD and PA for the two methods are comparable to each other. Notably,
+both show a non-linear trend in the energy-dependence of the PD as the 4–5 keV band approaches
+the value of the 2–3 keV band at ∼ 1σ level. Future observations with higher count statistics are
+needed to complement this study to more directly probe the nature of the high-energy polarization.
+
+
+
+
+                                               19
+                                                                                                                              0.004
+                                                                                                                                                                    DU1
+                                                                                                                              0.002                                 DU2
+
+
+
+
+                                                                                                           Normalized PHA1Q
+                                                                                                            counts (s keV )
+                                                                                                                                                                    DU3
+
+
+
+
+    keV (Photons cm s keV )
+                                                                                                                              0.000
+                                                                                                                              0.002
+                              10 3                                                                                            0.004
+                                                                                                                              0.006 2   3         4         5   6   7     8
+                                            IXPE DU1                                                                          0.004
+                                                                                                                                                                    DU1
+                                            IXPE DU2                                                                          0.002                                 DU2
+
+
+
+
+                                                                                                           Normalized PHA1U
+                                                                                                            counts (s keV )
+                                            IXPE DU3                                                                                                                DU3
+                                                                                                                              0.000
+                                        2          3                                 4         5   6   7   8
+               (data-model)/error
+
+
+
+                                    5                                                                                         0.002
+                                    0                                                                                         0.004
+                                    52                                   3           4       5     6   7   8                  0.006 2   3        4       5      6   7     8
+                                                                                Energy (keV)                                                Energy (keV)
+Extended Data Figure 2 The simultaneous spectral νFν models of the NICER+IXPE observa-
+tions. The upper left panel displays the best fit model, a single absorbed blackbody with a linear
+polarization component: constant*tbabs(pollin*bbodyrad). NB: Only the IXPE spectra are dis-
+played here for the sake of visual clarity. The bottom left panel shows the data divided by the folded
+model for the absorbed BB model. The right-hand panels show the normalized Stokes Q/I (top) and
+U/I (bottom) spectra in linear space for the three IXPE DUs with the solid lines showing the best fit
+of the linear polarization component. The quasi-thermal BB is accompanied by a strong polarization
+signal that decreases as a function of energy.
+
+
+
+
+                                                                             10 1
+                                                                                                                                              NICER Obs 1
+                                              keV2 (Photon cm 2 s 1 keV 1)
+
+
+
+
+                                                                                                                                              NICER Obs 2
+                                                                             10 2                                                             NICER Obs 3
+                                                                                                                                              NICER Obs 4
+                                                                             10 3
+                                                                             10 4
+                                                                             10 5
+                                                                             10 6
+                                                                             10 7
+                                                                             10 8
+                                                                                         100                                                101
+                                                                               2
+                                                                    Ratio
+
+
+
+
+                                                                               0
+                                                                                         100                                                101
+                                                                                                           Energy (keV)
+Extended Data Figure 3 Simultaneous spectral modeling of the NICER+IXPE observations in
+the νFν representation (see also Figure 2). The top panel shows the best-fit model to the NICER
+spectra, described by a single absorbed blackbody. For visual clarity, we do not display the SCOR-
+PEON background model components. The bottom panel shows the ratio of the NICER data to the
+folded model.
+
+
+
+
+                                                                                                               20
+                                PD = 0.79+0.07
+                                         −0.08
+
+
+
+
+                                                                 +0.02
+                                                 PD slope = −0.15−0.02
+                       08
+                      0.
+     PD slope
+                 −
+                       12
+                      0.
+                 −
+                       16
+                      0.
+                 −
+                       20
+                      0.
+
+
+
+
+                                                                                          +7.29
+                                                                         PA [deg] = −67.06−7.19
+                 −
+                       50
+                      −
+     PA [deg]
+                       60
+                      −
+                       70
+                      −
+                       80
+                      −
+
+
+
+
+                                                                                                PA slope [deg] = −4.01+3.43
+                                                                                                                      −3.48
+                         4
+     PA slope [deg]
+                         0
+                         4
+                       −
+                         8
+                       −
+                       12
+
+
+
+
+                                                                                                                               kT [keV] = 0.72+0.00
+                      −
+
+
+
+
+                                                                                                                                              −0.00
+                       74
+                      0.
+     kT [keV]
+                       73
+                      0.
+                       72
+                      0.
+                       71
+                      0.
+
+
+
+
+                                                                                                                                                      BB norm = 5.33+0.16
+                        0 0
+
+
+
+
+                                                                                                                                                                    −0.15
+                      6. 0. 7
+                         7
+     BB norm
+                       5.
+                         4
+                       5.
+                         1
+                       5.
+                         8
+                       4.
+
+
+
+                                60
+
+                                      75
+
+                                            90
+
+
+
+                                                   20
+
+                                                         16
+
+                                                              12
+
+                                                                   08
+
+
+
+                                                                           80
+
+                                                                                70
+
+                                                                                     60
+
+                                                                                           50
+
+
+
+                                                                                                   12
+
+                                                                                                        8
+
+                                                                                                             4
+                                                                                                                 0
+
+                                                                                                                      4
+                                                                                                                          70
+
+                                                                                                                                 71
+
+                                                                                                                                       72
+
+                                                                                                                                            73
+
+                                                                                                                                                 74
+
+                                                                                                                                                      8
+
+                                                                                                                                                           1
+
+                                                                                                                                                                4
+
+                                                                                                                                                                     7
+
+                                                                                                                                                                          0
+                                                                                                        −
+
+                                                                                                            −
+
+
+
+
+                                                                                                                                                      4.
+
+                                                                                                                                                           5.
+
+                                                                                                                                                                5.
+
+                                                                                                                                                                     5.
+
+                                                                                                                                                                          6.
+                                0.
+
+                                     0.
+
+                                           0.
+
+
+
+                                                  0.
+
+                                                        0.
+
+                                                              0.
+
+                                                                   0.
+
+
+
+                                                                          −
+
+                                                                                −
+
+                                                                                     −
+
+                                                                                          −
+
+
+
+                                                                                                  −
+
+
+
+
+                                                                                                                          0.
+
+                                                                                                                                0.
+
+                                                                                                                                      0.
+
+                                                                                                                                            0.
+
+                                                                                                                                                 0.
+                                                 −
+
+                                                       −
+
+                                                             −
+
+                                                                   −
+
+
+
+
+                                     PD                 PD slope                PA [deg]             PA slope [deg]                  kT [keV]              BB norm
+
+
+Extended Data Figure 4 Corner plots of the one- and two-dimensional posterior distributions of
+the X-ray spectro-polarimetric parameters produced by an MCMC chain. The contours denote the
+11.8%, 39.3%, 67.5%, 86.4% credible regions (corresponding to 0.5, 1, 1.5, and 2σ).
+
+
+
+
+                                                                                           21
+                   [deg] = 3.38+1.33
+                                1.19
+
+
+
+
+                                       [deg] = 7.55+2.98
+                                                    2.65
+
+
+           20
+           15
+   [deg]
+           10
+            5
+
+
+
+
+                                                             [deg] = 4.16+1.65
+                                                                          1.46
+             .0
+           10
+   [deg]
+           7.5
+           5.0
+           2.5
+
+
+
+
+                                                                                        0 [deg] =   60.79+0.23
+                                                                                                          0.23
+     .8 .4 .0
+   60 60 60
+    0 [deg]
+            .2
+           61
+
+
+
+
+                                                                                                                  0 [deg] = 319.68+0.40
+                                                                                                                                   0.40
+            .6
+           61
+        0.0 20.8
+            3
+   0 [deg]
+     32
+           9.2
+        31
+           8.4
+        31
+
+
+                   2
+                       4
+                           6
+                                8
+
+
+                                       5
+
+                                           10
+
+                                                15
+
+                                                      20
+
+                                                           2.5
+                                                                 5.0
+                                                                       7.5
+
+                                                                              .0
+
+                                                                                   .6
+                                                                                          .2
+                                                                                               .8
+                                                                                                     .4
+                                                                                                          .0
+                                                                                                                 8.4
+
+                                                                                                                       9.2
+
+                                                                                                                              0.0
+
+                                                                                                                                      0.8
+                                                                              10
+
+                                                                                   61
+                                                                                        61
+                                                                                               60
+                                                                                                    60
+                                                                                                          60
+                                                                                                                 31
+
+                                                                                                                       31
+
+                                                                                                                             32
+
+                                                                                                                                    32
+                        [deg]               [deg]                     [deg]                    0 [deg]                      0 [deg]
+
+Extended Data Figure 5 Corner plots of the one- and two-dimensional posterior distributions
+of the radio RVM fit parameters. The contours denote the 39%, 87%, and 99% credible regions
+(corresponding to 1, 2, and 3σ).
+
+
+
+
+                                                                 22
+                                                                 a                                                                                                           f                                                                                                             k
+
+
+(deg)
+
+
+
+
+                                                                                                                    (deg)
+
+
+
+
+                                                                                                                                                                                                                         (deg)
+                                                            50                                                                                                         50                                                                                                            50
+
+                                                           100                                                                                                        100                                                                                                           100
+                                                                 b                                                                                                           g                                                                                                             l
+                                                           100                                                                                                        100                                                                                                           100
+Flux (mJy)
+
+
+
+
+                                                                                                                     Flux (mJy)
+
+
+
+
+                                                                                                                                                                                                                         Flux (mJy)
+                                                            50                                 Intensity                                                               50                                    Intensity                                                               50                                    Intensity
+                                                                                               Linear                                                                                                        Linear                                                                                                        Linear
+                                                             0                                 Circular                                                                 0                                    Circular                                                                 0                                    Circular
+
+                                                           1.75
+                                                                 c                                                                                                    1.75
+                                                                                                                                                                             h                                                                                                      1.75
+                                                                                                                                                                                                                                                                                           m
+Polarization Angle Polarization Degree Normalized Counts
+
+
+
+
+                                                                                                           Polarization Angle Polarization Degree Normalized Counts
+
+
+
+
+                                                                                                                                                                                                                         Polarization Angle Polarization Degree Normalized Counts
+                                                           1.50                                                                                                       1.50                                                                                                          1.50
+                                                           1.25                                                                                                       1.25                                                                                                          1.25
+                                                           1.00                                                                                                       1.00                                                                                                          1.00
+                                                           0.75                            2.0-3.0 keV PP                                                             0.75                              3.0-4.0 keV PP                                                              0.75                              4.0-8.0 keV PP
+                                                           0.50                                                                                                       0.50                                                                                                          0.50
+                                                            1.0
+                                                                 d                                                                                                           i                                                                                                             n
+                                                            0.8                                                                                                       1.00                                                                                                           1.0
+                                                            0.6                                                                                                       0.75
+                                                                                                                                                                                                                                                                                     0.5
+                                                            0.4                                                                                                       0.50
+                                                                                           2.0-3.0 keV PD                                                                                               3.0-4.0 keV PD                                                                                                4.0-8.0 keV PD
+                                                            0.2                            MDP 99%                                                                    0.25                              MDP 99%                                                                      0.0                              MDP 99%
+                                                            0.0                                                                                                       0.00
+                                                             50
+                                                                 e                                                                                                           j                                                                                                        0
+                                                                                                                                                                                                                                                                                           o
+                                                             60                                                                                                        40
+                                                             70                                                                                                        60                                                                                                            50
+                                                             80                                                                                                        80
+                                                                                                                                                                                                                                                                                    100
+                                                             90                            2.0-3.0 keV PA                                                             100                            3.0-4.0 keV PA                                                                                                4.0-8.0 keV PA
+                                                           1000.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00                                                              0.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00                                                                  0.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75 2.00
+                                                                            Phase (cycles)                                                                                             Phase (cycles)                                                                                                Phase (cycles)
+
+
+    Extended Data Figure 6 Complementary plot to Figure 2, with IXPE intensity, PD, and PA
+    (shown in the lower three panels, respectively) binned according to 2–3 keV (left), 3–4 keV (center),
+    and 4–8 keV (right).
+
+
+
+
+                                                                                                                                                                                         23
+Extended Data Figure 7 RVM fit to the phase-resolved X-ray PA. Left panel: Black contours
+represent the one- and two-dimensional posterior distributions for the RVM parameters α, ζ, β,
+ψ0 , and ϕ0 , obtained from a Bayesian fit to the 2-4 keV phase-resolved polarization angle profile
+using the [55] wrapped-angle likelihood. Contours denote the 39%, 87%, and 99% credible regions
+(corresponding to 1, 2, and 3σ). The blue contours are those derived from the radio RVM fit overlaid
+for ease of comparison. Right panel: Phase-resolved X-ray PA measurements (black points) overlaid
+with the maximum-posterior RVM model (solid black line). Light gray curves show random posterior
+draws, illustrating the range of model realizations consistent with the data.
+
+
+
+
+                                                24
+                               Best-fit wedge-shaped hot spot                          Best-fit wedge-shaped hot spot
+                                          = 0 , = 1.5                                             = 0 , = 1.5
+                       1.0 a                    simulated, without VB          1.0 b                         simulated, without VB
+                                                simulated, with VB                                           simulated, with VB
+                                                observed                                                     observed
+                       0.5                                                     0.5
+
+
+                       0.0                                                     0.0
+  Q/I
+
+
+
+
+                                                                         U/I
+                       0.5                                                     0.5
+
+
+                       1.0                                                     1.0
+                         0.0        0.5        1.0       1.5            2.0      0.0           0.5          1.0       1.5            2.0
+                                          Phase (cycles)                                               Phase (cycles)
+                             Best-fit wedge-shaped hot spot                                Wedge, w/o VB          Circular, w/o VB
+                                        = 0 , = 1.5                                        Wedge, w/ VB           observed
+                       2.0 c                                                   1.0 d
+                                                     simulated
+                       1.8                                 observed
+
+                       1.6                                                     0.5
+   Normalized Counts
+
+
+
+
+                       1.4
+                                                                               0.0
+                                                                         U/I
+
+
+
+
+                       1.2
+                       1.0
+                                                                               0.5
+                       0.8
+                       0.6
+                                                                               1.0
+                         0.0        0.5        1.0       1.5            2.0          1.0         0.5        0.0       0.5       1.0
+                                          Phase (cycles)                                                    Q/I
+Extended Data Figure 8 Simulated Stokes Q/I (panel a), U/I (panel b), and intensity (panel
+c) pulse profiles from MAGTHOMSCATT for a single hot spot wedge offset from the magnetic pole
+as a function of rotational phase (solid lines). The black dots represent the Stokes Q/I (panel a),
+U/I (panel b), and intensity (panel c) data extracted from IXPE in the 2–3 keV energy range.
+The case with the best statistical fit (lowest combined total χ2 ; see Methods) incorporates vacuum
+birefringence, and corresponds to a magnetic colatitude of θm = [0°, 17°] and longitude ϕm = [0°, 120°]
+(zero longitude contains the rotation and magnetic axes); it is displayed in blue. The orange solid
+curves on the center and right panel show the corresponding polarization profiles wherein VB is
+turned off – these fits are statistically worse than those with VB on (see Methods). Panel (d) displays
+the comparison in the Stokes Q-U space between the observed data (black dots) and the simulated
+results obtained with the best-fit wedge-shaped hot spot with (blue line) and without (orange line)
+including magnetospheric VB, plotted for one rotational cycle. The red solid line represents the best
+result among the VB-off cases (see Methods), corresponding to a pole-centered circular hot spot with
+a magnetic inclination of α = 2° and a viewing angle of ζ = 20.5° .
+
+
+
+
+                                                                         25
+                     Extended Data Table 1 Timing and Pulsar
+                     Parameters
+
+                       Pulsar parameters
+                       R. A. (J2000) a               15h 50m 54.124
+                       Decl. (J2000) a               −54°18′ 24.11
+                       ν(Hz)                        0.477856(3)
+                       ν̇ s−2                        −4.(4) × 10−12
+                       Timing epoch (MJD TDB)        58350
+                       Position epoch (MJD TDB)      54795
+                       DM (pc cm−3 )                 697(1)
+                       Time span (MJD)               60760-60770
+                       Solar system ephemeris        DE405
+                       TZRMJD                        60764.7495
+                       TZRFRQ                         3275.71
+                       TZRSITE                        pks
+                     Extended Data Table 1: Timing and pulsar
+                     parameters. Timing and pulsar parameters of the
+                     magnetar 1E 1547.0−5408 from joint Murriyang
+                     + NICER observations. Values in parentheses are
+                     the 1σ uncertainties on the last digit. a Fixed to
+                     values from [61].
+
+
+
+
+Extended Data Table 2 Observations
+
+ Telescope    Observation ID      Start Date (UTC)        Stop Date (UTC)      Total Livetime GTI (ks)
+
+   IXPE          04003801        2025-03-26T03:01:52     2025-04-05T00:26:53            499.5
+  NICER         8020300101       2025-03-26T01:09:00     2025-03-26T15:13:00            1.057
+  NICER         8020300102       2025-03-27T01:51:01     2025-03-27T20:40:58             1.42
+  NICER         8020300103       2025-03-28T14:56:37     2025-03-28T22:47:32            1.051
+  NICER         8020300104       2025-03-31T06:33:41     2025-03-31T08:16:16            0.996
+ Murriyang    r070819 124237     2007-08-19T12:42:37     2007-08-19T12:17:06            0.869
+ Murriyang   uwl 250326 173709   2025-03-26T17:37:09     2025-03-26T18:29:50            3.171
+ Murriyang   uwl 250330 171906   2025-03-30T17:19:06     2025-03-30T17:59:36            2.436
+ Murriyang   uwl 250331 131207   2025-03-31T13:12:07     2025-03-31T13:59:53            2.873
+Extended Data Table 2: Observations. List of Parkes/Murriyang, IXPE, and NICER observation IDs,
+observation start and end times, and total livetimes used in this analysis.
+
+
+
+5 Supplementary Materials
+5.1 IXPE data reduction
+The Imaging X-ray Polarimetry Explorer (IXPE), launched in December 2021, is the
+first imaging X-ray polarimetry space observatory. IXPE consists of three identical
+telescopes sensitive to 2–8 keV with detector units (DU) containing a Gas Pixel Detec-
+tor (GPD) that images the photoelectron tracks from incoming X-rays [62]. IXPE
+observed the magnetar 1E 1547.0−5408 between UTC 2025-03-26T03:01:52 (MJD
+
+
+
+                                            26
+60760.12629630) and UTC 2025-04-05T00:26:53 (MJD 60770.01866898) for a total
+livetime duration of 499.5 ks (see Extended Table 2). We applied background rejec-
+tion via the treatment recommended in [63] using the software filter background.py.
+No significant solar flaring or bursting activity was detected during this observation.
+The total number of counts detected in the full IXPE band is 20943. We performed
+the solar-system barycenter correction of the data using the HEASoft version 6.35
+task barycorr according to the source J2000 coordinates, R.A = 237.725517°, Dec
+= -54.306697°[61] with the JPL planetary ephemeris DE405. We subsequently used
+the pulsar timing package, PINT [64], to assign phases to each photon according to a
+phase-coherent timing solution that incorporated both radio and X-ray time of arrivals
+(ToAs) (see Extended Table 1 for details of the full timing solution).
+    After using DS9 to identify the peak of the centroid of the IXPE observation, we
+utilized the software ixpeobssim version 31.0.1 to perform data cleaning and extract
+high level data products, including spectra, lightcurves, and binned polarization cubes.
+The ixpeobssim task xpradialprofiles allowed us to examine the radial profiles
+and identify the extraction region size that optimized the data’s signal-to-noise ratio.
+Based on the radial profiles, we selected a circular source region of 0.5’ and an annu-
+lar background with an inner radius of 2.5’ and outer radius of 4.5’. For the energy
+and phase-resolved products, we select the instrument response functions (IRFs) as
+ixpe:obssim*:v13 from ixpeobssim’s pseudo-CALDB which provides the arf, rmf,
+PSF, vignetting functions, modulation factors, and modulation responses correspond-
+ing to the observation date [65]. For the spectral products, we generated the arf and
+mrf for each detector via the HEASoft tool ixpecalcarf and utilized the correspond-
+ing responses within Xspec during the spectral fitting. We verified that swapping the
+ixpeobssim arf and rmf curves with those built with HEASoft, or vice versa, returned
+consistent results.
+    The intensity X-ray pulse profiles are binned according to 32 equally spaced bins.
+The phase-resolved polarization degree and angle, on the other hand, were calculated
+according to 7 inhomogeneous phase bins to sample the morphology seen in both the
+radio and the X-ray intensity profiles.
+
+5.2 NICER data reduction
+The Neutron star Interior Composition Explorer (NICER) is a non-imaging soft X-
+ray telescope aboard the International Space Station sensitive between 0.2–12 keV
+with an effective collecting area of 1900 cm2 peaking at 1.5 keV. Its superior timing
+resolution of < 300 nanoseconds makes NICER ideal for tracking magnetar tempo-
+ral behavior. The data was extracted and cleaned using the HEASoft version 6.35
+tool NICERDAS version 13a; the files were calibrated with NICER CALDB version
+20240206. We applied standard filtering via the nicerl2 task. Each photon time of
+arrival was barycenter corrected to the solar system according to the JPL solar-system
+ephemeris DE405 using the HEASoft tool barycorr. We generated the lightcurves
+and spectra using the task nicerl3, including the NICER spectral background model,
+SCORPEON which can be simultaneously fit with the source spectra to model sky
+and non-X-ray background contributions.
+
+
+
+                                          27
+5.3 Parkes/Murriyang data reduction
+We conducted three observations of 1E 1547.0−5408 concurrent to the IXPE campaign
+using Murriyang, the 64 m Parkes radio telescope, with the Ultra-Wideband Low
+(UWL) receiver system [66]. These observations were collected as part of the long-
+term Parkes Magnetar Monitoring Programme (project ID: P885). We recorded full
+Stokes pulsar fold-mode data using the medusa signal processor, where the voltage
+stream was coherently de-dispersed at 697 pc cm−3 to correct for signal dispersion in
+the interstellar medium and then folded at the rotation period of the magnetar with
+1024 phase bins covering each rotation of the magnetar. The data were subsequently
+averaged in time to form 30 s duration sub-integrations, each containing 3328 frequency
+channels covering the 704–4032 MHz band of the UWL. The start and end times and
+duration of each observation are listed in Extended Table 2. We only made use of the
+data above 2.5 GHz in this work, as multi-path propagation through the interstellar
+medium induces substantial scatter broadening of the pulse profile below this cutoff
+frequency, resulting in a smearing of the phase-dependent polarization properties [28].
+Radio-frequency interference from artificial sources were excised from the data by
+flagging and zero-weighting the contaminated frequency channels using the paz and
+pazi tools in psrchive to first remove known persistently affected channels, and then
+manually flag any remaining interference [67, 68]. The data were then polarization
+and flux calibrated following the procedure outlined in Ref. [69] using the full receiver
+model implemented in the pac tool of psrchive. Prior to each magnetar observation,
+we conducted a short, 80 s duration off-source pointing where a linearly polarized
+switched noise diode of known brightness was injected into the data stream. This
+was then compared to on/off observations of the calibration source PKS B1934−638
+to determine the absolute gain and phase corrections. The polarimetric response of
+the instrument as a function of parallactic angle was corrected for using a model
+derived from a rise-to-set track of the bright millisecond pulsar PSR J0437−4725. We
+then corrected for the effects of Faraday rotation in the Stokes Q and U data due to
+propagation in the magnetized interstellar medium by applying the known rotation
+measure of −1847.6 rad m−2 using the pam tool with the --aux rm flag to de-rotate
+the data to infinite frequency.
+
+5.4 Phase-coherent timing analysis
+We obtained ToAs from the radio data by cross-correlating the individual frequency-
+averaged sub-integrations from each observation with a noise-free template via the
+Fourier-domain Monte Carlo method implemented in the pac tool in psrchive. The
+profile template was generated from a set of von Mises functions that were fit to a
+fully time/frequency averaged copy of the first Murriyang total intensity profile via
+the paas tool. We derived X-ray ToAs from the IXPE and NICER data utilizing the
+Code for Rotational-analysis of Isolated Magnetars and Pulsars (CRIMP). We create
+an X-ray pulse template from a high S/N NICER profile, which was then fit to a
+sinusoidal function including only the fundamental harmonic; adding more harmonics
+did not improve the quality of the fit. We then merge each instrument’s event files,
+and split them into time intervals which incorporate 2000 counts and 4000 counts for
+
+
+                                           28
+NICER and IXPE, respectively, ensuring that each interval is ≲ 0.5 days. Finally, we
+fit the template to the phase-folded X-ray profiles of each interval, fixing all template
+parameters except for a phase-shift (i.e., the ToA) and the unpulsed component (which
+could show mild variability in NICER due to its non-negligible background).
+     An initial phase-coherent timing solution spanning the IXPE observing campaign
+was derived from the joint NICER and IXPE X-ray ToAs. We then used the tempo2
+pulsar timing package [70, 71] to refine this solution by re-fitting the magnetar spin
+frequency and spin-down rate while including the radio ToAs, thereby obtaining a
+locally phase-coherent timing model covering both the radio and X-ray observations.
+All ToAs were barycentered using the JPL planetary ephemeris DE405. We verified
+that both epoch-to-epoch and intra-observation variations in the radio pulse profile
+had a negligible impact on the final timing precision.
+     To ensure accurate absolute phase alignment between the radio and X-ray data
+sets, the final timing solution presented in Table 1 was obtained by fitting only the
+radio ToAs. This ensures that the rotational parameters are properly referenced to
+TZRMJD, which defines the phase zero-point of the radio profile template used to
+derive the radio ToAs, along with the associated phase-defining parameters TZRFRQ
+and TZRSITE. The NICER and IXPE X-ray data were then folded using this final
+timing solution with PINT [64].
+     We aligned the three Murriyang observations in phase using the above timing solu-
+tion, and then averaged all three together in time and frequency to form a single,
+average polarization profile. The total linear polarization
+                                                    p       was computed as the quadra-
+ture sum of the Stokes Q and U profiles as L = Q2 + U 2 , which was subsequently
+de-biased using the method outlined in [72].
+
+References
+[42] Wilms, J., Allen, A. & McCray, R. On the Absorption of X-Rays in the Interstellar
+     Medium. ApJ 542, 914–924 (2000).
+
+[43] Verner, D. A., Ferland, G. J., Korista, K. T. & Yakovlev, D. G. Atomic Data for
+     Astrophysics. II. New Analytic FITS for Photoionization Cross Sections of Atoms
+     and Ions. ApJ 465, 487 (1996).
+
+[44] Taverna, R. et al. The long quest for vacuum birefringence in magnetars: 1E
+     1547.0-5408 and the elusive smoking gun. ApJ 1002, 102 (2026).
+
+[45] Everett, J. E. & Weisberg, J. M. Emission Beam Geometry of Selected Pulsars
+     Derived from Average Pulse Polarization Data. ApJ 553, 341–357 (2001).
+
+[46] Ashton, G. et al. BILBY: A User-friendly Bayesian Inference Library for
+     Gravitational-wave Astronomy. ApJs 241, 27 (2019).
+
+[47] Speagle, J. S. DYNESTY: a dynamic nested sampling package for estimating
+     Bayesian posteriors and evidences. MNRAS 493, 3132–3158 (2020).
+
+
+
+
+                                           29
+[48] Gil, J., Gronkowski, P. & Rudnicki, W. Geometry of the emission region of PSR
+     0950+08. A&A 132, 312–316 (1984).
+
+[49] Rankin, J. M. Toward an Empirical Theory of Pulsar Emission. IV. Geometry of
+     the Core Emission Region. ApJ 352, 247 (1990).
+
+[50] Johnston, S. et al. The Thousand-Pulsar-Array programme on MeerKAT - XI.
+     Application of the rotating vector model. MNRAS 520, 4801–4814 (2023).
+
+[51] Lower, M. E., Johnston, S., Shannon, R. M., Bailes, M. & Camilo, F. The dynamic
+     magnetosphere of Swift J1818.0-1607. MNRAS 502, 127–139 (2021).
+
+[52] Desvignes, G. et al. A freely precessing magnetar following an X-ray outburst.
+     Nature Astronomy 8, 617–627 (2024).
+
+[53] Foreman-Mackey, D., Hogg, D. W., Lang, D. & Goodman, J. emcee: The MCMC
+     Hammer. Publications of the Astronomical Society of the Pacific 125, 306 (2013).
+
+[54] Doroshenko, V. et al. Determination of X-ray pulsar geometry with IXPE
+     polarimetry. Nature Astronomy 6, 1433–1443 (2022).
+
+[55] Naghizadeh-Khouei, J. & Clarke, D. On the statistical behaviour of the position
+     angle of linear polarization. A&A 274, 968 (1993).
+
+[56] González-Caniulef, D., Caiazzo, I. & Heyl, J. Unbinned likelihood analysis for
+     X-ray polarization. MNRAS 519, 5902–5912 (2023).
+
+[57] Hibschman, J. A. & Arons, J. Polarization Sweeps in Rotation-powered Pulsars.
+     ApJ 546, 382–393 (2001).
+
+[58] Tong, H., Wang, P. F., Wang, H. G. & Yan, Z. Rotating vector model for
+     magnetars. MNRAS 502, 1549–1556 (2021).
+
+[59] Lai, D. & Ho, W. C. G. Resonant Conversion of Photon Modes Due to Vac-
+     uum Polarization in a Magnetized Plasma: Implications for X-Ray Emission from
+     Magnetars. ApJ 566, 373–377 (2002).
+
+[60] van Adelsberg, M. & Lai, D. Atmosphere models of magnetized neutron stars:
+     QED effects, radiation spectra and polarization signals. MNRAS 373, 1495–1522
+     (2006).
+
+[61] Deller, A. T., Camilo, F., Reynolds, J. E. & Halpern, J. P. The Proper
+     Motion of PSR J1550-5418 Measured with VLBI: A Second Magnetar Velocity
+     Measurement. ApJL 748, L1 (2012).
+
+[62] Weisskopf, M. C. et al. The Imaging X-Ray Polarimetry Explorer (IXPE): Pre-
+     Launch. Journal of Astronomical Telescopes, Instruments, and Systems 8, 026002
+     (2022).
+
+
+                                         30
+[63] Di Marco, A. et al. Handling the Background in IXPE Polarimetric Data. AJ
+     165, 143 (2023).
+
+[64] Luo, J. et al.   PINT: High-precision pulsar timing analysis package (2019).
+     ascl:1902.007.
+
+[65] Baldini, L. et al. ixpeobssim: A simulation and analysis framework for the imaging
+     X-ray polarimetry explorer. SoftwareX 19, 101194 (2022).
+
+[66] Hobbs, G. et al. An ultra-wide bandwidth (704 to 4 032 MHz) receiver for the
+     Parkes radio telescope. PASA 37, e012 (2020).
+
+[67] Hotan, A. W., van Straten, W. & Manchester, R. N. PSRCHIVE and PSRFITS:
+     An Open Approach to Radio Pulsar Data Storage and Analysis. PASA 21,
+     302–309 (2004).
+
+[68] van Straten, W., Demorest, P. & Oslowski, S. Pulsar Data Analysis with
+     PSRCHIVE. Astronomical Research and Technology 9, 237–256 (2012).
+
+[69] Lower, M. E., Shannon, R. M., Johnston, S. & Bailes, M. Spectropolarimetric
+     Properties of Swift J1818.0-1607: A 1.4 s Radio Magnetar. ApJL 896, L37 (2020).
+
+[70] Hobbs, G. B., Edwards, R. T. & Manchester, R. N. TEMPO2, a new pulsar-timing
+     package - I. An overview. MNRAS 369, 655–672 (2006).
+
+[71] Edwards, R. T., Hobbs, G. B. & Manchester, R. N. TEMPO2, a new pulsar
+     timing package - II. The timing model and precision estimates. MNRAS 372,
+     1549–1574 (2006).
+
+[72] Everett, J. E. & Weisberg, J. M. Emission Beam Geometry of Selected Pulsars
+     Derived from Average Pulse Polarization Data. ApJ 553, 341–357 (2001).
+
+
+Declarations
+Data availability. NICER observations (ObsIDs: 8020300101, 8020300102,
+8020300103, 8020300104) and IXPE observations (04003801) are readily acces-
+sible on the HEASARC data archive: https://heasarc.gsfc.nasa.gov/W3Browse
+(DOI: 10.25504/FAIRsharing.979d22). Radio observations made by Murriyang/-
+Parkes (ObsIDs: r070819 124237, uwl 250326 173709, uwl 250330 171906, &
+uwl 250331 131207; DOI: 10.4225/08/52292AE9B2D80, 10.25919/rzdr-pw25, &
+10.25919/v5hn-4v34) are publicly available from the CSIRO Data Access Portal
+(https://data.csiro.au/) following an 18 month proprietary period starting on the
+observation date.
+Code availability. Data reduction and analysis of X-ray products were performed
+using publicly available software Heasoft version 6.35.0 (https://heasarc.gsfc.nasa.
+gov/docs/software/lheasoft/) from the High Energy Astrophysics Science Archive
+
+
+                                          31
+Research Center (HEASARC), particularly – FTOOLs v. 6.35.1, SAOImage DS9 v.
+8.4b1, and Xspec v. 12.15.0. Generation and calibration of the NICER event lists
+was also performed by HEASoft’s NICERDAS version 12. The simulation and anal-
+ysis framework ixpeobssim v. 31.1.0 was used to generate high-level IXPE data
+products: https://ixpeobssim.readthedocs.io/en/latest/. Additionally, the software fil-
+terbackground.py was used for treatment of the IXPE background, found here:
+https://github.com/aledimarco/IXPE-background. Timing analysis was performed
+using tempo2 (https://github.com/mattpitkin/tempo2), PINT (https://github.com/
+nanograv/PINT), and CRIMP (https://github.com/georgeyounes/CRIMP/tree/
+main). PyXspecCorner (https://github.com/garciafederico/pyXspecCorner) and cor-
+ner.py (https://corner.readthedocs.io/en/latest/) was used to generate the X-ray
+spectro-polarimetric and radio RVM corner plots, respectively. Additional custom code
+for generating figures and performing analysis are contained within a Github repos-
+itory linked here: https://github.com/rae-stewart/Polarimetric-Analysis-of-1E-1547.
+0-5408. Custom code for the MAGTHOMSCATT Monte Carlo simulation are available
+upon reasonable request.
+Acknowledgments. This work reports observations obtained with the Imaging X-
+ray Polarimetry Explorer (IXPE), a joint US (NASA) and Italian (ASI) mission,
+led by Marshall Space Flight Center (MSFC). The research uses data products pro-
+vided by the IXPE Science Operations Center (MSFC), using algorithms developed
+by the IXPE Collaboration (MSFC, Istituto Nazionale di Astrofisica - INAF, Isti-
+tuto Nazionale di Fisica Nucleare - INFN, ASI Space Science Data Center - SSDC),
+and distributed by the High-Energy Astrophysics Science Archive Research Center
+(HEASARC). Murriyang, CSIRO’s Parkes radio telescope, is part of the Australia
+Telescope National Facility (https://ror.org/05qajvd42) which is funded by the Aus-
+tralian Government for operation as a National Facility managed by CSIRO. We
+acknowledge the Wiradjuri people as the Traditional Owners of the Observatory site.
+This project was supported by resources and expertise provided by CSIRO IMT Sci-
+entific Computing, and made use of the Ngarrgu Tindebeek supercomputer at the
+OzSTAR national facility at Swinburne University of Technology. The OzSTAR pro-
+gram receives funding in part from the Astronomy National Collaborative Research
+Infrastructure Strategy (NCRIS) allocation provided by the Australian Government,
+and from the Victorian Higher Education State Investment Fund (VHESIF) provided
+by the Victorian Government. G.Y. acknowledges constructive discussion with Alexan-
+der Philippov on radio emission from magnetars, and Paul Ray on radio/X-ray timing
+analysis.
+Funding Statement. The material is based upon work supported by NASA under
+award number 80GSFC24M0006. G.Y. acknowledges NASA support under grants
+80NSSC25K7257 and 80NSSC25K0283, through which R.E.S. and A.V.K. are par-
+tially supported. M.E.L. is supported by an Australian Research Council (ARC)
+Discovery Early Career Research Award DE250100508. M.G.B. thanks NASA for gen-
+erous support under grants 80NSSC24K0589, 80NSSC25K7257 and 80NSSC25K0079.
+W.C.G.H. acknowledges support through grant 80NSSC23K0078 from NASA. J.B.C.
+acknowledges support under NASA award number 80GSFC21M0006. F.C., A.K.H.,
+T.E., C.P.H, P.K., M.N., P.S., and Z.W do not declare relevant funding.
+
+
+                                          32
+Author’s Contributions. R.E.S. performed the X-ray polarization and spectral
+data analysis and contributed to writing the paper. H.D.T. and M.G.B. led the sim-
+ulation analysis and theoretical interpretations and contributed to writing the paper.
+G.Y. is the principal investigator of the IXPE observation presented in this work,
+which was obtained through the NASA IXPE Guest Observer cycle 2 program. G.Y.
+performed the X-ray timing analysis and contributed to writing the paper. M.E.L.
+performed the radio observations and analysis, and contributed to writing the paper.
+M.N. provided support with the X-ray polarization analysis and contributed to writ-
+ing the paper. F.C., J.B.C., T.E., A.K.H., W.C.G.H., C.P.H, P.K., P.S., A.V.K., and
+Z.W. provided comments and contributed to the writing of the paper. F.C. is the
+principal investigator of the Parkes P885 project.
+Conflicts of interest. The authors declare no conflict of interest.
+Additional Statements. Supplementary Information is available for this paper.
+Correspondence and requests for materials should be addressed to Rachael Stewart
+(raestewart@gwu.edu) and Hoa Dinh Thi (hoa.dinh@rice.edu). Reprints and permis-
+sions information is available at www.nature.com/reprints. We grant to the Federal
+Government, a royalty-free, nonexclusive and irrevocable license to use, reproduce,
+distribute (including distribution by transmission) to the public, perform publicly, pre-
+pare derivative works, and display publicly, data in whole or in part and in any manner
+for Federal purposes and to have or permit others to do so for Federal purposes only.
+
+
+
+
+                                           33
+

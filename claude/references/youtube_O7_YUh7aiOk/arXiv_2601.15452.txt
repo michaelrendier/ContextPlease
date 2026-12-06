@@ -1,0 +1,1053 @@
+                                                Draft version April 8, 2026
+                                                Typeset using LATEX twocolumn style in AASTeX7.0.1
+
+
+
+
+                                              The long quest for vacuum birefringence in magnetars: 1E 1547.0−5408 and the elusive smoking gun
+                                                Roberto Taverna ,1 Roberto Turolla                 ,1, 2 Lorenzo Marra ,3 Ruth M.E. Kelly ,2 Alice Borghese             ,4
+                                              Gian Luca Israel ,5 Sandro Mereghetti               ,6 Andrea Possenti ,7 Silvia Zane ,2 and Michela Rigoselli             8, 6
+
+
+                                                             1 Department of Physics and Astronomy, University of Padova, via Marzolo 8, I-35131 Padova, Italy
+                                                      2 Mullard Space Science Laboratory, University College London, Holmbury St Mary, Dorking, Surrey RH5 6NT, UK
+                                                            3 INAF - Istituto di Astrofisica e Planetologia Spaziali, Via del Fosso del Cavaliere 100, I-00133, Roma
+                                               4 European Space Agency (ESA), European Space Astronomy Centre (ESAC), Camino Bajo del Castillo s/n, 28692 Villanueva de la
+arXiv:2601.15452v3 [astro-ph.HE] 6 Apr 2026
+
+
+
+
+                                                                                                     Cañada, Madrid, Spain
+                                                               5 INAF - Osservatorio Astronomico di Roma, via Frascati 33, I-00078 Monteporzio Catone, Italy
+                                                            6 INAF - Istituto di Astrofisica Spaziale e Fisica Cosmica di Milano, via Corti 12, I-20133 Milano, Italy
+                                                                  7 INAF - Osservatorio Astronomico di Cagliari, via della Scienza 5, I-00947 Selargius, Italy
+                                                                       8 INAF - Osservatorio Astronomico di Brera, via Brera 28, I-20121 Milano, Italy
+
+
+
+                                                                                                         ABSTRACT
+                                                        Magnetars are now known to be among the most strongly polarized celestial sources in X-rays. Here
+                                                      we report on the 500 ks observation of the magnetar 1E 1547.0−5408 performed by the Imaging X-ray
+                                                      Polarimetry Explorer (IXPE ) in March 2025. The IXPE spectrum is well reproduced by a single
+                                                      thermal component with blackbody temperature kTBB ∼ 0.67 keV and emission radius RBB ∼ 1.2 km.
+                                                      The source exhibits a high linear polarization degree in the 2–6 keV band (PD = 47.7 ± 2.9%) with
+                                                      polarization angle PA = 75◦ .8 ± 1◦ .8, measured West of celestial North. While PA does not appear
+                                                      to vary with energy, there is some evidence (at the 1σ confidence level) of a minimum in PD between
+                                                      3 and 4 keV, compatible with what is expected by partial mode conversion at the vacuum resonance
+                                                      in a magnetized atmosphere. Phase-resolved spectral and polarimetric analyses reveal that X-ray
+                                                      thermal radiation likely originates from a single, fairly small hot spot with a non-uniform temperature
+                                                      distribution. Fitting the phase-dependent PA measured by IXPE with a rotating vector model (RVM)
+                                                      constrains the source geometry and indicates that both the dipole axis and line-of-sight are misaligned
+                                                      with respect to the spin axis. Under these conditions, the high polarization of the source cannot be
+                                                      regarded as compelling evidence for the presence of vacuum birefringence in the star magnetosphere.
+                                                      Nevertheless, the fact that the RVM successfully reproduces the modulation of the X-ray polarization
+                                                      angle and the behavior of PD with the energy hint once more to the presence of QED effects in
+                                                      magnetars.
+
+
+                                                      Keywords: Magnetars (992) — Neutron Stars (1108) — Polarimetry (1278) —Single x-ray stars (1461)
+
+
+                                                               1. INTRODUCTION                                      ily by the decay and dissipation of ultra-strong magnetic
+                                                 Soft gamma repeaters (SGRs) and anomalous X-ray                    fields (R. C. Duncan & C. Thompson 1992; C. Thomp-
+                                              pulsars (AXPs) form a distinct class of Galactic X-ray                son & R. C. Duncan 1993, see also R. Turolla et al. 2015;
+                                              pulsars characterized by long rotational periods, P ≈ 1–              V. M. Kaspi & A. M. Beloborodov 2017 for reviews).
+                                              12 s, and large spin-down rates, Ṗ ≈ 10−15 –10−10 s s−1 .               Below ∼ 10 keV, magnetar spectra are commonly rep-
+                                              These sources produce recurrent, sub-second bursts of                 resented by two-component models, either two black-
+                                              hard X-ray/soft-γ radiation and exhibit persistent X-ray              bodies or a blackbody plus a power law. The thermal
+                                              luminosities of LX ≈ 1030 –1035 erg s−1 , typically exceed-           components arise from localized hot spots on the neu-
+                                              ing their rotational energy losses. Their timing proper-              tron star surface, whereas the non-thermal component
+                                              ties imply surface dipole magnetic fields of B ≈ 1013 –               is produced via resonant Compton scattering (RCS) of
+                                              1015 G, and the absence of detectable companions iden-                surface photons by magnetospheric charges in a twisted
+                                              tifies them as magnetars: neutron stars powered primar-               magnetic field (C. Thompson et al. 2002; R. Fernández &
+2
+
+C. Thompson 2007; L. Nobili et al. 2008). Many magne-       highlight similarities and differences between their (pre-
+tars also emit a hard X-ray tail extending up to ∼ 100–     liminary) analysis and the present one. Observations
+200 keV, often with strong pulsations.                      and data processing are detailed in Section 2. The re-
+  In such extreme magnetic environments, the propaga-       sults of our spectral, timing, and polarimetric analyzes
+tion of electromagnetic radiation is profoundly modified,   are presented in Section 3 and discussed in Section 4.
+as first discussed in the pioneering work of Y. N. Gnedin   Conclusions follow in Section 5.
+et al. (1978a,b, see also J. S. Heyl & L. Hernquist 1997
+                                                                 2. OBSERVATIONS AND DATA ANALYSIS
+and A. K. Harding & D. Lai 2006 for a comprehensive
+review). The combined plasma–vacuum dielectric ten-            The IXPE observation of 1E 1547.0−5408 started on
+sor becomes highly anisotropic, and the ordinary (O)        2025 March 26 03:01:52 UTC and ended on 2025 April
+and extraordinary (X) polarization eigenmodes acquire       5 00:26:53 UTC, for a total on-source exposure time
+markedly different opacities. Radiative-transfer calcu-     of ≈ 500 ks. After retrieving the level 1 and level 2
+lations predict correspondingly large linear polarization   data files from the HEASARC IXPE public archive1 ,
+fractions, up to ∼ 80% and ∼ 20%, from thermal emis-        we referred the event arrival times to the Solar System
+sion emerging from strongly magnetized atmospheres or       barycenter using the ftool barycorr with JPL planetary
+condensed surfaces, respectively (e.g., R. Fernández &     ephemerids DE430 (RA = 15h 50m 54.12386s , DEC =
+S. W. Davis 2011; R. Taverna et al. 2014, 2020). Until      −54◦ 18′ 24.1131′′ , taken from the ATNF Pulsar Cata-
+recently, these predictions remained untested, owing to     logue2 , R. N. Manchester et al. 2005), and performed
+the lack of sensitivity in X-ray polarimeters.              proper background rejection, according to the proce-
+  The launch of the Imaging X-ray Polarimetry Ex-           dure discussed in A. Di Marco et al. (2023); further-
+plorer (IXPE ) in December 2021 (M. C. Weisskopf et al.     more, some time intervals containing the most promi-
+2022) enabled the first high-quality spectro-polarimetric   nent background spikes, for a total of ≲ 100 s, were re-
+measurements in the 2–8 keV band. During its four           moved from the data set. We then extracted from the
+years of operations, IXPE observed about one hun-           resulting photon lists the source counts from a circle of
+dred X-ray sources, including five persistent magne-        radius rsrc , centered on the position of the source and
+tars, 4U 0142+61 (R. Taverna et al. 2022), 1RXS             subtracted the background counts taken from a concen-
+                                                                                                                 bkg
+J170849.0−400910 (hereafter 1RXS J1708; S. Zane et al.      tric annular region, with inner and outer radii rinn      and
+                                                             bkg
+2023), SGR 1806−20 (R. Turolla et al. 2023), 1E             rout , respectively. Following the procedure outlined in
+2259+586 (J. Heyl et al. 2024) and 1E 1841−045 (M.          E. Piconcelli et al. (2004), we find that the best signal-
+                                                                                                          bkg
+Rigoselli et al. 2025; R. E. Stewart et al. 2025a). With    to-noise ratio is obtained for rsrc = 60′′ , rinn = 120′′ and
+                                                             bkg        ′′
+the exception of SGR 1806−20, statistically signifi-        rout = 240 ; this produced about 25, 600 source counts
+cant polarization (energy- and phase-integrated) was de-    summed over the three IXPE detector units (DUs). By
+tected, ranging from ≈ 6% to ≈ 35%. The degree of           taking rsrc ≲ 50′′ an increasing fraction of the source
+polarization is strongly dependent on the energy: it is     photons is lost, up to ∼ 20% when rsrc shrinks to ∼ 30′′ .
+moderate (≈ 10–20%) at 2–3 keV and then increases to           The source counts are completely dominated by the
+≈ 60–80% at 6–8 keV in 1E 1841−045 and 1RXS J1708,          background above ≈ 6 keV, preventing a meaningful
+or to ≈ 35% in 4U 0142+61. The polarization angle re-       spectro-polarimetric analysis at higher energies (see
+mains nearly constant with the energy in the former two     §3.2). We therefore opted to restrict our investigation to
+sources, implying that the same polarization mode dom-      the 2–6 keV energy band and to use the weighted analy-
+inates through the IXPE band. In contrast, 4U 0142+61       sis procedure. To this end, we processed the level 2 files
+exhibits a drop in the polarization degree to zero near     using the latest version of the IXPE response functions
+4 keV accompanied by ∼ 90◦ rotation of the polarization     (20250225), available online in the HEASARC calibra-
+angle, signaling a transition in the prevailing polariza-   tion database3 .
+tion mode (see R. Taverna & R. Turolla 2024, for an
+                                                                                    3. RESULTS
+extensive discussion and D. Lai 2023 for an alternative
+interpretation).                                                               3.1. Timing analysis
+  In this paper, we report on the spectral and polar-         We processed the level 2 photon lists using version
+ization analysis of the IXPE observation of the mag-        8.1 of the hendrics package (M. Bachetti 2018, see
+netar 1E 1547.0−5408, targeted in the GO2 observing
+run (P.I. George Younes). We provide a comparative           1 https://heasarc.gsfc.nasa.gov/docs/ixpe/archive
+assessment of our findings against those recently pre-       2 https://www.atnf.csiro.au/research/pulsar/psrcat
+sented in a preprint by R. E. Stewart et al. (2025b) and     3 https://heasarc.gsfc.nasa.gov/docs/ixpe/caldb
+                                                                                                                           3
+
+also M. Bachetti et al. 2015 for a complete descrip-               perature, ≈ 0.67 keV, is fully consistent with the val-
+tion of the stingray software), to compute the tim-                ues reported from observations taken shortly after the
+ing solution for 1E 1547.0−5408. The most prominent                2009 outburst of 1E 1547.0−5408 (see F. Bernardini
+peak in the frequency spectrum appears in the 0.45–                et al. 2011). However, the corresponding emission ra-
+0.50 Hz interval, within which we then performed a Zn2             dius, ≈ 1.2 km for a distance of 4.5 kpc (A. Tiengo et al.
+search. Sinusoidal pulsations were detected at a fre-              2010), is somewhat smaller and more in line with the
+quency ν0 = 0.47785498(2) Hz, with a frequency deriva-             most recent estimates (F. Coti Zelati et al. 2020; M. E.
+tive ν̇0 = −4.7(6) × 10−12 Hz/s. The times-of-arrival              Lower et al. 2023). This discrepancy is most likely due
+(TOAs) of the events were then calculated using the                to the larger size of the emitting region during an out-
+HENphaseogram tool, dividing the observation into 75               burst phase, which then shrinks as the source returns in
+time intervals. Finally, by fitting the TOAs with a                quiescence (see e.g. D. De Grandis et al. 2022).
+linear spin-down relation ν = ν0 + ν̇0 t with the pint                For completeness, and given that previous studies of
+software (v1.1.4, J. Luo et al. 2021), we obtained the             the source at soft X-ray energies showed the presence
+best-fitting spin frequency and frequency derivative as            of a second spectral component (F. Bernardini et al.
+ν = 0.477855133±2.1×10−8 Hz and ν̇ = −(4.68±0.19)×                 2011; F. Coti Zelati et al. 2020), we also considered
+10−12 Hz/s (χ2 /dof = 40.832/76), respectively, at epoch           adding to the model either a blackbody or a power-
+60765.0724 MJD; the corresponding values of the period             law (PL). Keeping NH fixed at the above value, the fit
+and period derivative are P = 2.092684438±9.4×10−8 s               with two blackbodies, tbabs×(bbodyrad+bbodyrad),
+and Ṗ = (2.05 ± 0.08) × 10−11 s/s 4 (for a spin-down              is also good, with χ2 /dof = 255.50/242. The spec-
+dipole magnetic field strength Bsd ≈ 2 × 1014 G at the             tral parameters of the softer component are well con-
+magnetic equator). This timing solution was then used              strained and similar to those obtained previously (kT1 =
+to phase-fold the photon lists with the xpphase tool               0.65 keV, RBB1 = 1.3 km), while those of the hot-
+within the ixpeobssim package (L. Baldini et al. 2022,             ter one are totally unconstrained.         Similar results
+see Section 3.5).                                                  were obtained with a blackbody plus power-law model,
+                                                                   tbabs×(bbodyrad+powerlaw), fixing NH to the value
+          3.2. Phase-averaged spectral analysis                    obtained by F. Coti Zelati et al. (2018) using a BB+2PL
+   We processed data from the three IXPE DUs within                decomposition (4.9 × 1022 cm−2 ). The fit is also statis-
+xspec (K. A. Arnaud 1996), generating the Ancil-                   tically satisfactory (χ2 /dof = 253.94/242), with black-
+lary Response Files (ARFs) and Modulation Response                 body temperature (0.64 keV) and radius (1.4 km) com-
+Files (MRFs) with the ixpecalcarf tool (C.-T. Chen                 patible with those obtained before, but the non-thermal
+& IXPE Science Operation Center 2025). Data were                   component remains completely unconstrained (see again
+grouped to ensure a signal-to-noise ratio ≳ 3 in each              Table 1 and Figure 1 for details).
+bin in the 2–6 keV energy band. A normalization fac-                  We finally note that previous broad-band investiga-
+tor was included in all the models to account for the              tions of 1E 1547.0−5408 required the presence of an ad-
+different cross-calibration of the three DUs (assuming             ditional power-law component at hard X-ray energies,
+unity for DU1). Interstellar absorption was modeled us-            dominating the spectrum above ≈ 10 keV (F. Bernar-
+ing tbabs, with abundances taken from J. Wilms et al.              dini et al. 2011; F. Coti Zelati et al. 2020; M. E. Lower
+(2000) and photoionization cross-sections from D. A.               et al. 2023). We do not include this component in our
+Verner et al. (1996). We adopted the column density                fits, as its contribution in the IXPE energy range is
+NH = 4.6 × 1022 cm−2 quoted in the systematic study                negligible. For all these reasons, we adopted the single-
+by F. Coti Zelati et al. (2020), based on XMM-Newton,              BB model in the remainder of our spectro-polarimetric
+Chandra, and Swift-XRT data collected between 2009                 analysis. Although our conclusions about the spectral
+and 2017 (see F. Coti Zelati et al. 2018), since the lim-          model agree with those of R. E. Stewart et al. (2025b),
+ited coverage of IXPE at low energies does not allow               the values of kTBB and RBB are not compatible within
+a precise determination of NH . We first attempted a               3σ, possibly due to the different values assumed for NH .
+fit using a single absorbed blackbody (BB) component
+(tbabs×bbodyrad). The model shows a good agree-                             3.3. Phase-resolved spectral analysis
+ment with the data (see Figure 1 and Table 1), with
+                                                                     Using the ixpeobssim xpphase and xpselect tools,
+χ2 /dof = 263.95/248. The resulting blackbody tem-
+                                                                   the data were folded into seven equally-spaced phase
+                                                                   bins, based on the timing solution presented in §3.1.
+ 4 Here and in the following, errors are quoted at 1σ confidence   We then extracted the source and background spectra
+  level, unless explicitly stated otherwise.                       in each phase bin, and, according to the results of the
+4
+
+
+
+
+Figure 1. IXPE source (dots with error bars) and background (stars) spectra (top panel) of 1E 1547.0−5408 collected by
+DU1 (black), DU2 (red) and DU3 (green), and fitting residuals in units of the standard deviation (bottom panels) for the
+tbabs×bbodyrad model with NH frozen at 4.6 × 1022 cm−2 (left), tbabs×(bbodyrad+bbodyrad) model with NH frozen at
+4.6 × 1022 cm−2 (center) and tbabs×(bbodyrad+powerlaw) model with NH frozen at 4.9 × 1022 cm−2 (right). The best fitting
+models (solid histograms) and the individual components (dotted histograms) are also shown in each plot. Fit results are
+summarized in Table 1.
+                                                               using a single-component model (tbabs×bbodyrad),
+
+                                                               with the column density NH frozen to the value reported
+                                                               in Table 15 .
+                                                                 Table 2 reports the best-fitting parameters for each
+                                                               phase bin, together with the corresponding unabsorbed
+                                                               and observed fluxes. The χ2 /dof values indicate that
+                                                               the model provides an acceptable fit at a confidence
+                                                               level greater than 99% in all phase bins. The pulse-
+                                                               profile in the 2–6 keV energy range is shown in Fig-
+                                                               ure 2, along with those in the 2–3, 3–4, 4–5 and 5–
+                                                               6 keV energy bins. The average values of the unabsorbed
+                                                               and observed fluxes, (9.14 ± 0.07) × 10−12 erg cm−2 s−1
+                                                               and (5.70 ± 0.04) × 10−12 erg cm−2 s−1 , respectively, are
+Figure 2. IXPE pulse-profile of 1E 1547.0−5408 in the 2–6,     consistent with the corresponding phase-averaged val-
+2–3, 3–4, 4–5 and 5–6 keV energy bands; the solid lines are    ues (see Table 1) at 2σ confidence level. The mea-
+splines connecting the data.
+                                                                5 We verified that, similarly to what was found in the phase-
+phase-averaged analysis discussed in §3.2, we fit the data        averaged spectral analysis, a second spectral component is not
+                                                                  statistically required.
+                                                                                                                                                5
+
+                                    Table 1. Phase-averaged spectral analysis of the IXPE data.
+
+
+                                tbabs×bbodyrad               tbabs×(bbodyrad+bbodyrad)                   tbabs×(bbodyrad+powerlaw)
+
+    NH (1022 cm−2 )                   4.6 (a)                              4.6 (a)                                       4.9 (a)
+
+        kT1 (keV)                   0.674+0.006
+                                         −0.005                         0.653+0.009
+                                                                             −0.009                                   0.638+0.011
+                                                                                                                           −0.018
+
+         (b)
+       RBB1 (km)                     1.20+0.02
+                                         −0.02                           1.27+0.04
+                                                                             −0.03                                     1.36+0.06
+                                                                                                                           −0.05
+
+
+        kT2 (keV)                       —                                  < 200                                           —
+         (b)
+       RBB2 (km)                        —                           1.91+182.86
+                                                                        −0.20   × 10−3                                     —
+
+           ΓPL                          —                                    —                                        −1.14+2.81
+                                                                                                                           −1.10
+
+               (c)
+         normPL                         —                                    —                                     3.46+571.08
+                                                                                                                       −3.21   × 10−6
+         2−6 (d)
+        Funabs                       9.29+0.07
+                                         −0.07                           9.37+0.07
+                                                                             −0.07                                     9.69+0.07
+                                                                                                                           −0.07
+
+          2−6 (e)
+         Fobs                        5.81+0.04
+                                         −0.04                           5.87+0.04
+                                                                             −0.04                                     5.87+0.04
+                                                                                                                           −0.04
+
+
+        constDU1                      1.00 (a)                            1.00 (a)                                      1.00 (a)
+
+        constDU2                     1.02+0.02
+                                         −0.02                           1.03+0.02
+                                                                             −0.02                                     1.02+0.02
+                                                                                                                           −0.02
+
+
+        constDU3                     0.95+0.02
+                                         −0.02                           0.95+0.02
+                                                                             −0.02                                     0.95+0.02
+                                                                                                                           −0.02
+
+
+         χ2 /dof                    263.95/244                          255.50/242                                    253.94/242
+
+
+Note—
+(a) – Frozen parameters.
+(b) – Emission radius extracted from the bbodyrad parameter norm assuming a distance of 4.5 kpc (A. Tiengo et al. 2010).
+(c) – Normalization of the powerlaw component in photons keV−1 cm−2 s−1 at 1 keV.
+(d) – Total unabsorbed 2–6 keV flux in units of 10−12 erg cm−2 s−1 .
+(e) – Total observed 2–6 keV flux in units of 10−12 erg cm−2 s−1 .
+
+
+
+                            Table 2. Phase-resolved spectral fit of the IXPE data in the 2–6 keV band.
+
+                                                      Spectral model: tbabs×bbodyrad(a)
+                                                                                      (c)                    (d)
+      phase bin               kT (keV)                RBB (km)(b)                    Funabs                Fobs                     χ2 /dof
+      0.00–0.14              0.610+0.018
+                                  −0.017                1.24+0.24
+                                                            −0.23                6.05+0.15
+                                                                                     −0.15               3.63+0.09
+                                                                                                             −0.09                 127.00/131
+      0.14–0.29              0.641+0.018
+                                  −0.017                1.11+0.21
+                                                            −0.20                6.27+0.15
+                                                                                     −0.15               3.84+0.09
+                                                                                                             −0.09                 103.07/128
+      0.29–0.43              0.667+0.017
+                                  −0.017                1.17+0.21
+                                                            −0.19                8.46+0.17
+                                                                                     −0.17               5.26+0.11
+                                                                                                             −0.11                 128.68/149
+      0.43–0.57              0.691+0.014
+                                  −0.014                1.25+0.20
+                                                            −0.19                11.49+0.20
+                                                                                      −0.20              7.25+0.12
+                                                                                                             −0.12                 159.02/164
+      0.57–0.71              0.704+0.014
+                                  −0.013                1.29+0.19
+                                                            −0.18                13.49+0.22
+                                                                                      −0.22              8.57+0.14
+                                                                                                             −0.14                 164.24/178
+      0.71–0.86              0.690+0.015
+                                  −0.015                1.21+0.19
+                                                            −0.18                10.63+0.19
+                                                                                      −0.19              6.71+0.12
+                                                                                                             −0.12                 168.32/161
+      0.86–1.00              0.646+0.017
+                                  −0.017                1.20+0.22
+                                                            −0.20                7.56+0.16
+                                                                                     −0.16               4.65+0.10
+                                                                                                             −0.10                 148.12/137
+
+
+Note—
+(a) – NH is fixed at 4.6 × 1022 cm−2 (see F. Coti Zelati et al. 2020) and the cross-calibration constants of the three IXPE DUs are frozen to the
+values reported in Table 1.
+(b) – Emission radius extracted from the bbodyrad parameter norm assuming a distance of 4.5 kpc (A. Tiengo et al. 2010).
+(c) – Total unabsorbed flux in units of 10−12 erg cm−2 s−1 .
+(d) – Total observed flux in units of 10−12 erg cm−2 s−1 .
+
+
+sured pulsed fraction (PF, see Table 3) increases mono-                     tonically with energy from 31.9 ± 1.3% at 2–3 keV to
+6
+
+
+
+
+Figure 3. Phase variation of the blackbody temperature
+(cyan) and radius (red) for the best-fitting model reported
+in Table 2.
+
+56.5 ± 1.0% at 5–6 keV (the constant-PF hypothesis is
+rejected at more than 10σ). The averaged pulsed frac-         Figure 4. 1E 1547.0−5408 phase- and energy-integrated
+tion in the 2–6 keV is 38.1 ± 1.3 % .                         (2–6 keV) most-probable values for PD and PA (crosses)
+  Figure 3 shows the phase dependence of the temper-          measured by the three IXPE DUs (DU1 yellow, DU2 green
+ature and emission radius for the best-fitting spectral       and DU3 red); the combined result is also shown in blue.
+                                                              Constant PD and constant PA loci are marked by concentric
+model. While RBB is consistent with a constant value
+                                                              circles and radial lines, respectively, with PA = 0◦ corre-
+(1.22 ± 0.07 km) at the 1σ confidence level, in agree-        sponding to the celestial North, and PA decreasing West-
+ment with the emission radius inferred from the phase-        ward. The shaded and empty contours represents the 68%
+averaged spectrum (see Table 1), the blackbody temper-        and 99% confidence regions, respectively, obtained using the
+ature shows a clear oscillation in phase with the pulse       steppar command in xspec.
+profile (see Figure 2).
+                                                                The results for the phase-averaged degree and angle of
+       3.4. Phase-averaged polarimetric analysis
+                                                              polarization, integrated in the entire range 2–6 keV are
+  We processed the source photon lists using the same         shown in Figure 4 for each of the three DUs, together
+procedure described in §3.2 and §3.3 to extract the Q         with the value obtained by combining the data from all
+and U Stokes parameters as functions of photon energy         DUs. Thep polarization degree for the combined DUs,
+and rotational phase. We followed the method discussed        PD = (Q/I)2 + (U/I)2 , is 47.7 ± 2.9% and is signif-
+in T. E. Strohmayer (2017), simultaneously fitting the        icant at the level ≈ 16σ. The associated polarization
+I, Q, and U spectra in different energy intervals within      angle, PA = arctan(U/Q)/2 is 75◦ .8 ± 1◦ .8, measured
+xspec, with the appropriate response functions; the Q         West of North. The values of PD and PA measured
+and U data were grouped in such a way to ensure at            by the individual DUs differ by less than 1σ, and are
+least 5 counts per energy bin. We convolved a constant        entirely consistent with each other. All measurements
+polarization model (polconst) to the tbabs×bbodyrad           are above MDP99 6 , as certified by the fact that the
+model (see §3.2) and froze the spectral parameters to the     99% confidence contours in the PD–PA polar plane are
+values obtained in the phase-averaged spectral fit (see       closed.
+Table 1). We note that this method is essentially inde-         The energy-dependent degree and angle of polariza-
+pendent of the specific spectral model adopted, provided      tion in the range 2–6 keV are shown in Figure 5, while
+that the energy intervals in which the polarization prop-     the best-fit values obtained in the different energy inter-
+erties are extracted are sufficiently narrow. We checked      vals are reported in Table 3 (along with the correspond-
+a posteriori that the PD and PA values derived using          ing pulsed fraction). When the most probable value of
+the alternative spectral models reported in Table 1 dif-
+fer only marginally from those obtained using the single-
+                                                               6 The minimum detectable polarization at the 99% confidence
+BB model, with deviations well within the 1σ confidence
+                                                                level as defined in M. C. Weisskopf et al. (2010).
+intervals.
+                                                                                                                            7
+
+                                                                 dence contours shown in Figure 5: the 68% contours of
+                                                                 the 3–4 keV and the 2–3 keV energy bins do not inter-
+                                                                 sect and the former is only tangent to the 4–5 keV one.
+                                                                 The polarization angle, instead, is fully consistent with
+                                                                 a constant within 1σ confidence level, with an average
+                                                                 value of 74◦ .4 ± 2◦ .1 measured West of North.
+                                                                        3.5. Phase-resolved polarimetric analysis
+                                                                    In order to investigate how the polarization properties
+                                                                 depend on the rotational phase, we folded the source
+                                                                 photon lists into seven equally-spaced phase bins as
+                                                                 described in §3.3, i.e. through the ixpeobssim tools
+                                                                 xpphase and xpselect and using the timing solution
+                                                                 presented in §3.1. We then performed a simultane-
+                                                                 ous fit of the Stokes spectra within xspec, using a
+                                                                 tbabs×(bbodyrad×polconst) model, with all spectral
+                                                                 parameters frozen at those reported in Table 2 in the
+                                                                 different phase bins and leaving only the polconst PD
+                                                                 and PA as free parameters. The values of the best fitting
+                                                                 parameters are reported in Table 4.
+                                                                    Figure 6 illustrates the phase-dependent behavior of
+                                                                 PD and PA in the range 2–6 keV, with the correspond-
+                                                                 ing pulse profile (see Figure 2) overlayed for compari-
+                                                                 son. PD is only marginally consistent with a constant
+                                                                 (χ2 /dof = 9.38/6, p-value of 0.153), and the most prob-
+Figure 5. Top: energy-dependent polarization degree              able values hint at an anti-correlation with the pulse
+(cyan) and polarization angle (red) obtained with xspec (see     profile, with the minimum (maximum) of PD occurring
+text for details). Error bars show the 1σ confidence intervals   in the vicinity of the maximum (minimum) of the pulse
+derived with the err procedure. When the PD measurement
+                                                                 profile. In contrast, the polarization angle exhibits a
+falls below MDP99 , a downwards arrow marks the 3σ up-
+per limit; the associated value of PA is unconstrained and
+                                                                 clear oscillation with the rotational phase, around an
+is shown by a double-headed arrow. Bottom: same in the           average value −74◦ .3 ± 1◦ .5, consistent (within 1σ) with
+PD-PA plane for the 2–3 (blue), 3–4 (orange), 4–5 (green)        that derived in §3.4 (see Figure 4).
+and 5–6 keV (red) energy bins; symbols and contour codes            We further analyzed the data by splitting the 2–6 keV
+are as in Figure 4. All values are reported in Table 3.          range into narrower energy intervals. After exploring
+                                                                 different binning schemes, we found that a significant de-
+PD in a given energy interval falls below the correspond-        tection (PD > MDP99 ) is obtained in all phase intervals
+ing MDP99 (i.e., when the corresponding 99% confidence           only in the 2–3 keV and 3–6 keV bands. As shown in Fig-
+contour remains open in the bottom panel of Figure 5),           ure 7, the phase-dependent polarization degree changes
+the 3σ upper limit is reported in the top panel of Figure        little in the two bands (a difference of more than 1σ ap-
+5, while PA is unconstrained and marked by a double ar-          pears only in the last phase bin). On the other hand, the
+row. Significant polarization is detected only at energies       polarization angle displays a clear oscillation in both the
+below 5 keV, which is in agreement with the discussion           2–3 and the 3–6 keV bands, consistent with the behavior
+in section 2. In bins where the polarization measure is          in the total energy range.
+significant, the PD appears to vary with energy, showing            We fitted the phase-dependent polarization angle with
+a minimum between 3 and 4 keV. Taking into account               the rotating vector model (RVM, V. Radhakrishnan &
+also the most probable value of PD in the bin 5–6 keV,           D. J. Cooke 1969; M. M. Komesaroff 1970, see H. Tong
+the hypothesis of a constant PD is marginally rejected           et al. 2021 and R. Taverna et al. 2022 for a discussion
+at the confidence level of 94.9% (χ2 /dof = 7.75/3, for          on the RVM model applied to magnetars),
+a fit to a constant PD). Considering, instead, only the                                   sin ξ sin[±(γ + γ0 )]
+3 energy bins where the polarization degree is signifi-           tan(PA−C) =                                            , (1)
+                                                                                  sin χ cos ξ − cos χ sin ξ cos(γ + γ0 )
+cant, the constant fit is ruled out at 97.6% confidence
+level (χ2 /dof = 7.48/2). This is supported by the confi-        where χ and ξ are the angles of the line-of-sight (LOS)
+                                                                 and of the magnetic axis with the spin axis, respectively,
+8
+
+                            Table 3. Energy-dependent pulsed fraction, polarization degree and angle.
+
+
+         Energy bin                     PF [%]                      PD [%]                         PA [deg]                         χ2 /dof
+
+          2–3 keV                      31.9+1.3
+                                           −1.3                     55.4+5.2
+                                                                        −5.2                       −75.4+2.7
+                                                                                                        −2.7                       97.95/94
+
+          3–4 keV                      40.1+1.2
+                                           −1.2                     38.3+4.9
+                                                                        −4.9                       −75.7+3.7
+                                                                                                        −3.7                       82.09/94
+
+          4–5 keV                      48.7+1.1
+                                           −1.1                     58.3+8.6
+                                                                        −8.6                       −78.0+4.3
+                                                                                                        −4.3                      114.52/93
+
+          5–6 keV                      56.5+1.0
+                                           −1.0                   (40.8+19.3
+                                                                       −19.3 )                   (−86.2+176.2
+                                                                                                       −3.8 )                      50.12/46
+
+
+Note—PF, PD and PA values are obtained using the xspec procedure described in the text, with errors (at 1σ confidence level) derived from the err
+procedure in xspec. Negative PA values are given West of the celestial North. The most probable values of PD and PA are reported in parenthesis
+when PD falls below the corresponding MDP99 .
+
+
+
+
+Figure 6. Phase-dependent polarization degree (top) and                     Figure 7. Phase-dependent polarization degree (top) and
+polarization angle (bottom), integrated over the 2–6 keV                    polarization angle (bottom), integrated over energy in the
+range, obtained using xspec (cyan, see text for details). Er-               2–3 (blue) and 3–6 keV (orange) ranges (errors are at 1σ
+rors are at 1σ, as derived with the xspec err procedure.                    confidence level; the error bar of PD in the last bin of the
+Values are reported in Table 4. In both plots, the 2–6 keV                  top panel is truncated at the maximum attainable value, 1).
+pulse profile has been superimposed for ease of comparison                  Details as in Figure 6. Values are reported in Table 4.
+(light orange). A shift by −180◦ was applied to all positive
+values of PA (third and fourth phase bins, see Table 4) to
+                                                                            the two possible directions of the star rotation, counter-
+reproduce a smooth oscillation.
+                                                                            clockwise or clockwise, and reflects the two conventions
+                                                                            commonly adopted in the literature about the direction
+γ is the rotational phase, γ0 is an arbitrary initial phase,                in which the position angle increases in the plane of the
+and C is an angular offset. The plus/minus sign refers to                   sky, clockwise/counter-clockwise if a plus/minus sign is
+                                                                                                                                             9
+
+                                            Table 4. Phase-resolved polarization analysis.
+
+                                                                     2–6 keV
+
+                  phase bin                        PD [%]                        PA [deg]                         χ2 /dof
+                  0.00–0.14                      58.6+10.5
+                                                     −10.5                      −63.6+5.2
+                                                                                     −5.1                       228.53/247
+                  0.14–0.29                       76.4+9.7
+                                                      −9.7                      −79.2+3.6
+                                                                                     −3.6                       225.15/244
+                  0.29–0.43                       44.0+8.2
+                                                      −8.2                       86.0+5.4
+                                                                                     −5.4                       240.34/265
+                  0.43–0.57                       43.1+7.0
+                                                      −7.0                       88.0+4.7
+                                                                                     −4.7                       273.30/280
+                  0.57–0.71                       53.5+6.4
+                                                      −6.4                      −82.3+3.4
+                                                                                     −3.4                       258.64/294
+                  0.71–0.86                       57.8+7.3
+                                                      −7.3                      −65.6+3.6
+                                                                                     −3.6                       276.18/277
+                  0.86–1.00                       65.8+9.0
+                                                      −9.0                      −48.1+3.9
+                                                                                     −3.9                       272.99/253
+
+                                                                   2–3 keV
+
+                  phase bin                        PD [%]                         PA [deg]                        χ2 /dof
+                  0.00–0.14                       65.5+17.6
+                                                      −17.6                      −66.0+7.7
+                                                                                      −7.9                       87.99/94
+                  0.14–0.29                       73.1+16.7
+                                                      −16.7                      −82.4+6.4
+                                                                                      −6.4                       80.74/91
+                  0.29–0.43                       61.0+14.6
+                                                      −14.6                      −80.2+6.9
+                                                                                      −6.9                       83.12/94
+                  0.43–0.57                       42.4+12.6
+                                                      −12.6                       89.7+8.6
+                                                                                      −8.6                       85.05/94
+                  0.57–0.71                       61.2+11.6
+                                                      −11.6                      −78.5+5.5
+                                                                                      −5.5                       87.49/94
+                  0.71–0.86                       67.5+12.9
+                                                      −12.9                      −67.7+5.5
+                                                                                      −5.5                       103.25/94
+                  0.86–1.00                       93.9+6.1
+                                                      −15.9                      −51.1+4.7
+                                                                                      −4.7                       88.07/94
+
+                                                                   3–6 keV
+
+                  phase bin                        PD [%]                        PA [deg]                         χ2 /dof
+                  0.00–0.14                      59.5+14.5
+                                                     −14.5                      −54.7+7.0
+                                                                                     −7.0                       129.14/142
+                  0.14–0.29                      78.1+13.1
+                                                     −13.1                      −77.2+4.8
+                                                                                     −4.8                       139.02/142
+                  0.29–0.43                      37.7+10.8
+                                                     −10.8                       89.3+8.5
+                                                                                     −8.5                       150.40/160
+                  0.43–0.57                       44.9+9.3
+                                                      −9.3                       85.4+6.0
+                                                                                     −6.0                       181.47/175
+                  0.57–0.71                       53.4+8.4
+                                                      −8.4                      −85.7+4.5
+                                                                                     −4.5                       164.68/189
+                  0.71–0.86                       47.3+9.6
+                                                      −9.6                      −63.6+5.8
+                                                                                     −5.9                       157.96/172
+                  0.86–1.00                      59.6+12.1
+                                                     −12.1                      −47.5+5.9
+                                                                                     −5.9                       172.56/148
+
+
+Note—Results are obtained using the xspec procedure described in the text. Errors are at 1σ confidence level, derived from the err procedure in
+xspec. PA values are given East of the celestial North.
+
+placed in front of the fraction in equation (1), in lieu                   tion that the recorded events are Poissonian distributed
+of the plus/minus sign inside the sine function (J. E.                     and the events collected in separate energy channels are
+Everett & J. M. Weisberg 2001). For the sake of con-                       physically distinct. Leaving all four parameters in equa-
+ciseness, we will refer to the two possible choices for                    tion (1) free to vary, the best simultaneous fits yield
+the RVM models as the “plus” (χ+ , ξ+ ) and “minus”                        χ+ = 106◦ .6 ± 30◦ .9 and ξ+ = 157◦ .7 ± 4◦ .0 for the plus
+(χ− , ξ− ) solutions. It should be noted that, due to the                  solution and χ− = −73◦ .4, ξ− = −22◦ .3 for the minus
+π-periodicity of the arctan function, the configurations                   one (see Table 5 and Figure 8 for more details). Both
+(2π − χ± , 2π − ξ± ), i.e. (−χ± , −ξ± ), describe equiv-                   pairs of angles provide the same, good fit to the observed
+alent geometries. In order to improve the statistics,                      PA and, as expected, it is ξ− = ξ+ − π, χ− = χ+ − π,
+we fitted simultaneously the data integrated in the 2–3                    which exactly mirrors the two spin orientations. We also
+and in the 3–6 keV band, treating the two datasets as                      verified that the fits of PA integrated throughout the
+mutually independent. This is justified on the assump-                     2–6 keV band yield consistent results within the errors.
+10
+
+
+
+
+Figure 8. IXPE 2–3 keV (cyan) and 3–6 keV (orange) po-
+larization angle simultaneously fitted by a rotating vector
+model (see Table 5); two rotational cycles are shown for ease
+of visualization. The red solid (blue dotted) line shows the
+best fitting plus (minus) solution; residuals are shown in the
+bottom panel.
+
+
+We corroborated our RVM results with a Bayesian anal-
+ysis, starting from flat priors in the range [0, 2π] for the
+plus solution, [−π, π] for the minus solution, [−2π, 2π]
+for C and γ0 . The posteriors for the two models are
+shown in Figure 9; the probability density distributions
+are clearly the same, much as the best fitting models in
+Figure 8, with the only difference of a shift by −π in the
+χ, ξ angles. The best estimates for the parameters de-
+rived with both techniques are in close agreement, well
+within 1σ uncertainties.
+   Although the RVM fitting provides a well constrained
+value of the angle ξ between the rotation and the dipole
+axis, the angle χ between the rotation axis and the
+LOS is more loosely determined, with an uncertainty of
+∼ 30◦ . Despite these limitations, both solutions point to
+an inclined rotator seen away from the spin axis. This is
+at variance with the geometry reported by R. E. Stew-
+art et al. (2025b), χ = 5◦ .2+3.2              ◦ +1.4
+                             −2.6 and ξ = 2 .4−1.2 , based       Figure 9. Marginalized posterior distributions for the RVM
+on simultaneous Parkes/Murriyang radio data. Our so-             plus (top) and minus (bottom) solutions. The best-fit val-
+lution for the inclination of the dipole axis, ξ+ ∼ 158◦ ,       ues (χ± , ξ± ), obtained through χ2 minimization, as well as
+is close to the best estimate, ξ = 160◦ , reported by F.         the mirrored solutions (2π − χ± , 2π − ξ± ) are marked by
+                                                                 solid and dotted blue lines, respectively. The 1, 2, and 3σ
+Camilo et al. (2008), using two distinct 2007 Parkes ra-
+                                                                 confidence contours are shown in yellow, green, and red, re-
+dio observations covering roughly half of the rotational         spectively. The maximum a posteriori estimates, along with
+period. However, the value they derived for the inclina-         their associated 1σ uncertainties, are reported above each
+tion of the spin axis, χ = 174◦ , is different. We also note     1D histogram. The best-fit values from the radio analysis
+that a geometry with (χ = 174◦ , ξ = 160◦ ) is inconsis-         by R. E. Stewart et al. (2025b), χ = 5◦ .2, ξ = 2◦ .4 (dashed
+tent with the oscillating behavior of PA observed in the         violet lines) and χ = 8◦ .4, ξ = 4◦ .9 (dashed pink lines), are
+radio, since the RVM model with χ > ξ (χ , ξ > 90◦ )             also shown for comparison.
+swings from −90◦ to 90◦ . A reanalysis of the same
+2007 Parkes data by R. E. Stewart et al. (2025b) sug-
+                                                                                                                              11
+
+gested a low-obliquity solution, with χ = 8◦ .4+5.8
+                                               −4.2 and      tures that can explain such behavior 7 . R. E. Stewart
+ξ = 4◦ .9+3.4
+         −2.4 .                                              et al. (2025b) invoke mode conversion at the vacuum res-
+                                                             onance (VR; see G. G. Pavlov & Y. A. Shibanov 1979;
+                                                             A. D. Kaminker et al. 1982; W. C. G. Ho & D. Lai 2003)
+                                                             to explain the decrease in PD, which they estimate to
+                    4. DISCUSSION                            vanish at about 6 keV, with a 90◦ swing of the polar-
+                                                             ization angle at the same energy. However, our analysis
+   Despite the shorter exposure, compared to those of the
+                                                             shows no evidence of either a monotonic decrease with
+other magnetars targeted by IXPE (only 1E 1841−045
+                                                             energy or a vanishing polarization at high energies. In-
+was observed for a comparable time; M. Rigoselli et al.
+                                                             deed, a linear fit to the energy-dependent PD forcing the
+2025; R. E. Stewart et al. 2025a), we were able to per-
+                                                             slope to be negative yields a χ2 /dof = 7.429/2, and still
+form timing, spectral, and polarization analyses of 1E
+                                                             predicts a PD ≈ 40% at 6 keV, while PA is consistent
+1547.0−5408, obtaining significant measurements in the
+                                                             with being a constant.
+2–6 keV energy band; at higher energies, the background
+                                                                Still, the occurrence of mode switching at the VR does
+dominates the signal, preventing any meaningful conclu-
+                                                             not necessarily imply a change in the dominant mode
+sion.
+                                                             (i.e. a 90◦ swing in PA). For magnetic fields as high as
+   The phase-averaged spectrum turns out to be well de-
+                                                             ≈ 2 × 1014 G (the spin-down field of 1E 1547.0−5408,
+scribed by a single blackbody component with temper-
+                                                             see §3.1), mode switching can be partial, meaning that
+ature ∼ 0.7 keV. Folding the data in seven, equally-
+                                                             not all O-mode photons become X-mode ones (and con-
+spaced phase intervals, the same spectral model provides
+                                                             versely) at the VR, with the probability of switching
+a good representation in every phase bin. However, a
+                                                             between modes depending on the energy of the pho-
+variation of the temperature with the rotational phase
+                                                             ton, magnetic field, and density gradient in the atmo-
+is clearly present, which closely follows the flux modula-
+                                                             sphere (W. C. G. Ho & D. Lai 2003). This results in
+tion, while the emission radius is consistent with being
+                                                             a local minimum in PD, while the polarization angle
+a constant (see Figures 2 and 3). The single-peaked,
+                                                             remains constant with energy (R. M. E. Kelly et al.
+quasi-sinusoidal pulse shape, the relatively large pulsed
+                                                             2024, 2025, and references therein). To test whether
+fraction, which increases with energy (see Table 3), and
+                                                             (partial) mode conversion at the vacuum resonance can
+the small blackbody radius (∼ 1.2 km) point to a single,
+                                                             produce a behavior of PD like that suggested by IXPE
+fairly small hot-spot. The change of TBB along the rota-
+                                                             between 3 and 4 keV, we performed some simulations
+tion suggests a complex emission pattern, with radiation
+                                                             following the method detailed in R. M. E. Kelly et al.
+coming from a region on the star surface characterized
+                                                             (2024). Figure 10 shows the energy-dependent behavior
+by a non-uniform temperature distribution, with colder
+                                                             of the polarization degree in the case of emission from
+and hotter zones entering in view at different phases.
+                                                             a single atmospheric patch, assuming a field of strength
+   The large phase- and energy-integrated polariza-
+                                                             B = 2 × 1014 G, inclined by ∼ 10◦ wrt the surface nor-
+tion degree measured by IXPE (≈ 50%) places 1E
+                                                             mal and a probability threshold of Pth = 0.9 8 Although
+1547.0−5408 alongside the mostly polarized magnetars,
+                                                             a more detailed model is required before any definitive
+1RXS J1708 (S. Zane et al. 2023) and 1E 1841−045 (M.
+                                                             conclusion can be drawn, the results reported in Figure
+Rigoselli et al. 2025), the properties of which were in-
+                                                             10 suggest that partial mode conversion at the VR can
+terpreted in terms of an atmospheric layer covering the
+                                                             produce dips in PD at the energies observed by IXPE
+emitting region. The same explanation possibly holds
+                                                             in 1E 1547.0−5408.
+also for 1E 1547.0−5408. In fact, the energy-dependent
+PD (see Figure 5) reaches values as high as ≈ 60%,
+                                                              7 Especially
+which is incompatible with thermal emission from a bare                     for small emitting spots, propagation across the
+condensed surface around 2–3 keV and magnetospheric             Quasi-Tangential (QT) region, where the photon propagation
+                                                                direction is nearly parallel to the magnetic field lines, can re-
+reprocessing via RCS at higher energies (R. Taverna             duce the observed PD. However, the depolarization occurs at
+et al. 2020, besides, no evidence for a power-law tail          energies well below the IXPE band for magnetic fields ≳ 1014 G
+was found in the IXPE data).                                    (C. Wang & D. Lai 2009).
+                                                              8 The magnetic field used in the simulation of Figure 10 is some-
+   Although an atmosphere can explain the spec-
+                                                                what smaller than the polar value inferred in 1E 1547.0−5408,
+tral properties and the large observed PD in 1E                 because convergence issues with our atmospheric code pre-
+1547.0−5408, the possible presence of a local minimum           vented us from reaching higher values of B. We successfully
+in the degree of polarization between 3 and 4 keV, if           produced a run with an aligned field of B = 4 × 1014 G on a
+                                                                coarser energy grid which, albeit noisier, is consistent with the
+confirmed, poses a challenge, as there is no evidence of        results shown in Figure 10.
+a second spectral component or prominent spectral fea-
+12
+
+                                        Table 5. RVM fit of the polarization angle.
+
+
+                              χ (deg)               ξ (deg)            C (deg)             γ0 (deg)           χ2 /dof
+
+      plus solution        106.60 ± 30.85        157.73 ± 4.04      −75.35 ± 1.62       −69.93 ± 5.15        5.227/10
+
+     minus solution        −73.40 ± 30.85       −22.27 ± 4.04       −75.35 ± 1.62       −69.93 ± 5.15        5.227/10
+
+
+
+                                                                    According to R. E. Stewart et al. (2025b), who fitted
+                                                                 the polarization angle measured in the radio band with
+                                                                 the Parkes/Murriyang telescope, the star is an almost
+                                                                 aligned rotator, seen nearly along the magnetic axis. In
+                                                                 this case, for photons coming from regions very close to
+                                                                 the pole, the polarization vectors at emission would co-
+                                                                 rotate with the star, following the magnetic field near
+                                                                 the pole. As a consequence, if vacuum birefringence
+                                                                 is neglected, the phase-averaged polarization degree ob-
+                                                                 served at infinity should be significantly lower than what
+                                                                 is expected when a proper account for QED effects is
+                                                                 made, even assuming that emitted photons are polar-
+                                                                 ized mostly in one mode. This is one of the points that
+                                                                 led R. E. Stewart et al. (2025b) to claim that the high
+                                                                 phase-averaged and phase-resolved polarization degree
+Figure 10. Energy-dependent polarization degree (red) at         detected by IXPE in 1E 1547.0−5408 is a compelling
+the surface of an atmospheric patch including partial mode
+                                                                 test of vacuum birefringence.
+conversion at the VR. Here, the inclination of the magnetic
+field to the surface normal is ∼ 10◦ and the field strength
+                                                                    Our RVM fit of PA measured by IXPE produces a
+2 × 1014 G. The observed polarization degree is also shown       different geometry, with a net inclination between the
+(cyan) to facilitate visual comparison.                          magnetic and rotation axes of ∼ 20◦ and the LOS tilted
+                                                                 by ∼ 75◦ wrt the rotation axis. The nearly aligned ge-
+  The phase variation of PD is statistically consistent          ometries proposed by R. E. Stewart et al. (2025b) are,
+with a constant within 1σ uncertainties. However, the            according to our posteriors, excluded with significance
+most probable values hint to an anti-correlation of PD           ≳ 90%.
+with the pulse profile in the total band (2–6 keV), and             In the geometry we found, the difference in the degree
+also in the 2–3 and 3–6 keV energy intervals (see the            of polarization obtained with or without accounting for
+top panels of Figures 6 and 7). On the other hand, the           vacuum birefringence is expected to be negligible be-
+polarization angle traces a clean sinusoidal modulation          cause of the limited extent of the emission region and of
+with the rotational phase, which can be well fitted with         the strong magnetic field of the source. In such cases,
+a rotating vector model (see Figure 8). This pattern is          in fact, the change in the magnetic field direction across
+common to other magnetars observed by IXPE and has               the emitting area is quite small, mimicking the condi-
+been interpreted as a signature of vacuum birefringence          tions that would generally occur at a large distance from
+in the external region close to the star (R. Taverna et al.      the source (rpl ≈ 100RNS , C. Wang & D. Lai 2009).
+2022; S. Zane et al. 2023; J. Heyl et al. 2024). While PD           To provide a quantitative estimate, we performed a
+bears the imprint of the (complex) thermal and mag-              simulation using the ray-tracing code discussed in R.
+netic maps on the star surface, much as the pulse profile,       Taverna et al. (2015). General relativistic corrections,
+PA is determined at larger distances where the topology          both in the photon trajectories and in the magnetic field,
+of the field is largely dipolar. This is a consequence           are accounted for. We assumed a neutron star mass and
+of vacuum birefringence, which forces the polarization           radius of M = 1.4 M⊙ and R = 12 km, respectively,
+vectors to follow the magnetic field direction up to the         and a (polar) value of the dipole field B ∼ 5 × 1014 G.
+polarization-limiting radius (rpl ≈ 100 RNS for magne-           The emission comes from a circular spot centered on the
+tars; J. S. Heyl et al. 2003; R. Taverna et al. 2015).           magnetic pole with semi-aperture θ ≈ 6◦ , corresponding
+                                                                 to RBB ≈ 1.2 km (as evaluated by a distant observer, see
+                                                                                                                        13
+
+                                                               ous quantities are measured by a stationary observer at
+                                                               the star surface, unless explicitly stated otherwise.
+                                                                  The results, shown in Figure 11 for our geometry,
+                                                               are qualitatively in agreement with the IXPE measure-
+                                                               ments in the 2–6 keV band, and successfully reproduce
+                                                               the single-peaked pulse profile, a nearly constant phase-
+                                                               dependent polarization degree (weakly anti-correlated
+                                                               with the light curve), and a clear sinusoidal oscillation of
+                                                               the polarization angle. Actually, emission from a more
+                                                               realistic magnetized atmosphere model is not expected
+                                                               to be isotropic. In order to test if and to which extent
+                                                               magnetic beaming can influence the results presented
+                                                               in Figure 11, we computed some models replacing the
+                                                               Planck function, Bν , with Bν f (µ), where µ = cos θBk is
+                                                               the cosine of the angle between the local magnetic field
+                                                               and the ray. The beaming factor f (µ) was taken to qual-
+                                                               itatively reproduce the angular pattern of the intensity
+                                                               emerging from a strongly magnetized atmosphere (e.g.
+                                                               F. Özel 2001). However, only small deviations in the
+                                                               pulse profiles were found: fractional differences in the
+                                                               pulsed fraction are typically ≲ 10%) while both PD and
+                                                               PA are pretty much unchanged. At any rate, and as for
+                                                               the model shown in Figure 10, we stress that this sim-
+                                                               ple model is not intended to faithfully match all the ob-
+                                                               served features, but rather to demonstrate that the de-
+                                                               rived viewing geometry and emission configuration pro-
+                                                               duce results consistent with the observations. As ex-
+                                                               pected, the polarization degree calculated with or with-
+                                                               out considering vacuum birefringence (solid and dashed
+                                                               lines in the central panel) is nearly indistinguishable, so
+                                                               no compelling argument about the presence of vacuum
+                                                               birefringence can be made.
+                                                                  In this respect, it is worth drawing some compar-
+Figure 11. Pulse profile (normalized to the maximum, top),
+                                                               isons between our analysis and that of the magnetar
+phase-dependent PD (middle) and PA (bottom) as obtained
+from the ray-tracing code discussed in R. Taverna et al.       1RXS J1708 presented in S. Zane et al. (2023). Here
+(2015), using χ− and ξ− (red dash-dotted line in the bot-      we have shown that a simple emission model, which re-
+tom panel). The emitting region is a circular spot at the      lies on the source geometry inferred from the RVM fit
+magnetic pole (see text for details). Solid and dashed lines   of the IXPE polarization angle, can broadly reproduce
+show the results obtained with and without including vac-      the main X-ray properties of the source. In the case
+uum birefringence effects, respectively. IXPE data are also    of 1RXS J1708, a somewhat reverse approach was fol-
+shown (black points with error bars). Both flux and PD/PA
+                                                               lowed. First, possible emission geometries capable of
+points have been phase-shifted back by ≈ 0.65 cycles wrt
+Figures 2, 6 and 7 to facilitate visual comparison.            explaining the (energy-dependent) spectro-polarimetric
+                                                               data were explored, and then these were contrasted with
+                                                               the phase variation of PA and with the RVM best fit.
+Table 1). The spot is divided into a hot (kTh = 0.87 keV,
+                                                               The agreement they found is only qualitative, not sur-
+θh ≈ 3◦ ) cap with a large intrinsic polarization (80%),
+                                                               prisingly given that no real fit of PA with their models
+surrounded by a warm (kTw = 0.76 keV) annulus, ex-
+                                                               was attempted.
+tending from 3◦ to 6◦ , with a lower polarization (30%);
+                                                                  The relatively large half-opening angle of the radio
+the rest of the surface is cold, at kTc = 0.15 keV. Both
+                                                               beam required by our X-ray-favored geometry to match
+regions emit isotropic blackbody radiation and the (con-
+                                                               the observed duty cycle (ρ ∼ 22◦ ) does not necessarily
+stant) polarization degrees were chosen in such a way to
+                                                               invalidate
+                                                                        √ the model. Although the empirical relation
+recover the observed PD in the IXPE band. All previ-
+                                                               ρ ∼ 5◦ / P predicts a much narrower beam (∼ 3.4◦ for
+14
+
+a period 2.1 s), this scaling is derived primarily from      sion model, the magnetic field topology in the regions
+ordinary rotation-powered pulsars. 1E 1547.0−5408            responsible for the radio and the X-ray emission may be
+is a high-energy magnetar with a rotational loss rate        different. Further multi-wavelength observations of 1E
+(Ė ∼ 9 × 1034 erg/s) and magnetic field strength far ex-    1547.0−5408 are needed to clarify this issue.
+ceeding the population used to establish such relations.        The actual source geometry has an impact on the con-
+Given the significant scatter in beam widths observed        clusions one can draw about the presence of QED ef-
+even among ordinary pulsars (see e.g. S. Johnston &          fects. In the case of an inclined geometry, as the one
+A. Karastergiou 2019), and the unique magnetospheric         derived here, the polarization degree of radiation emit-
+physics of magnetars, an opening angle ρ ∼ 22◦ cannot        ted from a small spot is maintained up to the observer
+be ruled out.                                                for magnetar-like fields, and no claim about the pres-
+                                                             ence of vacuum birefringence can be made, no matter
+                  5. CONCLUSIONS                             how large the polarization degree is. In this respect, 1E
+                                                             1547.0−5408 is not different from other persistent mag-
+   In this work, we presented an analysis of the 500 ks
+                                                             netars observed in polarized X-rays (e.g., 1RXS J1708
+IXPE observation of the AXP 1E 1547.0−5408. We
+                                                             and 1E 1841−045), confirming that such sources are not
+found that the source X-ray emission is essentially ther-
+                                                             ideal targets for (indirect) tests of QED, unless the emis-
+mal, with only one blackbody component contributing
+                                                             sion comes from a reasonably extended portion of the
+at each phase of the star rotation, and comes from a
+                                                             surface.
+fairly limited region on the star surface (RBB ≈ 1.2 km)
+                                                                A significant step forward is expected from observa-
+with non-uniform properties, as suggested by the mod-
+                                                             tions of transient magnetars in outburst, during which
+ulation of the temperature with phase.
+                                                             emission is indeed expected to emerge from wide hot
+   Both the relatively high phase-averaged and phase-
+                                                             spots. Another promising class of sources is that of X-
+resolved polarization degrees are consistent with emis-
+                                                             ray Dim Isolated Neutron Stars (XDINSs), which are
+sion from a magnetized atmospheric layer covering (part
+                                                             also strongly magnetized (albeit with fields typically an
+of) the star surface. The constancy of the polariza-
+                                                             order of magnitude lower than those of magnetars, see
+tion angle with energy implies that radiation is polarized
+                                                             R. Turolla 2009), the prototypical and brightest mem-
+in the same mode throughout the IXPE band, as pre-
+                                                             ber of which, RX J1856.5−3754, exhibits a very low
+dicted for an ultra-magnetized atmosphere, the emission
+                                                             X-ray pulsed fraction (N. Sartore et al. 2012), making
+of which is expected to be X-mode dominated (R. M. E.
+                                                             them key targets for testing vacuum birefringence with
+Kelly et al. 2024). The only potential evidence of QED
+                                                             future instruments capable of probing polarization at
+effects in the atmospheric medium (vacuum+plasma)
+                                                             sub-keV energies (see e.g. R. M. E. Kelly et al. 2025,
+comes from the dip in the degree of polarization that is
+                                                             for predictions in the soft X-rays and R. P. Mignani
+possibly present around 3–4 keV, which may indeed be
+                                                             et al. 2017 for a potential QED detection in the op-
+a signature of partial mode conversion at the vacuum
+                                                             tical). Next-generation X-ray polarimeters, like eXTP
+resonance.
+                                                             (the Enhanced X-ray Timing and Polarimetry mission,
+   On the other hand, the rotating vector model pro-
+                                                             S.-N. Zhang et al. 2025), EXPO (the Enhanced X-ray
+vides a very good interpretation of the modulation in
+                                                             Polarimetry Observatory, recently proposed for the ESA
+phase of the polarization angle measured by IXPE and
+                                                             medium-size mission call), with their superior sensitivity
+this hints at the presence of vacuum birefringence in the
+                                                             and fast-repointing capabilities in the medium-to-high
+star magnetosphere (R. Taverna et al. 2022). In the ge-
+                                                             energy X-ray band, and GOSoX (the Globe Orbiting
+ometry we inferred from the RVM fit, 1E 1547.0−5408
+                                                             Soft X-ray polarimeter concept, H. L. Marshall et al.
+is an inclined rotator seen nearly perpendicular to the
+                                                             2021), which will observe in the soft-X band, will hope-
+spin axis and this is consistent with the observed pulse
+                                                             fully provide the definitive answer on the long-sought-
+profile, assuming isotropic thermal emission from a po-
+                                                             after test of vacuum birefringence, finally bridging the
+lar hot spot on the star surface. The geometry derived
+                                                             gap between fundamental physics and astrophysical ob-
+by R. E. Stewart et al. (2025b) from radio data points to
+                                                             servations of neutron stars.
+an almost aligned rotator seen close to the pole, which
+is unlikely on the basis of IXPE data alone. Still, given
+that it falls at the boundary of our 3σ contour (see Fig-
+ure 9), it cannot be excluded, potentially removing the                     ACKNOWLEDGMENTS
+tension between the measures in the two bands. On the        We gratefully acknowledge an anonymous referee for
+other hand, since the rotating vector model constrains       their constructive criticism and helpful remarks. This
+the source geometry independently of the assumed emis-       research was supported by the International Space Sci-
+                                                                                                                            15
+
+ence Institute (ISSI) in Bern, through the Interna-               PhD studentship (grant number ST/W507891/1). GL.
+tional Team project 25-657 “Polarimetric Insights into            I. and S. M. acknowledge financial support from INAF
+Extreme Magnetism”. The work of R. Ta., R. Tu.                    through the Bando Ricerca Fondamentale INAF 2024,
+and L. M. is partially funded by the PRIN 2022 -                  Large Grant “TULiP” and GO Grant “Toward Neutron
+project 2022LWPEXW - “An X-ray view of compact                    Stars Unification”, respectively. A. B. acknowledges
+objects in polarized light”, European Union funding -             support through the European Space Agency (ESA) re-
+Next Generation EU, Mission 4 Component 1, CUP                    search fellowship program.
+C53D23001180006. R.M.E. K. is supported by The Sci-
+ence and Technology Facilities Council (STFC) via a
+
+
+                                                           REFERENCES
+Arnaud, K. A. 1996, in Astronomical Society of the Pacific        Fernández, R., & Thompson, C. 2007, ApJ, 660, 615,
+  Conference Series, Vol. 101, Astronomical Data Analysis           doi: 10.1086/511810
+  Software and Systems V, ed. G. H. Jacoby & J. Barnes,           Gnedin, Y. N., Pavlov, G. G., & Shibanov, Y. A. 1978a,
+  17                                                                Soviet Journal of Experimental and Theoretical Physics
+Bachetti, M. 2018, HENDRICS: High ENergy Data                       Letters, 27, 305
+  Reduction Interface from the Command Shell,,                    Gnedin, Y. N., Pavlov, G. G., & Shibanov, Y. A. 1978b,
+  Astrophysics Source Code Library, record ascl:1805.019            Soviet Astronomy Letters, 4, 117
+  http://ascl.net/1805.019                                        Harding, A. K., & Lai, D. 2006, Reports on Progress in
+Bachetti, M., Harrison, F. A., Cook, R., et al. 2015, ApJ,          Physics, 69, 2631, doi: 10.1088/0034-4885/69/9/R03
+  800, 109, doi: 10.1088/0004-637X/800/2/109                      Heyl, J., Taverna, R., Turolla, R., et al. 2024, MNRAS,
+Baldini, L., Bucciantini, N., Lalla, N. D., et al. 2022,            527, 12219, doi: 10.1093/mnras/stad3680
+  ixpeobssim: Imaging X-ray Polarimetry Explorer                  Heyl, J. S., & Hernquist, L. 1997, Journal of Physics A
+  simulator and analyzer,, Astrophysics Source Code                 Mathematical General, 30, 6485,
+  Library, record ascl:2210.020 http://ascl.net/2210.020            doi: 10.1088/0305-4470/30/18/022
+                                                                  Heyl, J. S., Shaviv, N. J., & Lloyd, D. 2003, MNRAS, 342,
+Bernardini, F., Israel, G. L., Stella, L., et al. 2011, A&A,
+                                                                    134, doi: 10.1046/j.1365-8711.2003.06521.x
+  529, A19, doi: 10.1051/0004-6361/201016197
+                                                                  Ho, W. C. G., & Lai, D. 2003, MNRAS, 338, 233,
+Camilo, F., Reynolds, J., Johnston, S., Halpern, J. P., &
+                                                                    doi: 10.1046/j.1365-8711.2003.06047.x
+  Ransom, S. M. 2008, ApJ, 679, 681, doi: 10.1086/587054
+                                                                  Johnston, S., & Karastergiou, A. 2019, MNRAS, 485, 640,
+Chen, C.-T., & IXPE Science Operation Center. 2025, in
+                                                                    doi: 10.1093/mnras/stz400
+  American Astronomical Society Meeting Abstracts, Vol.
+                                                                  Kaminker, A. D., Pavlov, G. G., & Shibanov, I. A. 1982,
+  245, American Astronomical Society Meeting Abstracts
+                                                                    Ap&SS, 86, 249, doi: 10.1007/BF00683336
+  #245, 260.01
+                                                                  Kaspi, V. M., & Beloborodov, A. M. 2017, ARA&A, 55,
+Coti Zelati, F., Rea, N., Pons, J. A., Campana, S., &
+                                                                    261, doi: 10.1146/annurev-astro-081915-023329
+  Esposito, P. 2018, MNRAS, 474, 961,
+                                                                  Kelly, R. M. E., Marshall, H. L., Zane, S., et al. 2025, ApJ,
+  doi: 10.1093/mnras/stx2679
+                                                                    987, 113, doi: 10.3847/1538-4357/adde58
+Coti Zelati, F., Borghese, A., Rea, N., et al. 2020, A&A,
+                                                                  Kelly, R. M. E., Zane, S., Turolla, R., & Taverna, R. 2024,
+  633, A31, doi: 10.1051/0004-6361/201936317
+                                                                    MNRAS, 528, 3927, doi: 10.1093/mnras/stae159
+De Grandis, D., Turolla, R., Taverna, R., et al. 2022, ApJ,       Komesaroff, M. M. 1970, Nature, 225, 612,
+  936, 99, doi: 10.3847/1538-4357/ac8797                            doi: 10.1038/225612a0
+Di Marco, A., Soffitta, P., Costa, E., et al. 2023, AJ, 165,      Lai, D. 2023, Proceedings of the National Academy of
+  143, doi: 10.3847/1538-3881/acba0f                                Science, 120, e2216534120, doi: 10.1073/pnas.2216534120
+Duncan, R. C., & Thompson, C. 1992, ApJL, 392, L9,                Lower, M. E., Younes, G., Scholz, P., et al. 2023, ApJ, 945,
+  doi: 10.1086/186413                                               153, doi: 10.3847/1538-4357/acbc7c
+Everett, J. E., & Weisberg, J. M. 2001, ApJ, 553, 341,            Luo, J., Ransom, S., Demorest, P., et al. 2021, ApJ, 911,
+  doi: 10.1086/320652                                               45, doi: 10.3847/1538-4357/abe62f
+Fernández, R., & Davis, S. W. 2011, ApJ, 730, 131,               Manchester, R. N., Hobbs, G. B., Teoh, A., & Hobbs, M.
+  doi: 10.1088/0004-637X/730/2/131                                  2005, AJ, 129, 1993, doi: 10.1086/428488
+16
+
+Marshall, H. L., Heine, S. N. T., Garner, A., et al. 2021, in   Taverna, R., Turolla, R., Muleri, F., et al. 2022, Science,
+   Society of Photo-Optical Instrumentation Engineers             378, 646, doi: 10.1126/science.add0080
+   (SPIE) Conference Series, Vol. 11444, Society of             Thompson, C., & Duncan, R. C. 1993, ApJ, 408, 194,
+   Photo-Optical Instrumentation Engineers (SPIE)                 doi: 10.1086/172580
+   Conference Series, ed. J.-W. A. den Herder, S. Nikzad, &
+                                                                Thompson, C., Lyutikov, M., & Kulkarni, S. R. 2002, ApJ,
+   K. Nakazawa, 114442Y, doi: 10.1117/12.2562811
+                                                                  574, 332, doi: 10.1086/340586
+Mignani, R. P., Testa, V., González Caniulef, D., et al.
+                                                                Tiengo, A., Vianello, G., Esposito, P., et al. 2010, ApJ, 710,
+   2017, MNRAS, 465, 492, doi: 10.1093/mnras/stw2798
+Nobili, L., Turolla, R., & Zane, S. 2008, MNRAS, 386,             227, doi: 10.1088/0004-637X/710/1/227
+   1527, doi: 10.1111/j.1365-2966.2008.13125.x                  Tong, H., Wang, P. F., Wang, H. G., & Yan, Z. 2021,
+Özel, F. 2001, ApJ, 563, 276, doi: 10.1086/323851                MNRAS, 502, 1549, doi: 10.1093/mnras/stab108
+Pavlov, G. G., & Shibanov, Y. A. 1979, Soviet Journal of        Turolla, R. 2009, in Astrophysics and Space Science Library,
+   Experimental and Theoretical Physics, 49, 741                  Vol. 357, Astrophysics and Space Science Library, ed.
+Piconcelli, E., Jimenez-Bailón, E., Guainazzi, M., et al.        W. Becker, 141, doi: 10.1007/978-3-540-76965-1 7
+   2004, MNRAS, 351, 161,
+                                                                Turolla, R., Zane, S., & Watts, A. L. 2015, Reports on
+   doi: 10.1111/j.1365-2966.2004.07764.x
+                                                                  Progress in Physics, 78, 116901,
+Radhakrishnan, V., & Cooke, D. J. 1969, Astrophys. Lett.,
+                                                                  doi: 10.1088/0034-4885/78/11/116901
+   3, 225
+Rigoselli, M., Taverna, R., Mereghetti, S., et al. 2025,        Turolla, R., Taverna, R., Israel, G. L., et al. 2023, ApJ, 954,
+   ApJL, 985, L34, doi: 10.3847/2041-8213/adbffb                  88, doi: 10.3847/1538-4357/aced05
+Sartore, N., Tiengo, A., Mereghetti, S., et al. 2012, A&A,      Verner, D. A., Ferland, G. J., Korista, K. T., & Yakovlev,
+   541, A66, doi: 10.1051/0004-6361/201118489                     D. G. 1996, ApJ, 465, 487, doi: 10.1086/177435
+Stewart, R. E., Younes, G. A., Harding, A. K., et al. 2025a,    Wang, C., & Lai, D. 2009, MNRAS, 398, 515,
+   ApJL, 985, L35, doi: 10.3847/2041-8213/adbffa                  doi: 10.1111/j.1365-2966.2009.14895.x
+Stewart, R. E., Dinh Thi, H., Younes, G., et al. 2025b,         Weisskopf, M. C., Guainazzi, M., Jahoda, K., et al. 2010,
+   arXiv e-prints, arXiv:2509.19446,
+                                                                  ApJ, 713, 912, doi: 10.1088/0004-637X/713/2/912
+   doi: 10.48550/arXiv.2509.19446
+                                                                Weisskopf, M. C., Soffitta, P., Baldini, L., et al. 2022,
+Strohmayer, T. E. 2017, ApJ, 838, 72,
+                                                                  Journal of Astronomical Telescopes, Instruments, and
+   doi: 10.3847/1538-4357/aa643d
+                                                                  Systems, 8, 1 , doi: 10.1117/1.JATIS.8.2.026002
+Taverna, R., Muleri, F., Turolla, R., et al. 2014, MNRAS,
+   438, 1686, doi: 10.1093/mnras/stt2310                        Wilms, J., Allen, A., & McCray, R. 2000, ApJ, 542, 914,
+Taverna, R., & Turolla, R. 2024, Galaxies, 12, 6,                 doi: 10.1086/317016
+   doi: 10.3390/galaxies12010006                                Zane, S., Taverna, R., González-Caniulef, D., et al. 2023,
+Taverna, R., Turolla, R., Gonzalez Caniulef, D., et al. 2015,     ApJL, 944, L27, doi: 10.3847/2041-8213/acb703
+   MNRAS, 454, 3254, doi: 10.1093/mnras/stv2168                 Zhang, S.-N., Santangelo, A., Xu, Y., et al. 2025, Science
+Taverna, R., Turolla, R., Suleimanov, V., Potekhin, A. Y.,        China Physics, Mechanics, and Astronomy, 68, 119502,
+   & Zane, S. 2020, MNRAS, 492, 5057,                             doi: 10.1007/s11433-025-2786-6
+   doi: 10.1093/mnras/staa204
+
