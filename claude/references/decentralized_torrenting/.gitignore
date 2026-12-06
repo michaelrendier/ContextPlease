@@ -1,0 +1,5 @@
+# Cody 2026-12-05: reference literature is ALWAYS ignored. Only our own source notes are tracked.
+*
+!.gitignore
+!SOURCES.md
+!CITATION.md
