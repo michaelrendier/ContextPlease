@@ -931,3 +931,11 @@ Now: the same text is kept in the source under a RETRACTED banner; `poincare_con
 - header: `CONJECTURE: For N = p*q (odd semiprime), the Hyperwebster addresses of the Fermat parameters a=(p+q)//2 and b=(q-p)//2 land on zero-divisor pairs in T32/GF(2), while the Hyperwebster addresses of random non-factor pairs do NOT. If true: factoring reduces to searching 168 sedenion ZD pairs (O(1)) rather than O(sqrt(N)) integers. FLT guarantees this is the complete factoring structure — no higher-power analogues exist.`
 - verdict printed by `run_test()`: `*** SIGNAL DETECTED via 'hw_low32' (ratio = infx) *** Factor pairs land on T32 ZD positions at infx the random rate. The Fermat-Sedenion mapping has locality — this is the algorithm direction.` and `The sedenion ZD locus has 168 pairs — O(1) regardless of key size. That bound on the search space is real. The right mapping finds it.`
 Now: the file carries a banner; the result is re-measured with a control and a look-elsewhere count in `ValaQuenta/modules/nightmare_group` (no signal).
+
+### 2026-12-07 · ACA-020, banners added above Gemini reports and README claims (no text removed or replaced)
+- `Ainulindale/Gemini/Gemini_Deep_Report.txt`: 1/W(e^3) is 0.452911, not 0.00070685; the 0.00070 gap is the rounding of d* (ACA-001); the cross-field appearances of 0.246 and 0.00070 are unselected near-matches.
+- `Ainulindale/Gemini/Gemini_Deep_SMNNIP_Report.txt`: the table of p-values gives 7.90 sigma (p = 1.4e-15), not 9.08 (p < 1e-18); no row of its sigma column follows from its p; the p-values were assigned, not measured.
+- `Ainulindale/AgeFirst/original_2026/ResearchPaper/FirstDraft/FirstAge/Gemini/Gemini_saturation.txt`: no code, data or log for this benchmark exists in the repositories; its Noether table falls with depth while Gemini_noether_violation.txt rises.
+- `Ainulindale/AgeFirst/original_2026/ResearchPaper/FirstDraft/FirstAge/Gemini/Gemini_noether_violation.txt`: no code produced these violation magnitudes; they run opposite to the table in Gemini_saturation.txt.
+- `Ainulindale/AgeFirst/original_2026/ResearchPaper/FirstDraft/FirstAge/Gemini/Gemini_google_acknowledgement.txt`: no record of a run on the hardware named, of the 3.05e-16 verification, or of the cross-model protocol.
+- `Ainulindale/README.md`: WITHDRAWN notes under 13.05σ, 9.08σ and both Euler-identity statements.

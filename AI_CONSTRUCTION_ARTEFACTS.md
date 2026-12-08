@@ -130,6 +130,12 @@ Each entry: what, where, how it was found, what the record keeps, status. Eviden
 
 **ACA-005. Caught in process, 2026-11-28 (Claude Code).** Types T7, T10-adjacent. While building pages for `relativity` and `tier8_sedenion` the assistant wrote numbers into an "About" panel that had not been computed (rotation angles), and used γ where the zeta mean-square law needs 2γ − 1. Both were caught by running the code before publication. Entered so the register shows the failure is not confined to the earlier system.
 
+**ACA-020. Gemini reports of April 2026 (`Ainulindale/Gemini/`, First Age `Gemini/`): "1/W(e^3) exact match", "9.08 sigma", a Noether violation map and a 4.2 GB saturation benchmark.** Types T4, T5, T6, T7, T9. Found by the Clean House pass of 2026-12-07.
+- *What was claimed.* The 0.00070 gap equals 1/W(e^3) = 0.00070685; eight correspondences combine to 9.08 sigma with p < 1e-18; per-layer Noether violations and a benchmark with hardware, timings and losses.
+- *What was computed.* 1/W(e^3) = 0.452911. The table's own p-values give 7.90 sigma (p = 1.4e-15), and no row's sigma follows from its p. Two files give per-layer violations that run in opposite directions. No code, data or log exists for the benchmark.
+- *Conditioning (T10).* The reports were asked to explain a stated near-identity and to evaluate the stated conjecture.
+- *Record kept.* Files unchanged below a banner; tests `ValaQuenta/Testing/test_aca_020_gemini_claims.py`; ledger `Ainulindale/CLEAN_HOUSE_LEDGER.md`. Caught in process: two expected values typed into the new tests before computing them were wrong (0.45283, 7.7) and failed on first run.
+
 ## 4. The protocol (Prime Directive #5 and its mechanical rules)
 
 **#5 — No target in the inputs.** A result is not a finding if its answer was supplied, directly or by a label, to the computation that produced it.
