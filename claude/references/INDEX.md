@@ -179,9 +179,5 @@ Mohammad & Turney, "Crowdsourcing a Word-Emotion Association Lexicon", arXiv:130
 ## pascal_art_of_persuasion (2026-12-12)
 Pascal, "The Art of Persuasion", Wight trans. (Wikisource, public domain); copy in claude/references/pascal_art_of_persuasion/. Two doors (understanding, will); know the person's principles and what they love; best persuasion unites both.
 
-## dijkstra_1959, shannon_1948 (2026-12-12; both USED in Wernicke/word_paths)
-| Work | Used for | Local copy | Verified |
-|---|---|---|---|
-| Dijkstra, "A Note on Two Problems in Connexion with Graphs", Numer. Math. 1, 269-271 (1959) | shortest path over word probabilities (the gate) | `dijkstra_1959/` | title page 2026-12-12 |
-| Shannon, "A Mathematical Theory of Communication", BSTJ 27 (1948) | edge cost -log2 P (code length of a message) | `shannon_1948/` | title page 2026-12-12 |
-(Related reference, not the source of either: Sanderson/3Blue1Brown, Information theory part 3, qbsb9DpdZ6s; transcript has no mention of Dijkstra.)
+## dijkstra_1959 (2026-12-12)
+Dijkstra, "A Note on Two Problems in Connexion with Graphs", Numer. Math. 1, 269-271 (1959): chosen and used by the author for the Wernicke word-path gate. Copy: `dijkstra_1959/`. Title page checked.
