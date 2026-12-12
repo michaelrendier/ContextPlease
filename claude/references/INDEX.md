@@ -175,3 +175,6 @@ Hanson, Olney, Pereira, Zielke, "Upending the Uncanny Valley", AAAI WS-05-11-005
 
 ## emotion_lexicons (2026-12-12)
 Mohammad & Turney, "Crowdsourcing a Word-Emotion Association Lexicon", arXiv:1308.6297 (NRC Emotion Lexicon v0.92; title page checked). Demszky et al., "GoEmotions: A Dataset of Fine-Grained Emotions", ACL 2020 (citation block read in the dataset README; paper pdf not yet fetched). Esuli & Sebastiani, SentiWordNet 3.0; Hutto & Gilbert 2014, VADER; Fast, Chen, Bernstein, Empath (CHI 2016) [MEMORY: verify titles]. Data local: ~/Documents/Collections/EmotionLexicons/ (not in any repo; licences in ~/.clauderc_licenses @LIC_EMOTION_LEXICONS).
+
+## pascal_art_of_persuasion (2026-12-12)
+Pascal, "The Art of Persuasion", Wight trans. (Wikisource, public domain); copy in claude/references/pascal_art_of_persuasion/. Two doors (understanding, will); know the person's principles and what they love; best persuasion unites both.
