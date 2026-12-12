@@ -172,3 +172,6 @@ Papers behind the video (read 2026-12-04): Stewart, Dinh Thi, Younes, Lower, Bar
 
 ## pkd_android (2026-12-05)
 Hanson, Olney, Pereira, Zielke, "Upending the Uncanny Valley", AAAI WS-05-11-005 (2005). PDF local only; pkd_android/CITATION.md. Mirrored in VAPMIP/references/pkd_android/.
+
+## emotion_lexicons (2026-12-12)
+Mohammad & Turney, "Crowdsourcing a Word-Emotion Association Lexicon", arXiv:1308.6297 (NRC Emotion Lexicon v0.92; title page checked). Demszky et al., "GoEmotions: A Dataset of Fine-Grained Emotions", ACL 2020 (citation block read in the dataset README; paper pdf not yet fetched). Esuli & Sebastiani, SentiWordNet 3.0; Hutto & Gilbert 2014, VADER; Fast, Chen, Bernstein, Empath (CHI 2016) [MEMORY: verify titles]. Data local: ~/Documents/Collections/EmotionLexicons/ (not in any repo; licences in ~/.clauderc_licenses @LIC_EMOTION_LEXICONS).
