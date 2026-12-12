@@ -1,0 +1,75 @@
+ok hst_9787_10_acs_wfc_f606w-pol0v_j8q410_drc.fits 58800960
+ok hst_9787_10_acs_wfc_f606w-pol120v_j8q410_drc.fits 58800960
+ok hst_9787_10_acs_wfc_f606w-pol60v_j8q410_drc.fits 58800960
+ok j8q410fmq_flc.fits 42145920
+ok j8q410fnq_flc.fits 42145920
+ok j8q410fwq_flc.fits 42145920
+ok j8q410fxq_flc.fits 42145920
+ok j8q410g5q_flc.fits 42145920
+ok j8q410g6q_flc.fits 42145920
+ok n4av02byq_cal.fits 1120320
+ok n4av02byq_ima.fits 7692480
+ok n4av02byq_raw.fits 1831680
+ok n4av02bzq_cal.fits 1120320
+ok n4av02bzq_ima.fits 7692480
+ok n4av02bzq_raw.fits 1831680
+ok n4av02c0q_cal.fits 1120320
+ok n4av02c0q_ima.fits 7692480
+ok n4av02c0q_raw.fits 1831680
+ok u2u60901t_c0f.fits 10307520
+ok u2u60901t_c0m.fits 10307520
+ok u2u60901t_c1f.fits 5184000
+ok u2u60901t_c3t.fits 210240
+ok u2u60902t_c0f.fits 10307520
+ok u2u60902t_c0m.fits 10307520
+ok u2u60902t_c1f.fits 5184000
+ok u2u60902t_c3t.fits 210240
+ok u2u61001t_c0f.fits 10307520
+ok u2u61001t_c0m.fits 10307520
+ok u2u61001t_c1f.fits 5184000
+ok u2u61001t_c3t.fits 210240
+ok u2u61002t_c0f.fits 10307520
+ok u2u61002t_c0m.fits 10307520
+ok u2u61002t_c1f.fits 5184000
+ok u2u61002t_c3t.fits 210240
+ok u2u61101t_c0f.fits 10307520
+ok u2u61101t_c0m.fits 10307520
+ok u2u61101t_c1f.fits 5184000
+ok u2u61101t_c3t.fits 210240
+ok u2u61102t_c0f.fits 10307520
+ok u2u61102t_c0m.fits 10307520
+ok u2u61102t_c1f.fits 5184000
+ok u2u61102t_c3t.fits 210240
+ok jw01714-o001_t001_miri_f1130w_i2d.fits 289128960
+ok jw01714-o001_t001_miri_f1800w_i2d.fits 289108800
+ok jw01714-o001_t001_miri_f2100w_i2d.fits 289108800
+ok jw01714-o001_t001_miri_f560w_i2d.fits 289131840
+ok jw01714-o002_t004_miri_f1130w_i2d.fits 38828160
+ok jw01714-o002_t004_miri_f1800w_i2d.fits 38828160
+ok jw01714-o002_t004_miri_f2100w_i2d.fits 38828160
+ok jw01714-o002_t004_miri_f560w_i2d.fits 38831040
+ok jw01714-o003_t004_miri_f1500w_i2d.fits 30464640
+ok jw01714-o003_t004_miri_f2550w_i2d.fits 30461760
+ok jw01714-o003_t004_miri_f770w_i2d.fits 30464640
+ok jw01714-o004_t002_miri_f1500w_i2d.fits 29914560
+ok jw01714-o004_t002_miri_f2550w_i2d.fits 29917440
+ok jw01714-o004_t002_miri_f770w_i2d.fits 29917440
+ok jw01714-o005_t003_miri_f1500w_i2d.fits 29917440
+ok jw01714-o005_t003_miri_f2550w_i2d.fits 29914560
+ok jw01714-o005_t003_miri_f770w_i2d.fits 29920320
+ok jw01714-o006_t005_nircam_clear-f480m_i2d.fits 1322714880
+ok jw01714-o006_t005_nircam_f150w2-f162m_i2d.fits 8919956160
+ok 11A-268.sb4123117.eb4123996.55752.748146956015.302964371.tar.gz 9641607587
+ok 11A-268_sb4102301_1.55693.942246736115.302964371.tar.gz 9647785250
+ok AGBT18B_338_01.tar 31344640
+ok AGBT19B_352_01.tar 9932800
+ok AGBT19B_352_02.tar 6574080
+ok NRAO_archive_AH919_20261117-193103.tar 179118080
+EXTRA not in any state file: 6
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54008.4837616/AH919_1_54008.48376_54008.56536.exp
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54018.4562153/AH919_1_54018.45622_54018.53804.exp
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54022.4459144/AH919_1_54022.44591_54022.52705.exp
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54178.8937153/AH919_1_54178.89372_54179.22219.exp
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54179.8446412/AH919_1_54179.84464_54179.84730.exp
+   /media/rendier/SDCard/inbox/CrabNebula/data/nrao/AH919/extracted/observation.54179.8902431/AH919_1_54179.89024_54180.21953.exp
+DONE 67 recorded; 0 problems
