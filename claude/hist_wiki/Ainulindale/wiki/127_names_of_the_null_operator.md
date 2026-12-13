@@ -64,7 +64,7 @@ One operator, introduced as a Hamiltonian, that the code uses as the **fixed poi
 | **2026-07-29** | **H_hat_RB renamed ∅_RB, "The Null Operator", typed 0_RB; "never the numeral zero"** | Ainulindale `3a509bb` |
 | 2026-07-31 | 0_BR; the rename propagates to the context files | `.claude` `b0c4fc0`, ContextPlease `3b17dbe` |
 | 2026-08-04 | "∅_RB ('Emptyset_RB', console shortcut 0_RB) = THE NULL OPERATOR" in the engineering log | VAPMIP `a113efe` (Phase 24) |
-| 2026-08-05 | recorded: "0_RB only points to fixed point space, where the boundary and the geometries are the same thing" (Cody) | `ValaQuenta/modules/box_kite/maths.py` |
+| 2026-08-05 | recorded: "0_RB only points to fixed point space, where the boundary and the geometries are the same thing" (Cody) | `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` |
 | 2026-08-20 | D-CS abstract: "define 0_RB minimally before J_red/J_blue"; anatomy of σ in 0_RB | Ainulindale `6e95328`, VAPMIP `78f56e4` |
 | 2026-08-28 | 0_RB's own title: *The Manual of Mathematics: From Fixed Point Space to higher scale Immortal Void conclusions* | session record (memory) |
 | 2026-09-01 | standing rule: outside ValaQuenta, the machinery is presented as "engineered operators" | session record (memory) |

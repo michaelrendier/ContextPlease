@@ -4,7 +4,7 @@
 |---|---|
 | Scope | why the engine cannot tell internal from external by computing; the null-valued search read as a dimension; the rank-test instrument; the iterate-while-modify correction and the datum; the two nulls; what the instrument is ready for and what it cannot claim; what geometry cannot do |
 | Origin | 2026-08-15 (the correction quoted in §4 is the author's, 2026-08-15); the scope was wanted from the question "what dolphin string theory language looks like in it" |
-| Code | `ValaQuenta/modules/angular_rank/` (12 equations), `ValaQuenta/wiki/angular_rank.md`, notebook `16_angular_rank.ipynb`; `VAPMIP/docs/wiki/Operating-L-IO.md` §1, §4, `Null-Space-of-the-Zero-Divisor.md` |
+| Code | `ValaQuenta/engines/sedenion_algebra/angular_rank/` (15 equations), `ValaQuenta/wiki/angular_rank.md`, notebook `16_angular_rank.ipynb`; `VAPMIP/docs/wiki/Operating-L-IO.md` §1, §4, `Null-Space-of-the-Zero-Divisor.md` |
 | Confidence | the singular spectrum {√2 ×4, 1 ×8, 0 ×4}, nullity 4 and the 0.25 kernel baseline: ESTABLISHED (re-run) · the undecidability argument: an informal diagonal argument (§1) · the instrument and its calibration: `MEASURED` on the phonetic-face embedding only · no claim about what any signal means |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The angular-residual calibrations (§5) are recorded and were not re-run |
 
@@ -86,14 +86,15 @@ Reading "dimensions the internal trace never populates" while the thinking threa
 iterate-while-modify one level up. It does not raise: it drifts until the internal span covers the kernel and the instrument reports
 all-quiet forever, having gone blind. The fix is a **datum**, not a lock (a lock is the seizure arriving earlier): freeze the field, stamp it, measure the datum,
 date the mutation with `bearing()` instead of straddling it. Mutation was never the bug; mutation measured across an unbounded interval is. The
-bounded case is the measured phase loop of [85](85_the_apex_path.md) §2: net winding +0.0000 turns, non-accumulating, held by the gearing.
+bounded case is the measured phase loop of [85](85_the_apex_path.md) §2: net winding +0.0000 turns, non-accumulating, held by the gearing. *[2026-11-29: the winding is 0 for every e < R (tested) and −4 at e = 1.3; it follows e < R, not the gear ratio.]*
 
 ## 5. Two nulls, so a number cannot lie  `MEASURED`
 
 - **An isotropic random field already puts 4/16 of its energy in the kernel** (Listing 1: 0.25). A raw kernel fraction near a quarter is
   evidence of nothing; only the excess is a signal (as one reads the z-score, not the raw r).
+  *[Correction 2026-11-29, ACA-010: that is the null for "is the external signal concentrated in the kernel?". For "is it internal?" the null is 0: L_a is antisymmetric, so an internal output has kernel energy 1.5e-32, and a fraction of 0.25 refutes "purely internal". The old `reportable` flag (fraction > 0.25) fired on pure noise about half the time; it is now an exact Beta(2n, 6n) tail. Question 1 and question 3 are two independent numbers, not one measurement. `ValaQuenta/wiki/angular_rank.md`.]*
 - **The calibration does not travel.** The angular residuals 0.0000 (scalar address), 0.0002 (character encoder) and 0.4020 (phonetic
-  face) were measured on the phonetic-face embedding (recorded; not re-run). On another embedding they mean nothing: the embedding is an input, not a property of the signal.
+  face) were measured on the phonetic-face embedding (recorded). *[Re-run 2026-11-29: 0.3852 on the 23-word list, 0.3104 over 123,455 CMUdict entries; a column-shuffled copy of the same vectors gives 0.385 ± 0.004, so the residual is the geometry of nonnegative features, not evidence of row structure.]* On another embedding they mean nothing: the embedding is an input, not a property of the signal.
 
 ## 6. What it is ready for, and what it cannot support
 

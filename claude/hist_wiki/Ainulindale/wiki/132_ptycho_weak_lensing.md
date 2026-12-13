@@ -1,6 +1,6 @@
 # 132 — Ptycho-Weak-Lensing
 
-**Written 2026-11-12.** Engine `ValaQuenta/modules/ptycho_weak_lensing/` (v0.1), notebook 21, tests `ValaQuenta/tests/test_ptycho_weak_lensing.py`. Pointer, not authority: the code and Cody's current statement win.
+**Written 2026-11-12.** Engine `ValaQuenta/engines/physics/ptycho_weak_lensing/` (v0.1), notebook 21, tests `ValaQuenta/tests/test_ptycho_weak_lensing.py`. Pointer, not authority: the code and Cody's current statement win.
 
 **Why it exists.** The telescope experiment (ptychography of the space) needs a *calculated* mass map to match against a published shear / dark-matter layer (the control), and a polarization vector field as a separate image of the same experiment. Cody's question (2026-11-12): is weak lensing "already a type of implemented ptychography"?
 
@@ -19,4 +19,4 @@
 
 ## Pixels to shear (2026-11-28, ValaQuenta engine version 0.2)
 
-`ValaQuenta/modules/ptycho_weak_lensing/shapes.py`: the PSF from stars, PSF-forward-modelled galaxy shapes, simulation of sheared galaxies, rotated-pair calibration (m, c), PSF leakage; its catalogue goes straight into `ks_map`. Cody's requirement (2026-11-27): ptychography maps the dark matter, so weak lensing is required, and where no weak-lensing catalogue exists it is built from the data. Record page: `ValaQuenta/wiki/ptycho_weak_lensing.md`.
+`ValaQuenta/engines/physics/ptycho_weak_lensing/shapes.py`: the PSF from stars, PSF-forward-modelled galaxy shapes, simulation of sheared galaxies, rotated-pair calibration (m, c), PSF leakage; its catalogue goes straight into `ks_map`. Cody's requirement (2026-11-27): ptychography maps the dark matter, so weak lensing is required, and where no weak-lensing catalogue exists it is built from the data. Record page: `ValaQuenta/wiki/ptycho_weak_lensing.md`.

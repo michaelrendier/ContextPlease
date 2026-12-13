@@ -8,7 +8,7 @@ reuses one name for two things, the row says so and the fix is queued. "seen" = 
 | symbol | meaning | code name | note |
 |---|---|---|---|
 | α_fs | fine-structure constant 1/137.036. In this project also the SOURCE of the rule that a quantity must say the same thing in every version of the maths (the error-check discipline) | `ALPHA_FS` | was `A_PI` before 2026-11-21. Never an ingredient of the horizon mechanism (RHP glossary, 2026-11-12) |
-| α_NN | neural fine-structure constant: the neural-network calibration / error-check coupling, defined to say the same thing at every tower layer; α_NN(r) running coupling | `ALPHA_NN` (const, to confirm), `alpha_nn_from_r`, tool `alpha_nn_running` (`modules/lagrangian`) | a different object from α_fs and from A_π; row added 2026-11-26 |
+| α_NN | neural fine-structure constant: the neural-network calibration / error-check coupling, defined to say the same thing at every tower layer; α_NN(r) running coupling | `ALPHA_NN` (const, to confirm), `alpha_nn_from_r`, tool `alpha_nn_running` (`engines/physics/lagrangian`) | a different object from α_fs and from A_π; row added 2026-11-26 |
 | A_π (A_Fermat) | Lambert W fixed point W(1) = 0.5671432904 (Fermat side: inertia, speed of causality) | `A_PI` (`OMEGA_ZS` = deprecated alias) | not the standard "omega constant" |
 | Ω_ζΣ = Ω_RZ | = d* (Riemann side: Hagedorn ceiling, entropy) | `OMEGA_ZETA_SIGMA` (= `D_STAR_TAUT`) | `OMEGA_ZS` once named A_π's value |
 | d* | the value the code runs with, 0.24600 | `D_STAR` | |
@@ -155,8 +155,59 @@ Value sphere, t < 400, 19,975 samples: Re ζ > 0 for 81.9% (76% at 25,000 zeros 
 ## `nilpotent` and `t32_nilpotency` (engine 3, 2026-11-26)
 | name | meaning | where | note |
 |---|---|---|---|
-| `t32_nilpotency` (ValaQuenta) | a 32-bit WORD w is nilpotent when w·w = 0 under Cayley–Dickson multiplication over GF(2); the Hyperwebster address mod 2³² is read as the word | `ValaQuenta/modules/t32_nilpotency` | square law w² ∈ {0, e₀}; detector Δ(w) = w·𝟏 = 0 ⟺ w² = 0 |
+| `t32_nilpotency` (ValaQuenta) | a 32-bit WORD w is nilpotent when w·w = 0 under Cayley–Dickson multiplication over GF(2); the Hyperwebster address mod 2³² is read as the word | `ValaQuenta/engines/foundations/t32_nilpotency` | square law w² ∈ {0, e₀}; detector Δ(w) = w·𝟏 = 0 ⟺ w² = 0 |
 | `t32_nilpotency` (GenerationalLineage) | an address PATH is nilpotent when its base-97 digit path ends in a zero digit | `GenerationalLineage/engine/toolsets/t32_nilpotency.py` | same name and address, different notion; counts are not comparable; note added to the GL docstring and wiki page (2026-11-26) |
 | `𝟏` | the all-ones word 2^d − 1 | `ones(dim)` | NOT an annihilator (e₀·𝟏 = 𝟏); the "global annihilator" statement is retracted everywhere (TuringStack and FourthAgePapers/CryptoVulnerability `sha1_demonstration.md` corrected 2026-11-26) |
 | "null subalgebra" / "zero-ideal" | the SHA-1 IVs have all mutual products 0; the algebra is non-associative, so "ideal" is not used | `sha1_demonstration.md`, UDEO paper | "zero-ideal" removed from the two `sha1_demonstration.md` copies and the SHA-256 demo comments |
 | baseline | for the nilpotency of primes, 50 % (random word) or the prime-matched control, never the observed 70 % | `matched_prime_control` | wiki 78 §6, ledger X-60 |
+
+
+## `pi_derivations` and `circle_atlas` (engines 10 and 11, 2026-11-28 / 29)
+
+| name | meaning here | where | not to be confused with |
+|---|---|---|---|
+| `face` (a route field) | the sorting of PiFromAbove §5: F Fermat, R Riemann, N Noether and combinations (RFN), recorded as that paper states it; only routes the paper names carry one | `pi_derivations.FACE` | the **four faces of d\*** (The Boundary, The Stability, The Flow, The Translator; `engine.constants.dstar_comment_block()`): a different use of the word |
+| `kind` | emergent (π arrives with no circle drawn) or constructed (a circle, polygon, ball or squares first); mechanical map from `circle_in` | `pi_derivations.KIND` | `circle_in`, the older finer label (none, orbit, path, dual, constructed, library, identity) |
+| `TO` / `FROM` | TO: the road from a viewport into fixed-point space (a circle); FROM: the road out. FROM is a relation (the fibre is measured), not the inverse function | `circle_atlas` | "to" and "from" in the Python sense; a FROM that was not computed says `STATED, not computed` |
+| `measured` | a route that solves one scale from data with the form of the law assumed (`zero_density`) | `pi_derivations` | a derivation |
+| `NON_ROUTES` | routes considered and refused, with the reason (euclidean horizon, the gasket's area, the BAO ring, the retraction) | `pi_derivations` | a to-do list |
+| `ring` | the periodic second difference on a ring (viewport `ring`) | `circle_atlas.v_ring` | the **BAO ring** (viewport `bao_ring`, a sphere of radius r_s in real space) and the ring *operators* of wiki 130 |
+| `retraction` | z → z/\|z\|, the TO operator into fixed-point space | `circle_atlas.v_retraction` | a deformation retraction in general topology (it is one, for the punctured plane) |
+| `NOW` | the tangency point of the two bend-2 circles of the Apollonian gasket, in the author's annotated image (Future above, Past below) | `FourthAgePapers/PiFromAbove/NOTES_2026-11-28_horizon_unwrapping.md` (claim HC-10) | a coordinate time |
+| `HC-n` | the author's claims about the horizon and the unwrapping, each with a refutation condition and a status | same notes file | the Hamiltonian constraint |
+| `unwrapping` | the Möbius map w = 1/z that sends the gasket's NOW point to infinity (then Γ = w/(w+2), the Smith chart) | `circle_atlas.gasket_smith_chart` | anything in the claims HC-6 or HC-9 beyond the maps themselves |
+
+**Shape of the explorations.** `pi_derivations`: numbers and analysis (series, products, integrals, flows, counts): one constant reached by many roads, classified by what of the circle each road already holds. `circle_atlas`: geometry and topology (Möbius maps, fibrations, Grassmannians, spectra of the circle) plus a thin layer of measured physics (rays past a mass, the BAO sound horizon): where every other structure of the project meets a circle, with the way in and the way out measured.
+
+## `inversion` (engine 12, 2026-11-29)
+
+| name | meaning here | where | not to be confused with |
+|---|---|---|---|
+| `J_N` | (r, θ) → (1/r, θ + π/2), i.e. z → i/z̄: inversion in the unit circle followed by a quarter turn; order 4 | `inversion.InversionMap` | the inversion z → 1/z̄ (an involution that fixes the unit circle pointwise: the `circle_atlas` viewport `inversion`) |
+| "involution" (in `is_involution`, the manifest, the wiki) | retracted: only r closes after two strokes; J_N∘J_N(z) = −z | ACA-006 | an involution (order 2) |
+| "fixed point r = 1" | retracted: the unit circle is *invariant* under J_N, not fixed | ACA-006 | the fixed set of the quarter-turn-free inversion |
+| "derived" φ = π/2 | retracted: φ = π/2 is an assigned input (the quarter turn) | `derive_horizon_rotation` (kept, labelled) | the emergent π of `pi_derivations` |
+| "gradient flow" | the recursion r → 1 + 1/r (the φ attractor) | `inversion.GradientFlow` | a gradient flow of a potential |
+
+**Shape of the exploration.** Dynamics and algebra of one map and its orbit structure (order, invariant set, attractor): fixed points of a recursion, the cyclic group of order 4 generated by J_N, and a table of physical readings that are claims.
+
+## `derivation_chain` (engine 14, 2026-11-29)
+
+| name | meaning here | where | not to be confused with |
+|---|---|---|---|
+| "drop-out" / "dropout" | the author's word for a result said to fall out of the chain; in the code, a function returning a table. Each is now labelled RETRACTED, NO-MACHINERY or COMPUTED in `OUTCOMES` | `derivation_chain.maths` | a computed consequence: none of the six is |
+| `DC-1` … `DC-14` | the author's interpretive statements of this engine, kept as CLAIMS (no machinery here) | `derivation_chain.maths.CLAIMS` | the `HC-n` claims of the horizon notes and the `ACA-NNN` register |
+| `J_R`, `J_B` in `noether_dropout` | the docstring says J_R is "Blue (learned, potential)" and J_B "Red (heard, kinetic)"; the code builds J_R from `red_energy` and J_B from `blue_energy`. The names follow the code | `noether_dropout` (banner) | the channel names of the docstring |
+| `GAP` | A_PI − 0.246·ln 10 = 0.000707357533…, the rounding of the typed d* | `derivation_chain.maths.GAP`, `engine.constants.D_STAR_GAP` | a Yang–Mills mass gap (ACA-001) |
+| "Hubble constant of ℕ" | d(ln x)/dt = 1 for ẋ = x; a statement that any exponential growth has a constant ȧ/a | `ln_natural_unit` (DC-12) | the cosmological H₀ |
+| "centre of the functional equation" | ½ for ζ (s ↔ 1−s); k/2 for an L-function of weight k (1 for an elliptic curve, k = 2) | `functional_equation_census` | the "critical line" of every L-function being Re s = ½ (true only in the analytic normalisation) |
+
+**Shape of the exploration.** A chain of claims across functional equations, scale symmetry (dilations), elliptic curves and a sum over Cayley–Dickson strata, held together by one defined operator H_RB. Taken one link at a time, the links that compute are the functional equation of ξ, the dilation invariants, ranks of curves and an explicit formula for ψ(x); the links that join them are labels.
+
+
+## Name collisions found 2026-12-10 (author's request: "i will disambiguate on my end as well")
+| name | meaning here | where | not to be confused with |
+|---|---|---|---|
+| General Sterling 10 | the Ultra Fractal formula `General_Sterling_10`, the 10th of the series `General_Sterling_04 … 35` (Sterlingware by Stephen C. Ferguson, converted to UF by Ammar Muqaddas, 2005): z − (z³ sin z − 1)/(3 z² cos z) + c, a Newton-like iteration in the parameter plane. The 10 is its place in the series | `PtolemyDesktop/Archimedes/Maths/Formula/UFformulary/amm.ufm` | James Stirling's polynomials and numbers (Stirling); an exponent of 10 (ten basins); the S10 polynomial of `LorenzStirling.py`, which is not in the formulary (ledger X-88) |
+| Sterling / Stirling | Sterling: the Sterlingware formula series. Stirling: James Stirling (Stirling numbers, polynomials, the factorial approximation), present in the formulary as `StirlingPolynomials`, `Stirling2`, `ShiftedStirling` (om.ufm, om2.ufm) and as one method of the `Rootfinding` formula | same | each other: a search for one misses the other |
+| Lorenz / Lorentz | Lorenz: Edward Lorenz's chaotic system, dx/dt = σ(y − x), dy/dt = x(ρ − z) − y, dz/dt = xy − βz (σ = 10, ρ = 28, β = 8/3); also Ludvig Lorenz (the Lorenz gauge, Lorenz–Lorentz relation) and Anton Lorenz (the formulary author `alf.ufm`). Lorentz: Hendrik Lorentz (the Lorentz transformations, the Lorentz force) | chaos work; relativity engine | each other; and the σ of the Lorenz system is not σ_ζ, σ_RB or any sigma of the notebook above |

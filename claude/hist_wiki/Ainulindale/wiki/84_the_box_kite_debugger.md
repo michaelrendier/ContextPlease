@@ -5,7 +5,7 @@
 | Scope | the finite object behind the sedenion zero-divisors (PSL(2,7), order 168) against Moreno's continuous G₂; the 42 Assessors and seven box-kites; their octahedral shape and chart-level dispersion relation; ∅_RB and e₀ as outside the geometry; the associator as curvature; the finding that the charts do not touch by adjacency, and do by skeleton; the monad address census |
 | Origin | 2026-08-05, built by Claude Opus 5, directed by the author: "how do we 'debug' the geometries / how do we watch the geometries interact" |
 | Predecessors | [83](83_the_archimedes_screw.md), [82](82_l_io_photon_path.md), [80](80_aphasia_zd_reframe_memory.md) |
-| Code | `ValaQuenta/modules/box_kite/` (`maths.py`: `verify_counts`, `box_kites`, `chart_spectrum`, `glued_graph`, `glued_spectrum`, `associator_census`, `e0_is_outside`, `skeleton_counts`); `ValaQuenta/wiki/box_kite.md`; notebook `15_box_kite.ipynb`; `ValaQuenta/zero_lattice.py` |
+| Code | `ValaQuenta/engines/sedenion_algebra/box_kite/` (`maths.py`: `verify_counts`, `box_kites`, `chart_spectrum`, `glued_graph`, `glued_spectrum`, `associator_census`, `e0_is_outside`, `skeleton_counts`); `ValaQuenta/wiki/box_kite.md`; notebook `15_box_kite.ipynb`; `ValaQuenta/working/engines_pending/zero_lattice.py` |
 | Literature | E. Moreno, *The zero divisors of the Cayley–Dickson algebras over the real numbers* (preprint 1997; *Bol. Soc. Mat. Mexicana* 1998); R. de Marrais, *The 42 Assessors and the Box-Kites They Fly On* (2000) |
 | Confidence | the counts, the octahedra, the spectrum and the census: ESTABLISHED (re-run 2026-11-13) · PSL(2,7) acting as the transition map between charts: `CONJECTURE` · the global dispersion relation: OPEN |
 | Last verified | 2026-11-13: Listing 1 executed with the installed engine; its output is quoted below. The monad address census of §7c needs `VAPMIP/monad_sedenion_addresses.pkl` and was not re-run |
@@ -51,7 +51,7 @@ second label b stands for e_{b+8}: (e₂,e₁₁), (e₃,e₁₀), (e₄,e₁₃
 
 ```python
 import importlib
-bk = importlib.import_module('ValaQuenta.modules.box_kite.maths')
+bk = importlib.import_module('ValaQuenta.engines.sedenion_algebra.box_kite.maths')
 vc = bk.verify_counts(); print({k: vc[k] for k in ('assessors', 'diagonals', 'unit_points', 'psl27_order', 'ordered_zd_pairs', 'kills_per_diagonal')})
 kites = bk.box_kites(); print('strut 1 assessors:', sorted(kites[1]), '; assessors per strut:', {s: len(v) for s, v in kites.items()})
 g = bk.glued_graph(); print({k: g[k] for k in ('n_vertices', 'n_edges', 'cross_strut_edges', 'within_strut_edges')})

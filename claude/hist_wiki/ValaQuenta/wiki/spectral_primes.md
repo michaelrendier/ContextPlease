@@ -1,6 +1,10 @@
 # Engine: Spectral Representation of the Primes (spin / wobble)
 
-**Module:** `modules/spectral_primes/` (`maths.py`, `tools.py`)
+<!-- engine-facts:begin -->
+**Version:** 0.1 · **Confidence floor:** OPEN · **Equations:** 5 · **Toolbox:** [every equation with its parameters](toolbox/17_spectral_primes.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
+**Module:** `engines/riemann_and_primes/spectral_primes/` (`maths.py`, `tools.py`)
 **Class:** `SpectralPrimesModule`
 **Claim:** the Riemann-Siegel theta-spiral splits into a *spin* (the major loop, θ′(t), non-resonant) and a *wobble* (the minor loop, resonant at the primes). Primes are the wobble's genuine spectral content — classical von Mangoldt/Weil, demonstrated by reconstructing ψ(x) from the same zero set.
 **Status:** `OPEN` for the two new hypotheses below; the classical parts are `ESTABLISHED`.
@@ -32,7 +36,7 @@ The crossing of the Real Tilt and the central t-axis is an isolated, simple zero
 
 ## Reference
 
-Every equation with its parameters: [toolbox](toolbox/17_spectral_primes.md) · API: [spectral_primes](https://michaelrendier.github.io/ValaQuenta/api/modules/spectral_primes.html).
+Every equation with its parameters: [toolbox](toolbox/17_spectral_primes.md) · API: [spectral_primes](https://michaelrendier.github.io/ValaQuenta/api/engines/riemann_and_primes/spectral_primes.html).
 
 ---
 

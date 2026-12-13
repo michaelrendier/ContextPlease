@@ -5,7 +5,7 @@
 | Scope | zero-divisors as a lookup that replaces a full product; the relations a zero-divisor pair imposes; the prime "leaves"; the sphere/n-ball crossing; emergence and immergence |
 | Origin | 2026-06-26, stated by the author |
 | Predecessors | [70](70_precession_stroke_oblique_crank_trine.md), `zero_lattice.py` v0.100, `fixed_point.py` v0.100 |
-| Code | `ValaQuenta/zero_lattice.py` (`find_zd_pairs`, `classify_zd_pairs`, `build_tree`), `fixed_point.py` |
+| Code | `ValaQuenta/working/engines_pending/zero_lattice.py` (`find_zd_pairs`, `classify_zd_pairs`, `build_tree`), `fixed_point.py` |
 | Paper | "How an Addition EQUALS a Subtraction"; FourthAgePapers `ZeroTree/` |
 | Confidence | counts, the two relations and the n-ball crossing: ESTABLISHED (Listing 1) · the "statement machine / production rules" reading: `INTERPRETATION` · the prime-leaf table: recorded, **not reproduced** (§4) · the page's original status line, "ESTABLISHED (zero free parameters, verified)", applies to the first row only |
 | Last verified | 2026-11-13: Listing 1 and the engine run in §2 executed; their output is quoted below |
@@ -99,7 +99,7 @@ What it fixes:
   is the form that gives the page's values 0, 0.707, 1, 0). That the crossing
   falls at n ≈ 7, the number of imaginary octonion units, is a numerical observation.
 
-**The engine's own count** (`ValaQuenta/zero_lattice.py`, run 2026-11-13): `find_zd_pairs()`
+**The engine's own count** (`ValaQuenta/working/engines_pending/zero_lattice.py`, run 2026-11-13): `find_zd_pairs()`
 returns 84 pairs on 42 distinct index quadruples; `classify_zd_pairs` splits them into 12
 `odd_sector`, 72 `mixed`, 0 `even_sector`. (This engine labels its basis by its own
 convention, so a quadruple such as (1, 10)(5, 14) has different labels from the Cayley–Dickson

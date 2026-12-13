@@ -15,7 +15,7 @@
 |---|---|
 | Scope | zero divisors as a selection mechanism (7 octonions, 7 quaternions, the Fano plane) out of a continuum; definition impossible from inside the child; reading/writing/speaking as the nesting 𝕊 ⊃ 𝕆 ⊃ ℍ; provenance as geometry; two struts, one point, one bit; the fulcrum; what was refuted |
 | Origin | measured 2026-08-16; continues [89](89_the_seven_octonions.md) |
-| Code | `ValaQuenta/modules/box_kite/`, `angular_rank/` |
+| Code | `ValaQuenta/engines/sedenion_algebra/box_kite/`, `angular_rank/` |
 | Confidence | the gain-1 octonions, the determinants, the nested-algebra statistics and the 84 → 12 → 4 → 2 pruning: ESTABLISHED (re-run) · the language correspondence and the provenance model: `INTERPRETATION` (the timings are machine-dependent and were not re-run) · the refutations: kept |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 

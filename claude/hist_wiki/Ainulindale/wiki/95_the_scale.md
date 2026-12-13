@@ -5,7 +5,7 @@
 | Scope | SCALE (identity 1, gain 1, axis {×, /}) extracted from a quantity in both directions; what stays invariant at each of three levels; the master identity Γ = tanh(½ ln(Z/Z₀)); the ASS datatype; "locally square"; the J_red/J_blue "two rings" pairing that turned out to be one number; the speculative connections |
 | Written | 2026-08-25; the author: "this is why it's the primary forensic tool of the generational lineage engine … This is The Scale … the scale invariant/scale blind version of the maths" and, correcting the scope, "the purpose of this engine is for decompositional analysis … so forwards and backwards" |
 | Continues | the same-day VAPMIP thread (Vigenère quaternion, Enigma octonion, the two-ring/Smith-chart Möbius fold) and [92](92_ring_theory_spine.md) |
-| Code | `ValaQuenta/modules/scale/` (`maths.py`, `tools.py`, `EquationModule` contract); `modules/add_scale_sign/` (`ASS`, `ASSWord`); notebook `17_scale.ipynb`; `ValaQuenta/wiki/scale.md`; `GenerationalLineage/engine/lineage.py` PW13–PW15 (the first proof; the ValaQuenta module is an independent port) |
+| Code | `ValaQuenta/engines/foundations/scale/` (`maths.py`, `tools.py`, `EquationModule` contract); `modules/add_scale_sign/` (`ASS`, `ASSWord`); notebook `17_scale.ipynb`; `ValaQuenta/wiki/scale.md`; `GenerationalLineage/engine/lineage.py` PW13–PW15 (the first proof; the ValaQuenta module is an independent port) |
 | Confidence | the identities, the cross-ratio invariance, the derivative and the Möbius/matrix statements: ESTABLISHED (re-run) · the ASS datatype and the "defined twice" defect: a design, `THEORETICAL` · the "witches hat into a galaxy", gravastar and thermal-ceiling remarks: speculative, recorded as such |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The ASS module and the five custom-ring tests of `scale.md` §8 were not re-run |
 
@@ -83,7 +83,7 @@ GROUND STATE   aₖ → 0, sₖ → 1, gₖ → +1  ⇒  u = 0  ⇒  Γ = 0  ⇒
                = the now / the viewport / SCALE at identity = "readiness = ground state = only ADD:SCALE:SIGN"
 ```
 
-It is said to cover the constant placements, Σ_RB (the composite ADD:SCALE:SIGN lineage, 2·ADD / 3·SCALE / 4·SIGN), the Penrose {4:8:4} (past/now/future = ADD/SCALE/SIGN), the curriculum (one word, out and back) and the error check (the residual between two anchor faces); it **closes** iff d\*_RG (the Stability face) gets a closed form, the depth → ∞ fixed point of "fold the fold", currently OPEN ([17](17_alpha_omega_d_star.md)). Built as a value type, `ValaQuenta/modules/add_scale_sign/` (`ASS`, `ASSWord`): compose with `@`, invert with `~`, take
+It is said to cover the constant placements, Σ_RB (the composite ADD:SCALE:SIGN lineage, 2·ADD / 3·SCALE / 4·SIGN), the Penrose {4:8:4} (past/now/future = ADD/SCALE/SIGN), the curriculum (one word, out and back) and the error check (the residual between two anchor faces); it **closes** iff d\*_RG (the Stability face) gets a closed form, the depth → ∞ fixed point of "fold the fold", currently OPEN ([17](17_alpha_omega_d_star.md)). Built as a value type, `ValaQuenta/engines/foundations/add_scale_sign/` (`ASS`, `ASSWord`): compose with `@`, invert with `~`, take
 residuals, decompose into an `ASSWord` in two orderings (chrono / zeta), read out on orthogonal Smith charts; firing order is the three-phase camshaft SIGN → SCALE → ADD, and the firing defect (g − 1) ln s is non-zero exactly when the SIGN flips a non-trivial SCALE ("defined twice", the same shape as the Bell composed-rotation defect). Whether the listed quantities all *are* words of this form is the design claim; the identity of §5 is what is established.
 
 ## 7. "Locally square"  `ESTABLISHED`
@@ -101,7 +101,7 @@ The Scale has taken a pair of rings from the beginning: any two readings of one 
 
 Two things come with it. First, **two pathways**: one to the centre and one from it. The fold's inversion (impedance ↔ admittance, Γ → −Γ) turns the first into the second, and the two Γ cancel at the matched load. That is the same shape as the pair the project already carries as J_red and J_blue, the Noether current and the reversed Noether information current, and the same shape as an orb web's two kinds of thread (the radial ones that carry, the spiral ones that catch). Whether the pairing is more than a resemblance is **not established**; the engine only proves the inversion. Second, **the spiral similarity**: scaling and rotating at once is one addition in the log chart (scale on the real axis, rotation on the imaginary axis, the same r and θ as the polar decomposition on page 1), and a fixed scale and angle trace a logarithmic spiral, the curve that keeps its shape under both. A sentence that contracts to its next word and grows back with the word in place is that move with a changing scale at each step.
 
-Where it lives: `ValaQuenta/modules/scale` v0.2 (`broca_wernicke_ring_chart`, `broca_wernicke_ring_series`, `two_pathways`, `spiral_similarity`); the theory page is `ValaQuenta/wiki/scale.md` §9.
+Where it lives: `ValaQuenta/engines/foundations/scale` v0.2 (`broca_wernicke_ring_chart`, `broca_wernicke_ring_series`, `two_pathways`, `spiral_similarity`); the theory page is `ValaQuenta/wiki/scale.md` §9.
 
 ## 9. What is speculative, stated as speculative
 

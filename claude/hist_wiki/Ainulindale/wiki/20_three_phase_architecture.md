@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | the three-phase reading of the RedBlue engine: Red, Blue and Carrier; H = xp as the "lossless" evolution; the ContextBuffer as capacitor |
-| Code | `ValaQuenta/modules/berry_keating` (xp, T map), `SemanticWordEngine/semantic_engine.py` (`Capacitor`, `Understand`), `PtolemyDesktop/Philadelphos/cyclic_context_buffer.py`, `VAPMIP/monad.py` |
+| Code | `ValaQuenta/engines/riemann_and_primes/berry_keating` (xp, T map), `SemanticWordEngine/semantic_engine.py` (`Capacitor`, `Understand`), `PtolemyDesktop/Philadelphos/cyclic_context_buffer.py`, `VAPMIP/monad.py` |
 | Confidence | THEORETICAL; the equations of motion in §2 and the root-of-unity facts in §1 and §5 are ESTABLISHED mathematics |
 | Last verified | 2026-11-13: Listing 1 executed; the Z₃ and Z₆ statements checked numerically |
 

@@ -5,7 +5,7 @@
 | Scope | the separate `t32_nilpotency` module (Hyperwebster address → T32/GF(2) element → nilpotency test); its wiring into the N-shape engine; the raw result and its chance baseline |
 | Origin | 2026-07-11, derived by Claude Sonnet 5, directed by the author: "Separate but importable engine into the n-shape engine." |
 | Predecessor | [77](77_hypergon_constructibility.md) |
-| Code | `ValaQuenta/modules/t32_nilpotency/` (`hw_address`, `hw_to_t32`, `t32_mul`, `is_zero_divisor_pair`, `is_nilpotent`, `prime_nilpotency_report`, and from 0.110/0.120 `radical_census`, `trace_laplacian`, `nilpotency_window`, `matched_prime_control`); `FourthAgePapers/FermatMonster/engine/fermat_monster_engine.py` (`t32_nilpotency_check()`); `hypergon_constructibility` now imports from here |
+| Code | `ValaQuenta/engines/foundations/t32_nilpotency/` (`hw_address`, `hw_to_t32`, `t32_mul`, `is_zero_divisor_pair`, `is_nilpotent`, `prime_nilpotency_report`, and from 0.110/0.120 `radical_census`, `trace_laplacian`, `nilpotency_window`, `matched_prime_control`); `FourthAgePapers/FermatMonster/engine/fermat_monster_engine.py` (`t32_nilpotency_check()`); `hypergon_constructibility` now imports from here |
 | Confidence | the primitives, the square law and the detector: ESTABLISHED · the two uses: not validated: one failed its control ([77](77_hypergon_constructibility.md)); this one now has one (§6) and does not stand out against primes of its size |
 | Last verified | 2026-11-26: §§3, 5, 6 re-run (`modules/t32_nilpotency` 0.120, 14 tests); the interactive pages are in `ValaQuenta/gallery/t32_nilpotency/` |
 
@@ -30,7 +30,7 @@ gap {e₁, e₁₁, e₁₅}.
 
 ```python
 import importlib
-t3 = importlib.import_module('ValaQuenta.modules.t32_nilpotency.maths')
+t3 = importlib.import_module('ValaQuenta.engines.foundations.t32_nilpotency.maths')
 MOON = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 41, 47, 59, 71]; gap = [11, 17, 31, 47, 59]
 nil = {p: t3.is_nilpotent(t3.hw_to_t32(p)) for p in MOON}
 print('nilpotent:', [p for p in MOON if nil[p]], ' (%d of 15 = %.0f%%)' % (sum(nil.values()), 100 * sum(nil.values()) / 15))

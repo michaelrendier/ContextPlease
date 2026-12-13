@@ -110,11 +110,13 @@ My initial criticism of p=0.794 as "weak evidence" was also wrong — see below.
 - Prediction: v_bar²/v_total² = d* = 0.24600 at the flat regime. Zero free parameters.
 - Observed (N=97 high-quality galaxies): mean = 0.24900 ± 0.11259, median = 0.22361
 - T-test H₀: mean = d* = 0.24600. Result: t=0.261, **p=0.794**
-- **p=0.794 means FAIL TO REJECT H₀** — the data is consistent with d*. High p is
+- **[Clean House 2026-11-29, ACA-009: the sentence after this dash and the next one are kept as written; see the note below.]** **p=0.794 means FAIL TO REJECT H₀** — the data is consistent with d*. High p is
   confirmation here, not weakness. I had the direction of inference backwards.
 - The 0.003 offset (0.249 vs 0.246) against SE=0.0114 gives t=0.26 — within 0.26 standard
   errors of the prediction. This is an exceptionally close zero-parameter fit.
 - Complement: v_DM²/v² = 1−d* = 0.754. Observed: 0.751. Δ = −0.003.
+
+> **Clean House note, 2026-11-29 (ACA-009).** The P2 number reproduces exactly from the SPARC tables (N = 97, Q = 1, mean 0.24900, sd 0.11259, t = 0.261, p = 0.794). A failure to reject is not a confirmation: the 95% interval of the mean is [0.226, 0.272], which also contains 1/4 and 1/φ³. The mean follows the assumed stellar M/L (0.154 at 0.2, 0.249 at 0.5, 0.407 at 1.0) and equals 0.246 at M/L = 0.4905; the Q = 2 galaxies give 0.299 and all 175 give 0.298. The script itself records that the prediction's form was changed after the data ("the original prediction was V_flat/V_max = Ω_ZS, that was wrong form"). Computed in `ValaQuenta/engines/operators/oblique_gear` (`sparc_baryonic_fraction`, `sparc_ml_sweep`). The operational tests of 2026-11-14 are in `FourthAgePapers` (witches-hat branch), `DM_GalacticCavity/results`.
 
 **Cavity model vs NFW (STRONG):**
 - Cavity χ²/dof median = 1.376 vs NFW χ²/dof median = 5.143

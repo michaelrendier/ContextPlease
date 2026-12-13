@@ -1,6 +1,6 @@
 # 125 — The Addition Matrix as Rotors, and the Law of the Factor Search
 
-**Built 2026-10-14.** Engine: `ValaQuenta/modules/addition_matrix/` (v1.0). Follows [[124_basile_invertible_location_maps]] (another invertible address map) and the Multiplication Matrix Explorer's own `factor_reconstruction.py`.
+**Built 2026-10-14.** Engine: `ValaQuenta/engines/number_theory_and_crypto/addition_matrix/` (v1.0). Follows [[124_basile_invertible_location_maps]] (another invertible address map) and the Multiplication Matrix Explorer's own `factor_reconstruction.py`.
 
 ---
 

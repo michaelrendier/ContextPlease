@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | **THEORETICAL as headed (2026-06-13, cascade from [52b](52b_vortex_quantizing_shear.md)); in this wiki `CONJECTURE`/`INTERPRETATION` with three corrections found by calculation: ζ(s) ≠ Σ p^(−s) (§6), primes are sums of two powers (§2), the generalised Fermat equation has solutions (§2)** |
-| Code | Listing 1; the L_(I|O) engine `ValaQuenta/modules/l_io_photon_path` ([82](82_l_io_photon_path.md)); the SVG Bézier renderers |
+| Code | Listing 1; the L_(I|O) engine `ValaQuenta/engines/physics/l_io_photon_path` ([82](82_l_io_photon_path.md)); the SVG Bézier renderers |
 | Page numbering | one of two pages numbered 51 (the other: [j2 involution](52c_j2_involution_riemann_fermat.md)) |
 | Last verified | 2026-11-13: Listing 1 executed |
 

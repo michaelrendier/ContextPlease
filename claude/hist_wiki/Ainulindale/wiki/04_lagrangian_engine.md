@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `lagrangian` — `ValaQuenta/modules/lagrangian/` |
+| Module | `lagrangian` — `ValaQuenta/engines/physics/lagrangian/` |
 | Class | `LagrangianModule` |
 | Version | 0.111 |
 | Confidence floor | THEORETICAL |

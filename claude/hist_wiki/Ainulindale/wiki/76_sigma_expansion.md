@@ -5,7 +5,7 @@
 | Scope | whether |J_red(σ)|² + |J_blue(σ)|² is conserved across σ (it is not); the renormalised balance P_red(σ) − ½ and its derived cubic expansion |
 | Origin | 2026-07-11, derived by Claude Sonnet 5, directed by the author; the author's statement: "The point is the renormalization will show you the derivation curve." |
 | Predecessors | [73](73_why_the_half_line.md), [75](75_abrikosov_lattice.md) |
-| Code | `ValaQuenta/modules/sigma_expansion/` (`maths.py`: `taylor_coefficients`, `verify_against_actual`); `ValaQuenta/wiki/sigma_expansion.md`; notebook `15_sigma_expansion.ipynb`; `SedenionSpectralRelativity/layer_spectrograph.py` |
+| Code | `ValaQuenta/engines/operators/sigma_expansion/` (`maths.py`: `taylor_coefficients`, `verify_against_actual`); `ValaQuenta/wiki/sigma_expansion.md`; notebook `15_sigma_expansion.ipynb`; `SedenionSpectralRelativity/layer_spectrograph.py` |
 | Confidence | the derivation of c₁ and c₃ and its agreement with direct computation: ESTABLISHED (reproduced 2026-11-13) · scope: stated in §4 |
 | Last verified | 2026-11-13: the three `taylor_coefficients` / `verify_against_actual` runs below were re-executed with the installed engine; the values match the 2026-07-11 record to every digit shown |
 
@@ -48,7 +48,7 @@ phase-weighted) computed once at σ = ½ over the 16 prime channels. The algebra
 
 ```python
 import importlib.util, sys
-spec = importlib.util.spec_from_file_location('se', 'ValaQuenta/modules/sigma_expansion/maths.py')
+spec = importlib.util.spec_from_file_location('se', 'ValaQuenta/engines/operators/sigma_expansion/maths.py')
 se = importlib.util.module_from_spec(spec); sys.modules['se'] = se; spec.loader.exec_module(se)
 for t in ('O Captain My Captain', 'RSA private key recovery', 'zero divisor'):
     c = se.taylor_coefficients(t); v = se.verify_against_actual(t)

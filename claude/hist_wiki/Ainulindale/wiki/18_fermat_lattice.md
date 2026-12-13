@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | Scope | the Blue-channel substrate of the RedBlue operator; Riemann and Fermat as adjoint descriptions of the prime distribution; the Modularity Theorem as the bridge |
-| Code | `ValaQuenta/modules/h_rb_hat` (`facet_fermat`), `VAPMIP/monad.py` (`Engine.get_fermat_lattice`); the reading of the lattice as long-term memory is in [15](15_the_monad.md) |
+| Code | `ValaQuenta/engines/operators/h_rb_hat` (`facet_fermat`), `VAPMIP/monad.py` (`Engine.get_fermat_lattice`); the reading of the lattice as long-term memory is in [15](15_the_monad.md) |
 | Confidence | ESTABLISHED (the Modularity Theorem and Frey–Ribet–Wiles argument) · THEORETICAL / interpretation (everything that identifies the lattice with Blue, memory, the periodic table, or dark matter) |
 | Last verified | 2026-11-13: statements of the theorems checked; code pointers checked |
 

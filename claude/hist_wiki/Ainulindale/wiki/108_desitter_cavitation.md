@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | the claim that a black-hole interior is a finite, sub-Planckian de Sitter core (gravastar matching), with the closed-form numbers it implies, a pre-registered prediction and falsifiers; the engineering table for four black-hole classes; the honest boundaries |
-| Engine | `ValaQuenta/modules/desitter_cavitation/` (`DeSitterCavitationModule`, 8 equations): **calculation, not simulation** |
+| Engine | `ValaQuenta/engines/physics/desitter_cavitation/` (`DeSitterCavitationModule`, 8 equations): **calculation, not simulation** |
 | Paper | `FourthAgePapers/DeSitterCavitation/` (one claim, one Holcus prediction, notebooks 00–03, `predictions.json`) |
 | Related | [75](75_abrikosov_lattice.md), [73](73_why_the_half_line.md), `fixed_point.py` (the inside-out horizon), `AbrikosovTree` (the Two Trees), `generational-lineage` skill §7 (collisions), §8 (provenance) |
 | Confidence | **THEORETICAL.** The core-curvature formula is a de Sitter identity (ESTABLISHED, re-run); that a real interior realises it is a consistency argument, not a derivation from a field equation; the matching condition that fixes L = r_s is stated precisely in §2 |

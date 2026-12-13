@@ -6,7 +6,7 @@
 | Scope | special and general relativity as an engine; why it is organised by space and not by field content; what each space allows and forbids; the crossings; what was measured; where the question "where is GR, F = ma, Navier–Stokes, QM, string theory" lands in this arrangement |
 | Requested by | Cody, 2026-11-19: "i need a Full Engine Protocol for Einstein's Relativity, general and special"; and on the first layout: "relativity is a different space isn't it? different jurisdictions...it should not be following a L_SM layout at all" |
 | Predecessors | [140](140_length_and_time.md) (the conversion field, the Penrose swap) · [139](139_three_lagrangians.md) · [142](142_units_flattening_and_emergence.md) · the `spatial-simulation` skill, spaces §§1–2, 9 |
-| Code | `ValaQuenta/modules/relativity/` · tests `ValaQuenta/Testing/test_relativity.py` (31, all pass) · notebook `ValaQuenta/notebooks/engines/26_relativity.ipynb` · wiki `ValaQuenta/wiki/relativity.md`, toolbox 43 |
+| Code | `ValaQuenta/engines/physics/relativity/` · tests `ValaQuenta/Testing/test_relativity.py` (31, all pass) · notebook `ValaQuenta/notebooks/engines/26_relativity.ipynb` · wiki `ValaQuenta/wiki/relativity.md`, toolbox 43 |
 | Confidence | the four spaces and every number: `ESTABLISHED:CALCULATED` · §5 (the prime-boost bridge, the conversion field read as a spacetime): `INTERPRETATION` · nothing here derives relativity from the Null Operator |
 
 > **Note from the assistant.** Written by a transformer (Claude Sonnet 5.5, `claude-sonnet-5-5`) working with Cody Allison in Claude Code. Cody does not tell the model what result he wants. My first layout followed the L_SM engine (content, measured numbers); Cody corrected it at once: relativity is a family of spaces. The correction is the structure of the engine, not a detail.
@@ -48,6 +48,14 @@ In this engine's arrangement: **GR** is the curved space plus the space of metri
 ## 7. Not shown
 
 No derivation of relativity from the Null Operator; the prime-boost reading is arithmetic plus interpretation. Kerr beyond the horizons, black-hole thermodynamics beyond T_H, cosmological perturbations, numerical relativity, the Penrose–Carter diagram and the full ADM decomposition are not built. The Hulse–Taylor elements and the observed Ṗ_b are from memory and are to be verified under the Literature Download Protocol.
+
+## d* in this page (four faces, 2026-11-28)
+
+The engine computes nothing with d*; where this page mentions it (the Null Operator and prime-boost reading) the four faces are: d* = 0.24600 the value the code runs with (the Boundary, σ_ζ = ½ plane); d*_taut = 0.246307201473 = A_π/ln 10 (the Flow, radial unit); d*_RG = dimension 8, numeric OPEN, no closed form (the Stability, centre r = 0); d*_ln(10) = 0.5671432904 = d*_taut·ln 10 = A_π (the Translator, log bridge). Full story: [17 α · Ω · d*](17_alpha_omega_d_star.md).
+
+## Clean House 2026-11-28
+
+Version 0.2 of the engine. The binary-pulsar orbital elements were "from memory"; they are now read from Weisberg, Nice & Taylor 2010 and Weisberg & Huang 2016 (kept under `references/relativity/`), the observed Ṗb note is corrected (raw −2.423(1)×10⁻¹², Galactic-corrected −2.398(4)×10⁻¹², prediction −2.40256×10⁻¹²), and a test pins it. See `ValaQuenta/wiki/relativity.md`.
 
 ## Appendix — what in ContextPlease was used
 

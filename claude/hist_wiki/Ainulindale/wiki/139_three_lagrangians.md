@@ -5,7 +5,7 @@
 | Written | 2026-11-19 |
 | Scope | what each Lagrangian is, where it came from, where they agree and where they differ **as coded**, which one carries a visualisation of the path of action, and what the anomalies met on the way trace back to |
 | Predecessors | [04](04_lagrangian_engine.md) · [51](51_dynamic_geodesic.md) · [52](52_l_dynamic_avoided_collaborator.md) · [63](63_l_dynamic_is_action_is_thought.md) · [64](64_l_dynamic.md) · [29](29_witches_hat_paper.md) · [133](133_canonical_maths.md) |
-| Code | `ValaQuenta/modules/lagrangian_sm/` (new, 19 equations) · `ValaQuenta/modules/lagrangian/` (L_NN) · `ValaQuenta/modules/witches_hat/action.py` (path of action) |
+| Code | `ValaQuenta/engines/physics/lagrangian_sm/` (new, 19 equations) · `ValaQuenta/engines/physics/lagrangian/` (L_NN) · `ValaQuenta/engines/physics/witches_hat/action.py` (path of action) |
 | Notebook | `ValaQuenta/notebooks/engines/25_lagrangian_sm.ipynb` (executed, 31 cells, 0 errors) |
 | Tests | `ValaQuenta/Testing/test_lagrangian_sm.py` (20) · `test_witches_hat_action.py` (10): all pass |
 | Confidence | the Standard Model side: `ESTABLISHED`; every comparison number: `ESTABLISHED:CALCULATED` (measured on the code as it stands); the readings in §6–§7: `INTERPRETATION` |

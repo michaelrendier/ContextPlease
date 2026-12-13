@@ -5,7 +5,7 @@
 | Scope | a reusable crossing detector (`BoundaryAlarm`); π(x) as the alarm run over the integers; the gap channel as its separate companion; the telescoping trap; the falsified Euler-spiral reading |
 | Origin | 2026-07-12, a live derivation that began from a screenshot of a Kuen surface |
 | Predecessors | [74](74_lagrangians_are_catastrophe_theory.md), [65](65_primes_repellors_drift_meaning.md), [44](44_halting_problem_uns.md), [17](17_alpha_omega_d_star.md) |
-| Code | `ValaQuenta/prime_gate.py` (`BoundaryAlarm`, `PrimeGateEngine`, `sigma_half_alarm`); `ValaQuenta/wiki/prime_gate.md`; notebook `prime_gate/01_gate_alarm_vs_gap.ipynb`; `VAPMIP/monad.py` (P1 hash) |
+| Code | `ValaQuenta/working/engines_pending/prime_gate.py` (`BoundaryAlarm`, `PrimeGateEngine`, `sigma_half_alarm`); `ValaQuenta/wiki/prime_gate.md`; notebook `prime_gate/01_gate_alarm_vs_gap.ipynb`; `VAPMIP/monad.py` (P1 hash) |
 | Confidence | the counts and the regression: ESTABLISHED (re-run) · the falsification: ESTABLISHED and kept · the Holcus-FIRING parallel: `INTERPRETATION` |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 

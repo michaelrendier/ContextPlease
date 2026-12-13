@@ -93,12 +93,12 @@ the module's manifest points to; a dash means the manifest names none.
 
 | Module | Version | Equations | Floor | Page |
 |---|---|---|---|---|
-| `bao_mass_gap` | 0.131 | 7 | ESTABLISHED | [75b](75b_bao_mass_gap_engine.md) |
-| `inversion` | 0.111 | 7 | ESTABLISHED | [03](03_inversion_engine.md) |
+| `bao_mass_gap` (retired 2026-11-21, archived: ACA-001) | 0.131 | 7 | RETRACTED (was ESTABLISHED) | [75b](75b_bao_mass_gap_engine.md) |
+| `inversion` | 0.2 | 7 | THEORETICAL | [03](03_inversion_engine.md) |
 | `lagrangian` | 0.111 | 8 | THEORETICAL | [04](04_lagrangian_engine.md) |
 | `noether` | 0.111 | 6 | THEORETICAL | [05](05_noether_engine.md) |
 | `noether_information` | 0.111 | 4 | CONJECTURE | [06](06_noether_information_engine.md) |
-| `berry_keating` | 0.111 | 6 | OPEN | [07](07_berry_keating_engine.md) |
+| `berry_keating` | 0.2 | 8 | OPEN | [07](07_berry_keating_engine.md) |
 | `sonification` | 0.111 | 19 | ESTABLISHED | [08](08_sonification_engine.md) |
 | `hyperwebster` | 0.111 | 6 | THEORETICAL | [09](09_hyperwebster_engine.md) |
 | `jwst` | 0.111 | 5 | THEORETICAL | [10](10_jwst_engine.md) |
@@ -106,34 +106,35 @@ the module's manifest points to; a dash means the manifest names none.
 | `singularity_null` | 0.100 | 5 | THEORETICAL | — |
 | `sigma_expansion` | 0.100 | 4 | THEORETICAL | [76](76_sigma_expansion.md) |
 | `t32_nilpotency` | 0.120 | 1 | ESTABLISHED (primitives) | [78](78_t32_nilpotency.md) |
-| `hypergon_constructibility` | 0.100 | 3 | OPEN | [77](77_hypergon_constructibility.md) |
+| `hypergon_constructibility` | 0.200 | 7 | OPEN | [77](77_hypergon_constructibility.md) |
 | `l_io_photon_path` | 0.2 | 6 | THEORETICAL | [82](82_l_io_photon_path.md) |
 | `archimedes_screw` | 0.3 | 29 | THEORETICAL | [83](83_the_archimedes_screw.md) |
-| `box_kite` | 0.2 | 18 | ESTABLISHED | [84](84_the_box_kite_debugger.md) |
-| `angular_rank` | 0.1 | 12 | ESTABLISHED | — |
-| `scale` | 0.1 | 10 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
+| `box_kite` | 0.4 | 20 | ESTABLISHED | [84](84_the_box_kite_debugger.md) |
+| `angular_rank` | 0.2 | 15 | THEORETICAL | — |
+| `scale` | 0.2 | 13 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
 | `units` | 0.1 | 4 | ESTABLISHED | [97](97_units_as_the_equation_index.md) |
-| `add_scale_sign` | 0.1 | 6 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
+| `add_scale_sign` | 0.3 | 7 | ESTABLISHED | [107](107_add_scale_sign_datatype.md) |
 | `desitter_cavitation` | 0.100 | 8 | THEORETICAL | [108](108_desitter_cavitation.md) |
 | `emerger` | 0.1 | 8 | THEORETICAL | [109](109_the_emerger.md) |
-| `constants` | 0.120 | 11 | ESTABLISHED | — |
-| `derivation_chain` | 0.100 | 14 | THEORETICAL | — |
+| `constants` | 0.130 | 11 | THEORETICAL | — |
+| `derivation_chain` | 0.2 | 25 | OPEN | — |
 | `h_rb_hat` | 0.120 | 16 | THEORETICAL | — |
-| `clay_millennium` | 0.130 | 12 | THEORETICAL | — |
+| `clay_millennium` | 0.2 | 49 | OPEN | — |
 | `tier6_physics` | 0.100 | 10 | THEORETICAL | — |
 | `tier7_cosmos` | 0.110 | 15 | THEORETICAL | — |
-| `tier8_sedenion` | 0.100 | 8 | THEORETICAL | — |
+| `tier8_sedenion` | 0.2 | 10 | THEORETICAL | — |
 | `tier9_chem` | 0.100 | 6 | THEORETICAL | — |
 | `translator_discocat` | 0.111 | 5 | OPEN | — |
 | `translator_vsa` | 0.111 | 6 | OPEN | — |
 | `udeo_crypto` | 0.100 | 8 | OPEN | — |
-| `bracketing_firing_order` | 0.1 | 7 | ESTABLISHED | — |
-| `oblique_gear` | 0.1 | 6 | OPEN | — |
+| `bracketing_firing_order` | 0.2 | 9 | ESTABLISHED | — |
+| `oblique_gear` | 0.2 | 14 | OPEN | — |
+| `nightmare_group` | 0.1 | 25 | OPEN | [147](147_the_nightmare_group_engine.md) |
 | `prime_gauge_field` | 0.1 | 5 | THEORETICAL | [122](122_the_prime_gauge_field.md) |
 | `spectral_primes` | 0.1 | 5 | OPEN | — |
 | `basile` | 1.3 | 17 | ESTABLISHED | [124](124_basile_invertible_location_maps.md) |
 | `addition_matrix` | 1.0 | 10 | ESTABLISHED | [125](125_addition_matrix_rotors_and_the_factor_search_law.md) |
-| `ptycho_weak_lensing` | 0.1 | 9 | THEORETICAL | [132](132_ptycho_weak_lensing.md) |
+| `ptycho_weak_lensing` | 0.2 | 11 | THEORETICAL | [132](132_ptycho_weak_lensing.md) |
 
 Notes: `scale` and `add_scale_sign` both point at page 107 in their manifests;
 the three-ring scale itself is discussed in [95](95_the_scale.md). Modules

@@ -215,7 +215,7 @@ each coupling a lower and an upper unit; the framework calls the two families
 forward and inverted stars. `ESTABLISHED` (the count and the lower/upper
 pairing; the "+ and −" families correspond to the two orientations). Their
 organisation into box-kites is [84](84_the_box_kite_debugger.md) and
-`ValaQuenta/modules/box_kite`.
+`ValaQuenta/engines/sedenion_algebra/box_kite`.
 
 Reading (`THEORETICAL`): the arms are pressure voids; the field is pushed into
 them under neutral buoyancy; D* = 1 is "the mouth of a channel" and not a wall;

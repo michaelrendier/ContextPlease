@@ -42,7 +42,7 @@ The ascending chain condition (Noetherian rings); the isomorphism theorems for r
 
 ```python
 import importlib, numpy as np
-bk = importlib.import_module('ValaQuenta.modules.box_kite.maths'); E = np.eye(16)
+bk = importlib.import_module('ValaQuenta.engines.sedenion_algebra.box_kite.maths'); E = np.eye(16)
 def L(a):
     M = np.zeros((16, 16))
     for i in np.flatnonzero(a):

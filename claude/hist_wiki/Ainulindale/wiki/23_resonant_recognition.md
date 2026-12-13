@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | Cosic's Resonant Recognition Model (RRM); the framework's mapping of it onto the HyperWebster/Riemann-zero picture; what is and is not tested |
-| Code | `ValaQuenta/modules/tier9_chem/maths.py` (`EIIP`, `cosic_eiip`; equations `tier9_chem.cosic_eiip`, `cancer_zero_divisor`, `drug_targeting`, `hydro_radiolysis_chromatography`) |
+| Code | `ValaQuenta/engines/chemistry/tier9_chem/maths.py` (`EIIP`, `cosic_eiip`; equations `tier9_chem.cosic_eiip`, `cancer_zero_divisor`, `drug_targeting`, `hydro_radiolysis_chromatography`) |
 | Confidence | ESTABLISHED as published work of Cosic and co-workers (not independently assessed here) · THEORETICAL (the mapping) |
 | Citation status | **Not yet in the bibliography** (`98_provenance_and_citations.md`, `~/.clauderc_citations`): see §6 |
 | Last verified | 2026-11-13: the EIIP table in §2 read from the code and `cosic_eiip` run; `addendum_VII` location checked |

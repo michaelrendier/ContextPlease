@@ -5,7 +5,7 @@
 | Written | 2026-11-24 |
 | Scope | what a strange attractor's skeleton is (a rotation with a radial driver), and why the comparison engine for the zeta pathway needs one |
 | Requested by | Cody, 2026-11-24: "get the core maths of this pathway from the aizawa attractor ... that is exactly what i see in my head as the riemann zeta path ... give me two Full Engine Protocol engines, one for the attractor and one for the riemann zeta path ... in python." |
-| Code | `ValaQuenta/modules/aizawa_attractor/` · tests `Testing/test_aizawa_attractor.py` (9, all pass) · notebook `28_aizawa_attractor.ipynb` · wiki `wiki/aizawa_attractor.md`, toolbox 45 |
+| Code | `ValaQuenta/engines/riemann_and_primes/aizawa_attractor/` · tests `Testing/test_aizawa_attractor.py` (9, all pass) · notebook `28_aizawa_attractor.ipynb` · wiki `wiki/aizawa_attractor.md`, toolbox 45 |
 | Confidence | ESTABLISHED (the system and its identities); the original paper reference is not yet verified |
 
 > **Note from the assistant.** Written by a transformer (Claude Sonnet 5.5, `claude-sonnet-5-5`) working with Cody Allison in Claude Code. Cody does not tell the model what result he wants; the checks were written before the runs, and where one failed the failure is recorded here.

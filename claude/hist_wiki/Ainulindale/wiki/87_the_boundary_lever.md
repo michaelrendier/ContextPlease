@@ -4,7 +4,7 @@
 |---|---|
 | Scope | whether the Cayley–Dickson boundary is a mirror, and a chiral one; the parity law of the zero-divisor nullities; closure of the two halves; chirality as an ordering property that the norm cannot see; the winding of the tower; the lever; what is not claimed |
 | Origin | 2026-08-15; the author's question: "Balance … and The Lever Emerges … is the boundary a balance point … is it a mirror aka does e₀–e₇ mirrored (non chirally reversed) across the boundary?" |
-| Code | `ValaQuenta/modules/angular_rank/`, `modules/box_kite/`; paper `FourthAgePapers/BoundaryLever/`; canonical block THE BOUNDARY LEVER |
+| Code | `ValaQuenta/engines/sedenion_algebra/angular_rank/`, `modules/box_kite/`; paper `FourthAgePapers/BoundaryLever/`; canonical block THE BOUNDARY LEVER |
 | Confidence | closure, the mirror identity, the exchange failure, the norm test and the parity law (dims 32–256): ESTABLISHED (re-run) · the halocline/lever reading: `INTERPRETATION` · the parity law was found post hoc and is a registered prediction (P6, §1) |
 | Last verified | 2026-11-13: Listing 1 executed with an independent table builder; its output is quoted below |
 

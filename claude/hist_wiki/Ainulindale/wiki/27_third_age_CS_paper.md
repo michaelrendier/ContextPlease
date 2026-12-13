@@ -102,6 +102,9 @@ and J_neg is the framework's reading; the "same fixed point" is not borne out.
 
 ## 4. "Ω_ζΣ in six independent formula families"
 
+> **Oops: (Clean House, 2026-11-28).** Several headline claims of this document (sigma self-organising to 1/2 by prime hash, the gnarl mean equal to A_PI, A_PI in six independent domains, CMB peaks at l = n(n+1), the named zero-divisor pair) were re-measured and FAIL; see `ValaQuenta/wiki/tier8_sedenion.md` (the claim table C1–C10) and the findings ledger X-74…X-76. The text below is kept as written.
+
+
 The draft listed six: the Gnarl/Popcorn fixed point; Agelink's "Avariant"
 geometric mean √(J_pos·J_neg); Mitchell's triangle-inequality average (TIA);
 the AGM; Makin's Transpoly Hermite; and Monnier/Jones orbit traps. Today:

@@ -1,6 +1,6 @@
 # 126 — The Circle Catalogue: every unit circle, six drawings and a seventh
 
-**Built 2026-10-15.** Engine: `GenerationalLineage/engine/toolsets/circle.py` (one file, `LINE = "both"`, 27 self-checks). Full tables and proofs-by-code: `GenerationalLineage/wiki/Circle-Catalogue.md`. The ℓ_p / factoring half: `TuringStack/wiki/Lp-Circles-Fermat-Curves-and-the-Two-Factoring-Conics-2026-10-15.md`. Scratch evidence p1–p12: `ContextPlease/claude/scratchpad/2026-10-15_circle_unit_session/`. Follows [[96_the_riemann_fermat_horizon]] (the heartbeat integral), [[22_constant_facets]] (π, φ, i, e as facets) and [[121_fast_inverse_square_root_of_the_two_trees]].
+**Built 2026-10-15.** Engine: `GenerationalLineage/engine/toolsets/circle.py` (one file, `LINE = "both"`, 27 self-checks). Full tables and proofs-by-code: `GenerationalLineage/wiki/Circle-Catalogue.md`. The ℓ_p / factoring half: `TuringStack/wiki/rsa/Lp-Circles-Fermat-Curves-and-the-Two-Factoring-Conics-2026-10-15.md`. Scratch evidence p1–p12: `ContextPlease/claude/scratchpad/2026-10-15_circle_unit_session/`. Follows [[96_the_riemann_fermat_horizon]] (the heartbeat integral), [[22_constant_facets]] (π, φ, i, e as facets) and [[121_fast_inverse_square_root_of_the_two_trees]].
 
 ---
 

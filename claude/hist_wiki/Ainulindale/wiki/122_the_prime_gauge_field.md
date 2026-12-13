@@ -4,7 +4,7 @@
 |---|---|
 | Scope | Weyl's move (scale as a local freedom) applied to the Smith-chart map: two candidate connections, one provably flat and one not; the closed form of the curvature; its zero locus against the pre-registered prediction |
 | Measured | 2026-09-21; continues [121](121_fast_inverse_square_root_of_the_two_trees.md) |
-| Engine | `ValaQuenta/modules/prime_gauge_field/` (engine page `ValaQuenta/wiki/prime_gauge_field.md`); the paper `FourthAgePapers/FastInverse/README.md`; `GenerationalLineage/engine/toolsets/scale.py` (Γ, unmodified) |
+| Engine | `ValaQuenta/engines/operators/prime_gauge_field/` (engine page `ValaQuenta/wiki/prime_gauge_field.md`); the paper `FourthAgePapers/FastInverse/README.md`; `GenerationalLineage/engine/toolsets/scale.py` (Γ, unmodified) |
 | Confidence | the closed form F = 2 Im Γ′ and its zero locus: ESTABLISHED (re-run symbolically, Listing 1) · "the right local-gauge object": not argued (§3) |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The engine's 2000-point sample was not re-run |
 

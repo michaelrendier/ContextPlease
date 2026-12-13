@@ -1,0 +1,102 @@
+===== VAPMIP 03:40:43
+VAPMIP: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=True third-party=45 missing-from-root=['espeak', 'overview3d']
+  created .venv
+  pip install -r requirements.txt: ok
+  pip install -e ValaQuenta: ok
+exit 0 VAPMIP
+===== GenerationalLineage 03:43:57
+GenerationalLineage: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=False third-party=5 missing-from-root=[]
+  created .venv
+  pip install -r requirements.txt: ok
+exit 0 GenerationalLineage
+===== RiemannHypothesisProof 03:44:21
+RiemannHypothesisProof: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=True third-party=10 missing-from-root=[]
+  created .venv
+  pip install -r requirements.txt: ok
+  pip install -e ValaQuenta: ok
+exit 0 RiemannHypothesisProof
+===== SedenionSpectralRelativity 03:45:02
+SedenionSpectralRelativity: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=True third-party=5 missing-from-root=['bpy', 'mathutils']
+  created .venv
+  pip install -r requirements.txt: ok
+  pip install -e ValaQuenta: ok
+exit 0 SedenionSpectralRelativity
+===== BulletCluster 03:45:21
+BulletCluster: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=False third-party=14 missing-from-root=[]
+  created .venv
+  pip install -r requirements.txt: ok
+exit 0 BulletCluster
+===== Ainulindale 03:45:51
+Ainulindale: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=False third-party=8 missing-from-root=['smnnip_derivation_tf', 'smnnip_lagrangian_pure', 'smnnip_lagrangian_tf']
+  created .venv
+  pip install -r requirements.txt: ok
+exit 0 Ainulindale
+===== TuringStack 03:46:30
+TuringStack: venv=NO requirements=yes install-doc=yes uses-ValaQuenta=False third-party=3 missing-from-root=[]
+  created .venv
+  pip install -r requirements.txt: ok
+exit 0 TuringStack
+===== SemanticWordEngine 03:46:43
+SemanticWordEngine: venv=NO requirements=yes install-doc=NO uses-ValaQuenta=False third-party=2 missing-from-root=[]
+  created .venv
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 SemanticWordEngine
+===== UniversalSynth 03:46:52
+UniversalSynth: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=False third-party=3 missing-from-root=[]
+  created .venv
+  wrote requirements.txt (3 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 UniversalSynth
+===== ArdaQuenta 03:47:04
+ArdaQuenta: venv=NO requirements=yes install-doc=NO uses-ValaQuenta=False third-party=10 missing-from-root=['qtermwidget']
+  created .venv
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 ArdaQuenta
+===== ZorkMapper 03:47:22
+ZorkMapper: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=False third-party=1 missing-from-root=[]
+  created .venv
+  wrote requirements.txt (1 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 ZorkMapper
+===== MultiplicationMatrixExplorer 03:47:31
+MultiplicationMatrixExplorer: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=False third-party=1 missing-from-root=[]
+  created .venv
+  wrote requirements.txt (1 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 MultiplicationMatrixExplorer
+===== AbrikosovTree 03:47:38
+AbrikosovTree: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=False third-party=6 missing-from-root=['bpy', 'mathutils']
+  created .venv
+  wrote requirements.txt (4 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 AbrikosovTree
+===== POE 03:47:54
+POE: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=False third-party=2 missing-from-root=['bpy', 'mathutils']
+  created .venv
+  wrote requirements.txt (0 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+exit 0 POE
+===== PtolemyDesktop 03:48:01
+PtolemyDesktop: venv=NO requirements=NO install-doc=yes uses-ValaQuenta=True third-party=103 missing-from-root=['DebugPrint', 'HTMLParser', 'LLM_Datatype_Cl', 'Musaeum', 'MySQLdb', 'PyInquirer', 'PyQt4', 'PySide', 'QTermWidget', 'Tkinter', 'articleDateExtractor', 'block', 'brakes', 'buttons', 'chain', 'chatterbot', 'cooling', 'dashboard', 'dmTxt2Html', 'drivetrain', 'electrical', 'errors', 'espeak', 'flask_menu', 'flask_mysqldb', 'fuel', 'getch', 'googlemaps', 'guestfs', 'handle', 'hood', 'keylock', 'latch', 'location', 'motion', 'objc_util', 'polyglot', 'pyngl', 'seating', 'steering', 'sync', 'transmission', 'trunk', 'uinput', 'utils', 'wagtail', 'window']
+  created .venv
+  wrote requirements.txt (56 packages)
+  pip install -r requirements.txt: ok
+  pip install -e ValaQuenta: ok
+exit 0 PtolemyDesktop
+===== ContextPlease 03:49:54
+ContextPlease: venv=NO requirements=NO install-doc=NO uses-ValaQuenta=True third-party=29 missing-from-root=['bmesh', 'bpy', 'mathutils', 'ptol_bin', 'zh_structure']
+  created .venv
+  wrote requirements.txt (24 packages)
+  wrote INSTALL.md
+  pip install -r requirements.txt: ok
+  pip install -e ValaQuenta: ok
+exit 0 ContextPlease
+PTorrent: refreshed (9 requirements added, ValaQuenta editable=False, INSTALL.md system block updated; not in root: [])
+exit 0 PTorrent refresh

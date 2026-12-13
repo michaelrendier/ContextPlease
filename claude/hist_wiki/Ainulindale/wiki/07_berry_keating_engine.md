@@ -1,8 +1,11 @@
 # 07 — Berry–Keating Engine H_NN
 
+> **Clean House 2026-11-29 (ACA-007), read before this page.** In `ValaQuenta/engines/riemann_and_primes/berry_keating`: the harmonic-oscillator ladder is NOT the spectrum of the symmetric xp operator (computed: on a periodic ln x box the eigenvalues are 2πħk/L, spacing 2πħ/L → 0); the "torus" is a hyperbola and its energy an input; the RESOLVED/Wiles label had no code behind it; the 0.000707 "gap" is the rounding of d* = 0.246 (ACA-001). What is computed: the cutoff phase-space count minus the Riemann–von Mangoldt smooth count tends to 1/8 (0.124998 at E = 3000). The text below is kept as written. Record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md`, ACA-007.
+
+
 | | |
 |---|---|
-| Module | `berry_keating` — `ValaQuenta/modules/berry_keating/` |
+| Module | `berry_keating` — `ValaQuenta/engines/riemann_and_primes/berry_keating/` |
 | Class | `BerryKeatingModule` |
 | Version | 0.111 |
 | Confidence floor | OPEN |
@@ -23,7 +26,7 @@ quantities are held and evaluated.
 ```
 d*_spec · ln 10  =  0.5664359…
 Ω_ζΣ             =  0.5671432…
-gap              =  0.000707357533…   (≈ 1/(1000√2))
+gap              =  0.000707357533…   (≈ 1/(1000√2): a near match inside the input uncertainty, 2026-11-29, ACA-011)
 ```
 
 `d_star_gap_report` is computed with **d*_spec = 0.24600**, the measured

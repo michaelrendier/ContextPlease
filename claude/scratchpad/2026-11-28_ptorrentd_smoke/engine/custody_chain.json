@@ -1,0 +1,35 @@
+{
+  "ptorrent_chain_version": "1.1",
+  "difficulty": 2,
+  "tip_hash": "00d3f4e06655e5ed619cd42cf6f0cab680d753809fb2cf4bcd21c5f362be2035",
+  "height": 1,
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": 1795857545.1910253,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle": "f773576559f9facc0dbd789a7c4ba204fbf9b1c0cd628dc3c2dbbd30afd414fd",
+      "difficulty": 2,
+      "nonce": 541,
+      "hash": "00d3f4e06655e5ed619cd42cf6f0cab680d753809fb2cf4bcd21c5f362be2035",
+      "transactions": [
+        {
+          "type": "GENESIS",
+          "timestamp": 1795857545.1909595,
+          "actor": "",
+          "object_hash": "",
+          "parent_hash": "",
+          "prev_hash": "",
+          "file_name": "",
+          "file_size": 0,
+          "merge_a": "",
+          "merge_b": "",
+          "marking": {},
+          "note": "PTorrent custody chain genesis",
+          "sig": "",
+          "tx_hash": "f773576559f9facc0dbd789a7c4ba204fbf9b1c0cd628dc3c2dbbd30afd414fd"
+        }
+      ]
+    }
+  ]
+}

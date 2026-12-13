@@ -1,11 +1,15 @@
 # Engine: Noether Currents
 
+<!-- engine-facts:begin -->
+**Version:** 0.111 · **Confidence floor:** THEORETICAL · **Equations:** 6 · **Toolbox:** [every equation with its parameters](toolbox/09_noether.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
 **File:** `noether.py`  
 **Class:** `NoetherCurrents`  
 **Claim:** The forward (Riemann) and backward (Fermat) Noether currents both derive from one symmetry. σ=½ is derived not assigned.
 
 
-**Reference:** API — [noether.py](https://michaelrendier.github.io/ValaQuenta/api/engines.html#module-ValaQuenta.noether) and [modules/noether](https://michaelrendier.github.io/ValaQuenta/api/modules/noether.html); every registry equation with its parameters — [toolbox](toolbox/09_noether.md). This page is the record; it holds no API.
+**Reference:** API — [noether.py](https://michaelrendier.github.io/ValaQuenta/api/engines.html#module-ValaQuenta.working.engines_pending.noether) and [engines/physics/noether](https://michaelrendier.github.io/ValaQuenta/api/engines/physics/noether.html); every registry equation with its parameters — [toolbox](toolbox/09_noether.md). This page is the record; it holds no API.
 
 ---
 

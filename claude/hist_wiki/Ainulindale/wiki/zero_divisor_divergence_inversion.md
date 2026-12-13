@@ -4,7 +4,7 @@
 |---|---|
 | Scope | the claim that a sedenion zero-product a·b = 0 is a source and not a sink, the n-ball volume Vₙ read as phase available at Cayley–Dickson level n, the "phase gate" φ_ZD = V₂₄ − V₁₆, and the decomposition of the 196,560 Leech minimal vectors |
 | Written | 2026-06-01 (status then: THEORETICAL, "major reframing of E-8-6"); corrected 2026-11-13 |
-| Engine | `ValaQuenta/modules/tier8_sedenion/maths.py`, `leech_divergence_inversion()` (re-run 2026-11-13: its volume table reproduces Listing 1); notebook `ValaQuenta/notebooks/tier8/leech_divergence_inversion.ipynb` |
+| Engine | `ValaQuenta/engines/sedenion_algebra/tier8_sedenion/maths.py`, `leech_divergence_inversion()` (re-run 2026-11-13: its volume table reproduces Listing 1); notebook `ValaQuenta/notebooks/tier8/leech_divergence_inversion.ipynb` |
 | Confidence | the arithmetic (Vₙ, φ_ZD, the Leech shape counts): ESTABLISHED (re-run) · the divergence argument as written: its premise is retired (§2) · every physical consequence (§5): `CONJECTURE`, not tested by anything on this page |
 | Last verified | 2026-11-13: Listing 1 executed; the engine function run. The notebook was not re-run |
 

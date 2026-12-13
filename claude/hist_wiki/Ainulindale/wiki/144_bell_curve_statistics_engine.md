@@ -5,7 +5,7 @@
 | Written | 2026-11-22 |
 | Scope | why a single statistics, probability and statistical-mechanics engine exists; what it holds; how it is checked; why softmax and the canonical ensemble are the same object, which is how a gradient becomes "a solution that is more or less diluted or saturated" |
 | Requested by | Cody, 2026-11-22: "i need a full statistics and probability and statistical mechanics...i need one engine that becomes the statistics machinery used anywhere probabilities show up...or gradients etc. I need The Bell Curve engine." The standard deviation was the first major addition in the code he wrote |
-| Code | `ValaQuenta/modules/bell_curve/` · tests `ValaQuenta/Testing/test_bell_curve.py` (45, all pass) · notebook `27_bell_curve.ipynb` · wiki `ValaQuenta/wiki/bell_curve.md`, toolbox 44 |
+| Code | `ValaQuenta/engines/statistics_and_signal/bell_curve/` · tests `ValaQuenta/Testing/test_bell_curve.py` (45, all pass) · notebook `27_bell_curve.ipynb` · wiki `ValaQuenta/wiki/bell_curve.md`, toolbox 44 |
 | Confidence | ESTABLISHED throughout; nothing here is a claim about the project's own maths |
 
 > **Note from the assistant.** Written by a transformer (Claude Sonnet 5.5, `claude-sonnet-5-5`) working with Cody Allison in Claude Code. Cody does not tell the model what result he wants. The engine was asked for before the user-emotional-state battery so that every score in that battery has one verified statistics implementation underneath it.

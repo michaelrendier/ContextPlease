@@ -1,0 +1,470 @@
+{
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o040_t040_miri_f770w_cat.ecsv": {
+  "bytes": 1077739,
+  "sha256": "2f7bd123eab351215d0d84478e37d1e9d1838657a612b50c951023e4b58fba76"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o041_t041_miri_f770w_cat.ecsv": {
+  "bytes": 1408937,
+  "sha256": "7233cb42c76d6430258951a2a20db1ead1dc4482e541b7abedd3ba7de9cfe579"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o063_t063_nircam_clear-f480m_cat.ecsv": {
+  "bytes": 16011977,
+  "sha256": "ac0f43802dcc064bf7ae32c14fdfaf0c1fb66a4ae6e16b8451f66d6ed62f12ac"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o064_t064_nircam_clear-f480m_cat.ecsv": {
+  "bytes": 21133060,
+  "sha256": "7e4584d3204f42b0a5453f2e728c5ace9d8efb6352307dff9ee8fe529f0fd5fa"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o040_t040_miri_f770w_i2d.fits": {
+  "bytes": 47712960,
+  "sha256": "5d34597d96b926eadfb5eb9926c44bb7e62d7d53533506d43c134ffd98798155"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o041_t041_miri_f770w_i2d.fits": {
+  "bytes": 47712960,
+  "sha256": "460ade43fb575dd85c7a1b92bd9344b004eab6a1ca3459bb424a6346596a3978"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o063_t063_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 68520268,
+  "sha256": "6c8885ba2c11743d1f4c71ed2a0e466640e1b7a5594ac118e4bc2583ccda16ad"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o064_t064_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 69014367,
+  "sha256": "f99c1d824e64b510e0340263ab9af1e277410e3d6586e8eb64cc9cedad1578e0"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o063_t063_nircam_clear-f480m_i2d.fits": {
+  "bytes": 360305280,
+  "sha256": "010c1638469c2ee5c614fc30900932b2ff5a0f8172eec4ae8d89cbd3e8d20a5b"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o064_t064_nircam_clear-f480m_i2d.fits": {
+  "bytes": 360305280,
+  "sha256": "9e6f81682e23aeedf7b4ec9cbc01c0ae0e8064951086064b6cdc292b32694b29"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o064_t064_nircam_clear-f212n_i2d.fits": {
+  "bytes": 1734160320,
+  "sha256": "e0b54911f0522f6ca53051b99efaf56d6a4d82b4c947ef95389b3301cd0f8d75"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/10678/jw10678-o063_t063_nircam_clear-f212n_i2d.fits": {
+  "bytes": 1734166080,
+  "sha256": "382085511e3ee2033af49ccf17878b9a30c7a7994ec898c535ea69c6f0504cf1"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1306/jw01306-o001_t001_nircam_clear-f360m_cat.ecsv": {
+  "bytes": 8604546,
+  "sha256": "1993395486c3e2a4998e4cf9aa5a30aeec595262c1592b0063ed56620301ae48"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1306/jw01306-o001_t001_nircam_clear-f182m_cat.ecsv": {
+  "bytes": 31743392,
+  "sha256": "2a3269139e61a65cb14e48f93b90cc0c9289e710a33bad43260009722b8d6979"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1306/jw01306-o001_t001_nircam_clear-f360m_i2d.fits": {
+  "bytes": 287864640,
+  "sha256": "65f360e2666e7f8cb8d44c9919bf958b5b2165b818aee35c905c6eda25f38954"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1306/jw01306-o001_t001_nircam_clear-f182m_i2d.fits": {
+  "bytes": 1385357760,
+  "sha256": "5cbe46ec72d4337980e4c924e4e78611f312f1652135ce05bf53edacd0481ed7"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o004_t001_nircam_f405n-f444w_cat.ecsv": {
+  "bytes": 7507474,
+  "sha256": "6741163f21fe12aeeaeaba03f3faed2e610235a0163be4827439ba5c02643496"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_f405n-f444w_cat.ecsv": {
+  "bytes": 7856046,
+  "sha256": "a286eb90eca58c5acdc3a3248ba98267112103c41e0080cc03d1c8ff4f54d8a9"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_f322w2-f323n_cat.ecsv": {
+  "bytes": 9354771,
+  "sha256": "d4c0a1973379900c4df90db37039bfbf230fac77d6542c2b28af34f6af611bb8"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o003_t001_nircam_f405n-f444w_cat.ecsv": {
+  "bytes": 8779087,
+  "sha256": "de9097a3bb145a541ad5c3a503201989ebc6c225827ba167fb8b6ac4359cfec7"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o004_t001_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 26227512,
+  "sha256": "234a3c81d2877656932263ff924a1ea79e02e290a7735ab5c9f6ec239b038d27"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_clear-f115w_cat.ecsv": {
+  "bytes": 26535022,
+  "sha256": "8fdfd32a24e3f24b2f676a5665156a8b9fde4ddf500ed9773bad4e4dd4d85e4b"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o003_t001_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 40778471,
+  "sha256": "c80359228956e640ef7d677e0c211b9f45dee5eee3fc185ce1fe151783495484"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 53102172,
+  "sha256": "4213531aeab615df962d4266ed1f4fd129baeb4fa61c4e9831edbfee351bd414"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o003_t001_nircam_f405n-f444w_i2d.fits": {
+  "bytes": 307160640,
+  "sha256": "4863a4cb96febee0af9367da8f92537ff82e6c73b184c41e195bf4cb2b507a8d"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_f405n-f444w_i2d.fits": {
+  "bytes": 307218240,
+  "sha256": "35bc78a8aa59583e0f24c9e414da9b3bf7842b1c147744163fb0eda34b135a67"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o004_t001_nircam_f405n-f444w_i2d.fits": {
+  "bytes": 307215360,
+  "sha256": "c053f3a733400f8ee281a1d980424cf1083fae209722b11c791c1a81616519a4"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_f322w2-f323n_i2d.fits": {
+  "bytes": 307362240,
+  "sha256": "bb65a582daf87035b8aa04b8acaac1179772cd387cf5fbdc718e1666eccb444e"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_clear-f115w_i2d.fits": {
+  "bytes": 1662085440,
+  "sha256": "80885a7bdfe2d7d676eb6883ad28879aa6221a984132189ee6beafe4d9d004c0"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o004_t001_nircam_clear-f212n_i2d.fits": {
+  "bytes": 1662085440,
+  "sha256": "63d93a2692a30fcbc4c96775dbadc7d902672267c06c51be78f7c27cff587681"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o001_t001_nircam_clear-f212n_i2d.fits": {
+  "bytes": 1662088320,
+  "sha256": "9067ebf971237ccb1c8fec41a55a490183a08408ba38358726102295356ae2fe"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o003_t001_nircam_clear-f212n_i2d.fits": {
+  "bytes": 1662272640,
+  "sha256": "84e400c69e75242bfe4c5fb5f5a3bc7e393bb1ee820102ffb470ce2ed69508b8"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o002_t001_nircam_clear-f480m-sub640_cat.ecsv": {
+  "bytes": 251102,
+  "sha256": "0f02fe7b219e19ab0ce6d6aece1dc681e41d3047044e60fb1e29ffd7572d5e13"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o001_t001_nircam_clear-f480m-sub640_cat.ecsv": {
+  "bytes": 309567,
+  "sha256": "528b430be0ffb80663ac5c51e9d3c1ceebed15ed7524cd01d1de4a72a6ca43d3"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o003_t001_nircam_clear-f480m-sub640_cat.ecsv": {
+  "bytes": 324977,
+  "sha256": "fdecde680efda684452da4ff14eb85ef9538be3c0c26b97452cc6b377fbd0603"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o005_t001_nircam_clear-f480m-sub640_cat.ecsv": {
+  "bytes": 375267,
+  "sha256": "b01de96cbba217df15f065069eaefad86aadd441ebab0116c568b2f1c066d7b9"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o001_t001_nircam_clear-f210m-sub640_cat.ecsv": {
+  "bytes": 2089142,
+  "sha256": "58e8a7c4c8a0a8895c910a996ca45243a41948be18edb69b77a2d358d8383379"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o005_t001_nircam_clear-f210m-sub640_cat.ecsv": {
+  "bytes": 2214575,
+  "sha256": "627323596498bc208264c9c321b60db88d507141493ad4b4db057e67057aef41"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o002_t001_nircam_clear-f210m-sub640_cat.ecsv": {
+  "bytes": 2257399,
+  "sha256": "5e8ddab6ac365d02316a86091e7891668b990cf0b5bdc5a2c09b41dad5ecfa16"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o003_t001_nircam_clear-f210m-sub640_cat.ecsv": {
+  "bytes": 2427250,
+  "sha256": "b706c978d191b43b7f03b700e1fcf036dce7135b9d77a06b442eb367cf83a80b"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o005_t001_nircam_clear-f480m-sub640_i2d.fits": {
+  "bytes": 12222720,
+  "sha256": "9002df3e3ebf237081014c4d20ca774a52cc66b4625c05b8ce20e381dfe3fbd4"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o003_t001_nircam_clear-f480m-sub640_i2d.fits": {
+  "bytes": 12263040,
+  "sha256": "98e40d2b491ec2084ee514a1b97dffccfc8a125036a3ae8d70e7bc3909e944fc"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o001_t001_nircam_clear-f480m-sub640_i2d.fits": {
+  "bytes": 12268800,
+  "sha256": "d1cb557dc7655ced7717bcac4a22b7360d1e21ce9bffb9bd5e2621103fb8b58e"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o002_t001_nircam_clear-f480m-sub640_i2d.fits": {
+  "bytes": 12427200,
+  "sha256": "2dd4dfb344d0199ea3d01ae6b666855745197964dede16020d7ea11791641361"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o005_t001_nircam_clear-f210m-sub640_i2d.fits": {
+  "bytes": 77045760,
+  "sha256": "80b68af0c911a19fff5b3cd073445b6b655b6458e95b6fa724ab466f1226f257"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o001_t001_nircam_clear-f210m-sub640_i2d.fits": {
+  "bytes": 77178240,
+  "sha256": "afeed1f12d9c8ec6cb54c07be5bcd3709856a5b7b54033680d22c4ab10f894ff"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o003_t001_nircam_clear-f210m-sub640_i2d.fits": {
+  "bytes": 77227200,
+  "sha256": "8a8a9931b37adc83b8db033d28e1762d072da55317b416d55869040187f4248d"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2235/jw02235-o002_t001_nircam_clear-f210m-sub640_i2d.fits": {
+  "bytes": 78186240,
+  "sha256": "d7d22aa58e37ba647d39523789bf4489580936bf5bf63932a161e2578a5e3a59"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2772/jw02772-o101_t001_nircam_clear-f250m_cat.ecsv": {
+  "bytes": 9522285,
+  "sha256": "67a1b3c02d5ec15be06c312ebbfff924399b28dd2e43f245b9d666d6b43750c7"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2772/jw02772-o101_t001_nircam_clear-f140m_cat.ecsv": {
+  "bytes": 42451135,
+  "sha256": "1b546a9a28245321a546e3ba4c92c8d8bfe09c84aa1fd4525bd0423cd59f81bd"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2772/jw02772-o101_t001_nircam_clear-f250m_i2d.fits": {
+  "bytes": 287864640,
+  "sha256": "dbd26c9be8eaf84cb50c8dd41fa76d232addfe280e7c6a8f4b3bb5fb5f36eace"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2772/jw02772-o101_t001_nircam_clear-f140m_i2d.fits": {
+  "bytes": 1385346240,
+  "sha256": "a101f4ae8772bf76bb24cc1f28b8b34ccdaa0c1189ff674b8d6ddc09847a1fa0"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1500w_cat.ecsv": {
+  "bytes": 284791,
+  "sha256": "2501989c4507d0f24ad0dbb9885a81b3679389663b8c8ebefee9cfcb015a6a2c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1500w_cat.ecsv": {
+  "bytes": 416836,
+  "sha256": "704b44a777bf1879e7d709f27b51042766c77fb9d4c050640a8875c59f3fcc7e"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1500w_cat.ecsv": {
+  "bytes": 252305,
+  "sha256": "1a28f4bd1c7264a7496c008abca1caac1409f0ebcd7d1ba81ebff5c892c34118"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1500w_cat.ecsv": {
+  "bytes": 346484,
+  "sha256": "b4dd120d3ea0719b51ee903acd2f719e3439be900be9c29b59038a752cd2e381"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1280w_cat.ecsv": {
+  "bytes": 299969,
+  "sha256": "ffd9f38b2be094b17a60c61bb07897e676a5748e7e88827a153081fe4fb82cb5"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1000w_cat.ecsv": {
+  "bytes": 324480,
+  "sha256": "dbc37b2793fcc99db07e76b8f7fe9e5aabd4038c177c843860db54c2dfa20755"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1280w_cat.ecsv": {
+  "bytes": 411176,
+  "sha256": "1934d4583e31bde7e253d46a5cd94bf1123c9e9656ea92bee1195dbf03e22808"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1500w_cat.ecsv": {
+  "bytes": 268444,
+  "sha256": "2f7c32890b35d89ae76df29acbbc027bc7b3e0009abecc06a12cc62b4f0d9169"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1280w_cat.ecsv": {
+  "bytes": 512402,
+  "sha256": "158efc89cfeced90ed5ac7d51db3743a5db1dce2354cbb2dd5f580d4ff7eaab1"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1280w_cat.ecsv": {
+  "bytes": 325293,
+  "sha256": "b3d596760adeb007edefd3c9b6ee011c57bd8cd04fb43e6af4a934aa218eed80"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1280w_cat.ecsv": {
+  "bytes": 410007,
+  "sha256": "b0d3f1e3471663249e4790555b3e737fdf12d31ef154487fdc97a5c0a3155084"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1000w_cat.ecsv": {
+  "bytes": 444505,
+  "sha256": "079a127e3bd68e6a89c8bc0005e19c690ad518eb37924b80ba9ffc701b0bf191"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f770w_cat.ecsv": {
+  "bytes": 536699,
+  "sha256": "3c3329f0c3d5eef5683e498d241f818d75c1ca20fa9ff1615fa000fe99a8fc66"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1000w_cat.ecsv": {
+  "bytes": 443906,
+  "sha256": "636bb4507cb6432350d7945434a9ad674b020758347362551ccfdac7064d72ae"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f770w_cat.ecsv": {
+  "bytes": 805558,
+  "sha256": "b5bf6f78e7543ebcce96ea3e88518cf91a9741236c97ac5cdef2d454e9a7d679"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f770w_cat.ecsv": {
+  "bytes": 805594,
+  "sha256": "7fb9375d224c478521f6cbb2a47dc3a19c3d7ec31859164c4b544db6707b7c4c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1000w_cat.ecsv": {
+  "bytes": 503782,
+  "sha256": "25093c91425b61af3f2c4383cd921de9d208fd8108a5d4b1333235db90818f1c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1000w_cat.ecsv": {
+  "bytes": 581885,
+  "sha256": "799aee3ad8cf93d444c2f27182a1d60c52b1e54befc9778218f74c170fb37061"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f770w_cat.ecsv": {
+  "bytes": 726818,
+  "sha256": "a0776999f256c2951d2ceeefe8e2e7ea948faf2232fc3e774138b8fe7f72044b"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f770w_cat.ecsv": {
+  "bytes": 845016,
+  "sha256": "8e4d7da4e19199ad24b9bc4d70ec9af39ecbb1db56aae1d60f85a98a0c5205e0"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f560w_cat.ecsv": {
+  "bytes": 1393055,
+  "sha256": "871b3c0f4d7b5d75b00589e2ccd5336d8cf8d5156d70acaaeaf70ba3cad04884"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f560w_cat.ecsv": {
+  "bytes": 1616329,
+  "sha256": "21fa397c2ac0c72b25888003038123090f97aafe9b461f5ecde29a28f0d9d607"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f560w_cat.ecsv": {
+  "bytes": 1804493,
+  "sha256": "52548f607d1fecccdf61debdcc2999b60e15d0048e0f1ddaa3edabc0166df3a1"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f560w_cat.ecsv": {
+  "bytes": 2372256,
+  "sha256": "63e4691e15417052055662384116f8da74a2c8046c0eb0e53456e9d4510d268c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f560w_cat.ecsv": {
+  "bytes": 2232689,
+  "sha256": "e7bf3e254ee9f3bea768ab4bd6c145b1e12f8ccdeacbc714d63e43a3000d97e7"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f770w_i2d.fits": {
+  "bytes": 32823360,
+  "sha256": "2a1a99eef3ea419d232bda0e2236fdd02fa395299c58dad0ae72fa3163857bb4"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f770w_i2d.fits": {
+  "bytes": 32826240,
+  "sha256": "fe16e06677ad20a6cdcf184fa206b51271e4e086980c580d0d23390bcd0e2a03"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f770w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "c3fca21dcf09ab79cbe5dd6b13278b880696c4b933bcdd1225faf7f7ac0d9a84"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f560w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "256be017832c3507e32e6a82ff3e6138469cf1ab10c92f177f37a7035ce2fc2c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1000w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "0973bb03c556c29dc6ec8b549786752cb8abeb7be723ec8701ee77d0e2341e39"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f560w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "c81903d24382ef58aea83bd768b5c7bd5e6890fa46b628e9b6dad27fedf47a97"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f770w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "9f2b99e3963f6b2523c63d24219a83b1f73d865a71f0543314559b791f64f781"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1000w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "57bbed3deffa0953d00706bea58111ad3f36b1032bbf8344de038730ec1dce91"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f560w_i2d.fits": {
+  "bytes": 32832000,
+  "sha256": "4a16cb368a29a7afa2ac9ac992972f77ea52e11dd1be00a046370582cc6c1724"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f560w_i2d.fits": {
+  "bytes": 32832000,
+  "sha256": "e4e8ceac79563b3238a7f4e0149d646f699dd7e2411d455bc0ddfd3a0e32193b"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1000w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "5646ca741f10d4580a2093d09ec3d1cfb43a7b41248560ed388e4e7993746a26"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f770w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "ab0df8d892741ccdd961fbdfb2fc2f9aa51eec02d446db810dc3fbed1ed04510"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f560w_i2d.fits": {
+  "bytes": 32832000,
+  "sha256": "1f665b8bf4b3e7dd3ed1b95246779e7929c2129d97310582ba5d80ccb64d16de"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1000w_i2d.fits": {
+  "bytes": 32829120,
+  "sha256": "1a3688d8b2dc5962363d407ec45f86ceba1a3ce66e2f078bed489dc9d7e1a29c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1000w_i2d.fits": {
+  "bytes": 32869440,
+  "sha256": "1cecd98860802f210e0c9357f781da47de6b574a226edf3cca5f952d0fdbe0dd"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1500w_i2d.fits": {
+  "bytes": 35663040,
+  "sha256": "4720a35ac4c7e529b1f846747908e67bfab3b8f0c1accdcfa5160f54f0205740"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1500w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "f15109f4757bc562f357910535dde427ceaecc3ced9b741c0073e6f1285a5891"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1280w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "fca658ea64c2d1c2a98c7af72cd335ad276c00993fab9d1eb891982fbd964054"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o003_t003_miri_f1500w_i2d.fits": {
+  "bytes": 35668800,
+  "sha256": "95db1ddd98c03438c8dc34e8fe1d45f4405ead5a1adba2383cad741ecc1e2049"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o004_t004_miri_f1280w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "41cd729efb3aa498e3504b38230a6639be808483ce1c63317aa7a1fbbd17bff2"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1280w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "089937d82d4a22cfe8a141ffbb42153e5c32365c2a2d04bb625083503b22aaf6"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1280w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "dfac311374360e12265c57ab219c46bc9da64d1b991da7f44ff0fc8749f74ce7"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o005_t005_miri_f1500w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "c96810bde26680abc821d137ca8d6949e5587e1b302f3f368d562f8f0de0ff14"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o016_t006_miri_f1280w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "5c5ffc67e2067f3932867f7210c0995644446f7316d9624c859a3aef3e5d7356"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3571/jw03571-o001_t001_miri_f1500w_i2d.fits": {
+  "bytes": 35671680,
+  "sha256": "1cea0e4b4e3f8d3e8dca4e0797a263261e74b66e8e27366c1c2fe967ba4ed4cc"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o002_t001_nircam_f405n-f444w_cat.ecsv": {
+  "bytes": 7198062,
+  "sha256": "a182dd9c647ba3c4a6690dbdeb8043f24411fbad39ff13524a2ea8622d4926b8"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o101_t001_nircam_clear-f360m_cat.ecsv": {
+  "bytes": 8463147,
+  "sha256": "e64091fc5b899daa713ea87afa0a58971e7c6fcdb7125ef11dd3e8141b9bfc0c"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o002_t001_nircam_clear-f182m_cat.ecsv": {
+  "bytes": 31312606,
+  "sha256": "4c85629609bac805ee2fda8ffb231f97cf5c2c1c57f2675e5134346e1bc8a5f1"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o101_t001_nircam_clear-f182m_cat.ecsv": {
+  "bytes": 31565411,
+  "sha256": "6acb8a76bc53bf289d96d865479670fdf2618ffebe22de13973ef10509d98fff"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o002_t001_nircam_f405n-f444w_i2d.fits": {
+  "bytes": 287740800,
+  "sha256": "72bb6644dca89991815591d460b934886c59fec55f87c9acd670968542230bdc"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o101_t001_nircam_clear-f360m_i2d.fits": {
+  "bytes": 288221760,
+  "sha256": "38ab082a3ce74fd074a603f71e72c7c826af45c1b12a7b2768671ab479b0862f"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o002_t001_nircam_clear-f182m_i2d.fits": {
+  "bytes": 1385357760,
+  "sha256": "839f860a0146bb02e1fd654fc5ffe2665a5147812ec038f0dddafb3be5846190"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/4515/jw04515-o101_t001_nircam_clear-f182m_i2d.fits": {
+  "bytes": 1387275840,
+  "sha256": "94045912bd29ce149e7fec00a1051e95848b2a810e3e4003e61382608e878076"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/5368/jw05368-o001_t001_nircam_clear-f480m_cat.ecsv": {
+  "bytes": 22489271,
+  "sha256": "f210020c3fe2a4c5994fab366d98ebe568c2cf4733535fd8dc2af4df671e1d12"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/5368/jw05368-o001_t001_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 60208699,
+  "sha256": "314b0c1ac2b5189cc72c8dc86470184f484e076bafae8efcb1e25da0c28ca104"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/5368/jw05368-o001_t001_nircam_clear-f480m_i2d.fits": {
+  "bytes": 414262080,
+  "sha256": "63e316df7c197c61029b5a30211323fb1b697746b01a09ad50e038891912b096"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/5368/jw05368-o001_t001_nircam_clear-f212n_i2d.fits": {
+  "bytes": 2615518080,
+  "sha256": "91a2acb42bffd777e85dd04e04ef975e22c4071aa47c8269ac04d52dbe329ac8"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/9257/jw09257-o001_t001_nircam_clear-f480m_cat.ecsv": {
+  "bytes": 54455599,
+  "sha256": "c147208efb81790f3fd765eaa2cbb1c76a169340e0cfacb6caa1cd277f315a2a"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/9257/jw09257-o001_t001_nircam_clear-f212n_cat.ecsv": {
+  "bytes": 178532032,
+  "sha256": "d95b1ef4253ab10ed999fc4dd4e1447cde8dd3c7e669f1c7ad4b01965d6a43f0"
+ },
+ "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/9257/jw09257-o001_t001_nircam_clear-f480m_i2d.fits": {
+  "bytes": 1545330240,
+  "sha256": "940808ee1849a2e4d130cc712e3bcdc79414022c903a509e572754b2c76d0a0b"
+ }
+}

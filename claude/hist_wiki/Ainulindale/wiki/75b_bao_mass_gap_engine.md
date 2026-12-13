@@ -1,5 +1,7 @@
 # 75b — The mass-gap engine Δ (`bao_mass_gap`)
 
+> **RETRACTED 2026-11-28 (ACA-001).** The engine this page documents (`bao_mass_gap`) was retired and archived; the page is kept as the audit that found the check to be a tautology. The text below is kept exactly as written. There is no derivation of the Yang–Mills mass gap in this project: Δ = Ω − d*·ln 10 = 0.000707 is the rounding residue of d* (0.246 against 0.2463072) and no BAO quantity enters it. Record: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md) · autopsy: `ValaQuenta/archive/ACA-001_bao_mass_gap/README.md` · removed wording: [`INFRACTIONS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
+
 | | |
 |---|---|
 | Module | `bao_mass_gap` — `ValaQuenta/modules/bao_mass_gap/` · class `BaoMassGapModule` · v0.131 · confidence floor ESTABLISHED (as registered) |

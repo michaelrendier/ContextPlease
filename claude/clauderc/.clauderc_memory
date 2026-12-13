@@ -171,3 +171,12 @@ CODER VS ENGINEER (Cody, 2026-10-21): engineers always want to see the failure p
 
 SEMPRICON v3.0 EXPERIMENT RULES (Cody, 2026-10-21): Idea Map = Chinese slots; the TestMonad (modified historic monad) always speaks ENGLISH; English words are assigned to Chinese idea slots and WordNet edges may be used once a slot is identified. Assess english bin as English, chinese bin as Chinese, combined bin as the assignment experiment; never Indonesian/Finnish, never English tests on Chinese. Discuss assessments before running. TestMonad changes: documented in the SemPriCon wiki, additions in, removals deprecated and left.
 
+
+
+═══════════════════════════════════════════════════════════════════════════
+2026-12-12 standing rules (cross-cutting)
+═══════════════════════════════════════════════════════════════════════════
+- CREDENTIAL SCAN BEFORE EVERY PUSH (Cody: GitGuardian caught two old dead credentials in pushes): ContextPlease/claude/scripts/credscan.py (outgoing commits; --tree; --history) and the global hook ~/.githooks/pre-push (core.hooksPath). Never --no-verify. Never write a token Cody pastes into any file, memory or commit. History is never rewritten: revoke at GitHub instead. A probable live leak sits in PtolemyDesktop/CONTEXT_PRIMER.md line 11 (Cody revokes).
+- FOLLOW INSTRUCTIONS LITERALLY: do what he says, add nothing, do not hunt for references to justify what he directs; his chosen tools are cited as his choice.
+- Downloads of other people's work: licence into ~/.clauderc_licenses (@LIC_EMOTION_LEXICONS has GoEmotions, NRC, SentiWordNet, VADER, Empath, html2text) and the Literature Download Protocol; data lives in ~/Documents/Collections/ (the DataSets symlink points at an unmounted drive).
+- The Sanderson/3Blue1Brown video is the BRIDGE to arithmetic coding, never Post-Hoc. Dijkstra 1959 is cited as Cody's choice.

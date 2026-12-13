@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | the algebra tower ℝ → ℂ → ℍ → 𝕆 → 𝕊; what each doubling loses; how the framework reads the loss |
-| Code | `ValaQuenta/modules/box_kite` (zero-divisor structure), `modules/tier8_sedenion`, `modules/archimedes_screw`; engine constants in `engine/constants.py` |
+| Code | `ValaQuenta/engines/sedenion_algebra/box_kite` (zero-divisor structure), `modules/tier8_sedenion`, `modules/archimedes_screw`; engine constants in `engine/constants.py` |
 | Confidence | ESTABLISHED (the algebra) · THEORETICAL (the SMMIP reading of it) |
 | Last verified | 2026-11-13: Listing 1 executed; its results are quoted below |
 

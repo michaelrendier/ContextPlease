@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `sonification` — `ValaQuenta/modules/sonification/` |
+| Module | `sonification` — `ValaQuenta/engines/statistics_and_signal/sonification/` |
 | Class | `SonificationModule` |
 | Version | 0.111 |
 | Confidence floor | ESTABLISHED |

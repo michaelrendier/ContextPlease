@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="4000" viewBox="0 0 4000 4000">
+<title>The rotation axis as a pen: precession (25,772 yr) and the Chandler wobble (433 d), seen from the ecliptic north pole</title>
+<rect width="4000" height="4000" fill="#00093a"/>
+<rect x="12" y="12" width="3976" height="3976" fill="none" stroke="#ff3b3b" stroke-width="10"/>
+<circle cx="2000.0" cy="2000.0" r="300.0" fill="none" stroke="#2a3f9a" stroke-width="3"/>
+<text x="2006.0" y="1692.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">5°</text>
+<circle cx="2000.0" cy="2000.0" r="600.0" fill="none" stroke="#2a3f9a" stroke-width="5"/>
+<text x="2006.0" y="1392.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">10°</text>
+<circle cx="2000.0" cy="2000.0" r="900.0" fill="none" stroke="#2a3f9a" stroke-width="3"/>
+<text x="2006.0" y="1092.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">15°</text>
+<circle cx="2000.0" cy="2000.0" r="1200.0" fill="none" stroke="#2a3f9a" stroke-width="5"/>
+<text x="2006.0" y="792.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">20°</text>
+<circle cx="2000.0" cy="2000.0" r="1500.0" fill="none" stroke="#2a3f9a" stroke-width="3"/>
+<text x="2006.0" y="492.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">25°</text>
+<circle cx="2000.0" cy="2000.0" r="1800.0" fill="none" stroke="#2a3f9a" stroke-width="5"/>
+<text x="2006.0" y="192.0" fill="#8fa6ff" font-size="40" font-family="sans-serif">30°</text>
+<line x1="2000.0" y1="2000.0" x2="2000.0" y2="200.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="2900.0" y2="441.2" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="3558.8" y2="1100.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="3800.0" y2="2000.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="3558.8" y2="2900.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="2900.0" y2="3558.8" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="2000.0" y2="3800.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="1100.0" y2="3558.8" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="441.2" y2="2900.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="200.0" y2="2000.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="441.2" y2="1100.0" stroke="#1c2d78" stroke-width="3"/>
+<line x1="2000.0" y1="2000.0" x2="1100.0" y2="441.2" stroke="#1c2d78" stroke-width="3"/>
+<circle cx="2000.0" cy="2000.0" r="1406.4" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4" stroke-dasharray="40 28"/>
+<circle cx="2000.0" cy="2000.0" r="9" fill="#fff"/><text x="2022.0" y="2014.0" fill="#fff" font-size="44" font-family="sans-serif">ecliptic north pole</text>
+<path d="M2000.00,443.60C1936.58,443.60 1885.81,511.08 1905.22,594.68" fill="none" stroke="rgb(76,164,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1905.22,594.68C1924.62,678.29 2008.14,746.41 2110.34,747.94" fill="none" stroke="rgb(80,166,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2110.34,747.94C2212.55,749.46 2296.02,683.91 2315.30,603.35" fill="none" stroke="rgb(83,168,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2315.30,603.35C2334.59,522.79 2283.67,457.88 2220.01,460.92" fill="none" stroke="rgb(87,170,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2220.01,460.92C2156.35,463.95 2105.33,533.99 2124.38,620.62" fill="none" stroke="rgb(91,172,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2124.38,620.62C2143.42,707.25 2226.59,777.93 2328.32,782.46" fill="none" stroke="rgb(95,174,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2328.32,782.46C2430.04,786.99 2513.06,723.97 2531.75,646.40" fill="none" stroke="rgb(99,175,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2531.75,646.40C2550.44,568.83 2498.98,506.43 2434.60,512.43" fill="none" stroke="rgb(102,177,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2434.60,512.43C2370.23,518.43 2318.56,590.96 2336.78,680.53" fill="none" stroke="rgb(106,179,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2336.78,680.53C2355.00,770.09 2437.42,843.22 2538.21,850.66" fill="none" stroke="rgb(110,181,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2538.21,850.66C2638.99,858.09 2721.17,797.50 2738.80,722.79" fill="none" stroke="rgb(114,183,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2738.80,722.79C2756.44,648.07 2704.03,588.07 2638.49,596.89" fill="none" stroke="rgb(117,185,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2638.49,596.89C2572.95,605.70 2520.25,680.59 2537.20,772.92" fill="none" stroke="rgb(121,187,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2537.20,772.92C2554.14,865.25 2635.44,940.70 2734.84,950.85" fill="none" stroke="rgb(125,189,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2734.84,950.85C2834.24,960.99 2915.21,902.68 2931.35,830.62" fill="none" stroke="rgb(129,191,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2931.35,830.62C2947.50,758.57 2893.79,700.78 2826.66,712.20" fill="none" stroke="rgb(132,193,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2826.66,712.20C2759.53,723.61 2705.44,800.67 2720.69,895.53" fill="none" stroke="rgb(136,195,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2720.69,895.53C2735.94,990.39 2815.78,1067.95 2913.38,1080.57" fill="none" stroke="rgb(140,197,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2913.38,1080.57C3010.99,1093.18 3090.41,1036.91 3104.67,967.25" fill="none" stroke="rgb(144,198,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3104.67,967.25C3118.92,897.59 3063.59,841.79 2994.47,855.53" fill="none" stroke="rgb(148,200,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2994.47,855.53C2925.36,869.26 2869.57,948.23 2882.75,1045.33" fill="none" stroke="rgb(151,202,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2882.75,1045.33C2895.93,1142.44 2973.98,1221.85 3069.43,1236.62" fill="none" stroke="rgb(155,204,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3069.43,1236.62C3164.89,1251.38 3242.45,1196.90 3254.47,1129.31" fill="none" stroke="rgb(159,206,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3254.47,1129.31C3266.49,1061.71 3209.23,1007.63 3137.80,1023.34" fill="none" stroke="rgb(163,208,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3137.80,1023.34C3066.37,1039.05 3008.59,1119.66 3019.38,1218.65" fill="none" stroke="rgb(166,210,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3019.38,1218.65C3030.17,1317.63 3106.16,1398.60 3199.15,1415.16" fill="none" stroke="rgb(170,212,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3199.15,1415.16C3292.14,1431.71 3367.59,1378.70 3377.08,1312.80" fill="none" stroke="rgb(174,214,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3377.08,1312.80C3386.57,1246.90 3327.14,1194.21 3253.11,1211.51" fill="none" stroke="rgb(178,216,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3253.11,1211.51C3179.08,1228.81 3119.08,1310.72 3127.21,1411.20" fill="none" stroke="rgb(181,218,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3127.21,1411.20C3135.34,1511.67 3209.07,1593.85 3299.34,1611.79" fill="none" stroke="rgb(185,220,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3299.34,1611.79C3389.62,1629.73 3462.75,1577.85 3469.47,1513.22" fill="none" stroke="rgb(189,221,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3469.47,1513.22C3476.19,1448.60 3414.41,1396.93 3337.57,1415.40" fill="none" stroke="rgb(193,223,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3337.57,1415.40C3260.72,1433.87 3198.33,1516.71 3203.60,1618.25" fill="none" stroke="rgb(197,225,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3203.60,1618.25C3208.87,1719.78 3280.17,1802.80 3367.54,1821.68" fill="none" stroke="rgb(200,227,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3367.54,1821.68C3454.92,1840.56 3525.59,1789.42 3529.38,1725.62" fill="none" stroke="rgb(204,229,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3529.38,1725.62C3533.16,1661.83 3468.89,1610.81 3389.08,1629.99" fill="none" stroke="rgb(208,231,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3389.08,1629.99C3309.28,1649.17 3244.37,1732.57 3246.65,1834.70" fill="none" stroke="rgb(212,233,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3246.65,1834.70C3248.93,1936.82 3317.70,2020.30 3402.06,2039.66" fill="none" stroke="rgb(215,235,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3402.06,2039.66C3486.43,2059.01 3554.55,2008.22 3555.32,1944.78" fill="none" stroke="rgb(219,237,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3555.32,1944.78C3556.08,1881.35 3489.24,1830.58 3406.40,1850.00" fill="none" stroke="rgb(223,239,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3406.40,1850.00C3323.56,1869.42 3256.08,1952.97 3255.32,2055.22" fill="none" stroke="rgb(227,241,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3255.32,2055.22C3254.55,2157.46 3320.75,2240.99 3402.06,2260.34" fill="none" stroke="rgb(230,243,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3402.06,2260.34C3483.38,2279.70 3548.93,2228.86 3546.65,2165.30" fill="none" stroke="rgb(234,244,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3546.65,2165.30C3544.37,2101.75 3474.97,2050.83 3389.08,2070.01" fill="none" stroke="rgb(238,246,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3389.08,2070.01C3303.20,2089.19 3233.16,2172.49 3229.38,2274.38" fill="none" stroke="rgb(242,248,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3229.38,2274.38C3225.59,2376.26 3289.23,2459.44 3367.54,2478.32" fill="none" stroke="rgb(246,250,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3367.54,2478.32C3445.85,2497.20 3508.87,2445.91 3503.60,2381.75" fill="none" stroke="rgb(249,252,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3503.60,2381.75C3498.33,2317.60 3426.41,2266.13 3337.57,2284.60" fill="none" stroke="rgb(253,254,255)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3337.57,2284.60C3248.72,2303.07 3176.19,2385.72 3169.47,2486.78" fill="none" stroke="rgb(255,253,253)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3169.47,2486.78C3162.75,2587.84 3223.93,2670.27 3299.34,2688.21" fill="none" stroke="rgb(255,249,249)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3299.34,2688.21C3374.76,2706.15 3435.34,2654.01 3427.21,2588.80" fill="none" stroke="rgb(255,245,245)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3427.21,2588.80C3419.08,2523.59 3344.77,2471.19 3253.11,2488.49" fill="none" stroke="rgb(255,241,241)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3253.11,2488.49C3161.45,2505.79 3086.57,2587.41 3077.08,2687.20" fill="none" stroke="rgb(255,237,237)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3077.08,2687.20C3067.59,2786.98 3126.46,2868.29 3199.15,2884.84" fill="none" stroke="rgb(255,233,233)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3199.15,2884.84C3271.85,2901.40 3330.17,2848.05 3319.38,2781.35" fill="none" stroke="rgb(255,228,228)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3319.38,2781.35C3308.59,2714.66 3232.06,2660.95 3137.80,2676.66" fill="none" stroke="rgb(255,224,224)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3137.80,2676.66C3043.54,2692.37 2966.49,2772.60 2954.47,2870.69" fill="none" stroke="rgb(255,220,220)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2954.47,2870.69C2942.45,2968.79 2999.20,3048.62 3069.43,3063.38" fill="none" stroke="rgb(255,216,216)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3069.43,3063.38C3139.67,3078.15 3195.93,3023.25 3182.75,2954.67" fill="none" stroke="rgb(255,212,212)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3182.75,2954.67C3169.57,2886.08 3091.05,2830.74 2994.47,2844.47" fill="none" stroke="rgb(255,208,208)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2994.47,2844.47C2897.90,2858.21 2818.92,2936.73 2804.67,3032.75" fill="none" stroke="rgb(255,204,204)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2804.67,3032.75C2790.41,3128.78 2845.31,3206.82 2913.38,3219.43" fill="none" stroke="rgb(255,200,200)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2913.38,3219.43C2981.46,3232.05 3035.94,3175.29 3020.69,3104.47" fill="none" stroke="rgb(255,196,196)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3020.69,3104.47C3005.44,3033.65 2925.21,2976.39 2826.66,2987.80" fill="none" stroke="rgb(255,192,192)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2826.66,2987.80C2728.11,2999.22 2647.50,3075.75 2631.35,3169.38" fill="none" stroke="rgb(255,188,188)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2631.35,3169.38C2615.21,3263.01 2668.56,3339.01 2734.84,3349.15" fill="none" stroke="rgb(255,184,184)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2734.84,3349.15C2801.13,3359.30 2854.14,3300.43 2837.20,3227.08" fill="none" stroke="rgb(255,179,179)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2837.20,3227.08C2820.25,3153.72 2738.64,3094.30 2638.49,3103.11" fill="none" stroke="rgb(255,175,175)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2638.49,3103.11C2538.35,3111.93 2456.44,3186.24 2438.80,3277.21" fill="none" stroke="rgb(255,171,171)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2438.80,3277.21C2421.17,3368.18 2473.30,3441.91 2538.21,3449.34" fill="none" stroke="rgb(255,167,167)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2538.21,3449.34C2603.11,3456.78 2655.00,3395.59 2636.78,3319.47" fill="none" stroke="rgb(255,163,163)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2636.78,3319.47C2618.56,3243.35 2535.91,3181.57 2434.60,3187.57" fill="none" stroke="rgb(255,159,159)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2434.60,3187.57C2333.29,3193.57 2250.44,3265.48 2231.75,3353.60" fill="none" stroke="rgb(255,155,155)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2231.75,3353.60C2213.06,3441.71 2264.36,3513.01 2328.32,3517.54" fill="none" stroke="rgb(255,151,151)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2328.32,3517.54C2392.28,3522.07 2443.42,3458.43 2424.38,3379.38" fill="none" stroke="rgb(255,147,147)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2424.38,3379.38C2405.33,3300.32 2322.03,3236.05 2220.01,3239.08" fill="none" stroke="rgb(255,143,143)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2220.01,3239.08C2117.99,3242.12 2034.59,3311.53 2015.30,3396.65" fill="none" stroke="rgb(255,139,139)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2015.30,3396.65C1996.02,3481.78 2046.86,3550.54 2110.34,3552.06" fill="none" stroke="rgb(255,135,135)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2110.34,3552.06C2173.83,3553.59 2224.62,3487.40 2205.22,3405.32" fill="none" stroke="rgb(255,130,130)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2205.22,3405.32C2185.81,3323.24 2102.26,3256.40 2000.00,3256.40" fill="none" stroke="rgb(255,126,126)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M2000.00,3256.40C1897.74,3256.40 1814.19,3323.24 1794.78,3405.32" fill="none" stroke="rgb(255,122,122)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1794.78,3405.32C1775.38,3487.40 1826.17,3553.59 1889.66,3552.06" fill="none" stroke="rgb(255,118,118)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1889.66,3552.06C1953.14,3550.54 2003.98,3481.78 1984.70,3396.65" fill="none" stroke="rgb(255,114,114)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1984.70,3396.65C1965.41,3311.53 1882.01,3242.12 1779.99,3239.08" fill="none" stroke="rgb(255,110,110)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1779.99,3239.08C1677.97,3236.05 1594.67,3300.32 1575.62,3379.38" fill="none" stroke="rgb(255,106,106)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1575.62,3379.38C1556.58,3458.43 1607.72,3522.07 1671.68,3517.54" fill="none" stroke="rgb(255,102,102)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1671.68,3517.54C1735.64,3513.01 1786.94,3441.71 1768.25,3353.60" fill="none" stroke="rgb(255,98,98)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1768.25,3353.60C1749.56,3265.48 1666.71,3193.57 1565.40,3187.57" fill="none" stroke="rgb(255,94,94)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1565.40,3187.57C1464.09,3181.57 1381.44,3243.35 1363.22,3319.47" fill="none" stroke="rgb(255,90,90)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1363.22,3319.47C1345.00,3395.59 1396.89,3456.78 1461.79,3449.34" fill="none" stroke="rgb(255,86,86)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1461.79,3449.34C1526.70,3441.91 1578.83,3368.18 1561.20,3277.21" fill="none" stroke="rgb(255,81,81)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1561.20,3277.21C1543.56,3186.24 1461.65,3111.93 1361.51,3103.11" fill="none" stroke="rgb(255,77,77)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1361.51,3103.11C1261.36,3094.30 1179.75,3153.72 1162.80,3227.08" fill="none" stroke="rgb(255,73,73)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1162.80,3227.08C1145.86,3300.43 1198.87,3359.30 1265.16,3349.15" fill="none" stroke="rgb(255,69,69)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1265.16,3349.15C1331.44,3339.01 1384.79,3263.01 1368.65,3169.38" fill="none" stroke="rgb(255,65,65)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1368.65,3169.38C1352.50,3075.75 1271.89,2999.22 1173.34,2987.80C1074.79,2976.39 994.56,3033.65 979.31,3104.47C964.06,3175.29 1018.54,3232.05 1086.62,3219.43C1154.69,3206.82 1209.59,3128.78 1195.33,3032.75C1181.08,2936.73 1102.10,2858.21 1005.53,2844.47C908.95,2830.74 830.43,2886.08 817.25,2954.67C804.07,3023.25 860.33,3078.15 930.57,3063.38C1000.80,3048.62 1057.55,2968.79 1045.53,2870.69C1033.51,2772.60 956.46,2692.37 862.20,2676.66C767.94,2660.95 691.41,2714.66 680.62,2781.35C669.83,2848.05 728.15,2901.40 800.85,2884.84C873.54,2868.29 932.41,2786.98 922.92,2687.20C913.43,2587.41 838.55,2505.79 746.89,2488.49C655.23,2471.19 580.92,2523.59 572.79,2588.80C564.66,2654.01 625.24,2706.15 700.66,2688.21C776.07,2670.27 837.25,2587.84 830.53,2486.78C823.81,2385.72 751.28,2303.07 662.43,2284.60C573.59,2266.13 501.67,2317.60 496.40,2381.75C491.13,2445.91 554.15,2497.20 632.46,2478.32C710.77,2459.44 774.41,2376.26 770.62,2274.38C766.84,2172.49 696.80,2089.19 610.92,2070.01C525.03,2050.83 455.63,2101.75 453.35,2165.30C451.07,2228.86 516.62,2279.70 597.94,2260.34C679.25,2240.99 745.45,2157.46 744.68,2055.22C743.92,1952.97 676.44,1869.42 593.60,1850.00C510.76,1830.58 443.92,1881.35 444.68,1944.78C445.45,2008.22 513.57,2059.01 597.94,2039.66C682.30,2020.30 751.07,1936.82 753.35,1834.70C755.63,1732.57 690.72,1649.17 610.92,1629.99C531.11,1610.81 466.84,1661.83 470.62,1725.62C474.41,1789.42 545.08,1840.56 632.46,1821.68C719.83,1802.80 791.13,1719.78 796.40,1618.25C801.67,1516.71 739.28,1433.87 662.43,1415.40C585.59,1396.93 523.81,1448.60 530.53,1513.22C537.25,1577.85 610.38,1629.73 700.66,1611.79C790.93,1593.85 864.66,1511.67 872.79,1411.20C880.92,1310.72 820.92,1228.81 746.89,1211.51C672.86,1194.21 613.43,1246.90 622.92,1312.80C632.41,1378.70 707.86,1431.71 800.85,1415.16C893.84,1398.60 969.83,1317.63 980.62,1218.65C991.41,1119.66 933.63,1039.05 862.20,1023.34C790.77,1007.63 733.51,1061.71 745.53,1129.31C757.55,1196.90 835.11,1251.38 930.57,1236.62C1026.02,1221.85 1104.07,1142.44 1117.25,1045.33C1130.43,948.23 1074.64,869.26 1005.53,855.53C936.41,841.79 881.08,897.59 895.33,967.25C909.59,1036.91 989.01,1093.18 1086.62,1080.57C1184.22,1067.95 1264.06,990.39 1279.31,895.53C1294.56,800.67 1240.47,723.61 1173.34,712.20C1106.21,700.78 1052.50,758.57 1068.65,830.62C1084.79,902.68 1165.76,960.99 1265.16,950.85C1364.56,940.70 1445.86,865.25 1462.80,772.92C1479.75,680.59 1427.05,605.70 1361.51,596.89C1295.97,588.07 1243.56,648.07 1261.20,722.79C1278.83,797.50 1361.01,858.09 1461.79,850.66C1562.58,843.22 1645.00,770.09 1663.22,680.53C1681.44,590.96 1629.77,518.43 1565.40,512.43C1501.02,506.43 1449.56,568.83 1468.25,646.40C1486.94,723.97 1569.96,786.99 1671.68,782.46C1773.41,777.93 1856.58,707.25 1875.62,620.62C1894.67,533.99 1843.65,463.95 1779.99,460.92C1716.33,457.88 1665.41,522.79 1684.70,603.35C1703.98,683.91 1787.45,749.46 1889.66,747.94C1991.86,746.41 2075.38,678.29 2094.78,594.68C2114.19,511.08 2063.42,443.60 2000.00,443.60" fill="none" stroke="rgb(255,61,61)" stroke-width="4" stroke-linejoin="round"/>
+<line x1="2000.0" y1="523.6" x2="2000.0" y2="443.6" stroke="#fff" stroke-width="6"/>
+<text x="2000.0" y="392.6" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="middle">now</text>
+<line x1="3386.0" y1="1491.2" x2="3461.1" y2="1463.7" stroke="#fff" stroke-width="6"/>
+<text x="3522.1" y="1455.3" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="start">5,000 yr</text>
+<line x1="2955.2" y1="3125.8" x2="3006.9" y2="3186.8" stroke="#fff" stroke-width="6"/>
+<text x="3049.0" y="3250.3" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="start">10,000 yr</text>
+<line x1="1272.3" y1="3284.6" x2="1232.9" y2="3354.2" stroke="#fff" stroke-width="6"/>
+<text x="1200.9" y="3424.8" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="end">15,000 yr</text>
+<line x1="543.3" y1="1759.6" x2="464.4" y2="1746.5" stroke="#fff" stroke-width="6"/>
+<text x="400.2" y="1749.9" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="end">20,000 yr</text>
+<line x1="1723.8" y1="549.7" x2="1708.8" y2="471.1" stroke="#fff" stroke-width="6"/>
+<text x="1696.6" y="421.2" fill="#fff" font-size="52" font-family="sans-serif" text-anchor="middle">25,000 yr</text>
+<text x="90" y="150" fill="#ffffff" font-size="96" font-family="sans-serif">The rotation axis as a pen  (SCHEMATIC)</text>
+<text x="90" y="268" fill="#cfd8ff" font-size="50" font-family="sans-serif">view from the ecliptic north pole</text>
+<text x="90" y="340" fill="#cfd8ff" font-size="50" font-family="sans-serif">(azimuthal equidistant, 60 px per degree)</text>
+<text x="90" y="412" fill="#cfd8ff" font-size="50" font-family="sans-serif">precession: 23.44° from the pole,</text>
+<text x="90" y="484" fill="#cfd8ff" font-size="50" font-family="sans-serif">25,772-year period, clockwise (retrograde)</text>
+<text x="90" y="556" fill="#ffd0d0" font-size="50" font-family="sans-serif">SCHEMATIC: only 40 Chandler loops</text>
+<text x="90" y="628" fill="#ffd0d0" font-size="50" font-family="sans-serif">(the real number is 21,739), loops drawn 150 px</text>
+<text x="90" y="700" fill="#cfd8ff" font-size="50" font-family="sans-serif">colour: blue (now) to red (one cycle later)</text>
+<text x="90" y="3720" fill="#ffd0d0" font-size="42" font-family="sans-serif">SCHEMATIC. Real values: Chandler period 433 d, about 9 m (0.29″), 21,739 loops per precession cycle. Here the loop count is 40 and the loops are huge,</text>
+<text x="90" y="3782" fill="#ffd0d0" font-size="42" font-family="sans-serif">so that the epicycle rosette can be seen with the eye. The precession circle (23.44°, 25,772 yr, clockwise) and the direction of the loops are as in the real figure.</text>
+<text x="90" y="3844" fill="#ffd0d0" font-size="42" font-family="sans-serif">Compare with precession_chandler_25772yr.svg, where the loops are 0.15 px apart and fuse into a band.</text>
+<text x="90" y="3906" fill="#ffd0d0" font-size="42" font-family="sans-serif"></text>
+</svg>

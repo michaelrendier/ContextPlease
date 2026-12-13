@@ -19,7 +19,7 @@
 #   cd ContextPlease/claude/scratchpad && find . -type f \
 #     -not -path "*/__pycache__/*" -not -name "*.pyc" | sort
 #
-# Last regenerated: 2026-11-28 (ContextPlease pass; added 2026-11-28_mirror_to_sdcard/ and the other session directories)
+# Last regenerated: 2026-12-12 (mirrored the 2026-11-28 staging items; vq_cleanclone, ptolemy2_archive and ptorrent_web are NOT mirrored: too large)
 
 - README.md
 - RHP_LOG_2026-11-07.md
@@ -114,8 +114,6 @@
     README.md
     collatz_probe.py
 
-2026-08-22_barycenter_sigma/
-
 2026-08-22_fractal_decomp/
     README.md
     result.txt
@@ -133,10 +131,6 @@
 
 2026-08-22_parkour_orthogonal/
     README.md
-
-2026-08-22_pathway/
-
-2026-08-22_pathway_equals_i/
 
 2026-08-22_qm_gr_by_tree/
     README.md
@@ -307,14 +301,6 @@
     audit.py
     check_raises.py
     docedit.py
-    gen_class_docs.py
-    modules_todo.txt
-    noether_tools.before
-    rows.json
-    rstfix.py
-    sphinx2.log
-    sphinx3.log
-    stale.py
     edits/__main__.json
     edits/bao_mass_gap.json
     edits/c_cd.json
@@ -407,6 +393,14 @@
     edits/verify_install.json
     edits/w_wiles.json
     edits/zero_lattice.json
+    gen_class_docs.py
+    modules_todo.txt
+    noether_tools.before
+    rows.json
+    rstfix.py
+    sphinx2.log
+    sphinx3.log
+    stale.py
 
 2026-09-29_hyperindexing_code_read/
     README.md
@@ -479,11 +473,11 @@
     README.md
     hyperindex.py
     make_json_perm.py
-    ptolemy_poc.py
-    run_poc.py
     out/run1.txt
     perm/ascii.perm
     perm/json.perm
+    ptolemy_poc.py
+    run_poc.py
 
 2026-10-02_three_layer_prototype/
     octonion_chain.py
@@ -645,8 +639,6 @@
     output_struts.txt
     overlap.py
     struts.py
-
-2026-10-13_vapmip_abstract/
 
 2026-10-13_wsd_lesk_vs_ppr/
     README.md
@@ -839,8 +831,6 @@
 
 2026-11-13_ainulindale_audit/
     PROMPT_claudeai_twin_prime.md
-    jgreen_operator.py
-    output_jgreen_operator.txt
     engine_runs/e02_gnarl_validator.out
     engine_runs/e03_hermite_cam.out
     engine_runs/e04_tia_similarity.out
@@ -857,6 +847,8 @@
     engine_runs/e15_futurama_theorem.out
     engine_runs/e16_penrose_swap.out
     engine_runs/e17_hyperindexing.out
+    jgreen_operator.py
+    output_jgreen_operator.txt
 
 2026-11-16_circle_atlas/
     CONTEXT.md
@@ -922,9 +914,185 @@
     merged.pkl
     pass1_ok.pkl
 
+2026-11-28_aca001_ptorrent/
+    hand_edits.json
+
+2026-11-28_bao_residue/
+    README.md
+    bao_residue.py
+    qgp_and_scan.py
+
+2026-11-28_elan/
+    elan-init.sh
+    elan_install.log
+    smoke.lean
+
+2026-11-28_hooks/
+    fake_transcript.jsonl
+    primer_out.json
+
 2026-11-28_mirror_to_sdcard/
     contextplease_pass.sh
     mirror_theplace.sh
+
+2026-11-28_pi_derivations_update/
+    README.md
+    bao_camb.json
+    bao_camb.py
+    bao_camb2.py
+    pip_camb.log
+    proto.py
+    proto2.py
+
+2026-11-28_ptorrent_favicon/
+    compare.png
+    favicon.ico
+    preview_dark.png
+    ptol_16.png
+    ptol_180.png
+    ptol_32.png
+    ptol_48.png
+    ptol_512.png
+    ptolemy_full.png
+    ptolemysymbol.png
+    s16.png
+    s32.png
+
+2026-11-28_ptorrentd_smoke/
+    daemon.out
+    engine/custody_chain.json
+    engine/ptorrent.db
+    engine/ptorrent.db-shm
+    engine/ptorrent.db-wal
+
+2026-11-28_redpages_wiki_read/
+    .git/HEAD
+    .git/config
+    .git/description
+    .git/hooks/applypatch-msg.sample
+    .git/hooks/commit-msg.sample
+    .git/hooks/fsmonitor-watchman.sample
+    .git/hooks/post-update.sample
+    .git/hooks/pre-applypatch.sample
+    .git/hooks/pre-commit.sample
+    .git/hooks/pre-merge-commit.sample
+    .git/hooks/pre-push.sample
+    .git/hooks/pre-rebase.sample
+    .git/hooks/pre-receive.sample
+    .git/hooks/prepare-commit-msg.sample
+    .git/hooks/push-to-checkout.sample
+    .git/hooks/sendemail-validate.sample
+    .git/hooks/update.sample
+    .git/index
+    .git/info/exclude
+    .git/logs/HEAD
+    .git/logs/refs/heads/master
+    .git/logs/refs/remotes/origin/HEAD
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.idx
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.pack
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.rev
+    .git/packed-refs
+    .git/refs/heads/master
+    .git/refs/remotes/origin/HEAD
+    Home.md
+    Red-Pages-central-repo-for-the-collected-datasets-used-by-any-user-of-PTorrent..md
+
+2026-11-28_root_venv_additions/
+    freeze_after.txt
+    freeze_before.txt
+    install.log
+    repo_venv_apply.log
+    root_additions.txt
+
+2026-11-28_sgra_verify/
+    jw09257_f212n_i2d.sha256
+    state_copy.json
+    state_copy.json.verified
+
+2026-11-28_worktree_repair/
+    BulletCluster_pages.oldgitfile
+    FourthAgePapers_add-scale-sign.oldgitfile
+    FourthAgePapers_d-star-rg.oldgitfile
+    FourthAgePapers_scalar-context-propagation.oldgitfile
+    FourthAgePapers_witches-hat.oldgitfile
+
+2026-11-29_angular_rank/
+    census.py
+    census_output.txt
+
+2026-11-29_clay_millennium/
+    clay_maths_original_before_pass.py
+
+2026-11-29_inductive_onset_residual/
+    census.py
+    census_output.txt
+
+2026-11-29_mirror_documents/
+    mirror_documents.py
+
+2026-11-29_oblique_gear/
+    og_sparc_census.py
+    og_sparc_census_output.txt
+
+2026-11-29_ssh_tailnet/
+    README.md
+
+2026-11-30_nightmare_group/
+    NOTES.md
+
+2026-12-02_sync/
+    michaelrendier.github.io_local_generated.diff
+
+2026-12-03_crab_verify/
+    verify_crab.out
+    verify_crab.py
+
+2026-12-03_slingshot_moving_lens/
+    RESULTS.txt
+    moving_lens.py
+
+2026-12-04_context_curvature/
+    RULINGS.md
+    basin_drift.py
+    basin_drift.txt
+    basin_drift_seedcheck.py
+    basin_drift_seedcheck.txt
+    dust_basin.py
+    dust_basin.txt
+    dust_context.py
+    dust_neighbours_full.txt
+    lin_dust.py
+    lin_dust.txt
+    neighbourhoods.py
+    neighbourhoods.txt
+    output.txt
+    rename.py
+    rename.txt
+    rings.py
+    rings.txt
+
+2026-12-04_coupling_running/
+    output.txt
+    run.py
+
+2026-12-04_jgreen_vs_h/
+    jgreen_vs_h.py
+    lagrangian_sm_compare.txt
+    output.txt
+
+2026-12-05_sanitizers/
+    output.txt
+    patterns.py
+    test_patterns.py
+
+2026-12-10_basin_stats/
+    basin_sep.py
+    basin_stats.py
+    dstar_rg_tests.py
+    general_sterling_10.png
+    gs10.py
+    stirling_candidates.png
+    stirling_fractals.py
 
 addition_matrix_sudoku/
     factor_search.py

@@ -5,7 +5,7 @@
 | Scope | the logarithm as the screw (rotation into lift, pitch ln p); the working axis u = ln x; the explicit formula as its equation of motion; Lambert W for zero heights; antinodes and the amplitude face of RH; ramification; the composite side (gpf, Dickman, harvest); μ and the negative space; the domain ladder; the slot correspondence with the photon-path engine |
 | Origin | 2026-08-04 (v0.2 composite side 2026-08-05, v0.3 negative space 2026-08-05); built by Claude Opus 5, directed by the author: "it needs the Archimedes Screw, not the water it's lifting." |
 | Predecessors | [82](82_l_io_photon_path.md), [80](80_aphasia_zd_reframe_memory.md), [52](52_l_dynamic_avoided_collaborator.md) |
-| Code | `ValaQuenta/modules/archimedes_screw/` (`maths.py`); `ValaQuenta/wiki/archimedes_screw.md`; notebook `14_archimedes_screw.ipynb`; `RiemannHypothesisProof/PAPER.md` §6.4, §12.5 |
+| Code | `ValaQuenta/engines/riemann_and_primes/archimedes_screw/` (`maths.py`); `ValaQuenta/wiki/archimedes_screw.md`; notebook `14_archimedes_screw.ipynb`; `RiemannHypothesisProof/PAPER.md` §6.4, §12.5 |
 | Confidence | von Mangoldt's formula, the zero count, Dickman's ρ, quadratic ramification, μ and M(x): ESTABLISHED · the screw-as-machine and antinode readings: `THEORETICAL` · "this is the amplitude face of a first proof of RH": **withdrawn** (§5) · the dispersion relation on the zero-divisor surface: OPEN |
 | Last verified | 2026-11-13: Listing 1 executed and the engine's `domain_ladder` run; output quoted below |
 
@@ -191,7 +191,7 @@ disc = lambda n: n if n % 4 == 1 else 4 * n
 for n in (15, 21, 35, 77, 143):
     print('N=%d (mod 4 = %d): disc %d, ramified primes %s' % (n, n % 4, disc(n), [d for d in range(2, disc(n) + 1) if disc(n) % d == 0 and all(d % q for q in range(2, int(d**.5) + 1))]))
 print('rho(2) = 1 - ln 2 = %.6f' % (1 - log(2)))
-a = importlib.import_module('ValaQuenta.modules.archimedes_screw.maths')
+a = importlib.import_module('ValaQuenta.engines.riemann_and_primes.archimedes_screw.maths')
 r = a.domain_ladder(2048); print({k: round(v, 2) for k, v in r.items()})
 for bits in (1024, 2048, 4096):
     ln_n = bits * log(2); print('GNFS exp((64/9)^(1/3)(ln n)^(1/3)(ln ln n)^(2/3)) for a %d-bit modulus = 2^%.1f' % (bits, (64/9)**(1/3) * ln_n**(1/3) * log(ln_n)**(2/3) / log(2)))

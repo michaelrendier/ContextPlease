@@ -4,7 +4,7 @@
 |---|---|
 | Status | **Cascade capture (2026-06-12), first write after a power-crash recovery. `INTERPRETATION`/`CONJECTURE`. It contains a published-physics reconciliation by the assistant (2026-07-10) that this page confirms, and an engine test (e10) that fails today with a control showing why** |
 | Cross-references | `PtolemyHolcus/docs/wiki/Definition-from-Above.md`, `Tuning-the-Engine.md` Phase 16; [64](64_l_dynamic.md), [74](74_lagrangians_are_catastrophe_theory.md), [82](82_l_io_photon_path.md) |
-| Code | `VAPMIP/engines/e10_caustic_l_dynamic.py` (run 2026-11-13, plus a control); `ValaQuenta/modules/l_io_photon_path`; Listing 1 |
+| Code | `VAPMIP/engines/e10_caustic_l_dynamic.py` (run 2026-11-13, plus a control); `ValaQuenta/engines/physics/l_io_photon_path`; Listing 1 |
 | Last verified | 2026-11-13: e10 run with a random-pair control; Listing 1 executed |
 
 > *"The sedenion scalars show the endpoint. Not the path to."*

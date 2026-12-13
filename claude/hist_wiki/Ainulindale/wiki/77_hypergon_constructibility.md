@@ -5,7 +5,7 @@
 | Scope | Gauss–Wantzel constructibility of the 16 sedenion basis primes; the T32/GF(2) nilpotency "factoring conjecture" and its failed control; the two definitions of a prime |
 | Origin | 2026-07-11, derived by Claude Sonnet 5, directed by the author: "Create the factorization engine purely … test all hyper *-gons to 16 for the sedenion. Get me a good description of the definition of all the primes." |
 | Predecessors | [76](76_sigma_expansion.md), [75](75_abrikosov_lattice.md) |
-| Code | `ValaQuenta/modules/hypergon_constructibility/` (`sedenion_hypergon_sweep`, `verify_nilpotent_split_conjecture`, `prime_definition_report`); `VAPMIP/docs/wiki/Tuning-the-Engine.md` Phases 19 and 22; `TuringStack/fermat_sedenion_test.py` |
+| Code | `ValaQuenta/engines/sedenion_algebra/hypergon_constructibility/` (`sedenion_hypergon_sweep`, `verify_nilpotent_split_conjecture`, `prime_definition_report`); `VAPMIP/docs/wiki/Tuning-the-Engine.md` Phases 19 and 22; `TuringStack/RSA/fermat_sedenion_test.py` |
 | Confidence | Part 1 (Gauss–Wantzel): ESTABLISHED · Part 2: an ARTIFACT verdict, reproduced 2026-11-13 and kept |
 | Last verified | 2026-11-13: Part 1 and the Part 2 control re-run with the installed engine; output quoted below |
 
@@ -46,7 +46,7 @@ was not run before:
 
 ```python
 import importlib
-hg = importlib.import_module('ValaQuenta.modules.hypergon_constructibility.maths')
+hg = importlib.import_module('ValaQuenta.engines.sedenion_algebra.hypergon_constructibility.maths')
 v = hg.verify_nilpotent_split_conjecture()
 for k in ('close_prime_pairs', 'far_apart_prime_pairs', 'random_pair_control'):
     d = v[k]; print('%-24s n=%3d  p=%.1f%%  q=%.1f%%  both=%.1f%%' % (k, d['n'], d['p_pct'], d['q_pct'], d['both_pct']))

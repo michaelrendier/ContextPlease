@@ -1,13 +1,15 @@
 # Engine: Tier 6 — Full Physics: QM + Standard Model
 
-**Module:** `modules/tier6_physics/`  
-**Version:** 0.100  
-**Confidence floor:** THEORETICAL  
+<!-- engine-facts:begin -->
+**Version:** 0.100 · **Confidence floor:** THEORETICAL · **Equations:** 10 · **Toolbox:** [every equation with its parameters](toolbox/18_tier6_physics.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
+**Module:** `engines/physics/tier6_physics/`  
 **Notebooks:** [core/13_tier6_physics.ipynb](../notebooks/core/13_tier6_physics.ipynb)  
 **Claim:** QM and the full Standard Model as facets of H_RB at σ=½ — gauge groups from ℂ×ℍ×𝕆 by Dixon's theorem, not postulated.
 
 
-**Reference:** every equation with its parameters — [toolbox](toolbox/18_tier6_physics.md) · API — [tier6_physics](https://michaelrendier.github.io/ValaQuenta/api/modules/tier6_physics.html). This page is the record; it holds no API.
+**Reference:** every equation with its parameters — [toolbox](toolbox/18_tier6_physics.md) · API — [tier6_physics](https://michaelrendier.github.io/ValaQuenta/api/engines/physics/tier6_physics.html). This page is the record; it holds no API.
 
 ---
 

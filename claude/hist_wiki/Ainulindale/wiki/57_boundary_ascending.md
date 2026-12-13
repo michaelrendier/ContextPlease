@@ -4,7 +4,7 @@
 |---|---|
 | Scope | how the σ = ½ boundary is read at each level of the Cayley–Dickson tower; the Krohn–Rhodes / "two doublings" correspondence; what many-to-one means for reconstruction |
 | Origin | 2026-06-13 cascade capture |
-| Code | `VAPMIP/monad.py` (`_word_zero_idx`), `ValaQuenta/modules/box_kite`, `modules/udeo_crypto` |
+| Code | `VAPMIP/monad.py` (`_word_zero_idx`), `ValaQuenta/engines/sedenion_algebra/box_kite`, `modules/udeo_crypto` |
 | Confidence | the Futurama theorem, Krohn–Rhodes, G₂ = Aut(𝕆): ESTABLISHED · the level-by-level boundary reading: `THEORETICAL` · "pre-boundary cryptography is transparent": `CONJECTURE`, no listing on this page demonstrates it |
 | Last verified | 2026-11-13: Listings 1–3 executed; their output is quoted below |
 

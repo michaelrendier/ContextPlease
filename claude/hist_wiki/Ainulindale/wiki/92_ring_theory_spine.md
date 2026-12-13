@@ -42,7 +42,7 @@ for N in range(2, 400):
     units = sum(1 for a in range(1, N) if math.gcd(a, N) == 1); zdiv = sum(1 for a in range(1, N) if 1 < math.gcd(a, N) < N)
     bad += (units + zdiv + 1 != N); isp = all(N % p for p in range(2, int(N**.5) + 1)); fall_ok += ((zdiv > 0) == (not isp))
 print('units + zero-divisors + {0} = N for N in 2..399: failures =', bad, '; (has a zero divisor) == (N composite) for all:', fall_ok == 398)
-t3 = importlib.import_module('ValaQuenta.modules.t32_nilpotency.maths')
+t3 = importlib.import_module('ValaQuenta.engines.foundations.t32_nilpotency.maths')
 def check(dim, words):
     ones = (1 << dim) - 1; bad = nil = 0
     for w in words:

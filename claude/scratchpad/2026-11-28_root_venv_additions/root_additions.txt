@@ -1,0 +1,61 @@
+# Root (ValaQuenta/.venv) additions, 2026-11-28, Yoga. Source: tools/repo_venv.py --survey "missing-from-root" for the ACTIVE
+# repositories, mapped import name -> PyPI distribution. Policy: the root gets every package any engine needs, then each repo.
+# NOT installed (and why) is listed at the bottom.
+# VAPMIP
+empath
+lemminflect
+pyarrow
+rapidfuzz
+reportlab
+sentence-transformers
+spacy
+stanza
+textstat
+transformers
+wn
+PyAudio
+# ArdaQuenta
+soundfile
+# BulletCluster
+RM-Tools
+selenium
+# ContextPlease
+music21
+pdfplumber
+pypdf
+pyopencl
+# PtolemyDesktop / PTorrent (Python-3 code)
+PyQt6
+anthropic
+colorama
+python-xlib
+pygame
+PyMySQL
+opencv-python
+glfw
+PyOpenGL
+imutils
+memory-profiler
+pdfkit
+SpeechRecognition
+tcod
+Werkzeug
+WTForms
+Flask-Login
+Flask-WTF
+Flask-Admin
+Bootstrap-Flask
+Flask-CKEditor
+pyjnius
+#
+# NOT installed:
+#  bpy, mathutils, bmesh      Blender's Python (run inside Blender, `blender -b -P`); Blender 4.x is installed system-wide
+#  qtermwidget                no PyPI package; system library (libqtermwidget5-1 installed)
+#  espeak                     system binary (espeak, espeak-ng installed), not a Python package
+#  smnnip_*, gl_engine, ptol_bin, zh_structure, overview3d, LLM_Datatype_Cl, Musaeum, DebugPrint, utils, chain, handle, ...
+#                             local modules of the repositories themselves (sibling files), not PyPI packages
+#  AppKit, objc_util, win32*, picamera, freenect, Leap, uinput, guestfs
+#                             macOS / iOS / Windows / Raspberry Pi / device-only modules
+#  Ptolemy2's list            Ptolemy2 is a HISTORIC Python-2 archive (Tkinter, cPickle, urllib2, ...); it is not run here
+#  flask_mysqldb, MySQLdb     need mysqlclient + libmysqlclient-dev; add when a site that uses them is revived
+#  polyglot, pyngl, chatterbot unmaintained / not installable on Python 3.12

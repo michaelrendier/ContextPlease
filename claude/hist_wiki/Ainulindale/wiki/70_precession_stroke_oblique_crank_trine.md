@@ -12,7 +12,7 @@
 |---|---|
 | Scope | one L_(I|O) cycle as one precession revolution; the piston-to-hat frame change as an oblique crank; the Wankel trine as the three-level structure; the su(2) bracket form |
 | Origin | 2026-06-17, session Bullet Cluster / first rainbow / spacetime-medium attack |
-| Code | `ValaQuenta/modules/h_rb_hat/maths.py` (`precession_stroke`, `oblique_crank`, `trine_configuration`); registry equations of [14](14_redblue_hamiltonian.md) §5 |
+| Code | `ValaQuenta/engines/operators/h_rb_hat/maths.py` (`precession_stroke`, `oblique_crank`, `trine_configuration`); registry equations of [14](14_redblue_hamiltonian.md) §5 |
 | Confidence | the arithmetic: ESTABLISHED · the cycle/revolution identification and the kinematic picture: `INTERPRETATION` · the su(2) three-phase statement: corrected in §4 · the Wankel firing count: corrected in §3 |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The three registry functions are listed in [14](14_redblue_hamiltonian.md) §5 and were not re-run |
 

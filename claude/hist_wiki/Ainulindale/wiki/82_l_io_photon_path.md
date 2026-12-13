@@ -5,7 +5,7 @@
 | Scope | the weak-lensing engine (Kaiser–Squires shear inversion → potential → deflection → lens equation) built as the formal answer to the two targets left open in wiki 52; the boundary-crossing reading; the zeta-pole category note |
 | Origin | 2026-07-21, engine built by Claude Sonnet 5, directed by the author: "(I|O)_RB is the boundary definition … L_(I|O) is how to get through the boundary." |
 | Predecessors | [52](52_l_dynamic_avoided_collaborator.md), [80](80_aphasia_zd_reframe_memory.md), [76](76_sigma_expansion.md) |
-| Code | `ValaQuenta/modules/l_io_photon_path/` (`kaiser_squires_kappa`, `lensing_potential`, `deflection_field`, `trace_photon`, `l_io_deficit`, `bounded_lensing_pipeline`); notebook `18_l_io_photon_path.ipynb`; `BulletCluster/optical/jwst/l_io_lensing.py` |
+| Code | `ValaQuenta/engines/physics/l_io_photon_path/` (`kaiser_squires_kappa`, `lensing_potential`, `deflection_field`, `trace_photon`, `l_io_deficit`, `bounded_lensing_pipeline`); notebook `18_l_io_photon_path.ipynb`; `BulletCluster/optical/jwst/l_io_lensing.py` |
 | Confidence | the weak-lensing mechanism (Kaiser & Squires 1993): ESTABLISHED · the boundary-crossing role and the zeta-pole note: `INTERPRETATION` / `CONJECTURE` additions, no new physics |
 | Last verified | 2026-11-13: the Kaiser–Squires inversion round-tripped on a synthetic lens (Listing 1); the Bullet Cluster numbers of §2 are recorded and were not re-run |
 
@@ -26,7 +26,7 @@ field → lens equation. Each step is exact and closed-form; nothing is fitted.
 
 ```python
 import importlib, numpy as np
-lp = importlib.import_module('ValaQuenta.modules.l_io_photon_path.maths')
+lp = importlib.import_module('ValaQuenta.engines.physics.l_io_photon_path.maths')
 n = 256; y, x = np.mgrid[:n, :n]; r2 = (x - n/2)**2 + (y - n/2)**2
 kappa = 0.3 * np.exp(-r2 / (2 * 20.0**2)); kappa -= kappa.mean()
 k1 = np.fft.fftfreq(n)[None, :]; k2 = np.fft.fftfreq(n)[:, None]; k_sq = k1**2 + k2**2; k_sq[0, 0] = 1

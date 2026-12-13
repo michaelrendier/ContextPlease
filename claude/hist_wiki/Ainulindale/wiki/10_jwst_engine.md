@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `jwst` — `ValaQuenta/modules/jwst/` |
+| Module | `jwst` — `ValaQuenta/engines/physics/jwst/` |
 | Class | `JWSTModule` |
 | Version | 0.111 |
 | Confidence floor | THEORETICAL |

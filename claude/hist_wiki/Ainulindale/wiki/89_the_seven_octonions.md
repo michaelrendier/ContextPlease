@@ -4,7 +4,7 @@
 |---|---|
 | Scope | the gain spectrum {0 ×4, 1 ×8, √2 ×4} of a zero-divisor multiplier; the 7 PRESERVE octonions and 7 quaternions; the Fano plane of struts; the Klein four-group of valves; what was refuted |
 | Origin | measured 2026-08-15/16 (the page's own statement: "every result on this page was computed, not asserted; where something failed, the failure is recorded too") |
-| Code | `ValaQuenta/modules/box_kite/`, `modules/angular_rank/`; notes `Null-Space-of-the-Zero-Divisor.md` |
+| Code | `ValaQuenta/engines/sedenion_algebra/box_kite/`, `modules/angular_rank/`; notes `Null-Space-of-the-Zero-Divisor.md` |
 | Confidence | the gain spectrum, the seven octonions, the quaternion count, the Fano incidence and the V₄ valve group: ESTABLISHED (re-run 2026-11-13) · the clathrate picture and "E₈³ unreachable": the algebra is measured, the picture is `INTERPRETATION` · the 2026-08-16 correction (21 → 7 quaternions) is reproduced and kept |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 

@@ -1,11 +1,13 @@
 # Engine: The Circle Atlas (H_hat_RB and the Complete Shape of Mathematics)
 
-**Module:** `modules/circle_atlas/` (`maths.py`, `tools.py`, `manifest.json`)
+<!-- engine-facts:begin -->
+**Version:** 0.2 · **Confidence floor:** THEORETICAL · **Equations:** 12 · **Paper:** [section 14 of the engineering paper (engine 11)](../paper/ValaQuenta_Engineering_Whitepaper_DRAFT.md) · **Gallery:** [5 interactive pages](https://michaelrendier.github.io/ValaQuenta/gallery/circle_atlas/index.html) · **Toolbox:** [every equation with its parameters](toolbox/49_circle_atlas.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
+**Module:** `engines/foundations/circle_atlas/` (`maths.py`, `tools.py`, `manifest.json`)
 **Class:** `CircleAtlasModule`
-**Version:** 0.1 (2026-11-16)
-**Confidence floor:** THEORETICAL (status label `THEORETICAL:CALCULATED`; each viewport's closure is ESTABLISHED numerics)
 **Notebook:** [notebooks/engines/22_circle_atlas.ipynb](../notebooks/engines/22_circle_atlas.ipynb) · **Proof locale:** `engine/proof_locale/circle_atlas.json` · **Ainulindale:** `wiki/137_the_circle_atlas.md`
-**Tests:** `tests/test_circle_atlas.py` (10)
+**Tests:** `tests/test_circle_atlas.py` (35)
 **Atlas name:** The Circle Atlas (sixth row of `ContextPlease/claude/ATLAS_REGISTRY.md`).
 
 ## API
@@ -35,7 +37,7 @@
 : imports every ValaQuenta module and GenerationalLineage toolset; failures are returned, not repaired.
 
 `verify()`
-: all viewports close (Berry–Keating raw is a recorded failure), FROM ok, Wick closes, sign carriers = e₈…e₁₅.
+: all viewports close (Berry–Keating raw is a data point: a hyperbola, residual 6.39), FROM ok, Wick closes BY CONSTRUCTION (|eⁱˢ| = 1 is supplied by the substitution; the real Berry–Keating route is `berry_keating.count_comparison`), sign carriers = e₈…e₁₅.
 
 `v_waveform`, `v_hamiltonian`, `v_lagrangian`, `v_berry_keating`, `v_cardioid`, `v_epicycles`, `v_smith`, `v_apollonian`, `v_inversion`, `v_hopf`, `v_roots_of_unity`, `v_sedenion`, `v_add_scale_sign`, `v_prime_wheels`, `v_ring`, `v_bao_ring`, `v_polygon`, `v_retraction`, `v_winding`
 : each returns {"to": {ok, residual, transform, …}, "from": {ok, residual, fibre, …}}.
@@ -44,7 +46,7 @@
 TO (enter fixed-point space): the stated transformation applied to the viewport's own object; `residual` is the departure from |z| = 1 (or closure). A viewport that does not close raw sets `ok False` and, if a transformation fixes it, `ok_transformed` (only `berry_keating`). FROM (exit): the construction back, with `fibre` stating what has to be chosen; FROM is a relation, not the inverse function.
 
 ## Reused machinery (modify, never reinvent)
-`modules/tier8_sedenion.cd_mul` · `modules/box_kite.zero_divisor_pairs` · `modules/hypergon_constructibility.is_constructible` · `modules/pi_derivations`. The sedenion battery that motivated it is `FourthAgePapers/TheInterface/02_sedenion_battery.py`, `03_sign_test.py`.
+`engines/sedenion_algebra/tier8_sedenion.cd_mul` · `engines/sedenion_algebra/box_kite.zero_divisor_pairs` · `engines/sedenion_algebra/hypergon_constructibility.is_constructible` · `engines/foundations/pi_derivations`. The sedenion battery that motivated it is `FourthAgePapers/TheInterface/02_sedenion_battery.py`, `03_sign_test.py`.
 
 ## Measured (2026-11-16, executed in notebook 22)
 Residuals from the circle: waveform 7e-14, Hamiltonian 6e-15, Lagrangian 9e-6 (discrete action), cardioid multiplier 3e-16, Smith 4e-16, Apollonian tangency 1e-16, inversion 3e-15, Hopf 4e-16, roots of unity 2e-14, sedenion 2e-16 (15 axes, 84 zero-divisor circles, 336 annihilating ordered pairs, 0/300 random circle-point pairs multiply to zero), ADD:SCALE:SIGN 4e-15 (SIGN carriers e₈…e₁₅), prime wheels 2e-16 (Euler product vs Dirichlet at s = 2+3i: 1e-5 level), ring 3e-4, BAO ring (constructed) 3e-3, polygons 3e-8 at 12 doublings, retraction 5e-16, winding 4e-16. **Berry–Keating H = xp raw: residual 6.4 (hyperbola); after t → it: 2e-16.**
@@ -80,4 +82,46 @@ The circular null orbit of Schwarzschild at r = 3M (G = c = 1). Integrating u'' 
 
 ## Gamma function: the n-ball (added 2026-11-27)
 
-Gamma appears in this engine (see the code for where). It is also the bookkeeping of a hypersphere: the Gaussian integral of e^(−|x|²) over n dimensions is (√π)^n = (S/2)·Γ(n/2), so the unit ball has volume V(n) = π^(n/2)/Γ(n/2 + 1) and the unit sphere area S(n) = 2π^(n/2)/Γ(n/2) = n·V(n) for every real n. At n = 2 these are π and 2π, the circle. V peaks at n = 5.2569464 and S at n = 7.2569464 (`bell_curve.nball_peak`, which is the `n* ≈ 5.257` of the Ainulindale texts; its identification with the BAO freeze point is THEORETICAL, not computed). Machinery: `ValaQuenta/modules/bell_curve/maths.py` (`nball_volume`, `nsphere_area`, `nball_peak`); pictures: `gallery/hypergon_constructibility/canvas2d_nball.html` (the curves, the poles of Γ at 0, −1, −2, …) and `canvas2d_frame3d.html` (the curve in the frame n, V, S).
+Gamma appears in this engine (see the code for where). It is also the bookkeeping of a hypersphere: the Gaussian integral of e^(−|x|²) over n dimensions is (√π)^n = (S/2)·Γ(n/2), so the unit ball has volume V(n) = π^(n/2)/Γ(n/2 + 1) and the unit sphere area S(n) = 2π^(n/2)/Γ(n/2) = n·V(n) for every real n. At n = 2 these are π and 2π, the circle. V peaks at n = 5.2569464 and S at n = 7.2569464 (`bell_curve.nball_peak`, which is the `n* ≈ 5.257` of the Ainulindale texts; its identification with the BAO freeze point is THEORETICAL, not computed). Machinery: `ValaQuenta/engines/statistics_and_signal/bell_curve/maths.py` (`nball_volume`, `nsphere_area`, `nball_peak`); pictures: `gallery/hypergon_constructibility/canvas2d_nball.html` (the curves, the poles of Γ at 0, −1, −2, …) and `canvas2d_frame3d.html` (the curve in the frame n, V, S).
+
+
+---
+
+## Update 2026-11-28 (version 0.2): the weak mappings fixed, the gaps explained, the gasket and the Smith chart computed
+
+**Cody's frame:** describe each thing as a circle; show how to get from outside into fixed-point space (TO); show how to get out of it (FROM); only then look for a π route. Two kinds of π: emergent and constructed.
+
+**What was wrong in 0.1 (recorded, not deleted).** 14 FROM results were the literal `"ok": True, "residual": 0.0` plus a sentence: code that cannot give a wrong answer. Four viewports (`hopf`, `berry_keating`, `add_scale_sign`, `native_units`) pointed at the generic `cos_zero`, and `kite_spectrum` and `field_axis` at the one sedenion route; `sphere` and `hypersphere` shared the least accurate route in the engine. The photon-sphere "drift" test integrated from u = 1/3, an equilibrium of u″ + u = 3u², so it was zero for any end angle.
+
+**Rules now enforced (tests).** (1) A FROM that has not been computed says `"ok": None, "checked": False` and its fibre text begins `STATED, not computed`; `gaps()["from_stated_not_computed"]` lists them (2 remain after the Clean House pass of 2026-11-29, `berry_keating` and `photon_sphere`; the other seven are now computed: the cardioid's two preimages, the ring's eigenspace, the polygon / Gauss–Wantzel agreement, the winding homotopy, the field-axis Jacobian rank 14, the native-units round trip). (2) Every rewritten TO has a **negative control** that must fail. (3) Fibres are **measured** (a rank of a Jacobian, a count) not asserted. (4) Every viewport carries `pi_why`: why that route belongs to that circle. (5) A constructed route is labelled `constructed` (`pi_kind` in `entry`).
+
+### The five rings with no π route in 0.1
+- **photon_sphere → `schwarzschild_sweep_limit`.** TO (independent of the closed forms): the critical impact parameter is *measured* by bisection on capture/escape of rays u″ + u = 3u² from infinity (5.196152423 against 3√3 = 5.196152423), the circle's radius as the turning radius just above it (3.001 M), the instability against the linearisation δ″ = δ at φ = 0.5, 1, 2 (ratio to cosh φ within 1e-7; no turn of 2π is used). Control: a circular orbit started at 4M does not stay on a circle. The ray equation is symmetric in φ, so *captured* and *escaped* swap under time reversal (a black hole's capture is a white hole's emergence) and b_c is the same in both readings. **CLAIMS HC-1, HC-2, HC-4 (Cody, 2026-11-28; UNTESTED; register and refutation conditions in `FourthAgePapers/PiFromAbove/NOTES_2026-11-28_horizon_unwrapping.md`):** we are inside the white-hole side; the exit is a sphere into the far future when the black hole evaporates; the photon sphere that rays stream onto without end becomes the gravastar's photon sphere; the event horizon is a shape of time. FROM stays STATED.
+- **inversion → `residue_inversion`.** The inversion z → 1/z̄ *is* the definition of inside and outside: every point swaps (fraction 1.0), the circle is the fixed set, circles map to circles; control z → 1/z fixes no circle (residual 2). FROM measured: the inversions are the circles of the plane, the Jacobian rank in (centre, radius) is 3. The π route is the winding of the inversion image of a square (π inside, 0 outside).
+- **bao_ring → no route, but now measured.** The ring is the sound horizon: with CAMB 2.0.5 at Planck 2018 parameters, r_drag = 147.059 Mpc (background integral; Planck quotes 147.049) and the peak of r²ξ from the Hankel transform of the linear P(k) at 150.5 Mpc, a ratio of 1.0236 (the percent-level shift is measured, not asserted). Δk·r_s = 2π is the Fourier property of a spherical shell (kernel sin kr): circular, so no route (`NON_ROUTES`). FROM (an Alcock–Paczyński stretch makes it an ellipse) is a constructed model and says so. This is not the retracted `bao_mass_gap` (ACA-001).
+- **retraction → none.** z → z/|z| is the TO operator itself (fixes |z| = 1, idempotent, undefined at the origin whose blow-up is the circle of directions); it is the pathway, not a viewport. Whether it is "the point cavitating into a circle, still empty inside" stays INTERPRETATION.
+- **apollonian → none, computed reason.** See below.
+
+### The Apollonian gasket (rebuilt)
+Independent constructions meet: the next circle **by geometry** (reflection in the circle through three tangency points, or the mirror when those are collinear) against Boyd's linear form d′ = 2(a+b+c) − d, along a 12-step chain (relative residual 3e-11) and for the central-gap circle (bend 15); tangency of every generated circle (6e-13); the Descartes quadratic on every quadruple (1e-11); every bend an integer; each circle as a vector of **Minkowski space R³˙¹** (Pedoe; Lagarias–Mallows–Wilks): norm +1 and −1 for every tangent pair (9e-11), which is why the Apollonian group is a group of Lorentz transformations and the gasket lies on the de Sitter hyperboloid. **Cited checks:** the chalkboard result (bends −1, 2, 2 give bend 3, centre −2i/3; image on americanscientist.org, article not read) reproduced exactly; and the caption "5629 circles, smallest r = 1/1499" (@physmagic image) reproduced exactly: **5628 inner circles + the outer = 5629** for bend ≤ 1499, by the rule d′ = 2(a+b+c) − d (my first count of 1436 was a bug: replacing the outer circle of a quadruple gives the circle in the central gap, bend 15, and I had skipped it; the area plateau at 0.943 exposed it). Negative control: three circles not mutually tangent fail the tangency test. FROM measured: the gasket is the orbit of the first four circles under the four reflections (4 moves at the first step, 3 after).
+**Why no π route:** the gasket fills the disc up to a set of zero area, so Σ rᵢ² = R² (1 − Σ rᵢ²: 0.0102, 0.00385, 0.00148 at bend ≤ 500, 2000, 8000; the decay exponent 2 − D measured 0.6975, D ≈ 1.302 against the 1.3057 I recall from the literature, unverified) and π cancels. Any π would come from the area of a disc, which is the quantity being measured.
+**The gasket and the Smith chart (`gasket_smith_chart`).** Unwrapping the gasket at its NOW point leads directly to the Smith chart: the two Möbius maps compose to the single map **Γ(z) = 1/(1 + 2z)** (checked to 1e-12). The two circles of bend 2 touch at the origin (NOW). w = 1/z sends them to the lines Re w = ∓1 and the outer circle to |w| = 1: the gasket becomes an Apollonian **strip**, a chain of unit circles at centres 2ik, whose bends mapped back are 4k² − 1 = −1, 3, 15, 35, 63, 99 … (residual 5e-12). The Smith map Γ = w/(w + 2) sends the strip to the region between |Γ| = 1 (r = 0) and |Γ − 2/3| = 1/3 (r = 2), two circles tangent at Γ = 1: the chain circles are tangent to both (2e-14) and neighbouring tangencies lie on the r = 1 circle at reactance x = ±1, ±3, ±5 … (1e-16). The pencils at NOW (circles tangent to the two, and circles through the origin orthogonal to them) are the constant-r and constant-x families (orthogonality residual 9e-16). The tangency point is a null vector of R³˙¹, which is where the future/past reading of the gasket (Cody's annotated image) meets the light cone; that reading is the CLAIM HC-10 (UNTESTED).
+
+### The weak mappings
+| viewport | was | now | why |
+|---|---|---|---|
+| hopf | cos_zero | `hopf_fibre_period` | the fibre's own flow; control: rotating only z₁ moves the image; FROM measured: fibre dimension 3 − rank = 1 |
+| berry_keating | cos_zero | `zero_density` (MEASURED) | the semiclassical count of xp is phase-space area / 2πħ, the same count read from the zeros |
+| add_scale_sign | cos_zero | `sign_half_turn` | Sign is the half-turn |
+| native_units | cos_zero | `heegner_163` | π in the native decade unit: ln(640320³ + 744)/√163 |
+| kite_spectrum | sedenion_exp_period | `zero_divisor_circle` | the kite's lines are zero-divisor circles |
+| field_axis | sedenion_exp_period | `field_axis_period` | a random point of S¹⁴ as the axis |
+| sphere | ball3_lattice | `ball_slices_sphere` | slices; FROM measured: one great circle through two non-antipodal points (rank 2), a family through antipodal ones (rank 1), Gr(2,3) of dimension 2 |
+| hypersphere | ball3_lattice | `ball_slices_even` | the volume curve by slices; FROM measured: Gr(2, N) has dimension 2(N−2) = 4, 12, 28 for N = 4, 8, 16 |
+
+`entry()` now returns `pi_why`, `pi_kind`, `pi_measured`. Tests: 35 (the page said 10; the file held 19 before this pass).
+
+### Gallery
+`gallery/circle_atlas/` (index and five pages, raw Canvas 2D, no libraries, no network; `serve_gallery.sh`, port 8799; 54-value self-check against the Python engine): the map of all 25 viewports with a guided tour (TO, FROM computed or stated, negative controls, π route), the count of choices out of a circle (great circles through two points, the family through an antipodal pair, Gr(2, N) of dimension 2(N − 2)), the Hopf fibres rotating with dots running along them, inversion as the definition of inside and outside (draggable point, the r → 1/r morph, the winding that is π inside and 0 outside), and the photon-sphere ray, the cosh φ instability and the BAO ring. Animated wherever the motion shows the way in or out. The gravastar and boundary-crossing work belongs to the Witch's Hat paper (galactic-cavity portion), not to this gallery. Also:
+
+The gasket, the strip and the Smith chart are animated on `gallery/pi_derivations/canvas2d_unwrapping.html` (two Möbius maps, stage slider, the Smith grid over the gasket's images); the ray sweeps and the photon sphere on `canvas2d_sweeps.html`. See `wiki/pi_derivations.md` for the whole gallery.

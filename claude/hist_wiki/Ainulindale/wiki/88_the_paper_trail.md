@@ -4,7 +4,7 @@
 |---|---|
 | Scope | a record of one session as a path, from restarting a download to the zero-divisor asymptote, kept with every wrong turn because four of the day's findings came out of a failure |
 | Origin | 2026-08-15; the author: "what a paper trail that was … wow" and, on why the scratch work is kept, "(path integral … lol)" |
-| Code | `ThePlace/.claude/scratchpad/2026-08-15_zd_asymptote/`; `ValaQuenta/modules/angular_rank/`; paper `FourthAgePapers/BoundaryLever/`; manual `VAPMIP/docs/wiki/Operating-L-IO.md` |
+| Code | `ThePlace/.claude/scratchpad/2026-08-15_zd_asymptote/`; `ValaQuenta/engines/sedenion_algebra/angular_rank/`; paper `FourthAgePapers/BoundaryLever/`; manual `VAPMIP/docs/wiki/Operating-L-IO.md` |
 | Related | [86](86_the_16d_oscilloscope.md), [87](87_the_boundary_lever.md), [83](83_the_archimedes_screw.md), [84](84_the_box_kite_debugger.md) |
 | Confidence | the counts, the asymptote formulas and the parity law: ESTABLISHED (re-run, including dim 512) · the process claims and timings: recorded · the readings (overseer, coupling/coherence, 0_RB as forces): `INTERPRETATION` |
 | Last verified | 2026-11-13: Listing 1 executed (the census to dim 512 and the asymptote formulas); output quoted below |
@@ -33,7 +33,7 @@ the ear is valved, not identified. The retraction is kept in place in the manual
 
 **4. Then the fix was wrong too.** The first replacement was a rank test, and the author's objection was iterate-while-modify one level up
 ([86](86_the_16d_oscilloscope.md) §4): the test drifts silently until the internal span covers ker(L_a). A lock is the seizure arriving earlier; the fix is an **epoch**: freeze the
-field with a content stamp, measure the datum, date the mutation with `bearing()`. The bounded case is the phase loop of [85](85_the_apex_path.md) §2. Engine `angular_rank/`, 12 equations, notebook 15/15 clean.
+field with a content stamp, measure the datum, date the mutation with `bearing()`. The bounded case is the phase loop of [85](85_the_apex_path.md) §2. Engine `angular_rank/`, 15 equations (12 until 2026-11-29; ACA-010 added three nulls), notebook re-executed clean.
 
 **5. The algebra says it was never avoidable.** (0, b)(0, d) = (−d*b, 0): every product of two upper-half elements lands in the lower half
 (0/256, 0/1024, 0/4096 closed, [87](87_the_boundary_lever.md)). Reading: "the overseer has no private workspace": iterate-while-modify is forced by the algebra and you can only date the write

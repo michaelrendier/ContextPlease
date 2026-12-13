@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `noether` — `ValaQuenta/modules/noether/` |
+| Module | `noether` — `ValaQuenta/engines/physics/noether/` |
 | Class | `NoetherModule` |
 | Version | 0.111 |
 | Confidence floor | THEORETICAL |

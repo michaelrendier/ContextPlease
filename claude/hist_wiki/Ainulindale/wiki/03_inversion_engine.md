@@ -1,8 +1,11 @@
 # 03 — Inversion Engine (I|O)
 
+> **Retraction banner (2026-11-29, ACA-006).** The claims below that J_N is an involution with fixed point r = 1, that the rotation π/2 is *derived* (Hurwitz + Basel), that H/4 = (π/2)ħ_NN is a confirmed result, and that GradientFlow is a gradient flow with a Noether action are retracted. Computed instead (`ValaQuenta/tests/test_inversion.py` (and `ValaQuenta/wiki/inversion.md`)): J_N(z) = i/z̄ has **order 4** (J∘J = −z), **no fixed point** (the unit circle is invariant, rotated by a quarter turn, not fixed), H/4 = (π/2)ħ_NN is an identity of the definition ħ = H/2π, and φ = π/2 is an **assigned input**. Record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` ACA-006, `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
+
 | | |
 |---|---|
-| Module | `inversion` — `ValaQuenta/modules/inversion/` (`maths.py`, `tools.py`, `manifest.json`) |
+| Module | `inversion` — `ValaQuenta/engines/operators/inversion/` (`maths.py`, `tools.py`, `manifest.json`) |
 | Class | `InversionModule` (registered in `ValaQuenta/__main__.py::_register_all`) |
 | Version | 0.111 (module); `maths.py` header says 0.120 |
 | Confidence floor | ESTABLISHED |
@@ -107,7 +110,7 @@ Shell commands injected into the console (`InversionModule.shell_commands`):
 |---|---|
 | Formal derivation of the φ-crossing step H_NN/4 = (π/2)·ħ_NN | OPEN (numerical match only) |
 | Derivation of the flow from r = 1 to φ | OPEN |
-| The gap 0.000707357533… between d*_spec·ln 10 and Ω_ζΣ | OPEN. It is ≈ 1/(1000√2). The measured d*_spec = 0.24600 is not one of the four named d* faces; see [wiki 17](17_alpha_omega_d_star.md) and [wiki 133](133_canonical_maths.md) §2.2 |
+| The gap 0.000707357533… between d*_spec·ln 10 and Ω_ζΣ | OPEN. It is ≈ 1/(1000√2) *[2026-11-29: the rounding of the typed d*, a near match inside the input uncertainty — ACA-011]*. The measured d*_spec = 0.24600 is not one of the four named d* faces; see [wiki 17](17_alpha_omega_d_star.md) and [wiki 133](133_canonical_maths.md) §2.2 |
 | Fixed-point status of r = 1 with "A_π and Ω_ζΣ as domain boundary" (code docstring) | the A_π value is OPEN; see wiki 17 |
 
 ## 6. Related pages
@@ -115,3 +118,4 @@ Shell commands injected into the console (`InversionModule.shell_commands`):
 [02 Registry](02_registry.md) · [07 Berry–Keating](07_berry_keating_engine.md) (same gap) ·
 [17 α · Ω · d*](17_alpha_omega_d_star.md) · [19 Cayley–Dickson tower](19_cayley_dickson_tower.md) ·
 [133 Canonical maths](133_canonical_maths.md)
+

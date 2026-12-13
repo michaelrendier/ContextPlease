@@ -1,19 +1,23 @@
 # Engine: H_NN  Berry-Keating Operator
 
-**Module:** `modules/berry_keating/`  
-**Version:** 0.111  
-**Confidence floor:** OPEN  
+<!-- engine-facts:begin -->
+**Version:** 0.2 · **Confidence floor:** OPEN · **Equations:** 8 · **Paper:** [section 16 of the engineering paper (engine 13)](../paper/ValaQuenta_Engineering_Whitepaper_DRAFT.md) · **Toolbox:** [every equation with its parameters](toolbox/06_berry_keating.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
+**Module:** `engines/riemann_and_primes/berry_keating/`  
 **Notebooks:** [core/07_berry_keating.ipynb](../notebooks/core/07_berry_keating.ipynb)  
 **Claim:** d* is a spectral floor read off H=xp, not a fitted constant. d*·ln(10) lands near A_PI and the residue is the onset residual.
 
 
-**Reference:** every equation with its parameters — [toolbox](toolbox/06_berry_keating.md) · API — [berry_keating](https://michaelrendier.github.io/ValaQuenta/api/modules/berry_keating.html). This page is the record; it holds no API.
+**Reference:** every equation with its parameters — [toolbox](toolbox/06_berry_keating.md) · API — [berry_keating](https://michaelrendier.github.io/ValaQuenta/api/engines/riemann_and_primes/berry_keating.html). This page is the record; it holds no API.
 
 ---
 
 ## What it computes
 
-H_NN candidate xp operator. d* gap workbench (gap=0.000707). T coordinate map scaffold. Open Problems 2 & 3.
+> **Clean House 2026-11-29 (ACA-007): read this first.** What this engine computes: the spectrum of the symmetric xp operator on a periodic box in ln x is 2πħk/L (spacing 2πħ/L → 0 as the box grows: continuous in the limit, no ladder); the cutoff phase-space count (E/2π)(ln(E/2π) − 1) + 1 minus the Riemann–von Mangoldt smooth count θ(E)/π + 1 is 0.12487, 0.12497, 0.124993, 0.124998 at E = 50, 200, 1000, 3000 (tends to 1/8 from below), and the cutoff product ℓxℓp = 2πħ is an input. What is retracted and kept: `h_nn_eigenvalues` (a harmonic-oscillator ladder given as the xp spectrum), `xp_spectrum_discrete` (a hyperbola called a torus, E an input), the "RESOLVED / Wiles" label on the T map (no code behind it), and the 0.000707 "gap" with its candidate searches (the rounding of d*, ACA-001). The engine does not decide the Riemann hypothesis; it computes the quantities named, from a data file of 3,066 zeros. Record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-007), `INFRACTIONS.md`, `tests/test_berry_keating.py`.
+
+H_NN candidate xp operator. d* gap workbench (gap=0.000707, RETRACTED: the rounding of d*). T coordinate map scaffold. Open Problems 2 & 3.
 
 `d_star_gap_report` and `gap_candidates` are the honest core of this module: they enumerate candidate expressions for d* and report the residual of each, rather than selecting the one that lands closest. The tautological candidate `Omega/ln(10)` reproduces d* to 5 significant figures by construction — it is listed as a candidate precisely so that it is visible as circular, not quietly used as a derivation.
 
@@ -32,12 +36,23 @@ H_NN candidate xp operator. d* gap workbench (gap=0.000707). T coordinate map sc
 
 ## Open
 
-- The module's confidence floor is OPEN and stays OPEN. d* = 0.24600 is quoted to 5 significant figures from the BK spectral computation; whether that is exact or an approximation to something else is unsettled.
+- The module's confidence floor is OPEN and stays OPEN. d* = 0.24600 (ACA-001: this is the Higgs VEV in TeV rounded, not a spectral computation of this engine); the earlier line here ("quoted from the BK spectral computation") is retracted and kept in `INFRACTIONS.md`.
 - Why ln(10) rather than any other base. See derivation_chain `d_star_tower_ln10`, which is also marked OPEN.
 
 ---
 
+## Computed, 2026-11-29
+
+| quantity | how it is computed | value |
+|---|---|---|
+| spacing of the xp spectrum on a periodic log-box, L = 10, 20, 40 | discrete Fourier frequencies of −iħ∂ᵤ | 0.6283, 0.3142, 0.1571 (= 2πħ/L) |
+| cutoff count minus smooth zero count, E = 50, 200, 1000, 3000 | area(x > ℓx, p > ℓp, xp < E)/(2πħ) minus θ(E)/π + 1 (mpmath) | 0.12487, 0.12497, 0.124993, 0.124998 |
+| zeros ≤ E, E = 50, 200, 1000, 3000 | the bundled data file (3,066 zeros) | 10, 79, 649, 2469 |
+| cutoff product changed from 2πħ to 3 | same area | difference > 10 at E = 1000 (the 1/8 follows the chosen cell) |
+
 ## The clock is built in — H = xp needs no camshaft (2026-08-31)
+
+*CLAIM (the author's reading, 2026-08-31; none of it is computed by this engine). The paragraphs below are kept as written.*
 
 `H = xp` generates the dilation flow `x → eᵗx`. **The flow IS the clock** —
 there is no external timing signal, the way a Wankel has no camshaft: port
@@ -55,7 +70,7 @@ is the line on which the functional-equation reflection is amplitude-perfect
 the zeros — a Chladni figure. The **onset residual `Δ`** is then the width of the
 first band above that nodal line: the first stroke of the same engine, the
 ignition impulse of recombination (`wiki/inductive_onset_residual.md` §"The gap is the first
-motion"). Third bearing on `Re(s) = ½`, alongside Courant `Y₁⁰` and the
+motion"). *[RETRACTED 2026-11-29, ACA-011: that section no longer exists; Δ is the rounding of the typed d*, with no recombination quantity in it. Text kept.]* Third bearing on `Re(s) = ½`, alongside Courant `Y₁⁰` and the
 vanishing Noether current — none closes C1.
 
 ## Generational Lineage — calibration (2026-08-28)

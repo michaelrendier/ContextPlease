@@ -1,11 +1,14 @@
 # Engine: Relativity, four spaces with their own jurisdictions
 
-**Module:** `modules/relativity/` (`maths.py`, `minkowski.py`, `curved.py`, `tangent.py`, `metric.py`, `crossings.py`, `bridge.py`, `checks.py`, `tools.py`, `manifest.json`)
+<!-- engine-facts:begin -->
+**Version:** 0.2 · **Confidence floor:** ESTABLISHED · **Equations:** 38 · **Paper:** [section 11 of the engineering paper (engine 8)](../paper/ValaQuenta_Engineering_Whitepaper_DRAFT.md) · **Gallery:** [4 interactive pages](https://michaelrendier.github.io/ValaQuenta/gallery/relativity/index.html) · **Toolbox:** [every equation with its parameters](toolbox/43_relativity.md) · `:CALCULATED` from the registry, the paper and the galleries by `tools/doc_facts.py`
+<!-- engine-facts:end -->
+
+**Module:** `engines/physics/relativity/` (`maths.py`, `minkowski.py`, `curved.py`, `tangent.py`, `metric.py`, `crossings.py`, `bridge.py`, `checks.py`, `tools.py`, `manifest.json`)
 **Class:** `RelativityModule`
-**Version:** 0.1 (2026-11-19)
-**Confidence floor:** ESTABLISHED (the bridge file labels its readings INTERPRETATION)
 **Notebook:** [notebooks/engines/26_relativity.ipynb](../notebooks/engines/26_relativity.ipynb) · **Proof locale:** `engine/proof_locale/relativity.json`
-**Tests:** `Testing/test_relativity.py` (31) · **Toolbox:** [toolbox/43_relativity.md](toolbox/43_relativity.md)
+**Tests:** `Testing/test_relativity.py` (32) · **Toolbox:** [toolbox/43_relativity.md](toolbox/43_relativity.md)
+**Gallery:** `gallery/relativity/` (four Canvas 2D pages: jurisdiction map, boosts and Thomas–Wigner, orbit and light ray, binary pulsar; port 8796; self-check 213 values against this engine) · **Paper:** `paper/` §11
 **Narrative:** `Ainulindale/wiki/143_relativity_four_spaces.md`
 **External packages:** `numpy`, `scipy`, `sympy`
 
@@ -21,7 +24,7 @@ The engine is organised by **space**, not by field content (contrast `lagrangian
 
 ## `curved.py` (general relativity)
 
-`curvature(g, coords)` → Christoffel, Riemann, Ricci, scalar and Einstein tensors of any sympy metric. `kretschmann`, `divergence_of_einstein` (the contracted Bianchi identity). Metrics: `schwarzschild`, `de_sitter_static`, `flrw_flat`, `flrw_curved`. `solution_checks()` → Ricci = 0, K = 48M²/r⁶, G = −Λg, FLRW G_tt, Bianchi. Numbers: `schwarzschild_radius`, `photon_sphere`, `isco`, `kerr_horizons`, `hawking_temperature`, `perihelion_advance_formula`, `mercury_arcsec_per_century` (42.98), `orbit_precession_numeric`, `light_deflection_numeric` (4M/b · (1 + 15πM/16b)), `solar_deflection_arcsec` (1.751), `clock_rate_offsets` (GPS +38.5 µs/day), `tidal_component_schwarzschild`, `geodesic_deviation_numeric`, `binary_pulsar_pdot` (−2.40×10⁻¹²), `gravitational_wave_vacuum_check` (first-order Ricci of a plane wave vanishes iff ω² = k²).
+`curvature(g, coords)` → Christoffel, Riemann, Ricci, scalar and Einstein tensors of any sympy metric. `kretschmann`, `divergence_of_einstein` (the contracted Bianchi identity). Metrics: `schwarzschild`, `de_sitter_static`, `flrw_flat`, `flrw_curved`. `solution_checks()` → Ricci = 0, K = 48M²/r⁶, G = −Λg, FLRW G_tt, Bianchi. Numbers: `schwarzschild_radius`, `photon_sphere`, `isco`, `kerr_horizons`, `hawking_temperature`, `perihelion_advance_formula`, `mercury_arcsec_per_century` (42.98), `orbit_precession_numeric`, `light_deflection_numeric` (4M/b · (1 + 15πM/16b)), `solar_deflection_arcsec` (1.751), `clock_rate_offsets` (GPS +38.5 µs/day), `tidal_component_schwarzschild`, `geodesic_deviation_numeric`, `binary_pulsar_pdot` (−2.40256×10⁻¹² from the Weisberg–Nice–Taylor 2010 elements; the paper's own GR value is −2.402531(14)×10⁻¹², the raw observed −2.423(1)×10⁻¹² and the Galactic-corrected −2.398(4)×10⁻¹², Weisberg–Huang 2016; `BINARY_PULSAR_REFERENCE`), `gravitational_wave_vacuum_check` (first-order Ricci of a plane wave vanishes iff ω² = k²).
 
 ## `tangent.py`, `metric.py`, `crossings.py`
 
@@ -37,6 +40,8 @@ The engine is organised by **space**, not by field content (contrast `lagrangian
 
 ## Findings recorded while building
 
+- **Clean House 2026-11-28 (the binary-pulsar numbers).** The orbital elements and the quoted observed value were "from memory" (flagged in the docstring). Read from the papers (Weisberg, Nice & Taylor 2010; Weisberg & Huang 2016): the elements in the code were right (e, Pb, masses), the note was wrong: the observed value is −2.423(1)×10⁻¹² raw and −2.398(4)×10⁻¹² after the Galactic correction, not "about 2.40". The prediction with the 2010 elements is −2.40256×10⁻¹², 2.1σ of the paper's own −2.402531(14)×10⁻¹² (the stated mass errors alone move it by 6×10⁻¹⁶: the gap is the rounding of the masses). With the 2016 elements (masses to three decimals) the prediction is −2.4021×10⁻¹². Kept as measured; nothing was adjusted. Test: `test_binary_pulsar_against_the_published_tables`.
+
 - Light deflection: the second-order coefficient is 15π/16 · (M/b), not 15π/4 (first draft of the docstring was wrong; the integrated geodesic agrees with 15π/16).
 - Thomas–Wigner: the stored boost has −γβ in its first column, so the velocity read from L e₀ is minus u_spatial/u₀.
 - Orbit precession: the next periapsis is a *downward* crossing of u′ = 0; the upward crossing is apoapsis.
@@ -46,4 +51,5 @@ The engine is organised by **space**, not by field content (contrast `lagrangian
 
 ## Gamma function: the n-ball (added 2026-11-27)
 
-Gamma appears in this engine (see the code for where). It is also the bookkeeping of a hypersphere: the Gaussian integral of e^(−|x|²) over n dimensions is (√π)^n = (S/2)·Γ(n/2), so the unit ball has volume V(n) = π^(n/2)/Γ(n/2 + 1) and the unit sphere area S(n) = 2π^(n/2)/Γ(n/2) = n·V(n) for every real n. At n = 2 these are π and 2π, the circle. V peaks at n = 5.2569464 and S at n = 7.2569464 (`bell_curve.nball_peak`, which is the `n* ≈ 5.257` of the Ainulindale texts; its identification with the BAO freeze point is THEORETICAL, not computed). Machinery: `ValaQuenta/modules/bell_curve/maths.py` (`nball_volume`, `nsphere_area`, `nball_peak`); pictures: `gallery/hypergon_constructibility/canvas2d_nball.html` (the curves, the poles of Γ at 0, −1, −2, …) and `canvas2d_frame3d.html` (the curve in the frame n, V, S).
+Gamma appears in this engine (see the code for where). It is also the bookkeeping of a hypersphere: the Gaussian integral of e^(−|x|²) over n dimensions is (√π)^n = (S/2)·Γ(n/2), so the unit ball has volume V(n) = π^(n/2)/Γ(n/2 + 1) and the unit sphere area S(n) = 2π^(n/2)/Γ(n/2) = n·V(n) for every real n. At n = 2 these are π and 2π, the circle. V peaks at n = 5.2569464 and S at n = 7.2569464 (`bell_curve.nball_peak`, which is the `n* ≈ 5.257` of the Ainulindale texts; its identification with the BAO freeze point is THEORETICAL, not computed). Machinery: `ValaQuenta/engines/statistics_and_signal/bell_curve/maths.py` (`nball_volume`, `nsphere_area`, `nball_peak`); pictures: `gallery/hypergon_constructibility/canvas2d_nball.html` (the curves, the poles of Γ at 0, −1, −2, …) and `canvas2d_frame3d.html` (the curve in the frame n, V, S).
+- **2026-11-28 (claim HC-3, tested).** `schwarzschild_interior(M, E)` and the equation `curved_interior`: inside r < 2M the metric signature swaps (g_tt > 0, g_rr < 0): a displacement along t is spacelike and along r timelike; a radial infaller has (dr/dτ)² = E² − (1 − 2M/r) > 0 for every r < 2M, so r cannot stay constant (minimum |dr/dτ| 1.00025 over the sampled interior); the proper time from the horizon to r = 0 is 1.3333333327 M for E = 1 (closed form 4M/3 = 1.3333333333, returned as the comparison); and r² falls monotonically along the fall, so the size of a constant-r slice (area 4πr²) is a function of the infaller's proper time. This is the standard GR statement; it does not say time is emergent (claim HC-4, undefined). Test: `Testing/test_relativity.py::test_interior_swap`. Register: `FourthAgePapers/PiFromAbove/NOTES_2026-11-28_horizon_unwrapping.md`.

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `hyperwebster` — `ValaQuenta/modules/hyperwebster/` |
+| Module | `hyperwebster` — `ValaQuenta/engines/language_and_semantics/hyperwebster/` |
 | Class | `HyperWebsterModule` |
 | Version | 0.111 |
 | Confidence floor | THEORETICAL |

@@ -4,7 +4,7 @@
 |---|---|
 | Scope | a unit as a point in the 7-axis SI exponent lattice; the lineage of a named unit (Tesla) traced and recombined; `EQUATION_INDEX` as the unit-signature analogue of the WordNet context vector; units as a geometry that does no work |
 | Written | 2026-08-25, continuing [95](95_the_scale.md) and [96](96_the_riemann_fermat_horizon.md) |
-| Code | `GenerationalLineage/engine/lineage.py` PW16 (the engine named SedenionFactoralRelativity when the page was written); the independent port `ValaQuenta/modules/units/` (`SI_BASE`, `LINEAGE_TABLE`, `EQUATION_INDEX`, `unit_mul/div/pow`, `unit_lineage_decompose`, `verify_lineage_table`, `equation_index_lookup`); the original design `PtolemyDesktop/Archimedes/UnitVector.py`; sibling pages `GenerationalLineage/wiki/Units-and-the-Equation-Index.md`, `ValaQuenta/wiki/units.md` |
+| Code | `GenerationalLineage/engine/lineage.py` PW16 (the engine named SedenionFactoralRelativity when the page was written); the independent port `ValaQuenta/engines/foundations/units/` (`SI_BASE`, `LINEAGE_TABLE`, `EQUATION_INDEX`, `unit_mul/div/pow`, `unit_lineage_decompose`, `verify_lineage_table`, `equation_index_lookup`); the original design `PtolemyDesktop/Archimedes/UnitVector.py`; sibling pages `GenerationalLineage/wiki/Units-and-the-Equation-Index.md`, `ValaQuenta/wiki/units.md` |
 | The author | "information lives in the units, and units can 'spectrally show' direct generational lineage … mitochondrial lineage if you will … the 'units' are directly 'how the geometries hold the permutation'", and, naming the page: "it's the smallest part but carries the most multidimensional context … the units will identify exactly what equations matter … they are the equation index." |
 | Confidence | dimensional analysis and the table entries: ESTABLISHED (re-run) · "units are the equation index" as a design statement: `INTERPRETATION` · the "geometry does no work" parallel: `INTERPRETATION` |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
@@ -32,7 +32,7 @@ and the trace recombines exactly to the declared vector (PW16). Like a mass spec
 
 ```python
 import importlib
-u = importlib.import_module('ValaQuenta.modules.units.maths')
+u = importlib.import_module('ValaQuenta.engines.foundations.units.maths')
 print('SI base axes:', u.SI_BASE)
 vt = u.verify_lineage_table(); print('verify_lineage_table: holds =', vt['holds'], '; named units checked:', len(vt['results']))
 t = u.unit_lineage_decompose(u.unit_vector([1, 0, -2, -1, 0, 0, 0], 'T'), u.LINEAGE_TABLE)
@@ -70,7 +70,7 @@ The first lineage-tracer stored a composite's ancestry as bare parent names (`('
 
 - `PtolemyDesktop/Archimedes/UnitVector.py`: the original design (string-list based, "beginnings", predating this page);
 - `GenerationalLineage/engine/lineage.py` PW16: the exponent-vector port, self-tested against the engine's own `_record`/`Status` machinery (the engine now reports 44/44 relations hold, [92](92_ring_theory_spine.md));
-- `ValaQuenta/modules/units/`: the `EquationModule` port plus `EQUATION_INDEX`, the new content this page names (Listing 1).
+- `ValaQuenta/engines/foundations/units/`: the `EquationModule` port plus `EQUATION_INDEX`, the new content this page names (Listing 1).
 
 Independent ports, not shared imports: the per-repository self-containment convention used for `factoral_spiral`, `cross_ratio` and the other cross-cutting results.
 

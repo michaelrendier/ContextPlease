@@ -1,5 +1,7 @@
 # 123 — σ_RB Mass-Gap Calibration: Three Sigmas, and What Does Not Conflate
 
+> **RETRACTED 2026-11-28 (ACA-001).** Where this page calls Δ "the mass gap" or "the BAO residue", read: the rounding residue of d*. The σ-conflation findings stand. The text below is kept exactly as written. There is no derivation of the Yang–Mills mass gap in this project: Δ = Ω − d*·ln 10 = 0.000707 is the rounding residue of d* (0.246 against 0.2463072) and no BAO quantity enters it. Record: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md) · autopsy: `ValaQuenta/archive/ACA-001_bao_mass_gap/README.md` · removed wording: [`INFRACTIONS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
+
 > d* faces (all four are needed to chart ln(10) in Universal Native Space):  
 >   d*         = 0.24600          the value the code runs with (Boundary, σ_ζ=½ plane)  
 >   d*_taut    = 0.246307201473  A_π/ln10, the Flow (radial unit)  
@@ -12,7 +14,7 @@
 |---|---|
 | Scope | a cross-test of `bao_mass_gap.py` against `oblique_gear_test.py`: the three objects named σ in the codebase; Δ fed into σ_RB's tilt; the strut-blindness of σ_self; a T7 mean-sensitivity anomaly; the "rectifier law" |
 | Measured | 2026-09-23; continues [75b](75b_bao_mass_gap_engine.md), [14](14_redblue_hamiltonian.md), [25](25_sedenion_manual.md) |
-| Code | `ValaQuenta/bao_mass_gap.py`; `ContextPlease/claude/scratchpad/2026-08-31_oblique-gear/oblique_gear_test.py` (`sigma_rb`, `tilt_axis`, `p_red_blue`, `sigma_self`) and `ANOMALY_CHASE.md` |
+| Code | `ValaQuenta/working/engines_pending/bao_mass_gap.py`; `ContextPlease/claude/scratchpad/2026-08-31_oblique-gear/oblique_gear_test.py` (`sigma_rb`, `tilt_axis`, `p_red_blue`, `sigma_self`) and `ANOMALY_CHASE.md` |
 | Confidence | the algebra of strut-blindness and the rectifier law: ESTABLISHED (re-derived and re-run, Listing 1) · **one number of the 2026-09-23 record does not reproduce** (§2) · T7: OPEN |
 | Last verified | 2026-11-13: Listing 1 executed; the formulas of `sigma_rb`, `p_red_blue` and `sigma_self` were read from the source; the T7 drift runs were not repeated |
 
@@ -22,7 +24,7 @@
 
 | Name | Where | What it is |
 |---|---|---|
-| **σ_ζ** | `ValaQuenta/modules/h_rb_hat/maths.py`, `sigma` parameter | Re(s), the Dirichlet/Euler coupling exponent; a single float. Facets 0, ½, 1, 2, real-only ([14](14_redblue_hamiltonian.md) §4). **No string/M-theory facet at this level.** |
+| **σ_ζ** | `ValaQuenta/engines/operators/h_rb_hat/maths.py`, `sigma` parameter | Re(s), the Dirichlet/Euler coupling exponent; a single float. Facets 0, ½, 1, 2, real-only ([14](14_redblue_hamiltonian.md) §4). **No string/M-theory facet at this level.** |
 | **σ-strata** | [25](25_sedenion_manual.md) §IX, σ₀ … σ₄ | ordinal nested-inclusion levels of the sedenion (how many of the 16 components are switched on); not a continuous exponent. σ₄ = all 16 active, "String / ground state" |
 | **σ_RB** | `oblique_gear_test.py` | σ_RB[k] = ψ[k]·conj(ψ[k⊕4]), ψ ∈ ℂ¹⁶; tilt = Re (an 8-vector, driven), axis = Im (an 8-vector, the conserved anchor). `σ_self` (red/(red + blue), the code's name) is a separate derived scalar built from σ_RB |
 
@@ -99,3 +101,27 @@ log-log slope of (sigma_self - 1/2) against lambda over 1e2..1e5: -1.0000
 ## 6. Related pages
 
 [75b](75b_bao_mass_gap_engine.md) · [14](14_redblue_hamiltonian.md) · [25](25_sedenion_manual.md) · [85](85_the_apex_path.md) · [120](120_symmetry_breaking_is_the_instrument.md)
+
+## The scalar output over σ, 0 to 1,000,000 (added 2026-12-02; nothing above changed)
+
+`maths.sigma_rb_evaluate` at (x, p, g₂, g₃) = (1, 1, 1, 0) returns (3061/1200)·Σ_p p^(−σ): the σ-dependence of the scalar output is entirely the prime sum (tests S1–S9, `ValaQuenta/Testing/test_h_rb_hat_scale.py`). A summary (full table, graph, constants object and the F = ma derivation: wiki [150](150_the_scalar_output_of_h_rb_hat_and_the_irrational_constants.md)):
+
+| σ | output, N = 20 | N = 100,000 | exact (σ > 1) |
+|---|---|---|---|
+| 0 | 51.0167 | 255083.0 | diverges |
+| 0.5 | 12.7277 | 501.117 | diverges |
+| 1 | 4.44576 | 7.41309 | diverges |
+| 2 | 1.14712 | 1.15361 | 1.15361 |
+| 5 | 0.0912051 | 0.0912051 | 0.0912051 |
+| 10 | 0.00253452 | 0.00253452 | 0.00253452 |
+| 100 | 2.01225e-30 | 2.01225e-30 | 2.01225e-30 |
+| 1000 | 2.3806e-301 | 2.3806e-301 | 2.3806e-301 |
+| 10000 | 1.27857e-3010 | 1.27857e-3010 | 1.27857e-3010 |
+| 100000 | 2.55338e-30103 | 2.55338e-30103 | 2.55338e-30103 |
+| 1e+06 | 2.57643e-301030 | 2.57643e-301030 | 2.57643e-301030 |
+
+* The sum converges only for σ > 1 (exact limit: the prime zeta function); at σ ≤ 1 it diverges with N (σ = 1 like ln ln N); **σ = ½ is not special in the scalar evaluation**: the module's `balance` / `on_critical_line` depend on (x, p), not σ (anomaly, S2).
+* −ln(output)/σ → ln 2 as σ → ∞: the p = 2 term is the ground state of the prime sum.
+* F = ma: the facet energy H = G(xπ + π²/2 + ℘(x)), G = p^(−σ), has the Hamilton flow x″ = G²(x − ℘′(x)): Newton's law with m = 1 at clock rate G; the blue term alone gives −℘′ (S5, S5b). It is derived from the energy, not a factor of it.
+* On the real axis the sedenion scalar object is C = α e₀, Ĥ_RB = Ĥ_BR = α I and J_red + J_blue = 0 (lift B, S6).
+* The log-primes ln p are the independent unit axes (integer exponent coordinates) of the terms p^(−σ) = e^(−σ ln p) (S8); among 20 listed constants only √5 = 2φ − 1, ln 10 = ln 2 + ln 5 and (multiplicatively) d* = Ω/ln 10 are relations (S7).

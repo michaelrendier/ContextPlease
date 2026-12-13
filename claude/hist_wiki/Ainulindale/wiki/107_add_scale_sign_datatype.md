@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Scope | the tier-0 floor Aff(1, ℝ) = ADD ⋊ (SCALE × SIGN) as a value type; its generators, word, fold, operations, firing order, `ASSWord`, Smith charts; the fast-inverse-square-root example; the reconstruction claim and its scope; three conjectures (J_green, the Two-Trees containment, string theory as the M ⟂ J residual); SIGN and the Noether-current direction |
-| Engines | `ValaQuenta/modules/add_scale_sign/` (value type + `EquationModule`; `ValaQuenta/wiki/add_scale_sign.md`); `GenerationalLineage/engine/add_scale_sign.py` (engine and decomposer tool, formerly under SedenionFactoralRelativity); decomposition maths (four-question test, roll-down) in `VAPMIP/add_scale_sign.py`; reference `.clauderc_canonical_maths` "ADD:SCALE:SIGN — the tier-0 datatype" |
+| Engines | `ValaQuenta/engines/foundations/add_scale_sign/` (value type + `EquationModule`; `ValaQuenta/wiki/add_scale_sign.md`); `GenerationalLineage/engine/add_scale_sign.py` (engine and decomposer tool, formerly under SedenionFactoralRelativity); decomposition maths (four-question test, roll-down) in `VAPMIP/add_scale_sign.py`; reference `.clauderc_canonical_maths` "ADD:SCALE:SIGN — the tier-0 datatype" |
 | Related | [95](95_the_scale.md), [92](92_ring_theory_spine.md), [61](61_up_down_not_forward_backward.md), `generational-lineage` skill §§0–3 |
 | Confidence | the group, the laws and the identities: ESTABLISHED (re-run, Listing 1) · the "word" u of a composite and the fold of a composite: a definition with a stated defect (§3) · the reconstruction claim: scoped (§9) · §10–§12: `THEORETICAL`, flagged |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below. The module's own self-tests were not re-run |
@@ -113,7 +113,7 @@ LAURELIN (composite, "what is") is all around TELPERION (irreducible, "what cann
 
 ## 12. String theory as the M ⟂ J residual  `CONJECTURE`, no engine
 
-The Mandelbrot set (parameter space, z₀ = 0, c varies) and the Julia sets (dynamical space, c fixed, z₀ varies) are the two orthogonal viewpoints of z ↦ z² + c. The author's conjecture: string theory is the residual of that orthogonal pair, the same "residual" as the error check ([98](98_provenance_and_citations.md) §B; `~/.clauderc_user_provenance` §1.20) and the BAO spectral residue ([75b](75b_bao_mass_gap_engine.md)). THEORETICAL; no engine; recorded as the natural next probe.
+The Mandelbrot set (parameter space, z₀ = 0, c varies) and the Julia sets (dynamical space, c fixed, z₀ varies) are the two orthogonal viewpoints of z ↦ z² + c. The author's conjecture: string theory is the residual of that orthogonal pair, the same "residual" as the error check ([98](98_provenance_and_citations.md) §B; `~/.clauderc_user_provenance` §1.20) and the rounding residue Δ of d* (ACA-001) ([75b](75b_bao_mass_gap_engine.md)). THEORETICAL; no engine; recorded as the natural next probe.
 
 ## 13. SIGN and the Noether-current direction (2026-09-28)  `ESTABLISHED` (the identity)
 

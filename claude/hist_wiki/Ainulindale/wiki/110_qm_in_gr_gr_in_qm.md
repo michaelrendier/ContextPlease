@@ -78,7 +78,7 @@ jurisdiction takes over; gravitational collapse, "the fuel of decomposition", ig
 
 ## 7. Honest boundaries
 
-- **Calculated:** Ω_ZS = W(1) = 0.56714… and d\* = Ω_ZS/ln 10 ≈ 0.246 ([17](17_alpha_omega_d_star.md)); the dim-4/dim-8 rung gap ([93](93_qm_gr_by_tree.md)); the BAO residue Δ > 0, invariant in mode number (`bao_mass_gap`). **Correction to the earlier cross-reference:** "73 % of curvature is a boundary phenomenon" is an unenriched count (crossing triples are 80 % of all triples, [93](93_qm_gr_by_tree.md) §3); it is not used as evidence here.
+- **Calculated:** Ω_ZS = W(1) = 0.56714… and d\* = Ω_ZS/ln 10 ≈ 0.246 ([17](17_alpha_omega_d_star.md)); the dim-4/dim-8 rung gap ([93](93_qm_gr_by_tree.md)); the rounding residue Δ of d* (ACA-001) Δ > 0, invariant in mode number (`bao_mass_gap`). **Correction to the earlier cross-reference:** "73 % of curvature is a boundary phenomenon" is an unenriched count (crossing triples are 80 % of all triples, [93](93_qm_gr_by_tree.md) §3); it is not used as evidence here.
 - **Asserted, not yet calculated:** the exact height of the QM-in-GR floor; the identification of the QM↔GR shear current with σ_RB specifically; "GR-in-QM shaped the universe" as a strong claim against the standard inflationary-perturbation account it rephrases.
 - This is a reading of the seam, not a theory of it. The VAPMIP UFT gets its own treatment.
 

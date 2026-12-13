@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Module | `noether_information` — `ValaQuenta/modules/noether_information/` |
+| Module | `noether_information` — `ValaQuenta/engines/physics/noether_information/` |
 | Class | `NoetherInformationModule` |
 | Version | 0.111 |
 | Confidence floor | CONJECTURE |

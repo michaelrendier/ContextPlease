@@ -5,13 +5,13 @@
 | Scope | the T32/GF(2) reading of the real SHAttered collision (Stevens et al., CWI/Google, 2017): the expanded message-schedule differential, where it vanishes |
 | Origin | 2026-07-17, the author with Claude |
 | Predecessors | [78](78_t32_nilpotency.md), [21](21_chladni_zipf_riemann.md), [79](79_prime_gate_alarm.md) |
-| Code | `TuringStack/wiki/SHA1-Real-Collision-Geometry-2026-07-17.md`, `TuringStack/paper.tex` §3, `TuringStack/sha1_chladni_figure.py`, `TuringStack/hypercomplex_laplacian.py`; data `TuringStack/shattered_data/shattered-{1,2}.pdf` |
+| Code | `TuringStack/wiki/udeo/SHA1-Real-Collision-Geometry-2026-07-17.md`, `TuringStack/udeo_crypto/paper.tex` §3, `TuringStack/udeo_crypto/sha1_chladni_figure.py`, `TuringStack/udeo_crypto/hypercomplex_laplacian.py`; data `TuringStack/udeo_crypto/shattered_data/shattered-{1,2}.pdf` |
 | Confidence | the measurements: ESTABLISHED (reproduced from the files 2026-11-13) · the geometric reading: `INTERPRETATION` · scope: a characterisation of an already-broken hash; no new attack |
 | Last verified | 2026-11-13: both PDFs hashed and the schedule differential recomputed; output quoted below |
 
 ## 0. What changed
 
-`TuringStack/paper.tex` carried a Proposition that the real SHAttered message differential lies in
+`TuringStack/udeo_crypto/paper.tex` carried a Proposition that the real SHAttered message differential lies in
 the T32/GF(2) XOR-linear null space, never checked against the real files. It was checked
 against the files from the original disclosure (`shattered.io`), verified against the known
 public hash, with a from-scratch SHA-1 implementation.
@@ -35,8 +35,8 @@ Wₜ = ROL₁(Wₜ₋₃ ⊕ Wₜ₋₈ ⊕ Wₜ₋₁₄ ⊕ Wₜ₋₁₆) and
 
 ```python
 import struct, hashlib
-a = open('TuringStack/shattered_data/shattered-1.pdf', 'rb').read()
-b = open('TuringStack/shattered_data/shattered-2.pdf', 'rb').read()
+a = open('TuringStack/udeo_crypto/shattered_data/shattered-1.pdf', 'rb').read()
+b = open('TuringStack/udeo_crypto/shattered_data/shattered-2.pdf', 'rb').read()
 print('sha1 equal:', hashlib.sha1(a).hexdigest() == hashlib.sha1(b).hexdigest(), hashlib.sha1(a).hexdigest(),
       '| sha256 equal:', hashlib.sha256(a).digest() == hashlib.sha256(b).digest(), '| sizes', len(a), len(b))
 diff_blocks = [i for i in range(len(a) // 64) if a[64*i:64*i+64] != b[64*i:64*i+64]]

@@ -4,7 +4,7 @@
 |---|---|
 | Scope | the author's reading of a telescope as a caustic operator on the L_(I|O) record; the Zeno resolution by a measurement floor; what the numbers do and do not support |
 | Origin | 2026-06-13 cascade capture (author's statement quoted in §1) |
-| Code | `ValaQuenta/modules/l_io_photon_path` (the photon-path engine), `VAPMIP/monad.py` (GAP, Dirichlet projection) |
+| Code | `ValaQuenta/engines/physics/l_io_photon_path` (the photon-path engine), `VAPMIP/monad.py` (GAP, Dirichlet projection) |
 | Confidence | the optics and the Zeno series: ESTABLISHED · the equivalences in §4–§6: `INTERPRETATION` · "past states are recovered by the Mind's Eye": `CONJECTURE` |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 
@@ -71,7 +71,7 @@ What it shows:
   fails mod 3 (0 ≠ 1). The earlier text of this page and of [59](59_the_secret_in_the_simpsons.md)
   quoted the first number's two sides as 1.0600×10⁴³ and 2.1677×10⁴³ with sum
   3.2277×10⁴³; the correct values are 6.3977×10⁴³ for the sum (and for 4472¹²).
-- The mass-gap constant GAP = 0.000707358 is within 0.035 % of 1/(1000√2), and
+- The mass-gap constant GAP = 0.000707358 is within 0.035 % of 1/(1000√2) *[2026-11-29, ACA-011: a near match inside the input uncertainty (1.15e-3 for half a unit of the last digit of d* = 0.246), not an identity; ValaQuenta `wiki/inductive_onset_residual.md`]*, and
   1/GAP² = 1.9986×10⁶: with unit coefficients, the Dirichlet terms i^(−½) fall below
   GAP at i ≈ 2×10⁶. That is the truncation point of the projection in §4.
 - A mirror's resolution floor is a number you can compute (Hubble ≈ 0.058″); GAP is

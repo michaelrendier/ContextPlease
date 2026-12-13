@@ -5,7 +5,7 @@
 | Status | **First capture (2026-06-08, "revolutionary result, immediate paper"); `CONJECTURE`.** The decomposition is a reading of standard chemistry in the framework's vocabulary. Prediction P1 was computed on 2026-11-13 and **fails** (r = 0.006 against the stated threshold r > 0.90); P2–P4 need data not held locally and have not been run |
 | Predecessors | [22](22_constant_facets.md), [18](18_fermat_lattice.md), [45](45_t_transformer_the_circle_itself.md) |
 | Paper directory | `FourthAgePapers/InertiaEntropy/` (README: "theory first-captured, pre-registration pending") |
-| Code | Listing 1 (P1 and the microstate counts); the project's chemistry engine is `ValaQuenta/modules/tier9_chem` ([23](23_resonant_recognition.md)) |
+| Code | Listing 1 (P1 and the microstate counts); the project's chemistry engine is `ValaQuenta/engines/chemistry/tier9_chem` ([23](23_resonant_recognition.md)) |
 | Last verified | 2026-11-13: Listing 1 executed |
 
 ## 1. The decomposition  `interpretation`

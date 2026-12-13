@@ -469,3 +469,11 @@ export REDPAGES="$PROJ/RedPages"
 
 # ── ACA pages (2026-11-28): aca_repo_page.py names the model that wrote a generated page from this variable.
 export ACA_MODEL="Claude Opus 5.5, claude-opus-5-5"
+
+# ── 2026-12-12 additions (Wernicke / UserState work) ──────────────────────────────────────────────────────────────────────────────────
+export EMOTION_LEXICONS="$HOME/Documents/Collections/EmotionLexicons"   # GoEmotions (Apache-2.0), NRC EmoLex (non-commercial research; LOCAL ONLY); licences: ~/.clauderc_licenses @LIC_EMOTION_LEXICONS
+export DSM5_TXT="$HOME/Documents/Herbs-Medicine-Health/DSM-5.txt"        # the DSM-5 as OCR text (3.1 MB); neurotransmitter list: VAPMIP/Currentwork/DSM5_NEUROTRANSMITTERS.md
+export SEP_CORPUS="$HOME/Documents/Collections/StanfordEncyclopedia"     # Stanford Encyclopedia of Philosophy reading copy: html/ and text/; personal use, LOCAL ONLY, never committed
+export SWARTZ_HARNESS="$PROJ/VAPMIP/Currentwork/Wernicke/swartz_harness"  # wrapper around Aaron Swartz's html2text (vendored UNALTERED, hash-checked; in his memory)
+export CREDSCAN="$PROJ/ContextPlease/claude/scripts/credscan.py"         # MANDATORY credential scan before every push; global hook ~/.githooks/pre-push (core.hooksPath); never --no-verify
+# WARNING: $PROJ/DataSets is a symlink to /media/rendier/Datasets/ThePlace/DataSets, which is NOT mounted on this machine. Never write through it (2026-12-12: downloads landed in $PROJ by mistake).

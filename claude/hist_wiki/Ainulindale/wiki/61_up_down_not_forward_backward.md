@@ -4,7 +4,7 @@
 |---|---|
 | Scope | the 2026-06-13 correction of the Noether-current framing from "forward/backward" to "up/down in the Cayley–Dickson tower"; the forced-σ meeting point; what the correction fixes and what it leaves open |
 | Corrects | [05](05_noether_engine.md), [06](06_noether_information_engine.md), the ValaQuenta `noether` page ("forward/backward current") |
-| Code | `ValaQuenta/modules/noether` (`forced_sigma`) |
+| Code | `ValaQuenta/engines/physics/noether` (`forced_sigma`) |
 | Confidence | F(σ) = B(σ) ⇔ σ = ½: ESTABLISHED (algebra) · up/down as the orientation of the currents: `INTERPRETATION` (consistent with the octonion-halves reading of [14](14_redblue_hamiltonian.md) §3) · "σ = ½ is the shadow of the world above": `THEORETICAL` |
 | Last verified | 2026-11-13: Listing 1 executed; its output is quoted below |
 
