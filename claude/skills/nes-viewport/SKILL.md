@@ -1,11 +1,13 @@
 ---
-name: nes-viewport
+name: yoga-nes-viewport
 description: >
   Methodology for a 2D viewport onto a map larger than itself — offset/clamp math,
   the three composited layers, menu-driven (D-pad / arrow-key) navigation, and a
   reusable "move-to-top / move-to-bottom" acceptance test that proves a scrollbar
   sweeps the WHOLE content through its viewport. Uses NES scroll archetypes
   (side-scroller, top-down, screen-snap, auto-scroll, parallax) as the test corpus.
+  Also the cursor-on-item (lynx) navigation model for keyboard-only terminals: Down/Up pick the next item,
+  Right/Enter open it, Left go back along a history stack, a footer of valid keys.
   Load when building or debugging any scrolling region: a scrollbar or thumb that
   is stuck / wrong-sized / out of sync with the content, an Android RecyclerView /
   NestedScrollView / ScrollView that "doesn't scroll" or has three panes that
@@ -154,6 +156,50 @@ in the selection attr, the rest as a dim `│`. Keys: `KEY_UP/DOWN → oy ∓= 1
 `KEY_PPAGE/NPAGE → oy ∓= vh-1`, `KEY_HOME/END → 0 / max_oy`, then always
 `oy = max(0, min(oy, max_oy))`. `assets/viewport_demo.py` is a working reference.
 
+## 9. Cursor-on-item navigation — the lynx model (keyboard-only terminals)
+
+Added 2026-12-13 from the **Lynx 2.9.0** keystroke help (`/usr/share/doc/lynx-common/lynx_help/keystrokes/keystroke_help.html.gz`, read with `lynx -dump`), at Cody's request, as the dataset for "user-friendly console navigation". Use it when a screen has **items** (rows, links, cards) rather than a free scroll, and there is no mouse.
+
+**The model.** The viewport of §1 stays; on top of it a **cursor lives on an item**, not on a pixel or a line:
+
+| lynx key | command | rule |
+|---|---|---|
+| Down / Up | next / previous item | the view follows the cursor (it scrolls only when the cursor reaches an edge); never wraps, never leaves the list |
+| Right, Enter | open the item | **push** on the history (remember cursor + offset of this screen) |
+| Left | back | **pop**: the previous screen returns with the same item under the cursor and the same offset. The root has nowhere to go back to. One universal "back" key |
+| Space, `+`, `^F` / `b`, `-`, `^B` | page down / up | one viewport less one row of overlap (§3) |
+| `)` / `(` | half page down / up | |
+| `^A` / `^E` | first / last page (home / end) | end is flush: the last item on the last row (§4) |
+| `/`, `n`, `N` | search in the list; next / previous match | case-insensitive, wraps once, the cursor lands on the match |
+| `g` | go to a named place | a prompt with completion (a window name, an id) |
+| `j` | jump from a short list | a numbered menu |
+| `?` or `h` | help | |
+| `k` | **show the actual key map** | generated from the same table the program uses, so it can never be stale |
+| `=` | info about the current item | id, type, state, where it is |
+| Backspace | the history page | the breadcrumb as a list; pick an entry to return to |
+| `l` | list the references (the items on this screen) | |
+| `o` | options | |
+| `q` / `Q` | quit with confirmation / quit now | |
+
+**What makes it friendly (the dataset):** (1) very few motions to learn: four arrows do almost everything; (2) back is always Left and always lands where you were; (3) the **two footer lines** say what the keys do *in this context* (lynx: "Use arrow keys to move, '?' for help, 'q' to quit, '<-' to go back"); (4) a key you forget is one key away (`?`, `k`); (5) searching and jumping are single keys, not menus; (6) numbered shortcuts are optional (lynx `-number_links`).
+
+**Rules for building it.**
+- The key bindings are **data** (`LYNX_KEYS` in `assets/cursor_nav.py`); the footer, the `k` screen and the help are generated from that data. No key is documented in two places.
+- A context lists only the keys valid there; the footer is truncated to the width, never wrapped off-screen.
+- Anything that opens something pushes the history; anything that replaces the root (choosing another window) **resets** it.
+- Aliases are allowed (`j`/`k` as vi keys, `^N`/`^P`, `Home`/`End`, `PgUp`/`PgDn`), but the lynx keys are the documented ones.
+- Mouse-free is a design goal for a terminal left open all day: no click-only action may exist.
+
+**Acceptance test — `assert_nav_sound(nav)`** (`assets/cursor_nav.py`, framework-agnostic; port it with the model):
+1. after EVERY command: `0 <= cur < n`, `0 <= top <= max(0, n − vh)`, `top <= cur <= top + vh − 1` (the cursor never leaves the viewport, the view never scrolls past the end); an empty list has `cur = −1`;
+2. home → item 0 with row 0 on top; end → last item with `top == max_top` (flush: no gap, no clip); down at the end and up at the top **do not move and do not wrap**;
+3. SWEEP: page_down from home until the end; the union of visible items is every item; no item is skipped;
+4. RESIZE (shrink, grow, append, remove) keeps the cursor on its item and the invariants;
+5. HISTORY: open then back restores the previous screen's cursor and offset; the root cannot be popped; `trail()` is the breadcrumb.
+The gate can fail: a model whose `max_top` is off by one is reported by "end: cursor … not in the viewport".
+
+**Curses specifics:** draw the footer on the last two rows, the breadcrumb on the first; the cursor row in the selection attribute; a scrollbar in the right column derived from `top` (§7); `KEY_RESIZE` calls `resize()`; run network work off the UI thread and show results in the status line. See `references/cursor-navigation.md`.
+
 ## 8. Failure → cause
 
 | assertion that fails | almost always |
@@ -165,6 +211,9 @@ in the selection attr, the rest as a dim `│`. Keys: `KEY_UP/DOWN → oy ∓= 1
 | THUMB full‑length when it should be short | `thumb_len` uses `vh/ch` with `ch` still == `vh` (pre‑data) — recompute after the data loads and on every resize |
 | SWEEP leaves a gap | `page_down` delta is `vh` but should be `vh - overlap`, or the last partial page is skipped because `oy` already equals a value `> max_oy - vh` |
 | SWEEP overshoots past `ch-1` | no clamp after `page_down` |
+| cursor is on an item that is off-screen after a resize | `resize()` did not call the cursor-follow fix; the viewport was shrunk under the cursor |
+| "back" lands on the top of the list, not where I was | the history stored only the screen name; it must store cursor + offset (`History.save_top`) |
+| the key help disagrees with the keys | help text written by hand; generate it from the key table |
 | box scrolls the whole screen instead of itself (Android) | shared outer `ScrollView`; make each box its own bounded scroll container (§6) |
 
 ## Files
@@ -175,3 +224,5 @@ in the selection attr, the rest as a dim `│`. Keys: `KEY_UP/DOWN → oy ∓= 1
 - `assets/viewport.py` — framework‑agnostic `Viewport` + `Scrollbar` + `assert_viewport_sound()`.
 - `assets/viewport_demo.py` — curses demo: drive an archetype, watch the thumb, run the test.
 - `assets/nes_scan.py` — classify a NES directory by iNES header.
+- `assets/cursor_nav.py` — `ListNav` + `History` + `LYNX_KEYS` + `footer` + `assert_nav_sound()` (the lynx cursor-on-item model, §9).
+- `references/cursor-navigation.md` — the lynx key table in full, how it maps to the web/Qt/Android/curses faces, and what was measured.
