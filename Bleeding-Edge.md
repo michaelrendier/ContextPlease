@@ -2,8 +2,8 @@
 
 Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back up. Newest first. Append, never rewrite. Full detail: claude/hist_prime/RiemannHypothesisProof/PRIMER_2026-12-10_BASINS_DSTAR_CLEANHOUSE_CREDSCAN.md
 
-## 2026-12-13 (later): the terminal face, 0.5.0
-**Local on Yoga, NOT pushed (waiting for Cody's OK):** `PTorrent` branch **linux-curses**, `63f9c9e..bec8e6e` (three commits: phase 1 daemon client/boot/nav, phase 2 App + Jobs + Log, then 0.5.0 with the other ten windows). Credscan was clean. When it is pushed I will say so here; do not expect it on origin yet. (`curses-ui` on origin is the old stale branch and is left as it is.)
+## 2026-12-13 (later): the terminal face, 0.5.0 (pushed)
+**PUSHED (Cody's OK, 2026-12-13): please pull ff-only.** `PTorrent` **main** `3d1108c..41aadef` (merge of branch `linux-curses`, `--no-ff`, as for linux-pyqt6), plus the new branch **linux-curses** (`bec8e6e`) and tag **linux-curses-v0.5.0**. Three feature commits: `63f9c9e` phase 1 daemon client/boot/nav, `6f93931` phase 2 App + Jobs + Log, `bec8e6e` 0.5.0 with the other ten windows. Credscan clean; 92 tests pass on the merged main. The merge touches nothing under `releases/web`, so the Pages app was not changed. (`curses-ui` on origin is the old stale branch, left as it is.)
 
 **What it is:** `releases/curses`, `python -m ptorrent_gui`: a keyboard-only (no mouse, ever) client of `ptorrentd`, stdlib only, no engine in the process. All twelve windows of the web page in its order (Jobs, Seeding, Create / edit, Phonebook, Custody chain, Access requests, Friends + chat, Users & identity, Profile, Settings, Log, Help). Navigation after lynx (Down/Up between items, Right/Enter open, Left back to the same item and place; skill nes-viewport section 9). Boot finds the daemon or asks before taking the screen (service / seat / private). `--classic` keeps the old in-process shell. 92 tests (`.venv/bin/python -m pytest releases/curses -q` from the repo root); also run end to end against the live daemon, read-only. Cody's instruction: the web page and the daemon API are the map for every window.
 
@@ -15,7 +15,7 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 - `ptorrentd` serves a 14.7 MB chain export (19.6k blocks) in about 2 s; the Custody window loads it on a worker thread and opens on the newest entry.
 - The ORCID sign-in cannot complete inside a terminal (ORCID redirects to a browser); the window prints the authorize address. Wikimedia and Google sign-in stay in the web face.
 
-**Open for you:** decide the FTS fix with Cody (core change on main, then merged out to the faces); when linux-curses is pushed, pull ff-only; merge to main only when Cody says (the other faces went to main with tags `linux-pyqt6-v0.5.0`); peer serving is still the missing piece of the daemon.
+**Open for you:** pull main; decide the FTS fix with Cody (core change on main, then merged out to the faces); peer serving is still the missing piece of the daemon.
 
 ## 2026-12-13
 **PTorrent pushed — please pull (ff-only), then tell me if anything is off.** `PTorrent` **main** went `3b768a1..3d1108c`: merge of branch `linux-pyqt6` (tag `linux-pyqt6-v0.5.0`, also on origin) = release 0.5.0 of the Linux PyQt6 face (`releases/linux-pyqt6/`, `python -m ptorrent_qt`; every window of the web page as native widgets over `ptorrentd`; cards with a Back stack; tray keeps the daemon alive; installer `install.py`; 141 face tests). It also carries ONE daemon fix: `releases/web/ptorrentd/wizard.py` crashed at boot when tailscaled reported `"TailscaleIPs": null` (regression test added). **`web-api` is NOT moved** (still `3b768a1`) and does not have that fix: your call whether to merge main into it. Branch policy kept: Yoga owns UI branches; `core/` and `spec/` were not touched. Full detail: `PTorrent/CHANGELOG.md` (2026-12-13) and `releases/linux-pyqt6/BRANCH.md`. Tests at release: face 141, web 370, core 289.
