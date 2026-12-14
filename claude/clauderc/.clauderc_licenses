@@ -69,7 +69,7 @@ Standing protocol: every download of another person's work also goes to ContextP
 
 @LIC_PUBLISHED_PAPERS_FIGURES
 Figures/tables reproduced from other authors: need that publisher's permission or an open licence; computed-from-their-data figures are ours
-but cite the data source. Paper clauderc standing sections: assistant note first, :CALCULATED suffix, GL section before GL results, ContextPlease appendix.
+but cite the data source. [SEEN 2026-12-13] arXiv papers (e.g. Meister et al., Locally Typical Sampling, arXiv:2202.00666): arXiv's non-exclusive licence does not grant redistribution -> keep the PDF LOCAL ONLY (untracked), carry the citation + the definition used in tracked text. Paper clauderc standing sections: assistant note first, :CALCULATED suffix, GL section before GL results, ContextPlease appendix.
 
 @LIC_FIRMWARE_AND_VENDOR_FILES
 /home/rendier/Projects/BIOS/ (HP BIOS capsule S301LAAS.215, ACPI_3_Errata_A.pdf): vendor-proprietary / third-party documents.  [SEEN existence]
@@ -114,3 +114,6 @@ Added 2026-12-12 (Cody: anything that can be included with a licence, put the li
    notice kept. Currently: design reference only, no code copied.
 
 # 2026-12-02 PTorrent decentralized service: Transmission 4.0.5 is GPL-2.0/3.0; used for behaviour only, no code copied into LGPL PTorrent.
+
+# 2026-12-12 PTorrent linux-pyqt6 face: PyQt6 6.12.1 (Riverbank) is GPL v3 [SEEN: pip metadata]; PTorrent is GNU and never commercial, so GPL v3 applies to the face (releases/linux-pyqt6).
+#   The C++ Qt port (later) would use Qt under LGPL-3.0 or GPL. No .NET anywhere (Cody's rule).

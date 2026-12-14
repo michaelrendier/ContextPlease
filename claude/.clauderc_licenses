@@ -69,7 +69,7 @@ Standing protocol: every download of another person's work also goes to ContextP
 
 @LIC_PUBLISHED_PAPERS_FIGURES
 Figures/tables reproduced from other authors: need that publisher's permission or an open licence; computed-from-their-data figures are ours
-but cite the data source. Paper clauderc standing sections: assistant note first, :CALCULATED suffix, GL section before GL results, ContextPlease appendix.
+but cite the data source. [SEEN 2026-12-13] arXiv papers (e.g. Meister et al., Locally Typical Sampling, arXiv:2202.00666): arXiv's non-exclusive licence does not grant redistribution -> keep the PDF LOCAL ONLY (untracked), carry the citation + the definition used in tracked text. Paper clauderc standing sections: assistant note first, :CALCULATED suffix, GL section before GL results, ContextPlease appendix.
 
 @LIC_FIRMWARE_AND_VENDOR_FILES
 /home/rendier/Projects/BIOS/ (HP BIOS capsule S301LAAS.215, ACPI_3_Errata_A.pdf): vendor-proprietary / third-party documents.  [SEEN existence]
@@ -96,6 +96,15 @@ DataStorageNoLocation/ in commit 7488acf ("paper stub"). They were removed from 
 merged project, but THEY REMAIN IN GIT HISTORY. Cody's 2026-10-14 position: no prices, terms or motive in a repo (going forward: nothing is hidden by rewriting; the record stays). History is NEVER rewritten (Cody, 2026-10-18: "you are never allowed to rewrite history. period."): no scrub, no force push. The removal was an ordinary commit.
 Private copies: ~/Desktop/SpaceClaude/FourthAgePapers_removed_drafts_2026-10-18/ (outside any repo).
 
+@LIC_EMOTION_LEXICONS
+Added 2026-12-12 (Cody: anything that can be included with a licence, put the licence here and download). Local data: ~/Documents/Collections/EmotionLexicons/ (outside every repo; never committed).
+- GoEmotions (Demszky, Movshovitz-Attias, Ko, Cowen, Nemade, Ravi; Google; ACL 2020): 58k Reddit comments, 27 emotions + neutral, Ekman/sentiment mapping files. Code repo LICENSE = Apache-2.0 [SEEN: LICENSE_google-research_Apache-2.0.txt beside the data]; HuggingFace dataset card says apache-2.0 [SEEN via API]. Keep the Apache notice beside the data; cite the ACL paper. Raw comments are other people's text: local only.
+- NRC Emotion Lexicon v0.92 (Mohammad & Turney, National Research Council Canada; arXiv:1308.6297, title page checked): "freely for non-commercial research and educational purposes"; commercial use needs an NRC licence [SEEN on the home page 2026-12-12]. Cite the papers; credit "created by Saif Mohammad and Peter Turney at the National Research Council Canada". LOCAL ONLY: never bundle it in a shipped PTorrent module or commit it. PTorrent is never commercial (Cody 2026-12-05) so research use is consistent.
+- SentiWordNet 3.0 (Esuli & Sebastiani): Creative Commons Attribution-ShareAlike 3.0 Unported [SEEN: nltk_data/corpora/sentiwordnet/README.txt]. Attribute; derived lexicon data is share-alike.
+- VADER lexicon (Hutto & Gilbert 2014; in NLTK): upstream licence MIT [MEMORY: verify at the source before publishing].
+- Empath 0.89 (Fast, Chen, Bernstein; Stanford): the package ships NO licence file, PyPI says UNKNOWN, the repo has no LICENSE at master [SEEN 2026-12-12]. Used as an installed dependency only (VAPMIP/requirements.txt); not redistributed. OPEN ITEM: ask the author or avoid shipping it.
+- html2text (Aaron Swartz; maintained by Alir3z4): GPL-3.0-or-later [SEEN: vendor/COPYING]. Vendored UNALTERED in VAPMIP/Currentwork/Wernicke/swartz_harness (hash-checked); the wrapper is GPL-3.0-or-later too.
+
 @LIC_OPEN_ITEMS
 1. PTorrent root GPL v3 vs core/curses LGPL-3.0-or-later (see LIC_PTORRENT_SPLIT).
 2. UD-EWT share-alike on the trained tagger (see LIC_NLTK).
@@ -103,3 +112,8 @@ Private copies: ~/Desktop/SpaceClaude/FourthAgePapers_removed_drafts_2026-10-18/
 4. Any console UI borrowing structure from other console torrent clients (rTorrent GPL-2.0, tremc GPL-3.0, Deluge GPL-3.0+): design STRUCTURE
    (layout, tab names, key conventions) is not copyrightable; copying CODE is. If code is ever copied, the host licence must be compatible and the
    notice kept. Currently: design reference only, no code copied.
+
+# 2026-12-02 PTorrent decentralized service: Transmission 4.0.5 is GPL-2.0/3.0; used for behaviour only, no code copied into LGPL PTorrent.
+
+# 2026-12-12 PTorrent linux-pyqt6 face: PyQt6 6.12.1 (Riverbank) is GPL v3 [SEEN: pip metadata]; PTorrent is GNU and never commercial, so GPL v3 applies to the face (releases/linux-pyqt6).
+#   The C++ Qt port (later) would use Qt under LGPL-3.0 or GPL. No .NET anywhere (Cody's rule).

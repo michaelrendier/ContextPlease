@@ -278,3 +278,15 @@ QUEUED | A. Wyler (1969) ; G. M. Dixon (1994) ; C. Furey (2014-2022)   [verify e
   | alpha from bounded-domain volumes (Wyler: numerological) ; the Standard Model gauge group from R x C x H x O (Dixon, Furey)
   | wiki 19 s3 ; wiki 134 s5
   | NOT in the library
+
+# PTorrent (2026-12-02, decentralized .ptorrenting)
+# BEPs 3,5,9,10,11,12,14,23,27,48,52,55 https://www.bittorrent.org/beps/ ; Transmission 4.0.5 source (behaviour only) ; 7 articles: ContextPlease/claude/references/decentralized_torrenting/SOURCES.md
+
+# 2026-12-04 vacuum birefringence: arXiv:2509.19446v5 (Stewart+), arXiv:2601.15452v3 (Taverna+); ContextPlease/claude/references/youtube_O7_YUh7aiOk/
+
+# VAPMIP (2026-12-05) Hanson, Olney, Pereira, Zielke, "Upending the Uncanny Valley", AAAI 2005 WS-05-11-005 https://cdn.aaai.org/Workshops/2005/WS-05-11/WS05-11-005.pdf (PKD android) ; VAPMIP/references/pkd_android/
+# 2026-12-12 emotion lexicons: arXiv:1308.6297 (NRC EmoLex), GoEmotions ACL 2020 https://github.com/google-research/google-research/tree/master/goemotions, SentiWordNet 3.0, VADER, Empath; local ~/Documents/Collections/EmotionLexicons/
+
+# VAPMIP (2026-12-12) CHOSEN and USED by the author in Wernicke/word_paths: E. W. Dijkstra, "A Note on Two Problems in Connexion with Graphs", Numer. Math. 1, 269-271 (1959), https://ir.cwi.nl/pub/9256/9256D.pdf ; copy ContextPlease/claude/references/dijkstra_1959/ ; VAPMIP/references/
+
+# VAPMIP (2026-12-13) NAMED BY THE AUTHOR as the proper wording and USED in Wernicke/typical_steps: C. Meister, T. Pimentel, G. Wiher, R. Cotterell, "Locally Typical Sampling", TACL 11:102-121 (2023), doi:10.1162/tacl_a_00536, https://aclanthology.org/2023.tacl-1.7/ , arXiv:2202.00666v6 ; local copy ContextPlease/claude/references/locally_typical_sampling_2023/ (LOCAL ONLY, arXiv non-exclusive licence), mirrored VAPMIP/references/locally_typical_sampling_2023/; title page checked. Definition 3.5 + Algorithm 5.3, tau = 0.2 / 0.95 as published. Not Post-Hoc: the author chose it after seeing it name his picture.

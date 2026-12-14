@@ -181,3 +181,6 @@ Pascal, "The Art of Persuasion", Wight trans. (Wikisource, public domain); copy 
 
 ## dijkstra_1959 (2026-12-12)
 Dijkstra, "A Note on Two Problems in Connexion with Graphs", Numer. Math. 1, 269-271 (1959): chosen and used by the author for the Wernicke word-path gate. Copy: `dijkstra_1959/`. Title page checked.
+
+## locally_typical_sampling_2023 (2026-12-13)
+Meister, Pimentel, Wiher, Cotterell, "Locally Typical Sampling", TACL 11, 102-121 (2023), DOI 10.1162/tacl_a_00536; arXiv:2202.00666v6. The sampler named by the author as the proper wording for the word-selection picture ("information is near a conditional entropy"); used in VAPMIP/Currentwork/Wernicke/typical_steps/ with its published tau = 0.2 and 0.95. Copy: `locally_typical_sampling_2023/` (LOCAL ONLY: arXiv non-exclusive licence, no redistribution; untracked). Mirrored: `VAPMIP/references/locally_typical_sampling_2023/`. Title page checked, SHA-256 in CITATION.md.
