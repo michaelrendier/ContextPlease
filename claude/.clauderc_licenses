@@ -103,6 +103,8 @@ Added 2026-12-12 (Cody: anything that can be included with a licence, put the li
 - SentiWordNet 3.0 (Esuli & Sebastiani): Creative Commons Attribution-ShareAlike 3.0 Unported [SEEN: nltk_data/corpora/sentiwordnet/README.txt]. Attribute; derived lexicon data is share-alike.
 - VADER lexicon (Hutto & Gilbert 2014; in NLTK): upstream licence MIT [MEMORY: verify at the source before publishing].
 - Empath 0.89 (Fast, Chen, Bernstein; Stanford): the package ships NO licence file, PyPI says UNKNOWN, the repo has no LICENSE at master [SEEN 2026-12-12]. Used as an installed dependency only (VAPMIP/requirements.txt); not redistributed. OPEN ITEM: ask the author or avoid shipping it.
+- NRC Emotion Intensity Lexicon v1 (2020) and NRC VAD Lexicon v2.1 (2025) (Mohammad, NRC Canada; added 2026-12-13): "can be used freely for non-commercial research and educational purposes"; cite the papers; credit "created by Saif Mohammad at the National Research Council Canada" in any product; **NO REDISTRIBUTION of the data** [SEEN: README section IX of both packages]. Local only: ~/Documents/Collections/EmotionLexicons/{nrc_emotion_intensity,nrc_vad}; never committed; commercial use needs an NRC licence.
+- Conversations Gone Awry, CGA-WIKI (Zhang, Chang, Danescu-Niculescu-Mizil et al., ConvoKit; added 2026-12-13): the dataset page states NO licence; the text is Wikipedia talk-page content (CC BY-SA [MEMORY: confirm at the source]). Local only: ~/Documents/Collections/ConversationsGoneAwry/; cite Zhang et al. 2018.
 - html2text (Aaron Swartz; maintained by Alir3z4): GPL-3.0-or-later [SEEN: vendor/COPYING]. Vendored UNALTERED in VAPMIP/Currentwork/Wernicke/swartz_harness (hash-checked); the wrapper is GPL-3.0-or-later too.
 
 @LIC_OPEN_ITEMS

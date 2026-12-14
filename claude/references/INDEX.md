@@ -184,3 +184,10 @@ Dijkstra, "A Note on Two Problems in Connexion with Graphs", Numer. Math. 1, 269
 
 ## locally_typical_sampling_2023 (2026-12-13)
 Meister, Pimentel, Wiher, Cotterell, "Locally Typical Sampling", TACL 11, 102-121 (2023), DOI 10.1162/tacl_a_00536; arXiv:2202.00666v6. The sampler named by the author as the proper wording for the word-selection picture ("information is near a conditional entropy"); used in VAPMIP/Currentwork/Wernicke/typical_steps/ with its published tau = 0.2 and 0.95. Copy: `locally_typical_sampling_2023/` (LOCAL ONLY: arXiv non-exclusive licence, no redistribution; untracked). Mirrored: `VAPMIP/references/locally_typical_sampling_2023/`. Title page checked, SHA-256 in CITATION.md.
+
+## nrc_intensity_vad_2026 (2026-12-13)
+Mohammad (NRC Canada): NRC Emotion Intensity Lexicon v1 (2020; LREC 2018 "Word Affect Intensities") and NRC VAD Lexicon v2.1 (2025; ACL 2018 and arXiv:2503.23547), fetched at Cody's OK for the de-escalation / encouragement work. Data LOCAL ONLY at `~/Documents/Collections/EmotionLexicons/{nrc_emotion_intensity,nrc_vad}` (terms: non-commercial research and education, cite, credit, NO redistribution); papers in `nrc_intensity_vad_2026/` (untracked). Title pages checked; SHA-256 in CITATION.md.
+
+## conversations_gone_awry_2018 (2026-12-13)
+Zhang, Chang, Danescu-Niculescu-Mizil et al., "Conversations Gone Awry", ACL 2018, and the CGA-WIKI corpus (4,188 Wikipedia talk-page conversations, 2,094 derail into a personal attack; ConvoKit). Chosen by Cody as the turn-structured data for escalation / de-escalation. Dataset LOCAL ONLY at `~/Documents/Collections/ConversationsGoneAwry/` (no licence stated on the dataset page; Wikipedia text underneath); paper in `conversations_gone_awry_2018/` (untracked). Title page checked; SHA-256 in CITATION.md.
+
