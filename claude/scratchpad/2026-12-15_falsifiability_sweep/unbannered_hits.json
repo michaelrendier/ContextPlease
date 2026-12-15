@@ -1,0 +1,157 @@
+{
+ "ACA-021": {
+  "claude.ai.wrong.formula.txt": [
+   "./claude.ai.wrong.formula.txt"
+  ],
+  "ValaQuenta": [
+   "./ValaQuenta/CLEAN_HOUSE_LEDGER.md",
+   "./ValaQuenta/paper/ValaQuenta_Engineering_Whitepaper_DRAFT.md",
+   "./ValaQuenta/paper/make_paper.py",
+   "./ValaQuenta/notebooks/engines/32_nightmare_group.ipynb"
+  ],
+  "Ainulindale": [
+   "./Ainulindale/wiki/147_the_nightmare_group_engine.md"
+  ],
+  "FourthAgePapers": [
+   "./FourthAgePapers/NOTEBOOK_CATALOG.ipynb"
+  ],
+  "TuringStack": [
+   "./TuringStack/udeo_crypto/paper_outline.md",
+   "./TuringStack/RSA/post_quantum_nshape.md"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/hist_todo/RiemannHypothesisProof/TODO.md",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_all.txt",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_war.txt",
+   "./ContextPlease/claude/scratchpad/2026-12-15_falsifiability_sweep/OUTLINE.md",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_all.txt"
+  ]
+ },
+ "ACA-023": {
+  "LEGAL_IP_OUTREACH_FR_2026-06-06.txt": [
+   "./LEGAL_IP_OUTREACH_FR_2026-06-06.txt"
+  ],
+  "ValaQuenta": [
+   "./ValaQuenta/CLEAN_HOUSE_LEDGER.md",
+   "./ValaQuenta/PROPAGATION_LEDGER.md",
+   "./ValaQuenta/paper/ValaQuenta_Engineering_Whitepaper_DRAFT.md",
+   "./ValaQuenta/paper/make_paper.py",
+   "./ValaQuenta/gallery/oblique_gear/build_pages.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier7_cosmos/maths.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier8_sedenion/maths.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/oblique_gear/tools.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/oblique_gear/maths.py",
+   "./ValaQuenta/tests/test_tier8_sedenion.py",
+   "./ValaQuenta/notebooks/00_index.ipynb",
+   "./ValaQuenta/notebooks/tier7/dark_matter_geometry.ipynb",
+   "./ValaQuenta/notebooks/tier8/sedenion_self_organisation.ipynb",
+   "./ValaQuenta/notebooks/engines/31_oblique_gear.ipynb",
+   "./ValaQuenta/engines/physics/tier7_cosmos/maths.py",
+   "./ValaQuenta/engines/operators/oblique_gear/maths.py",
+   "./ValaQuenta/engines/sedenion_algebra/tier8_sedenion/maths.py",
+   "./ValaQuenta/wiki/oblique_gear.md"
+  ],
+  "BulletCluster": [
+   "./BulletCluster/paper_draft.md"
+  ],
+  "Ainulindale": [
+   "./Ainulindale/EVAL_AINULINDALE_2026-06-06.txt",
+   "./Ainulindale/TODO.md",
+   "./Ainulindale/AgeThird/D-CS_Paper.md",
+   "./Ainulindale/AgeThird/VAPMIP_Paper.md",
+   "./Ainulindale/wiki/153_ainulindale_timeline.md",
+   "./Ainulindale/wiki/CS_SIGMA_EVALUATION.md",
+   "./Ainulindale/wiki/155_falsifiability_sweep_valaquenta_and_udeo.md",
+   "./Ainulindale/wiki/135_engine_findings_ledger.md"
+  ],
+  "FourthAgePapers": [
+   "./FourthAgePapers/UmbrellaNoether/SIGMA_VALUATION_SPARC_CASCADE.md",
+   "./FourthAgePapers/UmbrellaNoether/README.md",
+   "./FourthAgePapers/UmbrellaNoether/EXECUTION_SUMMARY.md"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/scripts/aca_lint.py",
+   "./ContextPlease/claude/hist_todo/Ainulindale/TODO.md",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_all.txt",
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_war.txt",
+   "./ContextPlease/claude/scratchpad/2026-12-15_falsifiability_sweep/static_scan.py",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_all.txt"
+  ]
+ },
+ "ACA-027": {
+  "PtolemyDesktop": [
+   "./PtolemyDesktop/wiki/PierreDeligne.md",
+   "./PtolemyDesktop/wiki/AtleSelberg.md",
+   "./PtolemyDesktop/wiki/AlainConnes.md"
+  ],
+  "ValaQuenta": [
+   "./ValaQuenta/build/lib/ValaQuenta/modules/spherical/maths.py"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt"
+  ]
+ },
+ "ACA-026": {
+  "ValaQuenta": [
+   "./ValaQuenta/misc/addenda/udeo_crypto/udeo_poc.py",
+   "./ValaQuenta/misc/addenda/udeo_crypto/UDEO_Cryptographic_Vulnerability.md"
+  ],
+  "Ainulindale": [
+   "./Ainulindale/wiki/155_falsifiability_sweep_valaquenta_and_udeo.md"
+  ],
+  "FourthAgePapers": [
+   "./FourthAgePapers/CryptoVulnerability/udeo_poc.py"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt"
+  ]
+ },
+ "ACA-024": {
+  "ValaQuenta": [
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier6_physics/maths.py",
+   "./ValaQuenta/engines/physics/tier6_physics/maths.py"
+  ],
+  "Ainulindale": [
+   "./Ainulindale/wiki/155_falsifiability_sweep_valaquenta_and_udeo.md"
+  ]
+ },
+ "ACA-025": {
+  "ValaQuenta": [
+   "./ValaQuenta/build/lib/ValaQuenta/modules/singularity_null/tools.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/singularity_null/maths.py",
+   "./ValaQuenta/notebooks/singularity_null/02_bk_singularity_and_flt_primes.ipynb",
+   "./ValaQuenta/engines/operators/singularity_null/tools.py",
+   "./ValaQuenta/wiki/singularity_null.md",
+   "./ValaQuenta/wiki/toolbox/14_singularity_null.md"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt"
+  ]
+ },
+ "ACA-022": {
+  "ValaQuenta": [
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier9_chem/tools.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier9_chem/__init__.py",
+   "./ValaQuenta/build/lib/ValaQuenta/modules/tier9_chem/maths.py",
+   "./ValaQuenta/notebooks/tier9/drug_targeting.ipynb",
+   "./ValaQuenta/notebooks/tier9/hydro_radiolysis_chromatography.ipynb"
+  ],
+  "ContextPlease": [
+   "./ContextPlease/claude/scratchpad/2026-08-28_primer-corpus-ingest/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/scripts/corpus_repos.txt",
+   "./ContextPlease/claude/monad_bin/corpus/corpus_repos.txt"
+  ]
+ }
+}

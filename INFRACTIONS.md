@@ -1307,3 +1307,62 @@ Every row: file, line, rule, original text (kept here in full), replacement.
 - `ValaQuenta/wiki/box_kite.md:267` [H]
   - original: `(`J_N` period 2π → `l = 1` → `Y₁⁰` → `Re(s) = ½`)`
   - now: `(a standing-wave mode identification; the step to `Re(s) = ½` is retracted, ACA-027)`
+
+## 2026-12-15 · ACA-021 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 3 file(s): This engine and its alarming conclusion about post-quantum lattice cryptography were built on the "N-shape theorem" (FermatMonster v0.300), which is not supported by its code: Fermat's equation never enters it and its coverage verdict is true for any input. No cryptographic system is shown to be weak by anything here.
+
+- `TuringStack/RSA/pqc_nshape_engine.py`
+- `TuringStack/RSA/post_quantum_nshape.md`
+- `TuringStack/udeo_crypto/paper_outline.md`
+
+## 2026-12-15 · ACA-022 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 6 file(s): Nothing in this notebook is established or medical advice: the cancer vector is seeded noise, the inversion identity holds for every vector, the staging table is an assigned progression and the drug statuses are withdrawn. The idea has not been developed beyond one letter.
+
+- `ValaQuenta/notebooks/tier9/cancer_zero_divisor.ipynb`
+- `ValaQuenta/notebooks/tier9/cosic_eiip.ipynb`
+- `ValaQuenta/notebooks/tier9/drug_targeting.ipynb`
+- `ValaQuenta/notebooks/tier9/hydro_radiolysis_chromatography.ipynb`
+- `ValaQuenta/wiki/tier9_chem.md`
+- `ValaQuenta/wiki/toolbox/21_tier9_chem.md`
+
+## 2026-12-15 · ACA-023 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 4 file(s): The typed "SPARC confirmation", the identification of the n-squared degeneracy with the Cayley-Dickson algebra dimension, the fitted unit bridge and the "ESTABLISHED (in code)" Noether label in this function are withdrawn; the function is a report with narrative, not a result.
+
+- `ValaQuenta/notebooks/tier7/dark_matter_geometry.ipynb`
+- `ValaQuenta/notebooks/tier7/hydrogen_spectral_cd.ipynb`
+- `ValaQuenta/notebooks/tier7/flt_noether_deepened.ipynb`
+- `ValaQuenta/wiki/tier7_cosmos.md`
+
+## 2026-12-15 · ACA-024 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 1 file(s): The running couplings and the "approximate unification at 10^15 to 10^16 GeV" in this module had beta coefficients of the wrong sign; computed from the field content the three one-loop couplings do not meet (crossings 8.7e12, 2.2e14, 9.7e16 GeV).
+
+- `ValaQuenta/wiki/tier6_physics.md`
+
+## 2026-12-15 · ACA-025 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 4 file(s): "Exactly 1 fundamental mode of NULL" was a string literal (computed: 168 zero-divisor pairs in the sedenions, 0 in dimensions 4 and 8) and the "FLT sieve" returned the primes of the sieve of Eratosthenes.
+
+- `ValaQuenta/wiki/singularity_null.md`
+- `ValaQuenta/wiki/toolbox/14_singularity_null.md`
+- `ValaQuenta/notebooks/singularity_null/01_circle_null_and_tower_collapse.ipynb`
+- `ValaQuenta/notebooks/singularity_null/02_bk_singularity_and_flt_primes.ipynb`
+
+## 2026-12-15 · ACA-026 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 3 file(s): This is a copy of a UDEO document or script: the statements that SHA-1 was "always operating in T32", that collisions "ARE zero-divisor events", that an "attack surface" is shown, or that SHA-1's IV constants are "the fractional parts of square roots" are withdrawn (the last is false: H0..H3 are a byte-counting pattern shared with MD5). The exact algebra stands.
+
+- `ValaQuenta/misc/addenda/udeo_crypto/udeo_poc.py`
+- `ValaQuenta/misc/addenda/udeo_crypto/UDEO_Cryptographic_Vulnerability.md`
+- `FourthAgePapers/CryptoVulnerability/udeo_poc.py`
+
+## 2026-12-15 · ACA-027 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 3 file(s): The standing-wave chain to Re(s) = 1/2 mentioned here is withdrawn: no zero of zeta enters it, J_N has order 4 and no fixed point, and the Riemann Hypothesis is open.
+
+- `PtolemyDesktop/wiki/PierreDeligne.md`
+- `PtolemyDesktop/wiki/AtleSelberg.md`
+- `PtolemyDesktop/wiki/AlainConnes.md`
