@@ -350,6 +350,7 @@ Coxeter number for lattice entries; siblings sit on residues 1 (entries 5-11), 1
 Fermat curves over F_p (Weil/Jacobi), exceptional primes, Fermat cubic = 27a (a_p three ways), near misses, Frey discriminant, CD norm fails at dim 16, Fermat does NOT define the primes (wiki 58 Correction A).
 RETRACTED (ACA-019): fermat_sedenion_test 'SIGNAL' = 1 hit of 97 vs 0; re-measured: tail 0.15, x10 tests, none. OPEN: 71 = complete Fermat map; Monster's existence forced (a theorem independent of Fermat).
 25 equations, 33 tests. Old code: FourthAgePapers/MonsterSiblings, FermatMonster (pointer added). Name collision: VAPMIP/skills/fermat_lattice.py is an ethics gate, unrelated.
+2026-12-15 (ACA-021): the old FermatMonster engine's 'N-shape theorem' (full_coverage true for any prime list) is retracted; this engine (nightmare_group) replaces it; gap_and_fill(fill_primes=...) follows its input.
 "
 
 export CTX_CLAY_MILLENNIUM="
@@ -576,6 +577,7 @@ space sieve'.
 Also contains an off-topic personal aside (a 'Pride Day' note referencing
 Turing's 1954 death) embedded directly in circle_null_modes' returned data
 -- harmless but worth knowing it's there if that dict gets printed raw.
+RETRACTED IN PART 2026-12-15 (ACA-025): 'exactly 1 fundamental mode of NULL' was a string literal (computed: 168 zero-divisor pairs in the sedenions, 0 in dimensions 4 and 8); the 'FLT sieve' returned Eratosthenes' primes. Autopsy: ValaQuenta/archive/ACA-025_singularity_null_turing_diagonal/.
 "
 
 export CTX_SONIFICATION="
@@ -610,6 +612,7 @@ measured f1=7.83Hz). full_chain_report: assembles 5-step chain citing real
 academic precedents (Selberg 1956, Deligne 1974, Rudnick-Sarnak 1994),
 closes by correctly identifying T_transform=Eichler-Shimura=Wiles(1995),
 tagged 'ESTABLISHED -- OP-3 CLOSED'.
+RETRACTED 2026-12-15 (ACA-027): the 5-step 'Riemann Hypothesis conclusion ... QED' chain and the 'ESTABLISHED -- OP-3 CLOSED' Wiles line are withdrawn; only the sign change of Y_1^0, the Courant count and the cavity frequency (25 % from 7.83 Hz) are computed; RH is open. Read the earlier text of this block as the retracted claim, kept as written. Autopsy: ValaQuenta/archive/ACA-027_spherical_rh_chain/.
 "
 
 export CTX_TIER6_PHYSICS="
@@ -648,6 +651,7 @@ hypercomplex_euler: ESTABLISHED(Euler,cube roots,Feynman)+THEORETICAL
 (unified reading). Elaborate 5-level ladder C->H->3-phase->O->sedenion;
 all discrete-level identities numerically verified correctly; the vacuum-
 path-integral-cancellation piece uses seeded Monte Carlo, not proof.
+RETRACTED IN PART 2026-12-15 (ACA-024): gauge_unification's beta coefficients had the wrong sign (alpha_3 rose with energy) and 'approximate unification 10^15-10^16 GeV' was a literal beside a table saying none; computed replacement: b = 41/10, -19/6, -7 from the field content; one-loop crossings at 8.7e12, 2.2e14, 9.7e16 GeV (no unification). Autopsy: ValaQuenta/archive/ACA-024_tier6_physics_running_couplings/.
 "
 
 export CTX_TIER7_COSMOS="
@@ -698,6 +702,7 @@ but unusual claim -- tagged CONJECTURE 'structurally compelling', not
 established).
 Key extra constants: OMEGA_M=0.3111, OMEGA_LAM=0.6889, H0_KMS=67.4,
 OMEGA_B_H2=0.02242 (real Planck 2018 values).
+RETRACTED IN PART 2026-12-15 (ACA-023): dark_matter_geometry's SPARC numbers (0.57, 175, zero_free_params) were typed; 'n^2 degeneracy IS the CD algebra dimension' is false (1,4,9,16,25 vs 1,2,4,8,16); the eV-per-BK bridge is fitted; the Noether check labelled ESTABLISHED (in code) is the retracted ACA-012 check. All 21 report functions are REPORT WITH NARRATIVE (not results). Autopsy: ValaQuenta/archive/ACA-023_tier7_cosmos/.
 "
 
 export CTX_TIER8_SEDENION="
@@ -767,6 +772,7 @@ chromatogram peak ratios are hand-set illustrative values, not measured
 data.
 Key constants: EIIP (real Cosic 1994 table), RADIOLYSIS_G (real
 radiation-chemistry G-values).
+RETRACTED 2026-12-15 (ACA-022): nothing in tier9_chem is established. The 'collaborator Erika Schafer' credit is withdrawn (she received one letter, 2026-06-08; no collaboration, synthesis or validation exists); the helix sentence contradicted its own matches_helix flag (False); c_drug*c_cancer = R_H^2 e0 holds for every vector; cancer_staging is an assigned progression; the Herceptin and SOR 'ESTABLISHED' lines are withdrawn. Autopsy: ValaQuenta/archive/ACA-022_tier9_chem_cancer_claims/.
 "
 
 export CTX_TURING_DIAGONAL="
@@ -799,6 +805,7 @@ diagonal-argument demonstration (statistical/illustrative model, not a
 general formal proof -- HALT-undecidability is imported as established
 fact, correctly); the specific claim that the diagonal program D(D) sits
 at sigma=1/2 'by oscillation' is asserted, not derived.
+2026-12-15 (ACA-025): textbook diagonal arguments with narrative labels; all functions are REPORT WITH NARRATIVE (not results).
 "
 
 export CTX_UDEO_CRYPTO="
@@ -813,6 +820,7 @@ several OPEN/CONJECTURE-tier sedenion/zero-divisor mechanisms, NONE of
 which recover d from (n,e) alone. See TuringStack/wiki/RSA-Key-Recovery-
 Attempts-2026-07-09.md and TuringStack/RSA/CLAUDE_CODE_CONTRIBUTION_2026-07-10.md
 for full detail. Files: maths.py (renamed from UDEO_RSA_DEMO.py 2026-09-28), tools.py, __init__.py.
+2026-12-15: this engine is rated A (a control beside every result; verdicts AT CHANCE / GENERIC HASH ARTIFACT / EXACT MATCH BUT NOT UNIQUE). For the TuringStack UDEO files see ACA-026: SHA-1's IV words are NOT the fractional parts of square roots (SHA-256's are); 'SHA-1 collisions ARE zero-divisor events' and 'the attack surface is REAL' are withdrawn; the exact algebra (even popcount = nilpotent; the five IV words nilpotent with a zero product table) stands.
 "
 
 export CTX_SIGMA_EXPANSION="
