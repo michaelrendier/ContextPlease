@@ -1366,3 +1366,57 @@ Banner placed above the unchanged text of 3 file(s): The standing-wave chain to 
 - `PtolemyDesktop/wiki/PierreDeligne.md`
 - `PtolemyDesktop/wiki/AtleSelberg.md`
 - `PtolemyDesktop/wiki/AlainConnes.md`
+
+## 2026-12-15 · CORRECTION-2026-12-15 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:9` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:47` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:7` [H]
+  - original: `Erika Schafer received the initial email that proposed the idea (a localized\nmitochondrial disruption)`
+  - now: `a letter to Erika Schafer was written (2026-06-08) outlining a possible pathway (a localized\nmitochondrial disruption); whether it was sent is not recorded here`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:798` [H]
+  - original: `the initial email to Erika Schafer is the only contact on record`
+  - now: `a letter written to Erika Schafer (2026-06-08) is the only document, and it is an outline of a possible pathway`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:17` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:33` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/wiki/toolbox/21_tier9_chem.md:14` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/wiki/tier9_chem.md:20` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `ValaQuenta/wiki/tier9_chem.md:26` [H]
+  - original: `Erika Schafer received the initial email that proposed the idea;`
+  - now: `a letter to Erika Schafer outlining a possible pathway was written (2026-06-08), and nothing has been done on it since;`
+- `ValaQuenta/ENGINES.md:274` [H]
+  - original: `an initial email is the only contact`
+  - now: `a letter written to her (2026-06-08), outlining a possible pathway, is the only document`
+- `DeriveCancerDrugs/README.md:12` [H]
+  - original: `Initial email: a letter to **Erika Schafer** (2026-06-08) proposing a localized mitochondrial disruption.`
+  - now: `A letter to **Erika Schafer** was written (2026-06-08) outlining a possible pathway (a localized mitochondrial disruption); it is an outline, nothing more.`
+- `DeriveCancerDrugs/wiki/AI_Construction_Artefacts.md:13` [H]
+  - original: `(one letter, 2026-06-08)`
+  - now: `(one letter outlining a possible pathway, 2026-06-08)`
+- `ContextPlease/claude/scripts/aca_repo_page.py:67` [H]
+  - original: `(one letter, 2026-06-08)`
+  - now: `(one letter outlining a possible pathway, 2026-06-08)`
+
+## 2026-12-15 · CORRECTION-2026-12-15 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md:168` [H]
+  - original: `the draft Netcup letter (a letter that repeated the retracted statements must be corrected by the author where it was sent)`
+  - now: `the draft Netcup letter (drafts only: the author states no email about this work has been sent)`
+
+- `Ainulindale/wiki/155_falsifiability_sweep_valaquenta_and_udeo.md` [H] (logged after the edit): original: `External disclosure documents that repeated the square-root statement (TIM_STOUT_COVER.md, the MITRE and Netcup drafts) are the author's to correct where they were sent.` now: the same sentence stating they are drafts and that the author says no email about this work has been sent (CORRECTION-2026-12-15).

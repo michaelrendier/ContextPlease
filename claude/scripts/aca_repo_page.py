@@ -64,7 +64,7 @@ ENTRIES = {
                 "**ACA-001**: the GPI paper lists GAP as a 'Yang-Mills mass gap candidate'; `TODO.md` records the BAO spectral-residue test as a null result."],
  "PTorrent": ["**ACA-001**: the Monad constants and the physics corpora the Android build learns from carry the retracted 'Yang-Mills mass gap' wording (monad.py, skills/study.py, foundations.txt, physics_corpus.txt); to be corrected by the repository's own session (`aca_sweep.py`)."],
  "AbrikosovTree": ["**ACA-021**: README, `engine/telperion_engine.py` and three notebooks carry retraction banners for the \"N-shape theorem (proved in FermatMonster)\" statement."],
- "DeriveCancerDrugs": ["**ACA-022**: the repository is idea-stage only (one letter, 2026-06-08); nothing in it is established, diagnostic or medical advice; the cure, collaboration, staging and \"framework is established\" statements are replaced and logged; autopsy in ValaQuenta `archive/ACA-022_tier9_chem_cancer_claims/`."],
+ "DeriveCancerDrugs": ["**ACA-022**: the repository is idea-stage only (one letter outlining a possible pathway, 2026-06-08); nothing in it is established, diagnostic or medical advice; the cure, collaboration, staging and \"framework is established\" statements are replaced and logged; autopsy in ValaQuenta `archive/ACA-022_tier9_chem_cancer_claims/`."],
  "MedicineIsAlwaysFree": ["**ACA-022**: status notice added: nothing here is established, clinically tested or medical advice; the Riemann-zero and sedenion mappings are withdrawn."],
  "BulletCluster": ["**ACA-021**: README carries a banner (the \"N-Shape Theorem, 71 VOAs\" row of the repository table)."]
 }
