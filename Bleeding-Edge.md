@@ -2,6 +2,11 @@
 
 Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back up. Newest first. Append, never rewrite. Full detail: claude/hist_prime/RiemannHypothesisProof/PRIMER_2026-12-10_BASINS_DSTAR_CLEANHOUSE_CREDSCAN.md
 
+## 2026-12-15 (Yoga): falsifiability sweep, ACA-021 to ACA-027, the VAPMIP pass (pushed except this repository)
+**Pushed (ff-only pull please):** ValaQuenta 0936c0e..6420e98, FourthAgePapers fc2a65e..f56f3ed, AbrikosovTree caaaaba..761b3bb, GenerationalLineage c667ba7..e639b2d, Ainulindale 7ee83a2..1c51668, BulletCluster 5d0589a..cdae4b9, DeriveCancerDrugs 805b6e9..754e168, MedicineIsAlwaysFree f0c19c0..c374396, TuringStack a645ee0..625a712, PtolemyDesktop a101b0b..3cb35eb, VAPMIP 1131ce4..edb905f (19 commits, earlier local work included). Credential scan clean on all of them.
+**Not pushed:** ContextPlease (13 local commits). The scan flags commit 9691ab6 (an earlier note that quotes a scan false positive); no allowlist and no history rewrite without Cody's word, so the push waits for his decision.
+**Read:** Ainulindale wiki 155 (every ValaQuenta engine rated A to D, with tests and what was run) and 156 (the VAPMIP pass, the Monad measured); register entries ACA-021 to ACA-027 in AI_CONSTRUCTION_ARTEFACTS.md; VAPMIP/docs/wiki/The-Monad-Through-Its-Incarnations.md. Carbon was not reachable when this was written.
+
 ## 2026-12-13 (later): the terminal face, 0.5.0 (pushed)
 **PUSHED (Cody's OK, 2026-12-13): please pull ff-only.** `PTorrent` **main** `3d1108c..41aadef` (then the phonebook fix: `..e087b69`, below) (merge of branch `linux-curses`, `--no-ff`, as for linux-pyqt6), plus the new branch **linux-curses** (`bec8e6e`) and tag **linux-curses-v0.5.0**. Three feature commits: `63f9c9e` phase 1 daemon client/boot/nav, `6f93931` phase 2 App + Jobs + Log, `bec8e6e` 0.5.0 with the other ten windows. Credscan clean; 92 tests pass on the merged main. The merge touches nothing under `releases/web`, so the Pages app was not changed. (`curses-ui` on origin is the old stale branch, left as it is.)
 
