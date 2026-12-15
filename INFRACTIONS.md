@@ -939,3 +939,371 @@ Now: the file carries a banner; the result is re-measured with a control and a l
 - `Ainulindale/AgeFirst/original_2026/ResearchPaper/FirstDraft/FirstAge/Gemini/Gemini_noether_violation.txt`: no code produced these violation magnitudes; they run opposite to the table in Gemini_saturation.txt.
 - `Ainulindale/AgeFirst/original_2026/ResearchPaper/FirstDraft/FirstAge/Gemini/Gemini_google_acknowledgement.txt`: no record of a run on the hardware named, of the 3.05e-16 verification, or of the cross-model protocol.
 - `Ainulindale/README.md`: WITHDRAWN notes under 13.05σ, 9.08σ and both Euler-identity statements.
+
+## 2026-12-15 · ACA-021 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 24 file(s): The claim that "the Generalized N-Shape Fermat Equation IS the Monster Group and its 70 siblings" / "the 71 VOAs are the complete Fermat N-shape map" / "the N-shape theorem (proved in FermatMonster v0.300)" is not supported by the code that was said to prove it: Fermat's equation never enters it, its coverage verdict is true for any input, and several verdicts are typed constants. The Niemeier gap mod 16 and the McKay decompositions are real arithmetic (recomputed in ValaQuenta nightmare_group); the Fermat reading of them is OPEN.
+
+- `MonsterFermat.md`
+- `AbrikosovTree/README.md`
+- `AbrikosovTree/engine/telperion_engine.py`
+- `AbrikosovTree/notebooks/04_telperion.ipynb`
+- `AbrikosovTree/notebooks/03_fermat_survival.ipynb`
+- `AbrikosovTree/notebooks/05_zeta_index.ipynb`
+- `FourthAgePapers/FermatMonster/00_holcus_vision.ipynb`
+- `FourthAgePapers/FermatMonster/01_predictions.ipynb`
+- `FourthAgePapers/FermatMonster/03_results.ipynb`
+- `FourthAgePapers/ZeroTree/engine/telperion_engine.py`
+- `FourthAgePapers/ZeroTree/notebooks/04_telperion.ipynb`
+- `FourthAgePapers/ZeroTree/notebooks/03_fermat_survival.ipynb`
+- `FourthAgePapers/ZeroTree/00_holcus_vision.ipynb`
+- `FourthAgePapers/CryptoVulnerability/post_quantum_nshape.md`
+- `FourthAgePapers/CryptoVulnerability/paper_outline.md`
+- `FourthAgePapers/CryptoVulnerability/MITRE_UPDATE_20260617.md`
+- `FourthAgePapers/CryptoVulnerability/pqc_nshape_engine.py`
+- `GenerationalLineage/wiki/The-Generational-Lineage-Engine.md`
+- `GenerationalLineage/wiki/Where-the-Factorial-Lives.md`
+- `Ainulindale/wiki/73_why_the_half_line.md`
+- `Ainulindale/wiki/49_she_sang.md`
+- `Ainulindale/wiki/98_provenance_and_citations.md`
+- `BulletCluster/README.md`
+- `ValaQuenta/misc/ZeroLattice/00_holcus_vision.ipynb`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:6` [H]
+  - original: `Collaborator: Erika Schafer\n(World-class chemist — only person to synthesize super-oxide reductase in stable form.)\n`
+  - now: `RETRACTED IN PART 2026-12-15 (ACA-022). This module is an IDEA-STAGE sketch. No drug, target frequency, diagnostic or clinical statement in it is established, tested or\nmedical advice, and no 'ESTABLISHED' label below applies to anything this module computes. Erika Schafer received the initial email that proposed the idea (a localized\nmitochondrial disruption); no collaboration, synthesis, validation or endorsement by her is claimed or implied. Autopsy, computed replacements and specimen tests:\nValaQuenta/archive/ACA-022_tier9_chem_cancer_claims/README.md, tests/test_aca_022_tier9_chem.py. The frozen original is in that directory.\n`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:22` [H]
+  - original: `Author:  O Captain My Captain / Erika Schafer (synthesis & validation)`
+  - now: `Author:  O Captain My Captain (the idea; no synthesis or validation exists)`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:424` [H]
+  - original: `            'reading'       : 'DNA dominant EIIP frequency = helix repeat frequency. The double helix IS its own resonance.',`
+  - now: `            'reading'       : (f'computed (ACA-022): dominant frequency {round(dna_freq, 4)} per base against a helix repeat of {helix_repeat_f}; match = {dna_freq_matches_helix}. '\n                               'The model sequence is ATGC repeated, period 4, not 10; nothing here shows that the double helix is its own resonance.'),\n            'reading_retracted': 'DNA dominant EIIP frequency = helix repeat frequency. The double helix IS its own resonance.',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:434` [H]
+  - original: `        'confidence'        : 'ESTABLISHED (Cosic RRM, 1994) + THEORETICAL (Riemann zero identification)',`
+  - now: `        'confidence'        : 'CITED (Cosic RRM, 1994: the method; not tested here) + OPEN (the Riemann-zero mapping is gamma = 2 pi x DFT bin, an assigned grid with no null: the median distance to the nearest zero over bins 3 to 12 is 0.46, the reported 0.12 is not special)',\n        'retracted'         : 'ACA-022: the DNA-resonance sentence (reading_retracted) contradicted the computed match flag; the zero identification has no null.',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:777` [H]
+  - original: `            'status'        : 'Prototype (quizartinib has this freq — discovered empirically, now derived)',`
+  - now: `            'status'        : 'NOT ESTABLISHED (ACA-022): no frequency of any drug was computed or compared; the marker frequency ~0.172 is a typed illustrative number',\n            'status_retracted': 'Prototype (quizartinib has this freq — discovered empirically, now derived)',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:785` [H]
+  - original: `            'status'        : 'ESTABLISHED — Herceptin works, Ainulindale explains WHY',`
+  - now: `            'status'        : 'NOT ESTABLISHED (ACA-022): trastuzumab is a licensed antibody; nothing in this module explains how it works or computes a frequency for it',\n            'status_retracted': 'ESTABLISHED — Herceptin works, Ainulindale explains WHY',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:793` [H]
+  - original: `            'status'        : 'ERIKA SCHAFER: SOR synthesised. Clinical potential.',`
+  - now: `            'status'        : 'NOT ESTABLISHED (ACA-022): no clinical potential is shown here; the initial email to Erika Schafer is the only contact on record',\n            'status_retracted': 'ERIKA SCHAFER: SOR synthesised. Clinical potential.',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:827` [H]
+  - original: `        'confidence'        : 'THEORETICAL (algebraic model) + ESTABLISHED (SOR, Herceptin precedents)',`
+  - now: `        'confidence'        : 'IDEA STAGE. The inversion identity below holds for every vector (see conformal_inversion_identity) and carries no information about any drug.',\n        'retracted'         : 'ACA-022: brim_restored is an identity of every Cayley-Dickson algebra, not a drug property; the cancer vector is np.random.seed(2026) noise; the complementary-zero rule is an assigned pairing; the three status strings are withdrawn.',`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:1073` [H]
+  - original: `        'theme'                         : 'D-CHEM: Cancer drugs from cancer\'s algebraic signature (Erika Schafer)',`
+  - now: `        'theme'                         : 'D-CHEM: idea-stage sketch of a cancer-targeting model (ACA-022: nothing here is established)',`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:1025` [H]
+  - original: `        {'stage': 'Healthy',   'JR_JB': round(A_PI, 4),       'H2O2_mM': 0.01, 'GAV': '6:3:1'},`
+  - now: `        # RETRACTED (ACA-022): this table is an assigned progression (JR_JB = A_PI x 1, 1.5, 2, 2.5, 3; H2O2 and G:A:V typed). No tissue, assay or measurement produced it; it is not a staging scheme.\n        {'stage': 'Healthy',   'JR_JB': round(A_PI, 4),       'H2O2_mM': 0.01, 'GAV': '6:3:1'},`
+- `ValaQuenta/engines/chemistry/tier9_chem/maths.py:1060` [H]
+  - original: `        'confidence'        : 'ESTABLISHED (radiolysis G-values, SOR chemistry) + THEORETICAL (Noether identification)',`
+  - now: `        'confidence'        : 'CITED (water-radiolysis G-values, typed from the literature and not re-read here) + OPEN (cancer_staging is an assigned progression, not a measurement; the Noether identification is not computed)',\n        'retracted'         : 'ACA-022: cancer_staging (J_R/J_B = A_PI x 1 .. 3, typed H2O2 and G:A:V) is withdrawn as a diagnostic.',`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/README.md:166` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/ENGINES.md:274` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/ENGINES.md:274` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/wiki/tier9_chem.md:1` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/wiki/tier9_chem.md:17` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/wiki/toolbox/21_tier9_chem.md:1` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/wiki/toolbox/21_tier9_chem.md:11` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:15` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:27` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:17` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/engines/chemistry/tier9_chem/tools.py:33` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:7` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:44` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:9` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/engines/chemistry/tier9_chem/manifest.json:47` [H]
+  - original: `D-CHEM paper (Erika Schafer collaboration).`
+  - now: `D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; an initial email is the only contact).`
+- `ValaQuenta/wiki/tier9_chem.md:23` [H]
+  - original: `Attribution: the module names Erika Schafer.`
+  - now: `Attribution (corrected 2026-12-15, ACA-022): Erika Schafer received the initial email that proposed the idea; no collaboration, synthesis, validation or endorsement is claimed.`
+- `ValaQuenta/wiki/toolbox/00_index.md:64` [H]
+  - original: `Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature`
+  - now: `Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/chemistry/tier9_chem/__init__.py:2` [H]
+  - original: `Cancer Drugs from Algebraic Signature`
+  - now: `idea-stage cancer-targeting sketch (nothing established; ACA-022)`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/chemistry/tier9_chem/__init__.py:2` [H]
+  - original: `nothing established; ACA-022) (Erika Schafer)`
+  - now: `nothing established; ACA-022)`
+
+## 2026-12-15 · ACA-022 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `DeriveCancerDrugs/README.md:3` [H]
+  - original: `**The cure for cancer lives here. And by proxy, into genetic abnormalities.**`
+  - now: `**Idea stage only. There is no cure, drug, diagnostic or data in this repository.**`
+- `DeriveCancerDrugs/README.md:9` [H]
+  - original: `Collaborator: **Erika Schafer** — world-class chemist, only person to synthesize\nsuperoxide reductase (SOR) in stable form. Synthesis, validation, and clinical pathway.`
+  - now: `Initial email: a letter to **Erika Schafer** (2026-06-08) proposing a localized mitochondrial disruption. No collaboration, synthesis, validation, clinical pathway or\nendorsement is claimed; none exists.`
+- `DeriveCancerDrugs/README.md:165` [H]
+  - original: `🔴 **THEORETICAL** — The algebraic framework is established. Wet lab validation required.\n\nErika Schafer: synthesis lead. Contact for experimental pathway.\nCody: Ainulindale geometry, targeting address space, computational engines.\n\n**This is not hypothetical. The algebra is exact. The chemistry awaits synthesis.**`
+  - now: `🔴 **IDEA STAGE (ACA-022).** Nothing in this repository is established, tested or medical advice. The sedenion "framework" has no experiment behind it; the one identity it\nuses (c · conj(c) = |c|² in every Cayley-Dickson algebra) holds for every vector and says nothing about any drug. The staging table, the J_R/J_B diagnostic and the\ncontrol-molecule frequencies are assigned numbers, not measurements. The only primary document is the letter of 2026-06-08.`
+
+## 2026-12-15 · ACA-022 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 3 file(s): The claims in this document that a drug, diagnostic, staging scheme, collaboration or clinical pathway follows from a sedenion "cancer address" are withdrawn: the algebraic identity used holds for every vector, the staging and frequency numbers are assigned, no experiment exists, and the idea has not been developed beyond a letter. Nothing here is established or medical advice.
+
+- `DeriveCancerDrugs/README.md`
+- `DeriveCancerDrugs/wiki/01_framework.md`
+- `DeriveCancerDrugs/TODO.md`
+
+## 2026-12-15 · ACA-024 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/physics/tier6_physics/maths.py:995` [H]
+  - original: `            'result': f'{"+", "-"}[actual_sign > 0]e{actual_k}',`
+  - now: `            'result': f"{'+' if actual_sign > 0 else '-'}e{actual_k}",\n            'result_before_2026_12_15': f'{"+", "-"}[actual_sign > 0]e{actual_k}',   # kept: the f-string formatted a tuple and printed "('+', '-')[actual_sign > 0]e3" (ACA-024)`
+- `ValaQuenta/engines/physics/tier6_physics/maths.py:1004` [H]
+  - original: `    b1 = -41/6; b2 = 19/6; b3 = 7.0   # (for α₁, α₂, α₃ in GUT normalisation)`
+  - now: `    # RETRACTED (ACA-024): the three coefficients below have the wrong sign for the formula used (and b1 the non-GUT magnitude): alpha_3 rose with energy in the printed table, alpha_1 fell.\n    # Replaced by sm_beta_coefficients() (computed from the Standard Model field content) and running_couplings_one_loop(); the old table is returned as running_couplings_retracted.\n    b1 = -41/6; b2 = 19/6; b3 = 7.0   # (for α₁, α₂, α₃ in GUT normalisation)`
+- `ValaQuenta/engines/physics/tier6_physics/maths.py:1027` [H]
+  - original: `    # Find approximate unification scale\n    gut_scale = None\n    for row in running:`
+  - now: `    running_retracted = running\n    running = running_couplings_one_loop()['rows']\n    # Find approximate unification scale\n    gut_scale = None\n    for row in running:`
+- `ValaQuenta/engines/physics/tier6_physics/maths.py:1047` [H]
+  - original: `        'running_couplings' : running,\n        'gut_scale'         : gut_scale or '~10¹⁵-10¹⁶ GeV (approximate unification)',`
+  - now: `        'running_couplings' : running,\n        'running_couplings_retracted': running_retracted,\n        'beta_coefficients' : sm_beta_coefficients(),\n        'crossings'         : running_couplings_one_loop()['crossings'],\n        'gut_scale'         : gut_scale or 'none: the three one-loop couplings do not meet within the 0.005 tolerance at any sampled energy (see crossings for the pairwise scales)',\n        'gut_scale_retracted': '~10¹⁵-10¹⁶ GeV (approximate unification)',`
+
+## 2026-12-15 · ACA-025 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/operators/singularity_null/maths.py:200` [H]
+  - original: `        'claim'            : ('Circle says NULL exactly ONE way: the Ptolemy inversion. '\n                              'Every zero-divisor pair is this word, spoken in a different subspace.'),`
+  - now: `        'claim'            : ('RETRACTED (ACA-025): the statement that the circle says NULL "exactly ONE way" was typed prose, not a count. Computed: see count_answer. '\n                              'Every zero-divisor pair being "this word" is an interpretation with no code.'),\n        'claim_retracted'  : ('Circle says NULL exactly ONE way: the Ptolemy inversion. '\n                              'Every zero-divisor pair is this word, spoken in a different subspace.'),`
+- `ValaQuenta/engines/operators/singularity_null/maths.py:219` [H]
+  - original: `            'count_answer' : ('EXACTLY 1 fundamental mode of NULL. '\n                              'Infinitely many zero-divisor pairs, but one algebraic mechanism. '\n                              'The circle has a vocabulary of size 1.'),`
+  - now: `            'count_answer' : {'computed': 'unordered pairs {a, b} of two-term elements e_i +- e_j (1 <= i < j < dim) with a*b = 0, by brute force', 'by_dimension': {d: zero_divisor_pair_count(d) for d in (2, 4, 8, 16)}},\n            'count_answer_retracted': ('EXACTLY 1 fundamental mode of NULL. '\n                              'Infinitely many zero-divisor pairs, but one algebraic mechanism. '\n                              'The circle has a vocabulary of size 1.'),`
+
+## 2026-12-15 · ACA-023 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:631` [H]
+  - original: `        'sparc'             : {\n            'prediction'    : f'V_flat/V_max = A_PI = {A_PI:.6f}',\n            'observed_mean' : sparc_obs_ratio,\n            'residual'      : round(sparc_residual, 4),\n            'n_galaxies'    : 175,\n            'zero_free_params': True,\n        },`
+  - now: `        'sparc'             : {'status': 'NOT COMPUTED HERE (ACA-023): no SPARC data enters this function. The computed test is oblique_gear (N = 97 galaxies; the result follows the assumed stellar M/L, ACA-009).'},\n        'sparc_retracted'   : {\n            'prediction'    : f'V_flat/V_max = A_PI = {A_PI:.6f}',\n            'observed_mean' : sparc_obs_ratio,      # typed (0.57), never computed from data\n            'residual'      : round(sparc_residual, 4),\n            'n_galaxies'    : 175,                  # typed\n            'zero_free_params': True,               # literal; the pairing of A_PI with V_flat/V_max is an assigned identification\n        },`
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:648` [H]
+  - original: `            f'V_flat = {A_PI:.4f} × V_max (SPARC test, 175 galaxies)',`
+  - now: `            f'V_flat = {A_PI:.4f} × V_max (RETRACTED as stated, ACA-023: the computed SPARC test is oblique_gear, N = 97)',`
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:653` [H]
+  - original: `        'confidence'        : 'THEORETICAL (σ≈2-3) — SPARC test pending full analysis',`
+  - now: `        'confidence'        : 'OPEN — no SPARC analysis is performed in this function (ACA-023); the Chladni, inversion and adjoint identifications are narrative',`
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:2017` [H]
+  - original: `            'bridge_eV_per_BK': round(bridge_eV_per_BK, 4),`
+  - now: `            'bridge_eV_per_BK': round(bridge_eV_per_BK, 4),   # ASSIGNED CONVERSION, fitted by construction: E_Rydberg / (d*/2); not a prediction (ACA-023, Prime Directive #1)`
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:2025` [H]
+  - original: `        'confidence'        : 'ESTABLISHED (hydrogen spectrum, Rydberg formula) + THEORETICAL (CD identification)',`
+  - now: `        'confidence'        : 'CITED (Rydberg formula and constants, typed from CODATA; the Balmer lines are computed from them) + RETRACTED (the identification of n with the n-th Cayley-Dickson algebra: the degeneracy n² is 1, 4, 9, 16, 25 and the algebra dimensions are 1, 2, 4, 8, 16, so "the n² degeneracy IS the dimension of the n-th CD algebra" is false as stated; ACA-023)',`
+- `ValaQuenta/engines/physics/tier7_cosmos/maths.py:1176` [H]
+  - original: `        {'theorem': 'Noether J=0 (ESTABLISHED)', 'status': 'ESTABLISHED (in code)',\n         'content': 'J_R+J_G+J_B=0 at σ=½. Verified in 4.6M lookups.',`
+  - now: `        {'theorem': 'Noether J=0 (RETRACTED, ACA-012/ACA-023)', 'status': 'NOT ESTABLISHED: the 4.6M-lookup check compared a number with its conjugate',\n         'content': 'J_R+J_G+J_B=0 at σ=½. ["Verified in 4.6M lookups": retracted, ACA-012.]',`
+
+## 2026-12-15 · ACA-026 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `TuringStack/udeo_crypto/README.md:37` [H]
+  - original: `H₀ frac√2 `
+  - now: `H₀ IV byte 01 23 45 67`
+- `TuringStack/udeo_crypto/README.md:38` [H]
+  - original: `H₁ frac√3 `
+  - now: `H₁ IV byte 89 ab cd ef`
+- `TuringStack/udeo_crypto/README.md:39` [H]
+  - original: `H₂ frac√5 `
+  - now: `H₂ IV byte fe dc ba 98`
+- `TuringStack/udeo_crypto/README.md:40` [H]
+  - original: `H₃ frac√7 `
+  - now: `H₃ IV byte 76 54 32 10`
+- `TuringStack/udeo_crypto/README.md:41` [H]
+  - original: `H₄ frac√11`
+  - now: `H₄ IV (c3 d2 e1 f0)  `
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:220` [H]
+  - original: `H₀ frac√2 `
+  - now: `H₀ IV byte 01 23 45 67`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:221` [H]
+  - original: `H₁ frac√3 `
+  - now: `H₁ IV byte 89 ab cd ef`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:222` [H]
+  - original: `H₂ frac√5 `
+  - now: `H₂ IV byte fe dc ba 98`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:223` [H]
+  - original: `H₃ frac√7 `
+  - now: `H₃ IV byte 76 54 32 10`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:224` [H]
+  - original: `H₄ frac√11`
+  - now: `H₄ IV (c3 d2 e1 f0)  `
+- `TuringStack/udeo_crypto/README.md:31` [H]
+  - original: `**five initialization constants**\n(the fractional parts of √2, √3, √5, √7, √11) all land on the boundary;`
+  - now: `**five initialization constants**\n(H₀..H₃ are the byte-counting pattern 01 23 45 67 | 89 ab cd ef | fe dc ba 98 | 76 54 32 10, the same four words as MD5's IV; H₄ = 0xC3D2E1F0; they are NOT the fractional parts of square roots, which give SHA-256's constants: ACA-026) all land on the boundary;`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:156` [H]
+  - original: `SHA-1 initializes with five 32-bit constants from the fractional parts of square roots:`
+  - now: `SHA-1 initializes with five 32-bit constants. (Corrected 2026-12-15, ACA-026: H₀..H₃ are the byte-counting pattern 01 23 45 67 | 89 ab cd ef | fe dc ba 98 | 76 54 32 10, shared with MD5; H₄ = 0xC3D2E1F0; the fractional parts of square roots are SHA-256's constants. The 'Origin' column below is corrected accordingly.)`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:160` [H]
+  - original: `| H₀ | 0x67452301 | frac(√2) |\n| H₁ | 0xEFCDAB89 | frac(√3) |\n| H₂ | 0x98BADCFE | frac(√5) |\n| H₃ | 0x10325476 | frac(√7) |\n| H₄ | 0xC3D2E1F0 | frac(√11) |`
+  - now: `| H₀ | 0x67452301 | bytes 01 23 45 67, little-endian |\n| H₁ | 0xEFCDAB89 | bytes 89 ab cd ef, little-endian |\n| H₂ | 0x98BADCFE | bytes fe dc ba 98, little-endian |\n| H₃ | 0x10325476 | bytes 76 54 32 10, little-endian |\n| H₄ | 0xC3D2E1F0 | c3 d2 e1 f0 (the designers' fifth word) |`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md:166` [H]
+  - original: `The constants\nare arranged in complementary pairs — and that pairing has an algebraic consequence the\ndesigners did not intend.`
+  - now: `The constants\nare arranged in complementary pairs (a consequence of the byte-counting pattern) — and that pairing has an algebraic consequence. ("The designers did not intend" is a statement about intent with no evidence: retracted, ACA-026.)`
+- `TuringStack/udeo_crypto/udeo_poc.py:735` [H]
+  - original: `    print("  2. SHA-1 collisions ARE zero-divisor events in T32.")\n    print("     The SHAttered differential lived in the T32 zero-divisor locus.")\n    print("     The 9.2×10¹⁸ computations were a SEARCH for this locus.")\n    print("     UDEO is the NAVIGATION to this locus — analytically.")`
+  - now: `    print("  2. [RETRACTED, ACA-026: stated, never shown; sha1_zero_divisor_demo.py finds true collisions AT CHANCE against random pairs] SHA-1 collisions ARE zero-divisor events in T32.")\n    print("     [RETRACTED] The SHAttered differential lived in the T32 zero-divisor locus.")\n    print("     [RETRACTED] The 9.2×10¹⁸ computations were a SEARCH for this locus.")\n    print("     [RETRACTED; the repository README says reaching the locus analytically is OPEN] UDEO is the NAVIGATION to this locus — analytically.")`
+- `TuringStack/udeo_crypto/udeo_poc.py:741` [H]
+  - original: `    print("     SHA-1 was ALWAYS operating in trigintaduonion space.")\n    print("     It was broken because its designers did not know this.")`
+  - now: `    print("     [RETRACTED, ACA-026: no evidence; SHA-1 was broken by differential cryptanalysis (Wang; Stevens et al.), and an embedding is a choice of description] SHA-1 was ALWAYS operating in trigintaduonion space.")\n    print("     [RETRACTED] It was broken because its designers did not know this.")`
+- `TuringStack/udeo_crypto/oops.py:668` [H]
+  - original: `    print("  PROVEN (this file):")`
+  - now: `    print("  COMPUTED (this file; none of this is a proof about SHA-1, ACA-026):")`
+- `TuringStack/udeo_crypto/oops.py:675` [H]
+  - original: `    print("    5. The attack surface is REAL, COMPUTABLE, and ALGEBRAIC")`
+  - now: `    print("    5. The null spaces are computable GF(2) linear algebra. [RETRACTED, ACA-026: 'the attack surface is REAL' was not shown; no flip is demonstrated to help a collision]")`
+- `TuringStack/udeo_crypto/oops.py:49` [H]
+  - original: `TARGET = '/home/rendier/Games/gamesDir.txt'`
+  - now: `TARGET = sys.argv[1] if len(sys.argv) > 1 else '/home/rendier/Games/gamesDir.txt'   # ACA-026: was a fixed personal path; pass a file as argv[1]`
+- `TuringStack/udeo_crypto/sha1_chladni_figure.py:18` [H]
+  - original: `sys.path.insert(0, '/storage/emulated/0/ThePlace/TuringStack')`
+  - now: `sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))   # ACA-026: was '/storage/emulated/0/ThePlace/TuringStack' (an Android path; the script crashed elsewhere)`
+- `TuringStack/udeo_crypto/sha1_chladni_figure.py:99` [H]
+  - original: `out_path = "/storage/emulated/0/ThePlace/TuringStack/sha1_chladni_figure.png"`
+  - now: `out_path = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "sha1_chladni_figure.png")   # was an Android path (ACA-026)`
+- `TuringStack/udeo_crypto/sha1_chladni_stability.py:22` [H]
+  - original: `sys.path.insert(0, '/storage/emulated/0/ThePlace/TuringStack')`
+  - now: `sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))   # ACA-026: was '/storage/emulated/0/ThePlace/TuringStack' (an Android path)`
+- `TuringStack/udeo_crypto/sha1_chladni_stability.py:164` [H]
+  - original: `out = "/storage/emulated/0/ThePlace/TuringStack/sha1_chladni_stability.png"`
+  - now: `out = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "sha1_chladni_stability.png")   # was an Android path (ACA-026)`
+- `TuringStack/udeo_crypto/sha1_zero_divisor_engine.py:232` [H]
+  - original: `    print("  CONCLUSION: real message-schedule differential collapses to exact zero")\n    print("  specifically inside the linear (Parity) round windows -- verified, not")\n    print("  asserted. No new attack. Retrospective characterization only.")`
+  - now: `    zw = sorted({w for idx in diff_blocks for w in expanded_schedule_collapse(blocks1[idx], blocks2[idx])["zero_words"]})\n    lin = [w for w in zw if 20 <= w <= 39 or 60 <= w <= 79]\n    print(f"  COMPUTED (ACA-026): {len(lin)} of the {len(zw)} exact-zero words ({zw}) lie in the Parity windows (20-39, 60-79); the others lie in the non-linear windows.")\n    print("  No control is run: an attacker's differential path is built to be sparse in the final rounds, so zeros there are expected without any T32 reading.")\n    print("  [RETRACTED, ACA-026: 'collapses specifically inside the linear windows -- verified' is contradicted by words 55 and 58 (Maj window).] No new attack.")`
+
+## 2026-12-15 · ACA-026 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `TuringStack/udeo_crypto/sha1_zero_divisor_engine.py:235` [H]
+  - original: `No control is run: an attacker's differential path is built to be sparse in the final rounds, so zeros there are expected without any T32 reading.`
+  - now: `No control is run: whether zeros at these positions are expected from the collision attack's own choice of a sparse message difference, without any T32 reading, is NOT tested here (open).`
+
+## 2026-12-15 · ACA-026 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 14 file(s): The statements in this document that SHA-1 "was always operating in T32", "was broken because its designers did not know this", that collisions "ARE zero-divisor events", that the SHAttered differential lies in the T32 null space, that an "attack surface" is shown, or that SHA-1's IV constants are "the fractional parts of square roots" are withdrawn: the last is false (H0..H3 are a byte-counting pattern shared with MD5; square-root fractions give SHA-256's constants), the rest were not computed or were computed and found at chance. The exact algebra (the trace-Laplacian theorem; the nilpotency of the five IV words) stands.
+
+- `TuringStack/udeo_crypto/README.md`
+- `TuringStack/udeo_crypto/UDEO_Cryptographic_Vulnerability.md`
+- `TuringStack/udeo_crypto/paper.tex`
+- `TuringStack/udeo_crypto/paper_outline.md`
+- `TuringStack/udeo_crypto/sha1_demonstration.md`
+- `TuringStack/udeo_crypto/DISCLOSURE_CHECKLIST.md`
+- `TuringStack/udeo_crypto/TIM_STOUT_COVER.md`
+- `TuringStack/udeo_crypto/MITRE_UPDATE_20260617.md`
+- `TuringStack/udeo_crypto/extract_from_GPI_paper_2026-11-29.md`
+- `TuringStack/Netcup/netcup_udeo_letter.md`
+- `TuringStack/wiki/udeo/SHA1-Real-Collision-Geometry-2026-07-17.md`
+- `TuringStack/udeo_crypto/udeo_poc.py`
+- `TuringStack/udeo_crypto/oops.py`
+- `TuringStack/udeo_crypto/sha1_zero_divisor_engine.py`
+
+## 2026-12-15 · ACA-027 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/engines/physics/spherical/maths.py:202` [H]
+  - original: `        'zeta_correspondence' : 'equatorial great circle (θ=π/2) ↔ Re(s) = ½',\n        'conclusion'          : 'All non-trivial zeros of ζ(s) lie on Re(s) = ½',\n        'status'              : 'MODE IDENTIFIED — formal proof pending (Zhang)',`
+  - now: `        'zeta_correspondence' : 'ASSIGNED (ACA-027): the equatorial great circle theta = pi/2 is paired with Re(s) = 1/2 by name; no map from a zero of zeta to a point of S^2 is defined or computed',\n        'zeta_correspondence_retracted': 'equatorial great circle (θ=π/2) ↔ Re(s) = ½',\n        'conclusion'          : 'none: a node of Y_1^0 on S^2 does not constrain the zeros of zeta; the Riemann Hypothesis is OPEN (see clay_millennium)',\n        'conclusion_retracted': 'All non-trivial zeros of ζ(s) lie on Re(s) = ½',\n        'status'              : 'RETRACTED (ACA-027): the sign change of Y_1^0 across theta = pi/2 is computed; nothing else in this dictionary is a derived result',\n        'status_retracted'    : 'MODE IDENTIFIED — formal proof pending (Zhang)',`
+- `ValaQuenta/engines/physics/spherical/maths.py:327` [H]
+  - original: `            'claim' : 'Node lines of standing waves form closed curves on 2D surfaces.',\n            'source': 'Chladni, E. F. F. (1787). Entdeckungen über die Theorie des Klanges.',\n            'status': 'ESTABLISHED',`
+  - now: `            'claim' : 'Node lines of standing waves form closed curves on 2D surfaces.',\n            'source': 'Chladni, E. F. F. (1787). Entdeckungen über die Theorie des Klanges.',\n            'status': 'CITED (not computed here)',`
+- `ValaQuenta/engines/physics/spherical/maths.py:350` [H]
+  - original: `            'status'     : 'ESTABLISHED — empirically measured',`
+  - now: `            'status'     : 'CITED: 7.83 Hz is a typed measured value; the ideal-cavity eigenfrequency computed here differs from it by 25 %',`
+- `ValaQuenta/engines/physics/spherical/maths.py:359` [H]
+  - original: `            'status': 'ESTABLISHED — algebraic consequence of Z₄ cycle structure',`
+  - now: `            'status': 'ASSIGNED (ACA-027): the identification of a period-2π cycle with l = 1 is not derived (every l has 2π-periodic harmonics); J_N has order 4 and no fixed point (ACA-006)',\n            'status_retracted': 'ESTABLISHED — algebraic consequence of Z₄ cycle structure',`
+- `ValaQuenta/engines/physics/spherical/maths.py:365` [H]
+  - original: `            'claim' : (\n                'The equatorial node θ=π/2 corresponds to Re(s)=½ under the '\n                'standard zeta coordinate. All non-trivial zeros of ζ(s) are '\n                'constrained to Re(s)=½ by the J_N standing wave geometry. QED.'\n            ),\n            'status': 'MODE IDENTIFIED — group-theoretic formalization: Zhang (pending)',`
+  - now: `            'claim' : (\n                'RETRACTED (ACA-027): no zero of zeta is computed in this module and no map from the zeros to the sphere is defined; the Riemann Hypothesis is open. '\n                'The sentence below is kept as written and is not a result.'\n            ),\n            'claim_retracted': (\n                'The equatorial node θ=π/2 corresponds to Re(s)=½ under the '\n                'standard zeta coordinate. All non-trivial zeros of ζ(s) are '\n                'constrained to Re(s)=½ by the J_N standing wave geometry. QED.'\n            ),\n            'status': 'RETRACTED (ACA-027)',`
+- `ValaQuenta/engines/physics/spherical/maths.py:403` [H]
+  - original: `            'status': 'ESTABLISHED — Wiles (1995), OP-3 CLOSED',`
+  - now: `            'status': 'CITED: Wiles 1995 proves modularity of semistable elliptic curves over Q. That this "is" the J_N boundary or the critical line is an assigned identification; "T_transform = Eichler-Shimura = Wiles" was retracted in ACA-007',\n            'status_retracted': 'ESTABLISHED — Wiles (1995), OP-3 CLOSED',`
+
+## 2026-12-15 · ACA-027 banners (`aca_banner.py`)
+
+Banner placed above the unchanged text of 5 file(s): The chain "J_N period 2pi -> l = 1 -> Y_1^0 -> equatorial node -> Re(s) = 1/2 -> all non-trivial zeros of zeta lie on Re(s) = 1/2, QED" is withdrawn: only the sign change of Y_1^0 across the equator is computed; no zero of zeta enters, no map from zeros to the sphere is defined, J_N has order 4 and no fixed point (ACA-006), and the Riemann Hypothesis is open.
+
+- `ValaQuenta/notebooks/core/11_spherical.ipynb`
+- `ValaQuenta/wiki/spherical.md`
+- `PtolemyDesktop/Archimedes/spherical_resonance.py`
+- `PtolemyDesktop/wiki/Cymatics.md`
+- `PtolemyDesktop/wiki/NikolaTesla.md`
+
+## 2026-12-15 · ACA-027 hand edits (rule H)
+
+Every row: file, line, rule, original text (kept here in full), replacement.
+
+- `ValaQuenta/wiki/spherical.md:8` [H]
+  - original: `**Claim:** Standing-wave mode identification: J_N anti-Möbius period 2π → l=1 → Y₁⁰ → Re(s)=½.`
+  - now: `**Claim (corrected 2026-12-15, ACA-027):** a standing-wave mode identification is computed (the sign change of Y₁⁰ across θ = π/2); the further steps J_N period 2π → l=1 and Y₁⁰ → Re(s)=½ are assigned identifications, not results, and the Riemann Hypothesis is not addressed.`
+- `ValaQuenta/wiki/00_index.md:77` [H]
+  - original: `| J_N period 2π → l=1 → Y₁⁰ → Re(s)=½ |`
+  - now: `| standing-wave mode on S² (the further steps to Re(s)=½ are retracted, ACA-027) |`
+- `ValaQuenta/wiki/box_kite.md:267` [H]
+  - original: `(`J_N` period 2π → `l = 1` → `Y₁⁰` → `Re(s) = ½`)`
+  - now: `(a standing-wave mode identification; the step to `Re(s) = ½` is retracted, ACA-027)`
