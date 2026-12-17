@@ -191,3 +191,6 @@ Mohammad (NRC Canada): NRC Emotion Intensity Lexicon v1 (2020; LREC 2018 "Word A
 ## conversations_gone_awry_2018 (2026-12-13)
 Zhang, Chang, Danescu-Niculescu-Mizil et al., "Conversations Gone Awry", ACL 2018, and the CGA-WIKI corpus (4,188 Wikipedia talk-page conversations, 2,094 derail into a personal attack; ConvoKit). Chosen by Cody as the turn-structured data for escalation / de-escalation. Dataset LOCAL ONLY at `~/Documents/Collections/ConversationsGoneAwry/` (no licence stated on the dataset page; Wikipedia text underneath); paper in `conversations_gone_awry_2018/` (untracked). Title page checked; SHA-256 in CITATION.md.
 
+
+## DeMarraisBoxKite (2026-12-16)
+de Marrais box-kite series, 8 arXiv papers (42 Assessors ... Voyage by Catamaran), for the first-principles box-kite engine (built-against). Files and hashes: `DeMarraisBoxKite/SOURCES.md`; mirror `ValaQuenta/references/demarrais_boxkite/`. Title pages checked.
