@@ -1,0 +1,454 @@
+# Changelog
+
+Generated from the git history of ContextPlease by `tools/joss_check.py --scaffold` on 2026-12-17; every entry is a commit's date and first line. There are no tagged releases yet: everything below is unreleased.
+
+
+## 2026-12
+
+- 2026-12-17 Citations and licences: calculator-engineering literature checked against Crossref/arXiv, library licences read from metadata
+- 2026-12-17 references: HAMMER (arXiv:2509.25240), local PDF only; citations queue
+- 2026-12-17 ACA-028: h_rb_hat three-phase balance and E_Red = E_Blue claims
+- 2026-12-17 Bleeding-Edge.md: remove the quoted scan false positive, marked REDACTED
+- 2026-12-17 ContextPlease Protocol 2026-12-17: context files, de Marrais reading notes and primer, scratchpad manifest, wiki mirrors
+- 2026-12-16 references: de Marrais box-kite series (8 arXiv papers) for the box-kite engine
+- 2026-12-15 scratchpad: exp8 (the shape of VerbNet's 44 syntactic skeletons)
+- 2026-12-15 scratchpad: exp6 (constructor words and the next slot), exp7 (the stored vocabulary against the reader)
+- 2026-12-15 scratchpad: exp5 (the closed-class skeleton against WordNet and VerbNet)
+- 2026-12-15 Bleeding-Edge.md: notes for Carbon on the 2026-12-15 pushes; scratchpad: exp4 (part-of-speech misreads, per-POS vector resolution)
+- 2026-12-15 Bleeding-Edge.md: reword a note about a scan false positive so the line no longer matches the scan (no history rewrite; the earlier line stays in history)
+- 2026-12-15 VAPMIP pass scratchpad: exp0..exp3 and the static scan
+- 2026-12-15 Correction (2026-12-15, per the author): no email about the UDEO or cancer work was sent; the letter to Erika Schafer is an outline of a possible pathway, nothi
+- 2026-12-15 INFRACTIONS: banner lists for ACA-021 to ACA-027; sweep scratchpad (refresh script, unbannered hits)
+- 2026-12-15 clauderc_ValaQuenta: retraction notes in the context blocks of spherical, tier6, tier7, tier9_chem, singularity_null, turing_diagonal, udeo_crypto, nightmare_gr
+- 2026-12-15 ACA-021 to ACA-027 register entries; INFRACTIONS rows and banner lists; aca_banner.py, aca_edit.py; per-repository page entries; falsifiability sweep scripts an
+- 2026-12-13 Literature Download Protocol: NRC Emotion Intensity Lexicon v1, NRC VAD Lexicon v2.1 (non-commercial, no redistribution) and Conversations Gone Awry (CGA-WIKI) 
+- 2026-12-13 Literature Download Protocol: Meister et al., Locally Typical Sampling (TACL 2023, arXiv:2202.00666v6): ledger, citations, licence note, CITATION.md; PDF local 
+- 2026-12-13 Bleeding-Edge.md: the phonebook FTS bug is fixed and pushed (main e087b69)
+- 2026-12-13 Bleeding-Edge.md: terminal face 0.5.0 is pushed (main 3d1108c..41aadef, linux-curses, tag)
+- 2026-12-13 Bleeding-Edge.md: 2026-12-13 later, the terminal face 0.5.0 (local, unpushed), findings, open items
+- 2026-12-13 nes-viewport skill: §9 cursor-on-item navigation (lynx model), cursor_nav.py with assert_nav_sound, reference page, wiki page; mirrors synced
+- 2026-12-13 Bleeding-Edge.md: 2026-12-13 notes for Carbon (PTorrent 0.5.0 pushed, one-off history rewrite, what is still local, findings)
+- 2026-12-12 Primer 2026-12-12: the whole VAPMIP conversation and its results, with the PTorrent handoff
+- 2026-12-12 ContextPlease protocol pass 2026-12-12: mirror .clauderc*, primer 2026-12-12, scratchpad (staging 2026-11-28 items; large clones excluded) and manifest, wikis
+- 2026-12-12 ContextPlease: mirror .clauderc_ValaQuenta, Dijkstra 1959 copy, crab verify scratch
+- 2026-12-12 References index: Sanderson video is the bridge to arithmetic coding, author's choice
+- 2026-12-12 Citation: Dijkstra 1959 is the author's choice; drop the unrequested Shannon entry
+- 2026-12-12 Citations: Dijkstra 1959 and Shannon 1948 (used in Wernicke word paths); PDFs held back, local only for now
+- 2026-12-12 Reference: Pascal, The Art of Persuasion (Wight, Wikisource, public domain)
+- 2026-12-12 Emotion lexicon licences (@LIC_EMOTION_LEXICONS), citations, references index
+- 2026-12-10 Primers 2026-12-07/10, Bleeding-Edge.md for Carbon, mandatory credscan + pre-push hook
+- 2026-12-10 scratchpad: d*_RG v0 tests (perturbation, null, sensitivity) and digits per iteration of x -> exp(-x)
+- 2026-12-10 scratchpad: basin statistics (Brown, SEP) and the Sterling fractal renders
+- 2026-12-10 galleries index: the uns gallery port
+- 2026-12-10 central index template: no PFlickr link (photo page is /nowandthen/)
+- 2026-12-09 central index template: PFlickr link
+- 2026-12-07 ACA-020: Gemini reports of April 2026
+- 2026-12-05 ContextPlease publishes the reference material (Cody 2026-12-05); only repository mirrors ignore it
+- 2026-12-05 Reference literature is always ignored; only source notes are tracked (files kept on disk)
+- 2026-12-05 ContextPlease pass 2026-12-05: primer, clauderc mirrors, scratchpad
+- 2026-12-05 ORCID licensing notes
+- 2026-12-05 References: Philip K. Dick android paper (citation; PDF local only)
+- 2026-12-04 Context basin: ring roles, noun/verb, Scale engine pair (Cody's statements)
+- 2026-12-03 Context basin rulings: ring 2 is the edge; ring counts
+- 2026-12-03 dust renamed by context: which ring-1 word each context picks
+- 2026-12-03 dust basin drift and steering: results, with the failed criterion, and the seed check
+- 2026-12-03 Context curvature tests; dust basin drift/steering test written before running
+- 2026-12-03 References: vacuum birefringence paper and the rebuttal (video O7_YUh7aiOk)
+- 2026-12-03 J_green tests, birefringence video transcript, unforgettable anomaly rule
+- 2026-12-03 References: Google sign-in documents used by PTorrent
+- 2026-12-03 ptorrent-decentralized: official ORCID verification is built
+- 2026-12-03 ptorrent-decentralized: rulings on official ORCID verification, anonymity, message requests
+- 2026-12-02 ptorrent-decentralized: visibility rule, ORCID verification, decentralized chat
+- 2026-12-02 Restore citations and licences mirrors; append only the new entries
+- 2026-12-02 Skill ptorrent-decentralized: decentralized .ptorrent service, with sources
+- 2026-12-02 venv docs: INSTALL.md and requirements.txt for the repo .venv
+- 2026-12-02 galleries: central index and site manifest rebuilt with phase_operator; sync diff of the local generated site files
+- 2026-12-02 Merge remote-tracking branch 'origin/main'
+- 2026-12-02 hist_prime/VAPMIP: primer 2026-12-02 (phase operator, alpha_NN check, Driving the Boxkite, galleries, roles)
+- 2026-12-02 gallery template lightbox: anchor image at left:0;top:0 (double-offset fix)
+- 2026-12-02 galleries: _VQPORT phase_operator 8806 (central index rebuild waits for the phase_operator branch to merge; build_index reads ValaQuenta from the main checkout)
+- 2026-12-02 galleries: unify_galleries.py (the navigation contract and the chain check), audit_galleries.py (read-only audit), image gallery template and builder carry the 
+- 2026-12-02 cs-paper-code-conventions v0.7.0: section 12 derivation-chain proof (read Wiles 1995); Wiles paper added to references
+- 2026-12-01 Citations: ~/Documents/books reorganised into ~/Documents/TheLibrary; the reading list moved to Ainulindale/references/jeremy
+
+## 2026-11
+
+- 2026-11-30 Literature ledger: Perseus Latin and Greek repositories (pinned commits, sha256) and the Thayer pages for the Julius Caesar corpus
+- 2026-11-30 galleries: build_site and build_index follow the template-built Clay gallery; new engine ports
+- 2026-11-30 Merge branch 'main' of https://github.com/michaelrendier/ContextPlease
+- 2026-11-30 gallery template: nav back to the repository and galleries index, page items (iframe lightbox), base path; generator emits nav
+- 2026-11-30 Merge branch 'main' of https://github.com/michaelrendier/ContextPlease
+- 2026-11-30 sleeplock hook: keep the computer awake whenever Claude Code is open: one lock per claude process (not per session), SessionEnd no longer releases; failures rec
+- 2026-11-30 skills_history: cs-paper-code-conventions v0.5.0 as it was before Yoga's v0.6.0 (section 11) replaced it
+- 2026-11-30 Merge origin/main into main: INDEX.md ledger kept both sides (Yoga Tailscale manual row; the X1's new rows)
+- 2026-11-30 Yoga: ledger row for the Tailscale manual (2026-11-29) and .venv/ ignore, uncommitted since the machine setup
+- 2026-11-30 cs-paper-code-conventions v0.6.0: §11 the manual page family (Convention H), plain-English manual style measured on 41 real man pages (mount(8) and its sub-page
+- 2026-11-30 primer: restructure executed, new layout
+- 2026-11-30 primer: two_trees built, what remains
+- 2026-11-30 primer 2026-11-30: ValaQuenta accounting, restructure proposal, remaining work
+- 2026-11-30 ACA-019 (fermat_sedenion_test verdict); nightmare_group: references (Schellekens, van Ekeren-Moller-Scheithauer, Tatitscheff, OEIS A001379), CTX_NIGHTMARE_GROUP
+- 2026-11-30 ACA-018 (Poincare); central gallery index: ValaQuenta engine galleries and the Clay Millennium Problems gallery as its own section; CTX_CLAY_MILLENNIUM
+- 2026-11-29 ACA-017: clay_millennium Birch and Swinnerton-Dyer part
+- 2026-11-29 ACA-016: clay_millennium Hodge part
+- 2026-11-29 SSH over Tailscale between the X1 and the Yoga: what was changed on the X1 and how to undo it
+- 2026-11-29 ACA-015 clay_millennium (P versus NP part): register entry, original wording; the Documents mirror script
+- 2026-11-29 ACA-014 clay_millennium (Navier-Stokes part): register entry, original wording
+- 2026-11-29 ACA-013 clay_millennium (Yang-Mills part): register entry, original wording
+- 2026-11-29 ACA-012 clay_millennium (Riemann part): register entry, original wording, engine file before the pass
+- 2026-11-29 ACA-011 inductive_onset_residual: register entry, original wording, context block, census script and output
+- 2026-11-29 ACA-010 angular_rank: register entry, original wording, context block, census script and output
+- 2026-11-29 CTX_OBLIQUE_GEAR: 14 equations, 23 tests, gallery
+- 2026-11-29 ACA-009 oblique_gear: register entry, original wording, context block, SPARC re-measurement script and output
+- 2026-11-29 ACA-008 derivation_chain: register entry, original wording, context block, per-repo page entries
+- 2026-11-29 berry_keating ACA-007: ContextPlease record/banner
+- 2026-11-29 INFRACTIONS: inversion gallery About-panel numbers
+- 2026-11-28 TuringStack pointers (gallery builder path, context files and their mirrors); INFRACTIONS note
+- 2026-11-28 INFRACTIONS: TuringStack disambiguation (replaced and removed lines)
+- 2026-11-28 ACA-006 (inversion): register entry, infractions, live context block corrected and mirrored
+- 2026-11-28 INFRACTIONS: circle_atlas FROM conversions (originals)
+- 2026-11-28 INFRACTIONS: circle_atlas math.pi header claim
+- 2026-11-28 INFRACTIONS: circle_atlas pass, test counts and the zero data
+- 2026-11-28 INFRACTIONS: relativity registry test count 37 -> 38
+- 2026-11-28 ACA-003 corrected; INFRACTIONS for circle_atlas 0.2; references (Kocik 2020; gravastar and black-hole-star papers); pi_derivations scratch record
+- 2026-11-28 Merge origin/main (PTorrent ACA-001 entries from the Yoga) into INFRACTIONS.md: both sides kept
+- 2026-11-28 clean-house skill: Step 5b ACA watchdog sweep (Prime Directive #5); aca_sweep keeps role phrases and skips only file names; aca_repo_page model parameter; INFRA
+- 2026-11-28 INFRACTIONS: PTorrent ACA-001 sweep (3 lines) and hand edits rule H (9), originals in full (Yoga)
+- 2026-11-28 ACA protocol: Prime Directive #5 (no target in the inputs), master document and register, INFRACTIONS changelog, aca_lint/aca_sweep/aca_repo_page, injected prim
+- 2026-11-28 BAO spectral residue computed (EH98 at Planck 2018 parameters, direct sound horizon, QGP horizon arithmetic, pre-set scan); EH98 reference
+- 2026-11-28 references: Planck 2018 VI (tier8_sedenion census), citations
+- 2026-11-28 references: Weisberg-Nice-Taylor 2010 and Weisberg-Huang 2016 (binary pulsar B1913+16), citations
+- 2026-11-28 sleeplock.sh: watch the claude process, not $PPID (async hooks run under a short-lived shell, so the inhibitor ended within seconds); tested start/survive/stop
+- 2026-11-28 Merge branch 'main' of https://github.com/michaelrendier/ContextPlease
+- 2026-11-28 handover: division of work (X1 housekeeping, Yoga PTorrent)
+- 2026-11-28 Yoga mirror: .clauderc (ORCHID_ID, elan PATH) and Yoga-telescope-download §2e (look up by full dest path)
+- 2026-11-28 ContextPlease Protocol pass 2026-11-28: clauderc, scratchpad + manifest, wikis, skills, primer; handover to the Yoga as primary
+- 2026-11-28 mirror_theplace.sh: resync mode
+- 2026-11-28 Merge branch 'main' of https://github.com/michaelrendier/ContextPlease
+- 2026-11-28 theplace_sync.py: offline backup sync through the SD card (manifest, delta, apply-card), 27 tests; mirror_theplace.sh
+- 2026-11-28 Yoga machine set: claude/yoga/ and Yoga-* skills, kept separate from the X1 Carbon set
+- 2026-11-28 html-spatial-awareness skill: section 8, the CherryPy loopback API recipe (run and checked)
+- 2026-11-27 telescope-download skill: --trust-server-size
+- 2026-11-27 telescope-download skill: --max-mbps and pointer to crab_fetch
+- 2026-11-27 bracketing_firing_order 0.2: five-page gallery, paper section 10, flow chart, central index; generational-lineage skill 0.3.0 and sync rule
+- 2026-11-27 generational-lineage skill 0.2.0 (ASS datatype section), wiki page, index row
+- 2026-11-27 add_scale_sign 0.3: five-page gallery, quadrant-label fix (X-71), paper section 9, flow chart, docs, central index
+- 2026-11-27 galleries index: Box-Kite gallery (port 8793)
+- 2026-11-27 central gallery index: Hypergon Constructibility Gallery
+- 2026-11-27 clean-house: the claude.ai era ends at the move to Claude Code (PTOLEMY_DOCS); open items updated
+- 2026-11-26 skill clean-house (Housekeeping / Clean House Protocol) with its wiki page and index row
+- 2026-11-26 galleries: register the T32 Nilpotency Gallery in the central index
+- 2026-11-26 RHP primer 2026-11-26 (charts, header sphere, flare idea, Alpoge control group); ledger + citations for local-only Alpoge/Rubinstein/Lean downloads
+- 2026-11-25 .gitignore: telescope data (ah919 observations, *.exp, FITS and visibility files) is never tracked
+- 2026-11-25 scratchpad: python_shadowing freeze, telescope_inventory tables, gl_header_options (SVG option generator + gallery)
+- 2026-11-25 assets/contextplease_header.jpg: repair garbled drawer labels (.clauderc_context, _context_1, _context_2, _context_hub; second references/ -> hist_wiki/)
+- 2026-11-25 README: header image at the top (the claude/ drawer wall), scaled to 1280 px wide JPEG
+- 2026-11-24 skill: Aizawa reference plane is z = b
+- 2026-11-24 skill: favicon rule (every Pages page) and add_favicon.py
+- 2026-11-24 references: Pythons Py turtle mandala screenshot (source not found)
+- 2026-11-24 skill: rule 4 (gizmo and the critical line in every frame)
+- 2026-11-24 skill: rules 8-12 from the block-view rebuild; citations (Landau, Gonek, Titchmarsh)
+- 2026-11-24 skill: standing rules (use html-spatial-awareness, commit+push galleries, cite sources); citations for the gallery page
+- 2026-11-24 skills: html-spatial-awareness; references: xml12333 collection (local only); primer entries for the two engines
+- 2026-11-24 citations: provenance entry for the Holographic Aizawa Attractor (creator of the short, two code copies, author not found)
+- 2026-11-24 references: CodeTap page for Holographic Aizawa Attractor (provenance, not downloaded)
+- 2026-11-24 references: Holographic Aizawa Attractor source (local only)
+- 2026-11-24 references: all-MiniLM-L6-v2 (local), citations mirror
+- 2026-11-24 references: Kiely, Inference Engineering (local only); citations mirror
+- 2026-11-24 skills: scalar-context-reading (wiki page, index row, mirror)
+- 2026-11-23 INDEX + citations: Kafka Complete Stories (Schocken 1971), Cody's copy, local only
+- 2026-11-22 references: Kafka texts (Gutenberg mirror), status of the Schocken edition
+- 2026-11-22 USER_AGENTS: fix table continuity
+- 2026-11-22 USER_AGENTS: apt row and the 2026-11-22 apt/pip installs
+- 2026-11-22 references: user-state corpora and models; USER_AGENTS.md (tool user agents list)
+- 2026-11-22 clauderc: CTX_BELL_CURVE + engine index; citations note (DSM-5 copy removed)
+- 2026-11-22 References: behaviour/persuasion papers, Pascal text, test-tube image row
+- 2026-11-22 References: NeuroRecipes (15 CC-BY PMC papers) and INDEX rows for the 40 downloaded
+- 2026-11-22 cs-paper-code-conventions v0.5.0: section 10, the CS engineering white paper (measured on thesearecool: 515 PDFs); inventory; skill wiki page
+- 2026-11-22 Personal library: Art of War (Giles) and The Prince, with index and citation rows
+- 2026-11-21 spatial-simulation v1.3.0: Penrose space and the 3D overview function (assets, gates, reference, wiki)
+- 2026-11-21 canonical maths: @RCCM_SYMBOLS, the author's standing ruling (α, A_π, Ω_ζΣ) and the code-name drift
+- 2026-11-21 galleries: contact bar, central site builder (michaelrendier.github.io), repository index with a gallery page for every repository
+- 2026-11-21 Numberphile Yang-Mills news transcript
+- 2026-11-21 galleries: index.html (single entry point, runtime aggregator), Holcus config, builder options
+- 2026-11-21 galleries: build_image_gallery.py, template and per-repo configs
+- 2026-11-21 midi skill: P-105 setup on Mint/PipeWire, piano_reduction.py
+- 2026-11-20 lean skill: installed and verified (elan 4.4.0, Lean 4.36.0, Mathlib v4.36.0)
+- 2026-11-20 lean skill (Lean 4 + Mathlib; audit-first)
+- 2026-11-20 Primer: Alpoge RH claim vs RiemannHypothesisProof; mass-gap check
+- 2026-11-20 Numberphile RH reaction transcript
+- 2026-11-20 references: Kafka public-domain attempt (Gutenberg 503, Schocken edition restricted), logged
+- 2026-11-20 Primer: Equation Space paper rough draft; wiki mirror
+- 2026-11-20 Primer: neuromodulator tone character (Ptolemy emotions), Gemini deep dive source
+- 2026-11-20 midi skill (NES corpus foundation, P-105, envelope stretch, wavetable render) + Yamaha P-105 manuals
+- 2026-11-20 Vsauce Banach-Tarski transcript; canonical maths item 7 corrected (Hyperwebster, Horner vs arithmetic)
+- 2026-11-20 canonical maths: @RCCM_NINE_MATHS (nine-discoveries assessment)
+- 2026-11-20 Transcripts and context notes: Cursed Units 1-3, 3Blue1Brown compression/arithmetic coding, 9 maths discoveries (for Equation Space)
+- 2026-11-20 hist_prime/BulletCluster: telescope data ledger primer 2026-11-20 (mirror)
+- 2026-11-19 Context: relativity engine blocks (RCCM/RCVQ_RELATIVITY), notebook generator
+- 2026-11-19 Scratchpad 2026-11-19: EM flattenings, Planck vs native, equation-space counts
+- 2026-11-19 hbar from the hat: clauderc blocks HBAR_HAT (reference and history), reproduction script
+- 2026-11-19 clauderc: horizon property (zeros of the conversion field) and the author's horizon reading; scratchpad 2026-11-17_drives (read-test logs)
+- 2026-11-19 length and time: clauderc blocks LENGTH_TIME (reference and history), skill pointer, figure generator
+- 2026-11-19 spatial-simulation skill v1.2.0: spaces (De Sitter, Hilbert, Fano, sedenion + bracketing/firing order, Mandelbrot-Julia, gauge = orthogonal Smith charts / Apoll
+- 2026-11-19 scratchpad: eikonal_check.py (the path of action defined by the hat's values)
+- 2026-11-19 scratchpad 2026-11-19_lagrangian_sm: path_questions.py (moving hat, rotating tilt, SM stationary paths, L_NN flow vs tilt, action cone)
+- 2026-11-19 scratchpad 2026-11-19_lagrangian_sm: proof_locale generator covers the new loops and hat_temperature equations
+- 2026-11-19 L_SM engine session: clauderc blocks (SM_LAGRANGIAN, L_DYNAMIC_ORIGINAL, LAGRANGIAN_SM), scratchpad manifest, 2026-11-19_lagrangian_sm scratchpad (anomaly_chase
+- 2026-11-18 zork-mapping skill: vertical by exit table
+- 2026-11-18 zork-mapping skill: exit picker
+- 2026-11-18 zork-mapping skill: shift mode
+- 2026-11-18 zork-mapping skill: key mockup
+- 2026-11-18 zork-mapping skill: teleports and before/after rooms
+- 2026-11-18 zork-mapping skill: navigation follows the drawn map
+- 2026-11-18 zork-mapping skill: screen rules
+- 2026-11-18 zork-mapping skill: ~/.zorkmapper
+- 2026-11-18 zork-mapping skill: one input scheme, layer view
+- 2026-11-18 zork-mapping skill: duhmap
+- 2026-11-18 References: TheDraw 4.63 disk image (supplied)
+- 2026-11-18 zork-mapping skill: explorer, level colours, story-file reader
+- 2026-11-17 References: TheDraw manual and DuhDraw source (local, for the ZorkMapper curses UI model)
+- 2026-11-17 zork-mapping skill: buffer spacing convention
+- 2026-11-17 zork-mapping skill: pipes, equals, slashes and the one-space gap (author's ASCII conventions)
+- 2026-11-17 zork-mapping skill (graph-paper lattice method for ZIL/Infocom games) and wiki page
+- 2026-11-17 Scratchpad: particle views page and renderer
+- 2026-11-17 spatial-simulation: Minkowski recognition (minkowski.py, section 6, acceptance test, Wick/Euclidean paths)
+- 2026-11-17 clauderc: CTX_WITCHES_HAT
+- 2026-11-17 Remove third-party transcript from the tree (kept locally, gitignored); note in the references index
+- 2026-11-17 Reference: Veritasium KfODG5REyss transcript (local) for Negating Uncertainty
+- 2026-11-17 Scaffold gallery page and generator saved in the persistent scratchpad
+- 2026-11-17 Add spatial-simulation skill (folds nes-viewport + scad-spatial, adds Blender bpy recipes and simulate-export-render pipeline); wiki page
+- 2026-11-17 Scaffolds, Crab fault, push failure note
+- 2026-11-17 Photon sphere viewport; clauderc and wiki mirror
+- 2026-11-16 Witch's Hat needs list; scaffold algorithm note
+- 2026-11-16 Strip 'not a Fourth Age paper' from the gemini skill copy
+- 2026-11-16 Strip 'not a Fourth Age paper' from skill and context; reframes and Witch's Hat parent notes; Crab survey record
+- 2026-11-16 Circle Atlas second pass: primer addendum, registry, clauderc, scratchpad, wiki mirrors
+- 2026-11-16 ContextPlease pass 2026-11-16: Circle Atlas (atlas registry row 6), primer, clauderc mirror, scratchpad, wikis
+- 2026-11-14 telescope-download: fault-tolerant downloader (atomic state, fsync, tail rewind, mount guard, network wait, pause file, signals, memory cap), run_download.sh, v
+- 2026-11-14 Fourth Age Protocol: branch rule, no merges of overlapping papers, Noether-framed papers stay, CVE status
+- 2026-11-14 Fourth Age Protocol (draft): prime directives, paper rule, writing and working rules, use cases; section 6 lists what is still to be supplied
+- 2026-11-12 Ptycho-Weak-Lensing: clauderc_ValaQuenta CTX block, wiki mirrors
+- 2026-11-12 RHP engine-pause primer + log mirror
+- 2026-11-12 RHP log 58 mirror
+- 2026-11-12 RHP log 57 mirror
+- 2026-11-12 RHP log 56 mirror
+- 2026-11-12 RHP log fix mirror
+- 2026-11-12 RHP log 55 mirror
+- 2026-11-12 RHP log 54 mirror
+- 2026-11-12 RHP log 53 mirror
+- 2026-11-12 RHP log 52 mirror
+- 2026-11-12 RHP log 51 mirror
+- 2026-11-12 RHP log 50 mirror
+- 2026-11-12 RHP log 49 mirror
+- 2026-11-12 RHP log 48 mirror
+- 2026-11-12 RHP log 47 mirror
+- 2026-11-12 Primer 2026-11-11: both primers read; Omega naming collision
+- 2026-11-12 Primer from claude.ai (ceiling descent) saved; RHP log 45 mirror
+- 2026-11-12 Primer 2026-11-11: the inertia chase is defined only in claude.ai conversations; what is reachable
+- 2026-11-12 RHP log 44 mirror
+- 2026-11-12 Primer 2026-11-11: authority wording (wikis stale), fractals not in the engineer-ready set; RHP log 43 mirror
+- 2026-11-11 Primer 2026-11-11: UFformulary finding; RHP log 42 mirror
+- 2026-11-11 Primer 2026-11-11: the complete shape (d*, Lambert W, mass gap) and 0_RB; Gemini visuals copied
+- 2026-11-11 RHP log item 41 mirror
+- 2026-11-11 RHP log items 39, 40 mirror
+- 2026-11-11 RHP log item 38 mirror
+- 2026-11-11 RHP log item 37 mirror
+- 2026-11-11 RHP log item 36 mirror
+- 2026-11-10 Mirror RHP log item 35
+- 2026-11-10 Mirror RHP log item 34
+- 2026-11-10 Mirror RHP log item 33
+- 2026-11-10 Mirror RHP log item 32
+- 2026-11-10 Mirror RHP log items 30-31
+- 2026-11-10 Mirror RHP log item 29
+- 2026-11-10 Mirror RHP log item 28
+- 2026-11-10 Mirror RHP log items 26-27
+- 2026-11-10 Mirror RHP log item 25 (zeros 25k rerun)
+- 2026-11-09 mirror RHP log
+- 2026-11-09 mirror RHP log
+- 2026-11-09 mirror RHP log
+- 2026-11-09 ATLAS_REGISTRY (five named atlases); mirror RHP log
+- 2026-11-08 Primer 2026-11-08 (Two Trees / Heartbeat / pathway) + RCCM_RIEMANN_TWO_TREES_HEARTBEAT block
+
+## 2026-10
+
+- 2026-10-21 ContextPlease: v3.0 assignment experiment, transcript, memory updates
+- 2026-10-21 ContextPlease: v3.0 state, wiki 17 mirror
+- 2026-10-21 ContextPlease Protocol 2026-10-21 (2): protocol listings, DPrint built, testing and tools-first method notes, scratchpad mirror and manifest
+- 2026-10-21 ContextPlease Protocol 2026-10-21: clauderc mirrors, SemPriCon v3 primer, scratchpad + manifest, hist_wiki mirrors
+- 2026-10-20 ContextPlease sync 2026-10-20: BulletCluster slingshot primer, slingshot-vs-GR tests, clauderc mirror, context_1 cleared to SemPriCon (old copy archived), scrat
+- 2026-10-20 Untrack Refsdal papers (kept locally, gitignored)
+- 2026-10-20 Add telescope-download skill (survey_field.py, telescope_download.py) and Refsdal prediction papers
+- 2026-10-18 context_1: paper figures, calibration v1 (en+zh frozen), HST stage running (2026-10-18)
+- 2026-10-18 context_1: SemPriCon wiki, calibration set, telescope state (2026-10-18)
+- 2026-10-18 ContextPlease: SemPriCon primer, context_1 state, workbench note (2026-10-18)
+- 2026-10-18 Record the rule: history is never rewritten; correct the earlier 'scrub is Cody's decision' note
+- 2026-10-18 licences file: HyperindexingSystem test inputs, public-history exposure note, Basile gitignore record
+- 2026-10-18 PTorrent primer for the 2026-10-17 Huchra's Lens conversation; context_2 record of the download scripts; context_1 cleared; licences file; Tesla protocol stubs
+- 2026-10-17 walk-the-hallway: record the full intended scope — surface mapper for any public-facing collection and protocol
+- 2026-10-17 walk-the-hallway: sysfs fs/ method, --sysfs-mount, recursion rule, saved /proc/filesystems; first skills wiki page + index
+- 2026-10-17 Add walk-the-hallway skill: mount-the-binary negative-space exploration with an AppArmor hard wall
+- 2026-10-17 Primer correction: telescope data still exists at its archives; goal is to avoid re-downloading via in situ evaluation
+- 2026-10-17 Session close 2026-10-17: PTorrent in situ evaluation primer (Einstein cross), context_1 cleared (pre-clear copy archived), Princeton email section mirrored, no
+- 2026-10-17 poison note: phone_monad_meaning (702 of 7,149 (9.8%) quarantined)
+- 2026-10-17 poison note: phone_monad_foundations (2,013 of 10,736 (18.8%) quarantined)
+- 2026-10-17 poison note: phone_monad_fermat (1,607 of 10,842 (14.8%) quarantined)
+- 2026-10-17 poison note: monad_war (623 of 829 (75.2%) quarantined)
+- 2026-10-17 poison note: monad_sedenion (9,640 of 35,930 (26.8%) quarantined)
+- 2026-10-17 poison note: monad_python (13,457 of 25,541 (52.7%) quarantined)
+- 2026-10-17 poison note: monad_physics (29,764 of 58,003 (51.3%) quarantined)
+- 2026-10-17 poison note: monad_meaning (561 of 1,066 (52.6%) quarantined)
+- 2026-10-17 poison note: monad_mathematics (38,659 of 56,451 (68.5%) quarantined)
+- 2026-10-17 poison note: monad_foundations (1,798 of 5,712 (31.5%) quarantined)
+- 2026-10-17 poison note: monad_c (3,456 of 8,189 (42.2%) quarantined)
+- 2026-10-17 notes mirror: extractor v0 (2026-10-17)
+- 2026-10-17 notes mirror: content extractor step 1 (2026-10-17)
+- 2026-10-17 ContextPlease: NLP data second batch ledger rows, citations, manifest, notes mirror (2026-10-17)
+- 2026-10-17 ContextPlease: NLP data ledger rows, citations, manifest, .clauderc NLP_DATA/NLTK_DATA (2026-10-17)
+- 2026-10-17 ContextPlease: .clauderc_official_names, context_1 pointer, semantic orbweaver notes mirror, T0 trace (2026-10-17)
+- 2026-10-17 Princeton WordNet email: shortened, two papers attached (Scalar Context Propagation v4.0, Forward Propagation of Information); previous version kept
+- 2026-10-16 Clear .clauderc_context_1 with a pointer to the semantic orbweaver primer (pre-clear copy archived in e60a845)
+- 2026-10-16 Semantic orbweaver primer, Veritasium transcript (references), Phase 43 mirror, clauderc mirrors (pre-clear state of .clauderc_context_1 archived)
+- 2026-10-16 VAPMIP paper: reference copies and ledger rows, clauderc mirrors
+- 2026-10-16 VAPMIP paper: references (energy sources, de Marrais), intro exemplars, skill sections, clauderc mirrors, primers, scratchpad
+- 2026-10-14 .clauderc_context_1: capacitor added to smooth the signal
+- 2026-10-14 .clauderc_context_1: warm/cold defined in capacitor language; refreshed source hashes
+- 2026-10-14 POE servo-ring primer; context entries; .clauderc_context_1 cleared and refilled with the VAPMIP-paper context; scratchpad manifest
+- 2026-10-14 Scratch: beam geometry for a coherent multi-beam point of light (plane-wave model)
+- 2026-10-14 Add standard GNU GPL v3.0 LICENSE
+- 2026-10-14 Addition-matrix work: context entry, CTX_ADDITION_MATRIX, citations (Heninger-Shacham not downloaded), follow-up scratch
+- 2026-10-14 Rozier reference ledger row; addition-matrix law + address scratch
+- 2026-10-14 Addition-matrix orbit checks (ring theory, odometer, CRT rotor stacks)
+- 2026-10-14 Provenance tags for the Collatz references (built-against vs Post-Hoc)
+- 2026-10-14 ContextPlease protocol: skill sync + section 8, references ledger notes, README row, Collatz scratchpad, hist_wiki copies
+- 2026-10-14 Lyndon chase resolved: artefact of odd starts and the forced tail (ContextPlease protocol)
+- 2026-10-14 Literature Download Protocol: references ledger + CollatzShift downloads; Lyndon chase (ContextPlease protocol)
+- 2026-10-14 Collatz re-run through the current GL engine; replication of Bernstein-Lagarias tables (ContextPlease protocol)
+- 2026-10-14 Mirror license definition
+- 2026-10-14 Mirror license wording and email
+- 2026-10-14 Mirror: licensing correction, README Start Here, paper outline, email
+- 2026-10-14 Mirror: Princeton email v3 with new data, license checklist, Phase 42 update (ContextPlease protocol)
+- 2026-10-14 Mirror connective correction
+- 2026-10-14 Mirror all-monads benchmark, Phase 42, paper draft (ContextPlease protocol)
+- 2026-10-13 Abstract v2 with the box-kite voice; reproduction scripts
+- 2026-10-13 Draft abstract: Forward Propagation of Information (benchmarks lead)
+- 2026-10-13 Mirror energy measurement
+- 2026-10-13 Mirror energy notes
+- 2026-10-13 Mirror latency measurements
+- 2026-10-13 Mirror monad baseline
+- 2026-10-13 Princeton email: state the hope (shape of language -> maths speaking English)
+- 2026-10-13 Princeton email: two requests (paper, VAPMIP), no suggestions; asks for help seeing the maths
+- 2026-10-13 Single Princeton WordNet email (humble, with address); drop earlier drafts
+- 2026-10-13 Princeton email draft v2, paper PDF build notes (ContextPlease protocol)
+- 2026-10-13 Draft email to the Princeton WordNet project (not sent)
+- 2026-10-13 Mirror skill and context corrections (C side, live Zork)
+- 2026-10-13 Mirror Zork built-against correction
+- 2026-10-13 Add nltk-zork-wordnet skill (ContextPlease protocol)
+- 2026-10-13 Mirror J_red/J_blue trine test
+- 2026-10-13 ContextPlease protocol: mirror clauderc files, J_red/J_blue record, scratchpads
+- 2026-10-13 Mirror J_red/J_blue battery, record, clauderc blocks
+- 2026-10-13 Mirror strut components test
+- 2026-10-13 Mirror WordNet extension notes
+- 2026-10-13 Mirror topic-bag test
+- 2026-10-13 Mirror NLTK pipeline prototype
+- 2026-10-13 Mirror NLTK decision
+- 2026-10-13 Mirror WSD measurement
+- 2026-10-13 Mirror third exchange
+- 2026-10-13 Mirror toolset section
+- 2026-10-13 Mirror basin-relationship section
+- 2026-10-13 Mirror planner section
+- 2026-10-13 Mirror paste-order fix
+- 2026-10-13 Mirror fourth pass
+- 2026-10-13 Mirror third pass
+- 2026-10-13 Mirror second-pass extinction tests
+- 2026-10-13 Mirror corrections + extinction scratchpad
+- 2026-10-13 Mirror clauderc files; add clauderc_primer SessionStart hook
+- 2026-10-13 Mirror boxkite battery, wiki pages, scratchpads, clauderc blocks
+- 2026-10-12 Mirror Context Flow specification from VAPMIP/docs
+- 2026-10-12 ContextPlease sync 2026-10-12 (2): Midline tests added to the Kryptos suite (104 passing), context entry updated
+- 2026-10-12 ContextPlease sync 2026-10-12: Midline 4-digit code (T S DD, 96 codes), perm-ordering measurement, HyperindexingSystem wiki snapshot, clauderc files
+- 2026-10-02 ContextPlease sync 2026-10-02: scratchpad (basile, base_pi, uns_maxwell, claude_ai_archive, context structure, json PoC, three-layer prototype), clauderc files,
+
+## 2026-09
+
+- 2026-09-29 Primer + scratchpad: HyperWebster paper context, L_vap audit, overhead benchmarks
+- 2026-09-28 README: Manual Transmission Context Continuity; the actual layout, an accurate shell-code allowlist; skills reconciled
+- 2026-09-28 Context 2026-09-28: ValaQuenta public-release pass; canonical maths; scratchpad mirror; wiki snapshot
+- 2026-09-28 Scratchpad: ScalarContextPropagation README update log (Facebook contact, GL 1.0.0 re-check)
+- 2026-09-28 Scratchpad: GL UDEO-decoupling + TuringStack-drop follow-up log
+- 2026-09-28 Scratchpad: GL README older-prose consistency pass log
+- 2026-09-28 Scratchpad 2026-09-28: GenerationalLineage 1.0.0 release log
+- 2026-09-28 Scratchpad 2026-09-28: GL move catalogue; SIGN vs Noether direction
+- 2026-09-27 cs-paper-code-conventions: add Convention D (REPL transcript) and the "perpetual now" rule
+- 2026-09-27 Update addition-matrix skill with the factoring-bridge findings; mirror scratchpad
+- 2026-09-25 Sync canonical maths (Blackjack subgroup), fix stale context_1, sync box_kite.md wiki mirror
+- 2026-09-24 Mirror: clauderc_context dated entry + Tuning-the-Engine 35-39 catch-up
+- 2026-09-23 Mirror sigma_RB mass gap calibration (canonical maths + Ainulindale wiki 123)
+- 2026-09-22 Mirror addition-matrix skill + updated .clauderc/.clauderc_context
+- 2026-09-22 Mirror the conversation-ingest hook (monad_observe.py) into claude/hooks/
+- 2026-09-22 Add the two scratchpad mirrors and the full skills archive/index
+- 2026-09-21 scratchpad: mirror ScalarContextPropagation v3.0 PDF build notes
+- 2026-09-17 Document and verify 2026-08-13_apex_path/psl27_strut_action.py
+- 2026-09-17 Add .clauderc_scratchpad_contents — scratchpad manifest for quick reference
+- 2026-09-17 Sync .clauderc_context_1 from home into ContextPlease archive
+- 2026-09-17 Sync .clauderc* files from home into ContextPlease archive
+- 2026-09-02 TaKnight.txt: add Option C — Codex CLI (@openai/codex), step-by-step Windows install + Android pointer
+- 2026-09-02 TaKnight.txt — context-jurisdiction method + AI install, tutorial for a non-technical user
+- 2026-09-01 clauderc mirror: .clauderc_ValaQuenta -- adds CTX_EMERGER + engine index
+- 2026-09-01 scratchpad: gap-weight test -- it is 'merit', not the count of spaces
+- 2026-09-01 scratchpad: RSA frequency-decode test (prime wavelength + prime spiral)
+
+## 2026-08
+
+- 2026-08-31 outreach: OEWN collaboration draft — a discourse-level spec over WN relations
+- 2026-08-31 scratchpad: 2026-08-31 oblique-gear — tilt/axis two 8-vectors + the sigma=1/2 saddle anomaly chase
+- 2026-08-31 scratchpad: 2026-08-31 monad-bus-browse — smoke for the language-blind backend + governor
+- 2026-08-31 hist_prime: RSA-ping primer (2026-08-31) + zeta-order/round-trip/energy scratchpad
+- 2026-08-30 hist_prime: RHP primer - un-sieve + Berry-Keating flesh-out (2026-08-30)
+- 2026-08-30 hist_prime: FourthAgePapers primer — hyperindexing / tower benchmark / IP model / Operator Stitch Board (2026-08-30)
+- 2026-08-30 hist_prime: FourthAgePapers primer — Scalar Context Propagation / the box-kite codec (2026-08-30)
+- 2026-08-30 hist_prime: VAPMIP primer — Monad conversational + document ingest (2026-08-30)
+- 2026-08-29 monad_bin: bootstrap.py — every build is project-fluent first, with safety + override
+- 2026-08-29 hist_wiki (357 pages) + monad.bin builder release (corpuses + scripts + spec)
+- 2026-08-28 Centralise all context primers + TODO snapshots; session scratchpads
+- 2026-08-25 archive old .clauderc_ValaQuenta; sync in-use copy; add 4 missing engine contexts
+- 2026-08-25 context: Box Kite v5.0.0, The Scale, the Riemann-Fermat Horizon, units
+- 2026-08-22 scratchpad: correct the tower's direction — 0_ZD is the source, fall is generic
+- 2026-08-22 scratchpad: generational lineage of the sedenion at three levels — the LOWER/UPPER subalgebra/module split
+- 2026-08-22 scratchpad: parkour orthogonality — the session's i and barycenter, embodied
+- 2026-08-22 scratchpad: Julia/Mandelbrot as Telperion/Laurelin — closing synthesis
+- 2026-08-22 scratchpad: i as precessional rotation; the Null Operator's generational lineage
+- 2026-08-22 context_1/context_2: 2026-08-22 session record — the ContextPlease protocol
+- 2026-08-22 scratchpad 2026-08-22: the Smith chart — independent Möbius/L_(I|O) confirmation
+- 2026-08-22 scratchpad 2026-08-22: the arithmetic derivative — ring theory's calculus
+- 2026-08-22 scratchpad 2026-08-22: the Observer test (L_(I|O) mechanism)
+- 2026-08-22 scratchpad 2026-08-22: fractal decomposition numerics (FR1–FR3)
+- 2026-08-22 scratchpad 2026-08-22: QM/GR by tree — the reproducible test behind Ainulindale wiki/93
+- 2026-08-21 scratchpad 2026-08-21: Collatz as the 2-adic shift — the working measurements
+- 2026-08-20 scratchpad: mirror 2026-08-19 nvme-transplant-repair from .claude/scratchpad
+- 2026-08-20 clauderc context snapshot + 2026-08-19 session scratchpad
+- 2026-08-18 archive: the pre-2026-08-18 ptol/ptolemy binaries, moved off PATH
+- 2026-08-18 Move the scratchpad here from ThePlace/.claude/
+- 2026-08-16 context sync: quaternion count corrected to 7 (was 21)
+- 2026-08-16 context sync: limacon threshold, reversibility, observer/invariant split
+- 2026-08-16 context sync: zero qualifiers, the omega dial, and the rc restructure
+- 2026-08-15 canonical maths: gain spectrum, the clock, work-vs-cost, and two retractions
+- 2026-08-15 canonical maths: define the catastrophic dumpout; retract the Q involution claim
+- 2026-08-15 docstrings: Sphinx reST field lists + docs/ build; de-shadow `datum` param
+- 2026-08-15 docstring: imperative register — instruct the call, drop the changelog
+- 2026-08-15 Rename snapshot/Epoch/precession -> datum/Datum/bearing; add sight()
+- 2026-08-15 claude/: mirror clauderc — P6, the cycle-walk method, ask-the-algebra
+- 2026-08-15 claude/: mirror .clauderc* — the boundary lever, venv policy, apt rule
+- 2026-08-08 claude: credential rule — GITHUB_TOKEN is the only token Claude uses
+- 2026-08-05 claude: sync .clauderc* — the fixed-point gluing and the address census
+- 2026-08-05 claude: ZD label correction, box-kite constants, repo registry
+- 2026-08-05 claude: sync .clauderc* — CTX_BOX_KITE, archimedes v0.3, and a quote-bug fix
+- 2026-08-05 claude: sync .clauderc* — the projection ledger and the 2^112 target
+- 2026-08-05 claude: sync .clauderc* — the fall events (archimedes_screw v0.2)
+- 2026-08-04 claude: sync .clauderc* — psi slot correspondence replaces the collision warning
+- 2026-08-04 claude: sync .clauderc* — Archimedes Screw canonical maths + engine protocol
+
+## 2026-07
+
+- 2026-07-31 sync claude/gemini rc snapshots; add current .clauderc_context; add gemini rc set + usage
+- 2026-07-17 Checkpoint: bank pending work before multi-repo push
+- 2026-07-09 Initial commit: .clauderc context files for cross-device backup

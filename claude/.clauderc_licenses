@@ -48,12 +48,12 @@ Infocom/Zork parser = built-against prior work, never Post-Hoc, never vendored. 
 @LIC_PYTHON_DEPS
 Permissive, GPL-v3-compatible:  numpy / scipy / matplotlib / astropy / astroquery (BSD-3 or BSD-style),  requests (Apache-2.0),
   sympy (BSD-3).  [MEMORY]
-  ValaQuenta runtime dependencies, read from the installed package metadata (pip show, 2026-12-18)  [SEEN]:
+  ValaQuenta runtime dependencies, read from the installed package metadata (pip show, 2026-12-17)  [SEEN]:
     numpy 2.5.5 BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 | scipy 1.18.1 BSD-style (Enthought; SciPy Developers) | sympy 1.14.0 BSD |
     mpmath 1.3.0 BSD | jsonschema 4.26.0 MIT | particle 1.1.1 BSD-3-Clause | uncertainties 3.2.3 Revised BSD.
     Optional / dev: matplotlib 3.11.2 (matplotlib licence), Sphinx 9.1.1 BSD-2-Clause.
     gmpy2 2.3.2 is LGPL-3.0-or-later (optional; one ValaQuenta file imports it): GPL-3.0 compatible; keep it optional, never vendored.
-  Carried in ValaQuenta/NOTICE (2026-12-18). Cite when used: SymPy (Meurer et al. 2017, doi 10.7717/peerj-cs.103), NumPy (Harris et al. 2020,
+  Carried in ValaQuenta/NOTICE (2026-12-17). Cite when used: SymPy (Meurer et al. 2017, doi 10.7717/peerj-cs.103), NumPy (Harris et al. 2020,
   doi 10.1038/s41586-020-2649-2), SciPy (Virtanen et al. 2020, doi 10.1038/s41592-019-0686-2): all in ValaQuenta/CITATION.cff.
   ValaQuenta ships no WordNet data (nltk is listed in requirements.txt; the corpora are user-downloaded); VAPMIP and PTorrent do (see LIC_WORDNET).
 Core PTorrent runtime is stdlib only: nothing to carry. Keep it that way.
@@ -128,7 +128,15 @@ Added 2026-12-12 (Cody: anything that can be included with a licence, put the li
 # 2026-12-12 PTorrent linux-pyqt6 face: PyQt6 6.12.1 (Riverbank) is GPL v3 [SEEN: pip metadata]; PTorrent is GNU and never commercial, so GPL v3 applies to the face (releases/linux-pyqt6).
 #   The C++ Qt port (later) would use Qt under LGPL-3.0 or GPL. No .NET anywhere (Cody's rule).
 
-# 2026-12-18 ValaQuenta per-file notices: 203 of 222 engine/engine-core .py files carry no GPL/SPDX line in their first 30 lines (GenerationalLineage enforces
+# 2026-12-17 ValaQuenta per-file notices: 203 of 222 engine/engine-core .py files carry no GPL/SPDX line in their first 30 lines (GenerationalLineage enforces
 #   one by test). The GPL recommends, but does not require, a per-file notice when LICENSE is at the root and the README states the licence. Open item for Cody.
-# 2026-12-18 JOSS (joss.readthedocs.io, read 2026-12-18) requires an OSI-approved licence file in the repository: GPL-3.0 qualifies. VAPMIP (proprietary
+# 2026-12-17 JOSS (joss.readthedocs.io, read 2026-12-17) requires an OSI-approved licence file in the repository: GPL-3.0 qualifies. VAPMIP (proprietary
 #   short-term licence statement) and POE do not, so neither is JOSS-eligible as licensed.
+
+@LIC_JOSS_SPEC
+STANDING (Cody, 2026-12-17): keep every OSI-licensed repository to the JOSS submission spec; new work is created to it. Tool: ValaQuenta/tools/joss_check.py (audit, --scaffold, --release TAG).
+Gates (read at joss.readthedocs.io 2026-12-17): OSI licence file | public history > 6 months, commits spread over time | tests + CI | README with install | CONTRIBUTING | tagged releases or CHANGELOG | AI-usage disclosure with author attestation | demonstrated research impact (not checkable from files).
+Also kept: CITATION.cff, CODE_OF_CONDUCT.md, NOTICE (third-party software and licences, read from package metadata).
+RELEASES: a tag must carry LICENSE, NOTICE, CITATION.cff (version = tag), CHANGELOG, AI_USE.md, and so must the built archive (MANIFEST.in; .github/workflows/release.yml). The author decides when to tag.
+Not eligible as licensed: VAPMIP, POE (proprietary). GitHub showed both PUBLIC on 2026-12-17 against the author's intent that they are private for now: author to change visibility in GitHub settings; the assistant cannot.
+No licence file at all (author's default is GPL v3, but contents unchecked, so not added): AISensoryServer, TeleGraviScope. PTorrent: root GPL vs core/curses LGPL still open (LIC_PTORRENT_SPLIT), so no scaffold was written there.

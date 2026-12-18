@@ -305,7 +305,7 @@ BUILT-AGAINST | Yang et al. (2025) HAMMER, arXiv:2509.25240 (minimum-similarity 
 QUEUED | Zoo Labs ZIP-0418 / Worring blog (Hamiltonian LLMs, 2024-25, company draft, claims unverified); Lu et al. arXiv:2605.25344 (MixT, abstract read only)
 
 # --- Calculator-engineering literature (Gemini free deep research on the ThePlace folder, 2026-12-17; the report could not read the repositories) ---
-# Every bibliographic entry below was checked 2026-12-18 against Crossref or arXiv (title, authors, year, venue); the report's own prose is NOT evidence about this code.
+# Every bibliographic entry below was checked 2026-12-17 against Crossref or arXiv (title, authors, year, venue); the report's own prose is NOT evidence about this code.
 BUILT-AGAINST | SymPy: Meurer, Smith, Paprocki, Certik, Kirpichev, Rocklin et al. (2017), PeerJ Computer Science 3:e103, doi 10.7717/peerj-cs.103
   used: imported by 33 ValaQuenta files, 11 VAPMIP, 5 FourthAgePapers; in ValaQuenta/CITATION.cff
 BUILT-AGAINST | Bailey & Borwein (2005), Experimental mathematics: examples, methods and implications, Notices AMS 52(5) 502-514
@@ -322,5 +322,5 @@ QUEUED | Johansson (2017), Arb, IEEE Trans. Computers 66(8):1281-1292, doi 10.11
 QUEUED | Panchekha, Sanchez-Stern, Wilcox, Tatlock (2015), Herbie, PLDI 2015, doi 10.1145/2737924.2737959: candidate tool for the accuracy of the closed forms in the engines
 QUEUED | Damouche, Martel, Panchekha, Qiu, Sanchez-Stern, Tatlock (2017), Toward a standard benchmark format and suite for floating-point analysis, LNCS, doi 10.1007/978-3-319-54292-8_6 (FPBench; the report gave no title or year)
 QUEUED | Sibidanov, Zimmermann, Glondu (2022), The CORE-MATH project, IEEE ARITH 2022:26-34, doi 10.1109/ARITH54963.2022.00014: low relevance (correctly rounded libm functions)
-TOOLS  | OEIS (oeis.org) and LMFDB (lmfdb.org): the report's uniqueness workflow; NOT yet run on any object of ours (see ValaQuenta/CLEAN_HOUSE_LEDGER.md, 2026-12-18)
-READ   | JOSS documentation (joss.readthedocs.io: submitting, review criteria, AI usage policy), read 2026-12-18: gates confirmed against the source; the report's "750-1,750 words", "about 12 weeks" and the venue dates were NOT checked and are not adopted
+TOOLS  | OEIS (oeis.org) and LMFDB (lmfdb.org): the report's uniqueness workflow; NOT yet run on any object of ours (see ValaQuenta/CLEAN_HOUSE_LEDGER.md, 2026-12-17)
+READ   | JOSS documentation (joss.readthedocs.io: submitting, review criteria, AI usage policy), read 2026-12-17: gates confirmed against the source; the report's "750-1,750 words", "about 12 weeks" and the venue dates were NOT checked and are not adopted
