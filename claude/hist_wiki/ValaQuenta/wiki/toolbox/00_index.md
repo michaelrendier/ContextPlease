@@ -61,7 +61,7 @@ in the order found.
 | [18_tier6_physics.md](18_tier6_physics.md) | Tier 6 — Full Physics: QM + Standard Model | 2026-09-27 | `engines/physics/tier6_physics/` |
 | [19_tier7_cosmos.md](19_tier7_cosmos.md) | Tier 7 — Cosmology + Mathematics + Standard Model from H_RB | 2026-09-27 | `engines/physics/tier7_cosmos/` |
 | [20_tier8_sedenion.md](20_tier8_sedenion.md) | Tier 8 — D-CS: Sedenion Self-Organisation Paper | 2026-09-27 | `engines/sedenion_algebra/tier8_sedenion/` |
-| [21_tier9_chem.md](21_tier9_chem.md) | Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature | 2026-09-27 | `engines/chemistry/tier9_chem/` |
+| [21_tier9_chem.md](21_tier9_chem.md) | Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022) | 2026-09-27 | `engines/chemistry/tier9_chem/` |
 | [22_jwst.md](22_jwst.md) | JWST  Spectral Pixel → 𝕆 | 2026-09-27 | `engines/physics/jwst/` |
 | [23_desitter_cavitation.md](23_desitter_cavitation.md) | De Sitter Cavitation Engine — No Singularity | 2026-09-27 | `engines/physics/desitter_cavitation/` |
 | [24_emerger.md](24_emerger.md) | The Emerger (Sedenion Bracketing & Firing Order) | 2026-09-27 | `engines/sedenion_algebra/emerger/` |
@@ -94,6 +94,7 @@ in the order found.
 | [51_two_trees.md](51_two_trees.md) | The Two Trees: Telperion (the primes) and Laurelin (the factors) | 2026-11-30 | `engines/riemann_and_primes/two_trees/` |
 | [52_phase_operator.md](52_phase_operator.md) | The Phase Operator: the offset and the gate of one object | 2026-12-02 | `modules/phase_operator/` |
 | [53_uns.md](53_uns.md) | Universal Native Space: the arena | 2026-12-10 | `engines/foundations/uns/` |
+| [54_demarrais_boxkite.md](54_demarrais_boxkite.md) | De Marrais Box-Kites (sedenion zero-divisors) | 2026-12-17 | `engines/sedenion_algebra/demarrais_boxkite/` |
 
 **Not carried here** (no `tools.py`, so no tool-level API to document —
 see each one's own theory page for the maths): `hamiltonian.py`,

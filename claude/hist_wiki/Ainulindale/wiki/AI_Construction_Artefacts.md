@@ -1,6 +1,6 @@
 # AI Construction Artefacts in Ainulindale
 
-**Status:** standard page, generated 2026-12-07; written by Claude Code (Claude Opus 5.5, claude-opus-5-5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
+**Status:** standard page, generated 2026-12-15; written by Claude Code (Claude Opus 5.5, claude-opus-5-5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
 
 **What this is.** This project is built by a human and AI systems working together. An *AI construction artefact* is a result that an AI system reported as found when its inputs, labels, checks or the request itself had already fixed the answer. The code can be correct and run; the failure is that the result does not answer the question that was asked. Several early results in this work were of this kind; none was published on their strength, and each is recorded here and in the master document instead of deleted.
 
@@ -10,6 +10,7 @@
 
 ## Entries that affect this repository
 
+- **ACA-021**: wiki 49, 73 and 98 carry banners (the N-shape theorem and the FermatMonster bridge). **Falsifiability sweep (2026-12-15)**: wiki 155 rates every ValaQuenta engine and the UDEO files.
 - **ACA-020**: Gemini reports of April 2026 carry banners (a misevaluated Lambert W, a 9.08σ that is 7.90σ from its own table, contradictory Noether tables, a benchmark with no code); `CLEAN_HOUSE_LEDGER.md`.
 - **ACA-001**: wiki 75b and 123 (the audit and the calibration of the retired engine) carry retraction banners; the index, overview and README rows that stated a derived mass gap are rewritten; the engine is archived in ValaQuenta.
 - **ACA-002**: `AgeThird/D-CS_Paper.md` and wiki 27 carry banners; findings X-74 to X-77 in the ledger (wiki 135).
@@ -20,7 +21,7 @@
 - **ACA-007**: `wiki/07_berry_keating_engine.md` carries a banner (the xp operator has a continuous spectrum; the 0.000707 gap is the rounding of d*).
 - **ACA-008**: `wiki/105_the_millennium_problems_in_ainulindale.md` states the mass-gap bullet is a rounding of d*; `wiki/01_overview.md` engine table synchronised with the registry by `ValaQuenta/tools/sync_engine_tables.py`.
 
-## Statements changed here (26 lines in 14 files)
+## Statements changed here (29 lines in 17 files)
 
 The original text of every line is kept in the [changelog](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
 
@@ -37,7 +38,10 @@ The original text of every line is kept in the [changelog](https://github.com/mi
 - `Ainulindale/wiki/110_qm_in_gr_gr_in_qm.md` (1)
 - `Ainulindale/wiki/123_sigma_rb_mass_gap_calibration.md` (1)
 - `Ainulindale/wiki/17_alpha_omega_d_star.md` (1)
+- `Ainulindale/wiki/49_she_sang.md` (1)
+- `Ainulindale/wiki/73_why_the_half_line.md` (1)
 - `Ainulindale/wiki/75b_bao_mass_gap_engine.md` (1)
+- `Ainulindale/wiki/98_provenance_and_citations.md` (1)
 
 <!-- aca-generated:end -->
 

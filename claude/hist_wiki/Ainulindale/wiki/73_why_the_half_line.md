@@ -1,5 +1,8 @@
 # 73 — Why σ = ½: Six Derivations, What Each Shows, and the Dependency Order
 
+> **RETRACTED IN PART 2026-12-15 (ACA-021).** The claim that "the Generalized N-Shape Fermat Equation IS the Monster Group and its 70 siblings" / "the 71 VOAs are the complete Fermat N-shape map" / "the N-shape theorem (proved in FermatMonster v0.300)" is not supported by the code that was said to prove it: Fermat's equation never enters it, its coverage verdict is true for any input, and several verdicts are typed constants. The Niemeier gap mod 16 and the McKay decompositions are real arithmetic (recomputed in ValaQuenta nightmare_group); the Fermat reading of them is OPEN. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-021_fermat_monster_engine/README.md . The text below is kept as written.
+
+
 | | |
 |---|---|
 | Scope | the six derivations of σ = ½ that the framework collects (symmetry, Lagrangian minimum, N-shape/AM-GM, the spiral, LC resonance, the factorisation tree); what each establishes; the 2026-08-25 dependency analysis; the Abrikosov-lattice corollary |

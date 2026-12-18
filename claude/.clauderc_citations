@@ -294,3 +294,7 @@ QUEUED | A. Wyler (1969) ; G. M. Dixon (1994) ; C. Furey (2014-2022)   [verify e
 # VAPMIP (2026-12-13) FETCHED at Cody's OK for the de-escalation / encouragement work: S. M. Mohammad (NRC Canada), NRC Emotion Intensity Lexicon v1 ("Word Affect Intensities", LREC 2018, arXiv:1704.08798) and NRC VAD Lexicon v2.1 (ACL 2018 "Obtaining Reliable Human Ratings of Valence, Arousal, and Dominance for 20,000 English Words"; arXiv:2503.23547); data LOCAL ONLY ~/Documents/Collections/EmotionLexicons/ (no redistribution); ContextPlease/claude/references/nrc_intensity_vad_2026/. Title pages checked.
 # VAPMIP (2026-12-13) CHOSEN by the author as the turn-structured data: J. Zhang, J. P. Chang, C. Danescu-Niculescu-Mizil et al., "Conversations Gone Awry: Detecting Early Signs of Conversational Failure", ACL 2018; CGA-WIKI corpus (ConvoKit) LOCAL ONLY ~/Documents/Collections/ConversationsGoneAwry/; ContextPlease/claude/references/conversations_gone_awry_2018/. Companion (not fetched): Chang & Danescu-Niculescu-Mizil, "Trouble on the Horizon", EMNLP 2019. Title page checked.
 
+
+# --- ValaQuenta: De Marrais box-kite engine (2026-12-16) ---
+BUILT-AGAINST | de Marrais series, 8 arXiv papers: math/0011260, math/0207003, math/0403113, math/0603281, math/0703745, 0704.0026, 0704.0112, 0804.3416
+  copies: ContextPlease/claude/references/DeMarraisBoxKite/ (mirror ValaQuenta/references/demarrais_boxkite/)

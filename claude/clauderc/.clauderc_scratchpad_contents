@@ -19,7 +19,8 @@
 #   cd ContextPlease/claude/scratchpad && find . -type f \
 #     -not -path "*/__pycache__/*" -not -name "*.pyc" | sort
 #
-# Last regenerated: 2026-12-12 (mirrored the 2026-11-28 staging items; vq_cleanclone, ptolemy2_archive and ptorrent_web are NOT mirrored: too large)
+# Last regenerated: 2026-12-17 (added 2026-12-16_demarrais_reading/)
+
 
 - README.md
 - RHP_LOG_2026-11-07.md
@@ -1094,6 +1095,36 @@
     stirling_candidates.png
     stirling_fractals.py
 
+2026-12-15_falsifiability_sweep/
+    OUTLINE.md
+    arity.py
+    bools.py
+    narr.py
+    peek.py
+    refresh_wiki155_table.py
+    sens.py
+    static_scan.py
+    static_scan_2026-12-15.jsonl
+    unbannered_hits.json
+    vapmip/exp0_vector_resolution.py
+    vapmip/exp1_genre.py
+    vapmip/exp2_wsd.py
+    vapmip/exp3_orbweaver.py
+    vapmip/exp4_pos_error.py
+    vapmip/exp5_skeleton.py
+    vapmip/exp6_constructor_expectation.py
+    vapmip/exp7_store_vs_reader.py
+    vapmip/exp8_skeleton_shape.py
+    vapmip/exp9_guide_path.py
+    vapmip_static.jsonl
+    verdicts.py
+
+2026-12-16_demarrais_reading/
+    NOTES.md
+    README.md
+    dm_from_rules.py
+    mknb.py
+
 addition_matrix_sudoku/
     factor_search.py
 
@@ -1160,4 +1191,3 @@ youtube_sMZMpsHeFKc/
     oembed.json
     transcript.json
     transcript.txt
-

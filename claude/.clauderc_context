@@ -8,6 +8,16 @@
 # through-line only; the auto-memory index + hist_prime primers hold the detail.
 
 ═════════════════════════════════════════════════════
+2026-12-12 — Wernicke tests (Swartz Harness, basins, tone, Broca/Wernicke commutator, axis lists), UserState found, DSM-5 neurotransmitters
+═════════════════════════════════════════════════════
+
+Primer: ContextPlease/claude/hist_prime/VAPMIP/PRIMER_2026-12-12_VAPMIP_CONVERSATION_RESULTS.md (the whole conversation in order, with the PTorrent handoff), PRIMER_2026-12-12_WERNICKE_USERSTATE_AXES.md (map + findings), PRIMER_2026-12-10_*. Notes for X1: ContextPlease/Bleeding-Edge.md. Everything below is in VAPMIP/Currentwork/{Wernicke,UserState}.
+Design (Cody): User State (read from the prompt) vs Ideal State; their DIFFERENCE selects Ptolemy's words; the aim is to bring an irrational mindset back to sanity ("Truth Be Told" style), sane vs irrational matters more than the emotions; cannabinoid receptors (CB1/CB2) stay (harmless/funny irrational); gate = Dijkstra's shortest path over reading-derived word probabilities (his choice, cited); basins need per-emotion FACETS with gradients; Pascal's Art of Persuasion (know the person's principles AND what they love).
+Measured: gather_test* (WordNet closeness helps only to 1 hop, frequency still wins; ~16-18 observed successors per word), GoEmotions state tests (anger recall ~0.33, caused by polysemy: love/heart/scene/fit), commutator tests (POS gate aligned with WordNet flow; REAL Broca gate = context_pruner.coherent admits 84% of a neighbourhood because a focus with ONE non-zero entry matches any sparse vector), leave-alone rule (distance from norm works; distance to an assigned ideal fails), genre baselines (fiction vs non-fiction huge, horror vs fantasy ~0.4 SD), THREE axis lists (A +orexin, B +GLU, C +OXT; indistinguishable; unsigned distance can't separate play from threat; SIGNED meters each work: CB 0.88, ACh low 0.77, OXT 0.72, CORT 0.71, 5HT low 0.70, DA 0.67). Next: a signed pre-registered test.
+Found: VAPMIP/Currentwork/UserState already existed (Nov 22-27: prompt_to_state.py, recipes_v2.py, calib.json = the measured idle/baseline state, n=716; the code's 7 = OPI GLU GABA DA 5HT NE OXT, the Gemini primer's 7 = DA 5HT NE OXT GLU GABA CB1). DSM-5 neurotransmitter list: VAPMIP/Currentwork/DSM5_NEUROTRANSMITTERS.md (acetylcholine, hypocretin/orexin, cortisol/HPA are the DSM-5-supported axes the 7 lack; oxytocin has zero DSM-5 text). user_state.py bell_curve path fixed (engine lives in ValaQuenta/engines/statistics_and_signal/bell_curve since the 2026-11-30 restructure).
+Standing rules new: credential scan before every push (credscan.py + ~/.githooks/pre-push); FOLLOW INSTRUCTIONS LITERALLY (no extras, no source-hunting for his directives; his chosen tools are cited as his choice); Sanderson/3Blue1Brown video = BRIDGE to arithmetic coding, never Post-Hoc; downloads go with their licence in ~/.clauderc_licenses; DataSets symlink is dead (use ~/Documents/Collections/).
+
+═════════════════════════════════════════════════════
 2026-10-21 — SemPriCon Fresh Start to v3.0 run (v2.0 archived dirty); SpecTools; firing plans engine; v3.0 experiments next (discussion first)
 ═════════════════════════════════════════════════════
 

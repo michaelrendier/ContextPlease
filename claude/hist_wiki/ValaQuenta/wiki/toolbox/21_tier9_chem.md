@@ -1,4 +1,7 @@
-# Tier 9 — D-CHEM: Cancer Drugs from Algebraic Signature (Erika Schafer)
+# Tier 9 — D-CHEM: idea-stage cancer-targeting sketch (nothing established; ACA-022)
+
+> **RETRACTED IN PART 2026-12-15 (ACA-022).** Nothing in this notebook is established or medical advice: the cancer vector is seeded noise, the inversion identity holds for every vector, the staging table is an assigned progression and the drug statuses are withdrawn. The idea has not been developed beyond one letter. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-022_tier9_chem_cancer_claims/README.md . The text below is kept as written.
+
 
 **Module:** `ValaQuenta.engines.chemistry.tier9_chem`
 **Import:** `from ValaQuenta.engines.chemistry.tier9_chem.tools import Tier9ChemModule`
@@ -8,7 +11,7 @@
 
 `tier9_chem` · v0.100 · confidence floor **THEORETICAL**
 
-D-CHEM paper (Erika Schafer collaboration). 5 engines: periodic table from CD strata, Cosic EIIP protein resonance, cancer = zero-divisor collapse, drug = conformal inversion of cancer address, hydro-radiolysis chromatography (J_R/J_B probe, G:A:V=6:3:1).
+D-CHEM sketch (idea stage, ACA-022: no collaboration, synthesis or validation exists; a letter written to her (2026-06-08), outlining a possible pathway, is the only document). 5 engines: periodic table from CD strata, Cosic EIIP protein resonance, cancer = zero-divisor collapse, drug = conformal inversion of cancer address, hydro-radiolysis chromatography (J_R/J_B probe, G:A:V=6:3:1).
 
 ### Equations (`formulary()`)
 

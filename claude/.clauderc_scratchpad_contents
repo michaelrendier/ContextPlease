@@ -19,9 +19,11 @@
 #   cd ContextPlease/claude/scratchpad && find . -type f \
 #     -not -path "*/__pycache__/*" -not -name "*.pyc" | sort
 #
-# Last regenerated: 2026-11-19 (added 2026-11-19_lagrangian_sm/)
+# Last regenerated: 2026-12-17 (added 2026-12-16_demarrais_reading/)
+
 
 - README.md
+- RHP_LOG_2026-11-07.md
 - migrate_datasets.sh
 
 2026-08-08_bracketing_and_null/
@@ -426,8 +428,10 @@
     bench_layers.py
     bench_layers2.py
     bench_layers2_output_2026-09-29.txt
+    bench_layers2_output_2026-11-14.txt
     bench_layers_output_2026-09-29.txt
     bench_output_2026-09-29.txt
+    bench_output_2026-11-14.txt
     install_abstract.py
 
 2026-09-30_base_pi/
@@ -590,17 +594,28 @@
     19_Dimensional_Scalar_WordNet_Context_Propagation_v4.0_2026-10-13.pdf
     README.md
     header.tex
+    paper_v4.0_rebuilt.pdf
+    pg-28.png
+    tex/log1.txt
+    tex/log2.txt
+    tex/paper.aux
+    tex/paper.log
+    tex/paper.pdf
+    tex/paper.tex
+    tex/paper.toc
 
 2026-10-13_portals_inventory_moving_kite/
     README.md
     common.py
     ders.npy
+    fibre_now_block.py
     g2decomp.py
     genealogy.py
     genealogy2.py
     invariants.py
     lambert3.py
     make_addendum.py
+    output_fibre_now_block.txt
     output_g2decomp.txt
     output_genealogy.txt
     output_genealogy2.txt
@@ -675,6 +690,8 @@
     output_lyndon_chase.txt
     output_lyndon_chase2.txt
     output_matched_controls.txt
+    refs/Bernstein_Lagarias_conjugacy.pdf
+    refs/Bernstein_Lagarias_conjugacy.txt
 
 2026-10-14_poe_servo_ring/
     beam_geometry.py
@@ -798,13 +815,337 @@
     fp_triples.py
     mknb.py
 
+2026-11-04_bullet_inventory/
+    hst_products.csv
+    hst_query.py
+    validate.py
+    validate_BCData.csv
+    verify_hst.sh
+
+2026-11-04_he0435_perexposure/
+    measure.py
+    perexposure_products.csv
+
+2026-11-04_telescope_move/
+    move.sh
+    vla_fetch.sh
+
+2026-11-13_ainulindale_audit/
+    PROMPT_claudeai_twin_prime.md
+    engine_runs/e02_gnarl_validator.out
+    engine_runs/e03_hermite_cam.out
+    engine_runs/e04_tia_similarity.out
+    engine_runs/e05_nball_transformer.out
+    engine_runs/e06_two_trees.out
+    engine_runs/e07_observer_fixed_point.out
+    engine_runs/e08_vortex_quantizing_shear.out
+    engine_runs/e09_j2_involution.out
+    engine_runs/e10_caustic_l_dynamic.out
+    engine_runs/e11_two_doublings.out
+    engine_runs/e12_index_not_value.out
+    engine_runs/e13_fermat_riemann_firing.out
+    engine_runs/e14_fermat_near_miss.out
+    engine_runs/e15_futurama_theorem.out
+    engine_runs/e16_penrose_swap.out
+    engine_runs/e17_hyperindexing.out
+    jgreen_operator.py
+    output_jgreen_operator.txt
+
+2026-11-16_circle_atlas/
+    CONTEXT.md
+    WITCHES_HAT_NEEDS.md
+    exp1.py
+    exp2.py
+    make_notebook_catalog.py
+    make_scaffold.py
+    mknb.py
+    project_fixed_point_reframe.md
+    project_witch_hat_parent_paper.md
+    sweep.py
+    twin_wheels_COPY.py
+
+2026-11-17_drives/
+    sdc_full_read.log
+    sdc_full_read_part2.log
+    waiter.log
+
+2026-11-17_scaffold_gallery/
+    gallery.html
+    gallery_template.html
+    make_gallery.py
+
+2026-11-18_particle_views/
+    export_plane.py
+    l_io_graph.png
+    particle_views.html
+    render_plane.py
+    renders_plane2/sm_front.png
+    renders_plane2/sm_iso.png
+    renders_plane2/sm_side.png
+    renders_plane2/sm_top.png
+    renders_plane2/vap_front.png
+    renders_plane2/vap_iso.png
+    renders_plane2/vap_side.png
+    renders_plane2/vap_top.png
+
+2026-11-19_lagrangian_sm/
+    README.md
+    anomaly_chase.py
+    eikonal_check.py
+    em_flattenings.py
+    equation_space_counts.py
+    hbar_hat.py
+    length_time_figure.py
+    make_nb.py
+    make_nb_relativity.py
+    make_proof_locale.py
+    path_questions.py
+    planck_vs_native.py
+
+2026-11-20_9_maths_discoveries/
+    CONTEXT.md
+    transcript.txt
+
+2026-11-20_python_shadowing/
+    user_site_freeze.txt
+
+2026-11-20_telescope_inventory/
+    fits_pass2.csv
+    fits_verified.csv
+    merged.pkl
+    pass1_ok.pkl
+
+2026-11-28_aca001_ptorrent/
+    hand_edits.json
+
+2026-11-28_bao_residue/
+    README.md
+    bao_residue.py
+    qgp_and_scan.py
+
+2026-11-28_elan/
+    elan-init.sh
+    elan_install.log
+    smoke.lean
+
+2026-11-28_hooks/
+    fake_transcript.jsonl
+    primer_out.json
+
+2026-11-28_mirror_to_sdcard/
+    contextplease_pass.sh
+    mirror_theplace.sh
+
+2026-11-28_pi_derivations_update/
+    README.md
+    bao_camb.json
+    bao_camb.py
+    bao_camb2.py
+    pip_camb.log
+    proto.py
+    proto2.py
+
+2026-11-28_ptorrent_favicon/
+    compare.png
+    favicon.ico
+    preview_dark.png
+    ptol_16.png
+    ptol_180.png
+    ptol_32.png
+    ptol_48.png
+    ptol_512.png
+    ptolemy_full.png
+    ptolemysymbol.png
+    s16.png
+    s32.png
+
+2026-11-28_ptorrentd_smoke/
+    daemon.out
+    engine/custody_chain.json
+    engine/ptorrent.db
+    engine/ptorrent.db-shm
+    engine/ptorrent.db-wal
+
+2026-11-28_redpages_wiki_read/
+    .git/HEAD
+    .git/config
+    .git/description
+    .git/hooks/applypatch-msg.sample
+    .git/hooks/commit-msg.sample
+    .git/hooks/fsmonitor-watchman.sample
+    .git/hooks/post-update.sample
+    .git/hooks/pre-applypatch.sample
+    .git/hooks/pre-commit.sample
+    .git/hooks/pre-merge-commit.sample
+    .git/hooks/pre-push.sample
+    .git/hooks/pre-rebase.sample
+    .git/hooks/pre-receive.sample
+    .git/hooks/prepare-commit-msg.sample
+    .git/hooks/push-to-checkout.sample
+    .git/hooks/sendemail-validate.sample
+    .git/hooks/update.sample
+    .git/index
+    .git/info/exclude
+    .git/logs/HEAD
+    .git/logs/refs/heads/master
+    .git/logs/refs/remotes/origin/HEAD
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.idx
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.pack
+    .git/objects/pack/pack-a70b0a931cb7197f49c2bc04d396dfb02eb39984.rev
+    .git/packed-refs
+    .git/refs/heads/master
+    .git/refs/remotes/origin/HEAD
+    Home.md
+    Red-Pages-central-repo-for-the-collected-datasets-used-by-any-user-of-PTorrent..md
+
+2026-11-28_root_venv_additions/
+    freeze_after.txt
+    freeze_before.txt
+    install.log
+    repo_venv_apply.log
+    root_additions.txt
+
+2026-11-28_sgra_verify/
+    jw09257_f212n_i2d.sha256
+    state_copy.json
+    state_copy.json.verified
+
+2026-11-28_worktree_repair/
+    BulletCluster_pages.oldgitfile
+    FourthAgePapers_add-scale-sign.oldgitfile
+    FourthAgePapers_d-star-rg.oldgitfile
+    FourthAgePapers_scalar-context-propagation.oldgitfile
+    FourthAgePapers_witches-hat.oldgitfile
+
+2026-11-29_angular_rank/
+    census.py
+    census_output.txt
+
+2026-11-29_clay_millennium/
+    clay_maths_original_before_pass.py
+
+2026-11-29_inductive_onset_residual/
+    census.py
+    census_output.txt
+
+2026-11-29_mirror_documents/
+    mirror_documents.py
+
+2026-11-29_oblique_gear/
+    og_sparc_census.py
+    og_sparc_census_output.txt
+
+2026-11-29_ssh_tailnet/
+    README.md
+
+2026-11-30_nightmare_group/
+    NOTES.md
+
+2026-12-02_sync/
+    michaelrendier.github.io_local_generated.diff
+
+2026-12-03_crab_verify/
+    verify_crab.out
+    verify_crab.py
+
+2026-12-03_slingshot_moving_lens/
+    RESULTS.txt
+    moving_lens.py
+
+2026-12-04_context_curvature/
+    RULINGS.md
+    basin_drift.py
+    basin_drift.txt
+    basin_drift_seedcheck.py
+    basin_drift_seedcheck.txt
+    dust_basin.py
+    dust_basin.txt
+    dust_context.py
+    dust_neighbours_full.txt
+    lin_dust.py
+    lin_dust.txt
+    neighbourhoods.py
+    neighbourhoods.txt
+    output.txt
+    rename.py
+    rename.txt
+    rings.py
+    rings.txt
+
+2026-12-04_coupling_running/
+    output.txt
+    run.py
+
+2026-12-04_jgreen_vs_h/
+    jgreen_vs_h.py
+    lagrangian_sm_compare.txt
+    output.txt
+
+2026-12-05_sanitizers/
+    output.txt
+    patterns.py
+    test_patterns.py
+
+2026-12-10_basin_stats/
+    basin_sep.py
+    basin_stats.py
+    dstar_rg_tests.py
+    general_sterling_10.png
+    gs10.py
+    stirling_candidates.png
+    stirling_fractals.py
+
+2026-12-15_falsifiability_sweep/
+    OUTLINE.md
+    arity.py
+    bools.py
+    narr.py
+    peek.py
+    refresh_wiki155_table.py
+    sens.py
+    static_scan.py
+    static_scan_2026-12-15.jsonl
+    unbannered_hits.json
+    vapmip/exp0_vector_resolution.py
+    vapmip/exp1_genre.py
+    vapmip/exp2_wsd.py
+    vapmip/exp3_orbweaver.py
+    vapmip/exp4_pos_error.py
+    vapmip/exp5_skeleton.py
+    vapmip/exp6_constructor_expectation.py
+    vapmip/exp7_store_vs_reader.py
+    vapmip/exp8_skeleton_shape.py
+    vapmip/exp9_guide_path.py
+    vapmip_static.jsonl
+    verdicts.py
+
+2026-12-16_demarrais_reading/
+    NOTES.md
+    README.md
+    dm_from_rules.py
+    mknb.py
+
 addition_matrix_sudoku/
     factor_search.py
+
+gl_header_options/
+    favicon.png
+    index.html
+    make_options.py
+    option1_vertical_dark.svg
+    option2_horizontal_light.svg
+    option3_radial_dark.svg
 
 spectral_primes/
     build_and_test.py
 
 youtube_AACwyjlk8ko/
+    CONTEXT.md
+    oembed.json
+    transcript.json
+    transcript.txt
+
+youtube_PWbfVcDcfFw/
     CONTEXT.md
     oembed.json
     transcript.json
@@ -816,19 +1157,37 @@ youtube_Uvy5Cs9FDLg/
     transcript.json
     transcript.txt
 
-2026-11-16_circle_atlas/
+youtube_ZCu5KGpCl68/
     CONTEXT.md
-    mknb.py
-    sweep.py
+    oembed.json
+    transcript.json
+    transcript.txt
 
+youtube_Zg7xe8MkJHs/
+    CONTEXT.md
+    oembed.json
+    transcript.json
+    transcript.txt
 
-2026-11-16 (pass 2): 2026-11-16_circle_atlas/{exp1,exp2}.py kite-spectrum/anchor experiments; make_notebook_catalog.py (NOTEBOOK_CATALOG.ipynb builder); twin_wheels_COPY.py
-- claude/scratchpad/2026-11-17_scaffold_gallery/ : gallery.html (interactive raw|false-colour viewer of every JWST scaffold; <base> points at FourthAgePapers worktree WitchesHat/scaffolds), make_gallery.py, gallery_template.html
-- claude/scratchpad/2026-11-18_particle_views/ : particle_views.html (the Witch's Hat three parts, SM vs VAPMIP Lagrangians, 8 stills + L_(I|O) graph), render_plane.py, export_plane.py
+youtube_kkfIXUjkYqE/
+    CONTEXT.md
+    oembed.json
+    transcript.json
+    transcript.txt
 
-2026-11-19_lagrangian_sm/
-    README.md
-    anomaly_chase.py
-    make_nb.py
-    make_proof_locale.py
+youtube_qbsb9DpdZ6s/
+    CONTEXT.md
+    oembed.json
+    transcript.json
+    transcript.txt
 
+youtube_s86-Z-CbaHA/
+    oembed.json
+    transcript.json
+    transcript.txt
+
+youtube_sMZMpsHeFKc/
+    CONTEXT.md
+    oembed.json
+    transcript.json
+    transcript.txt

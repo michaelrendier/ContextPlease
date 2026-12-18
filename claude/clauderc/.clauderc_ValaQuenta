@@ -35,44 +35,50 @@
 #   these to a single tier -- see _crosscutting block, item 2.
 #
 # ============================================================================
-# FULL ENGINE PROTOCOL  (amended 2026-09-30 -- SIX parts: TOOLBOX added; was FIVE from 2026-08-04)
+# FULL ENGINE PROTOCOL  (amended 2026-12-16 by Cody -- EIGHT parts; GALLERY added, order fixed)
 # ============================================================================
-# An engine is not "done" until all five artifacts exist. Shipping the code
-# alone leaves the engine undiscoverable from a cold context, which is the
-# failure this whole .clauderc_* family exists to prevent.
+# An engine is not "done" until every part exists. Do them IN THIS ORDER: the
+# visuals come before the wiki pages, because the wiki is the last documentation
+# and uses everything learned building the visuals.
 #
-#   1. ENGINE          ValaQuenta/modules/<name>/{__init__,maths,tools}.py
-#                      implementing the engine/registry.py EquationModule
-#                      contract, and REGISTERED in ValaQuenta/__main__.py
-#                      _register_all() plus listed in modules/__init__.py.
-#   2. NOTEBOOK        ValaQuenta/notebooks/engines/NN_<name>.ipynb
-#                      (or the topic subdirectory), exercising the formulary
-#                      end to end, with the open items shown honestly.
-#   3. AINULINDALE WIKI  Ainulindale/wiki/NN_<name>.md -- the narrative page:
-#                      origin quote, what changed, honest boundaries,
-#                      predecessor links.
-#   4. VALAQUENTA WIKI   ValaQuenta/wiki/<name>.md -- the engineering page:
-#                      file, class, claim, mechanism, confidence table.
-#                      Add the row to wiki/00_index.md.
-#   5. .clauderc_ValaQuenta ENTRY  <-- NEW, added 2026-08-04.
-#                      export CTX_<NAME>="..." below, AND the module name
-#                      appended to VALAQUENTA_ENGINE_INDEX above, so
-#                      `ctxengine <name>` resolves without reading source.
-#                      An engine absent from this file is invisible to a
-#                      cold session no matter how complete its code is --
-#                      l_io_photon_path sat unindexed for weeks in exactly
-#                      that state (see CTX_L_IO_PHOTON_PATH, "WAS MISSING
-#                      FROM THIS INDEX").
+#   0. SOURCES         literature downloaded, title page checked, recorded
+#                      (Literature Download Protocol), and read BEFORE building.
+#   1. ENGINE          ValaQuenta/engines/<category>/<name>/{__init__,maths,tools}.py
+#                      on the engine/registry.py EquationModule contract,
+#                      REGISTERED; plus manifest.json and engine/proof_locale/<name>.json.
+#                      The engine is viewer independent: mathematics and the
+#                      objects it creates; no drawing, camera or layout.
+#   2. TESTS           ValaQuenta/Testing/test_<name>.py; every check can fail
+#                      (say what a false result returns; perturbation + control);
+#                      each number COMPUTED, CITED or ASSIGNED.
+#   3. NOTEBOOK        ValaQuenta/notebooks/engines/NN_<name>.ipynb, executed,
+#                      open items shown.
+#   4. GALLERY         ValaQuenta/gallery/<name>/, built from data exported by the
+#                      engine. VAPMIP_Gallery style is the default (search, groups
+#                      sidebar, card grid, lightbox, light/dark). EVERY CARD SHOWS
+#                      AN IMAGE; images are easy to scan before opening a page.
+#                      Each page: ranges correct, wired to the engine's code, About
+#                      panel, self-check against Python, sources. No table-only
+#                      pages with no visual. CODY PROOFREADS IN A BROWSER, LOCALLY,
+#                      BEFORE anything goes to michaelrendier.github.io.
+#                      Then: gallery/build_index.py row + cp line in
+#                      .github/workflows/docs.yml.
+#   5. AINULINDALE WIKI  Ainulindale/wiki/NN_<name>.md -- the engineering narrative
+#                      (RETRACTED treatment belongs here).
+#   6. VALAQUENTA WIKI   ValaQuenta/wiki/<name>.md + row in wiki/00_index.md.
+#                      Form follows what the engine needs; deprecation and
+#                      superseding, no retraction banners in the code root.
+#   7. .clauderc_ValaQuenta ENTRY  export CTX_<NAME>="..." + VALAQUENTA_ENGINE_INDEX.
+#   8. TOOLBOX         ValaQuenta/wiki/toolbox/NN_<name>.md + row, index repass,
+#                      generated from the registry.
 #
-#   6. TOOLBOX         ValaQuenta/wiki/toolbox/NN_<name>.md + the row in
-#                      wiki/toolbox/00_index.md, with the index repass. REQUIRED
-#                      for every NEW TOOL: a new engine, and any new equation added
-#                      to an existing engine's formulary(). Generate the page from
-#                      the registry so it cannot drift from the code.  (2026-09-30)
+# ALWAYS: rerun an engine whenever it is revisited and update what depends on it;
+# anything called twice becomes its own function; dPrint protocol for live output;
+# full test suite; commit locally; PUSH ONCE, after all parts including the
+# visuals are done and approved (credential scan first; then notify Carbon).
 #
-# DOCUMENTATION SCOPE (Cody, 2026-09-30): ValaQuenta is STRICTLY API CODE REFERENCE
-# documentation. Narrative/origin/story -> Ainulindale/wiki. Paper listings -> the
-# paper, inline where the paper discusses them (not ValaQuenta docs/listings).
+# DOCUMENTATION SCOPE (Cody, 2026-09-30): ValaQuenta is API CODE REFERENCE
+# documentation. Narrative -> Ainulindale/wiki. Paper listings -> the paper.
 # VERSIONING (forward only): every NEW engine starts at v1.0; increment each time an
 # engine is touched. Existing engines keep their numbers until next touched.
 # LICENSING: all code and maths GPL-3.0-only (GNU); third-party material only as its
@@ -253,7 +259,7 @@ TOWER: G = L_(cos phi + sin phi u). L_u is skew; G^T G = I + sin^2 phi (L_u^T L_
 NOT YET: the pi/2 of arctan(2t) identified with Phase 8's H/4 = pi/2 (only the arithmetic shown); the hyperbolic triangle (cited); algebras above 16 dimensions; the Driving-the-Boxkite drive (registered in VAPMIP, not run); the multiplicative (primon-gas) Hamiltonian with arena translations as a symmetry.
 "
 
-export VALAQUENTA_ENGINE_INDEX="berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inductive_onset_residual inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path phase_operator"
+export VALAQUENTA_ENGINE_INDEX="demarrais_boxkite berry_keating clay_millennium constants derivation_chain h_rb_hat hyperwebster inductive_onset_residual inversion jwst lagrangian noether noether_information sigma_cavitation singularity_null sonification spherical tier6_physics tier7_cosmos tier8_sedenion tier9_chem turing_diagonal udeo_crypto sigma_expansion l_io_photon_path archimedes_screw box_kite monad translator_discocat translator_vsa translator_common _crosscutting angular_rank desitter_cavitation emerger oblique_gear spectral_primes bracketing_firing_order prime_gauge_field scale units add_scale_sign basile addition_matrix ptycho_weak_lensing session_20260928 circle_atlas pi_derivations bell_curve aizawa_attractor zeta_uns_path phase_operator"
 
 ctxengine() {
   local var="CTX_$(echo "$1" | tr '[:lower:]' '[:upper:]')"
@@ -1304,6 +1310,16 @@ references/logistic_bifurcation_RSA.png v2 (the modulus is NOT a bifurcation).
 
 Notebook: notebooks/engines/19_emerger.ipynb (8/8 cells clean).
 ValaQuenta wiki: wiki/emerger.md. Ainulindale wiki: 109_the_emerger.md.
+"
+
+export CTX_DEMARRAIS_BOXKITE="
+demarrais_boxkite -- De Marrais box-kites from Cayley-Dickson doubling. v1.0 (2026-12-17). confidence_floor=ESTABLISHED (:CALCULATED).
+engines/sedenion_algebra/demarrais_boxkite/ (cdp, structure, lanyards, composites, links, symmetry, probe, atlas, maths, printed [tests only], tools).
+Imports no other engine. De Marrais ONLY: no scalar boxkite, no G2 motion, no BlackJack. 42/84/168/7; 1,742 closed chains per kite.
+Matches his printed tables (CD table, strut, GoTo, sync, brocade, emanation s=1, mock octonion, switching yard) and his own sign routine.
+!! Two printed statements FAIL, kept as tests: the 2000 8-ball lemma (48 edge products per kite leave {1,s,8,8+s}); 'sedenions alternative' (basis units only).
+32D+ is a stub. Tests Testing/test_demarrais_boxkite.py; notebook 35; gallery/demarrais_boxkite (serve_gallery.sh, port 8797, live on Pages).
+Cody: never give this engine an end goal; show the data.
 "
 
 export CTX_BOX_KITE="

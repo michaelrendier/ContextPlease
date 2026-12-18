@@ -206,6 +206,10 @@ SECTION 1 — NAMED ORIGINAL CONSTRUCTS
     Addendum VIII); D-CS_Memory §41; VAPMIP_Paper §13, A.3.
     Prior art: Yang–Mills mass-gap problem is Clay/established. The specific
     value, its factorisation, and the BAO identification are Cody's.
+    [CORRECTION 2026-11-28, ACA-001: the BAO identification and the 'mass gap'
+    reading are RETRACTED. Δ is the rounding residue of d* (0.246 vs 0.2463072);
+    no BAO quantity enters it; no derivation of the mass gap exists. This section
+    is kept as the record of what was claimed. See ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md.]
     FRAMING (Cody, 2026-08-28): Δ IS THE ERROR CHECK — the readout of the
     engineered/derived point (d*_taut = Ω_ZS/ln10) against the measured point
     (d*_spec). Not a leftover residue; the deliberate output of the §1.6
