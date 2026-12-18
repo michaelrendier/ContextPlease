@@ -15,3 +15,9 @@
 * **Unanswered question to Cody:** which graph for the Guide Path nodes: the 16 window slots (edge where the product is not a zero divisor) or each kite's six assessors with the octahedron edges.
 * H_RB gallery: 33 interactive pages with self-checks, pushed; R9 corrected afterwards (balanced state = source), committed locally.
 * Standing rule he reaffirmed: any anomaly in code, tests or maths is chased to its source, every time (memory `feedback_chase_every_anomaly.md`).
+
+## Addendum, later 2026-12-17: the Hamiltonian reading (filed: Ainulindale wiki 159; VAPMIP/Currentwork/{EulerTop,Hammer})
+* Window mechanics read in `PtolC/ptol.c`: `ring[16]` (anchor + 15 rolling content words), counter `t` once per word, the frame is the Guide Path, `cv_pick` fills each slot, repass = `mh_ear_user_turn` + `cv_revisit`; connectives rotate in a fixed order (not yet probabilistic).
+* Measured: gear flow dissipative; Euler top + splitting is the Hamiltonian version; Phase 17's det(L_a)=1 holds only on orthogonal directions; L_e8 is a complex structure on the (e_k, e_{k+8}) pairing; Phase 1's Gnarl map is area preserving only sequentially.
+* HAMMER modelled: paper's Example 3 and Algorithm 1 inconsistent; min-adjacent-similarity order alternates between two classes and trains worse than random in my model; count learners are order-blind; sentence order sits just above random similarity.
+* Cody's design statements this session: no single correct order in English; slots stack and add as a statistical representation of all ingested material; BOTH times read and times used (with the context of use) must be recorded and forward propagated; the main concern is the usage-context synset creation/update mechanism; the additive count learner is exactly what he is building.
