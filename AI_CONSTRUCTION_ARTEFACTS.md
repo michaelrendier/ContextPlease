@@ -167,6 +167,10 @@ Each entry: what, where, how it was found, what the record keeps, status. Eviden
 - *What was false or contradicted.* H₀..H₃ are the byte-counting pattern shared with MD5, not square-root fractions (those are SHA-256's IV); the bimodal "name collision" is a property of that pattern (chance 2⁻⁹ for random words; SHA-256's real square-root constants split 4/8 and 0/28); `udeo_poc.py` and `oops.py` print unconditional conclusions that the repository's own README calls open and `sha1_zero_divisor_demo.py` finds at chance; the engine's "specifically inside the linear windows" is contradicted by its own zero-word list (55 and 58 lie in the Maj window) and has no control; two scripts wrote to Android paths and one to a fixed personal path.
 - *Record kept.* `TuringStack/udeo_crypto/ACA-026_AUTOPSY.md`; corrections logged as rule H; banners on 14 files including the white paper, `paper.tex`, the disclosure documents and the draft Netcup letter (drafts only: the author states no email about this work has been sent); tests `ValaQuenta/tests/test_aca_026_udeo.py`. The ValaQuenta `udeo_crypto` engine, which runs a control beside every result and reports AT CHANCE and GENERIC HASH ARTIFACT, is the model of an engine that can say no.
 
+**ACA-028. `h_rb_hat`: "three-phase balance J_red + J_blue + J_3 = 0", "E_Red = E_Blue at σ = ½ (Noether balance proof)", both labelled ESTABLISHED, contradicted by the values the same code returns.** Types T5, T9. Found 2026-12-17 (second clean-house pass).
+- *Measured.* The three-phase sum is −0.8263 (`balance_zero` False); the energies do not depend on σ; at x = p = 1 the balance over 20 primes at σ = ½ is −2.748.
+- *Record kept.* Wording kept in place with a dated superseding note; labels changed to THEORETICAL / OPEN; tests `tests/test_h_rb_hat_claims.py`; ledger `ValaQuenta/CLEAN_HOUSE_LEDGER.md`. No computed value changed.
+
 ## 4. The protocol (Prime Directive #5 and its mechanical rules)
 
 **#5 — No target in the inputs.** A result is not a finding if its answer was supplied, directly or by a label, to the computation that produced it.
