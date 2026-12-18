@@ -36,6 +36,13 @@ NLTK code is Apache-2.0 (compatible with GPL v3, one-way).  [MEMORY]  NLTK data 
 UD-EWT (Universal Dependencies English Web Treebank), used to train the tagger offline (93.9 %):  licence is CC BY-SA 4.0 for most treebank text  [MEMORY].
   => a tagger model trained on it may carry share-alike/attribution duties. FLAG: confirm before shipping the model.
 
+@LIC_VERBNET
+Applies to: anything that contains, derives from, or reads VerbNet 3.x data (VAPMIP/datasets/verbnet/verbnet3.4, any verb-field bin built from it).  [SEEN 2026-12-18: verbs.colorado.edu/~mpalmer/projects/verbnet/license.3.0.txt, "also applies to VerbNet 3.X versions"; text kept in ContextPlease/claude/references/VerbNetLicence/]
+Terms: permission to use, copy, modify and distribute for any purpose without fee or royalty; the copyright notice and the disclaimer ("VerbNet 3.0 (or 3.X) Copyright 2009 by University of Colorado. All rights reserved.", AS IS) must appear on ALL copies incl. modified ones; the name of the University of Colorado or CU may not be used in advertising or publicity; title stays with the University. The downloads page says it may be used commercially under this licence and advises an attorney's review.
+Cite in any description of applications based on it: Kipper, Korhonen, Ryant, Palmer (2008) Language Resources and Evaluation 42(1) 21-40; and/or Kipper Schuler, Korhonen, Brown (2009) VerbNet overview, extensions, mappings and apps, NAACL-HLT tutorial.
+NOT established: the GitHub repo cu-clear/verbnet (the source of the 3.4 copy) shows no licence file through the GitHub licence API (404); the 3.0 text's own heading is the only statement that covers 3.X. Treat 3.4 as under it, say so, and ask the University if it ever matters.
+Repos carrying it today: none (datasets/verbnet is git-ignored in VAPMIP). When a VerbNet-derived file ships: add NOTICE entry + VERBNET_LICENSE.txt verbatim.
+
 @LIC_BASILE_LIBRARY_OF_BABEL
 ValaQuenta basile engine: only the IMAGE algorithm is published, under CC BY-SA-NC.  [KNOWN]
 Never vendor that code into GPL repos (NC is incompatible with GPL). Reimplement from the paper's description, cite it.

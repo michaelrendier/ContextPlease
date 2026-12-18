@@ -1,0 +1,1123 @@
+                                         HAMMER: H AMILTONIAN C URIOSITY AUGMENTED
+                                         L ARGE L ANGUAGE M ODEL R EINFORCEMENT
+                                          Ming Yang1,2∗ Xiaofan Li3,2∗ Zhiyuan Ma2                  Dengliang Shi2
+                                          Jintao Du2 Yu Cheng2 Weiguo Zheng1†
+                                          1                      2                                        3
+                                              Fudan University       Tiansuan Lab, Ant Group Co., Ltd.        East China Normal University
+                                          yangm24@m.edu.cn, funzi@stu.ecnu.edu.cn
+                                          {mazhiyuan.mzy,dengliang.sdl,lingke.djt,cy122623}@antgroup.com
+                                          zhengweiguo@fudan.edu.cn
+arXiv:2509.25240v1 [cs.LG] 25 Sep 2025
+
+
+
+
+                                                                                       A BSTRACT
+                                                   Recent curriculum reinforcement learning for large language models (LLMs) typi-
+                                                   cally rely on difficulty-based annotations for data filtering and ordering. However,
+                                                   such methods suffer from local optimization, where continual training on simple
+                                                   samples in the early steps can cause the policy to lose its exploration. We pro-
+                                                   pose a novel schema, namely Hamiltonian curiosity augmented large language
+                                                   model reinforcement (HAMMER), that transfers diversity metrics, commonly used
+                                                   in dataset evaluation, into the dynamic reinforcement learning procedure, where
+                                                   training samples are ordered via a minimum-semantic Hamiltonian path making the
+                                                   initial training retrain more exploration. From a theoretical perspective of general-
+                                                   ization bounds, diversity-driven ordering facilitates stable convergence. Empirical
+                                                   evaluations indicate that HAMMER stimulates model “curiosity” and consistently
+                                                   achieves a 3% to 4% average accuracy gain across diverse inference benchmark.
+
+                                         1     I NTRODUCTION
+                                         Recently, Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a powerful tool
+                                         for enhancing complex reasoning in large language models (LLMs), significantly boosting their
+                                         reasoning capabilities (Luong et al., 2024; Zhang et al., 2024b; Lambert et al., 2025). During training,
+                                         LLMs generate diverse responses to prompts and receive corresponding rewards (Guo et al., 2025;
+                                         Shao et al., 2024; Team et al., 2025). By learning from outcome reward, these models develop the
+                                         ability to produce more comprehensive reasoning traces (Chen et al., 2025a; DeepSeek-AI et al.,
+                                         2025), leading to improved performance on downstream tasks. The success of large reasoning models
+                                         (e.g., OpenAI-o1 (Jaech et al., 2024) and DeepSeek-R1 (DeepSeek-AI et al., 2025)) demonstrates
+                                         that RLVR effectively expands the capabilities of LLMs.
+                                         Group Relative Policy Optimization (GRPO) proposed by Shao et al. (2024) is a key RLVR algorithm
+                                         that extends Proximal Policy Optimization (PPO) proposed by Schulman et al. (2017), by sampling
+                                         groups of responses to estimate group-relative advantages. Given reward r, group size G, policy ratio
+                                         ρt = ππθθ (o(ot |q,o <t )
+                                                         t |q,o<t )
+                                                                    with bound ε, GRPO’s objective function is
+                                                 old
+                                                                                                                                               
+                                                                   1 X  G        |oi |
+                                                                             1 X                                                              
+                                                 J (θ) = E                              min ρi,t Âi,t , clip (ρi,t , 1 − ε, 1 + ε) Âi,t − βDKL ,
+                                                                   G
+                                                                     i=1
+                                                                            |oi |
+                                                                             t=1
+                                                                                                                                                
+
+                                         where KL divergence to reference policy is DKL with penalty factor β. The normalized advantage is
+                                                  r −mean(r )
+                                         Âi,t = i,t std(ri,t ) i,t . The expectation E follows (q, a) ∼ X and {oi }G
+                                                                                                                    i=1 ∼ πθ (·|q). Subsequently,
+                                         variants of GRPO, like Decoupled Clip and Dynamic sAmpling Policy Optimization (DAPO) (Yu
+                                         et al., 2025), were proposed to optimize the GRPO.
+                                         Beyond optimization algorithms, some works explore data-centric strategies to improve efficiency.
+                                         Inspired by human education, Curriculum Learning (CL) has been applied to LLM reinforcement
+                                            ∗
+                                              Equal contribution. Ming Yang: idea, code, experiments, and writing. Xiaofan Li: experiment setup and
+                                         writing. Work done during internship at Ant Group.
+                                            †
+                                              Corresponding author.
+
+
+                                                                                             1
+(Bengio et al., 2009; Narvekar et al., 2020), most studies rely on difficulty-based sequencing of
+Chain-of-Thought (CoT) annotations (Parashar et al., 2025; Qiu et al., 2025). Such approaches
+typically mimic “easy-to-hard” progressions but require costly difficulty assessments, often via
+pass@k testing or advanced-model labeling (e.g., OpenAI-o1 (Jaech et al., 2024), Deepseek-R1
+(DeepSeek-AI et al., 2025)) and suffer from local optimization. We consider adopting the diversity
+order, but diversity-based classical methods such as Coreset Selection (CS) (Koh & Liang, 2017;
+Sener & Savarese, 2017; Lewis & Catlett, 1994; Zhang et al., 2024a) are all sampling methods whose
+reduction-oriented design leads to performance bottlenecks (Mehra et al., 2025).
+1.1 M OTIVATION
+Reinforcement learning with LLMs often exhibits high variance and unstable convergence, particu-
+larly in the early stages of training (Chen et al., 2025b). Traditional curriculum learning (Narvekar
+et al., 2020) typically follows an “easy-to-hard” strategy (Parashar et al., 2025; Qiu et al., 2025).
+However, in RLVR, such naive difficulty-based training often fails: the model quickly exploits easy
+samples for consistent rewards, while harder ones incur repeated penalties. This early imbalance
+discourages exploration, leading the policy to overfit to easy problems early and become trapped in
+local optima, ultimately slowing convergence. Our ablation study confirms this inefficiency (Fig-
+ure 4(b)). To improve training, we propose a different perspective: diversity can effectively guide
+RLVR. Presenting semantically diverse samples early allows the model to explore the input space
+more thoroughly, reduce the generalization gap, and accelerate convergence, as theoretically justified
+in Section 4. In short, we transform diversity from a static dataset property to an active principle for
+curriculum design in LLM reinforcement learning.
+1.2 O UR A PPROACH AND C ONTRIBUTIONS
+In this paper, we present a novel and effective schema, Hamiltonian Curiosity AugMented Large
+Language ModEl Reinforcement (HAMMER), which transfers diversity metrics from large model
+data evaluation into the dynamic process of reinforcement learning. The schema consists of two
+main components. First, it leverages the backbone LLM to obtain semantic similarity embeddings.
+Compared to external embedding models, this approach generates sentence representations that are
+more consistent with the model’s internal training dynamics. Second, the embeddings are used to
+compute pairwise semantic similarity, and a Hamiltonian Curiosity Order is constructed to define
+a curriculum learning sequence. This process can be viewed as solving a Hamiltonian cycle that
+minimizes semantic similarity, enabling the model to greedily encounter the most diverse samples
+early in training. As a result, the model can achieve partial convergence on some samples early,
+improving the stability of reinforcement learning.
+From a learning-theoretic perspective, we derive the generalization bound of HAMMER. Theo-
+rem 1 shows that early diverse training does not compromise the optimal policy, while Theorem 2
+demonstrates that diverse subsets effectively tighten the generalization bound. Moreover, Theorem 3
+establishes that optimizing HAMMER’s semantic diversity path is equivalent to maximizing the
+dataset diversity score, which captures the overall likelihood that a sample substantially differs from
+the rest of the dataset (see the formal definition in Equation 1). Extensive experiments validate our
+theoretical analysis and confirm its alignment with empirical results.
+Contributions. In summary, this paper makes the following contributions:
+• To improve the stability and sample efficiency of reinforcement learning, we introduce HAMMER,
+  a novel curriculum learning schema. HAMMER structures the training sequence using a minimum
+  semantic Hamiltonian path, termed the Hamiltonian Curiosity Order. This path stimulates ex-
+  ploratory behavior (“curiosity”) in early training phases, leading to accelerated convergence and
+  more stable optimization.
+• We develop an efficient heuristic algorithm to compute the Hamiltonian Curiosity Order. This
+  sample reordering approach delivers performance gains comparable to computationally expensive
+  difficulty-based curriculum reinforcement learning, but with significantly lower overhead.
+• From a theoretical perspective, we prove that HAMMER preserves the optimal policy while pro-
+  moting convergence by tightening the generalization bound with a small set of diverse samples.
+  Moreover, we show that the minimum semantic similarity cycle in HAMMER aligns with maxi-
+  mizing the dataset diversity score.
+• Extensive experiments demonstrate that integrating HAMMER into RLVR algorithms like DAPO
+  and GRPO consistently enhances sample efficiency and achieves accuracy gains of 3–4%.
+
+
+                                                   2
+             Semantic Embedding and Embedding Space                            Order Space and Hamiltonian Curiosity Order
+                                                                                                                                      path weight
+                                                                        0.5
+
+                                                                                                         -0.8
+                                                                                                                                     1.4                -0.5
+                                                                                            -0.4                             =0.5+0.3+0.4+0.2    =-0.4-0.8+0.3+0.4
+
+                                                                                                                                    -0.1                 0.3
+                                                                                      0.3                              0.3
+                                                                0.2
+                                                                                                                             =-0.8-0.4+0.7+0.4 =0.5-0.8+0.2+0.4
+                                                                         0.4                        0.4
+
+
+
+                              LLM                                                                  0.5
+
+                                                                      -0.4                                                             -0.4      -0.8
+                                                                               -0.8                             -0.8
+                                                          0.7                                                                                             0.3
+                                                                                             0.2
+
+
+                                                                         0.4                       0.4                                          0.4
+
+
+
+
+Figure 1: Overview of HAMMER. Given dataset X = {xi }ni=1 , forward propagation through the
+backbone model yields sentence embeddings {ei }ni=1 , where similar ones are closer in embedding
+space E with larger similarity δ (e.g., x2 , x4 ). Pairwise similarities form {δ(ei , ej )}n×n , a complete
+graph. All paths of the graph consists the Order Space H. The path P ∗ ∈ H with minimum similarity
+provides the Hamiltonian Curiosity Order.
+
+
+2     M ETHOD OVERVIEW
+In this paper, we propose Hamiltonian Curiosity Augmented Reinforcement (HAMMER), a novel
+training schema for LLMs comprising two key components.
+Semantic Embedding Sentence embeddings are obtained directly from the forward propagation of
+the backbone LLM, ensuring that the representation space reflects the model’s own understanding
+of input text. Unlike embeddings derived from external models, this approach leverages the latent
+semantic structure captured by the backbone LLM itself, thereby reducing potential mismatch between
+training signals and the model’s internal representation (BehnamGhader et al., 2024). Pairwise
+similarities between sentence embeddings define the embedding space, which can be represented as a
+similarity matrix M = {δ(ei , ej )}n×n .
+Hamiltonian Curiosity Order Semantic similarity matrix M can be viewed as a complete graph
+over n samples, where every edge weight corresponds to semantic proximity. All possible sample
+orderings in this graph form the order space, containing n! distinct paths. Order space provides
+a rich combinatorial structure for exploring different training sequences. Within the order space,
+we compute the Hamiltonian cycle of minimum cumulative similarity by Algorithm 1, which we
+call the Hamiltonian Curiosity Order. This ordering intentionally prioritizes transitions across
+semantically dissimilar samples, thereby fostering a sense of “curiosity” in the early stages of rein-
+forcement learning. Such curiosity-based ordering prevents premature overfitting to narrow semantic
+clusters, exposes the model to a broader spectrum of knowledge, and encourages more balanced
+exploration. As training proceeds, this induced diversity in trajectories helps smooth optimization
+dynamics and accelerates convergence, ultimately improving both stability and generalization of the
+backbone LLM under reinforcement learning. We theoretically justify this intuition in Section 4.
+Specifically, Theorem 1 shows that diverse subsets preserve the optimal policy during reinforcement
+learning. Theorem 2 further demonstrates that such subsets greedily minimize the generalization error
+bound. Finally, Theorem 3 establishes that the minimum semantic Hamiltonian cycle corresponds to
+maximizing the diversity measure µDCS (defined in Section 1).
+
+3     M ETHODOLOGY
+3.1   S ENTENCE E MBEDDING AND S IMILARITY
+
+Common text similarity metrics include TF-IDF (Robertson, 2004), BLEU (Papineni et al., 2002),
+ROUGE-L (Lin, 2004), and semantic vector similarity. While external embedding models often yield
+effective sentence embeddings for downstream tasks such as retrieval and classification, they may be
+misaligned with the backbone model’s internal representations (BehnamGhader et al., 2024).
+Definition 1 (Sentence Embedding Space). Given a dataset X = {x1 , x2 , . . . , xn }, a sentence
+embedding is a mapping f : X → Rd (i.e., f (xi ) = ei ). The embedding space is E = {f (x) : x ∈
+                                                                                   ⟨e ,e ⟩
+X } ⊂ Rd , with similarity typically measured by cosine similarity: δ(ei , ej ) = ∥eii∥∥ejj ∥ .
+
+
+                                                      3
+In practice, to ensure consistency, we derive embeddings directly from the backbone LLM
+(BehnamGhader et al., 2024). Given a sentence x ∈ X , a forward pass produces hidden states
+     |x|
+{ht }t=1 , from which the embedding e is obtained either by mean pooling over all tokens (i.e.,
+      1
+          P|x|
+e = |x|  · t=1 ht ), yielding a compact vector.
+Example 1. As illustrated in Figure 1, each sentence in X is mapped into the embedding space E
+through the LLM forward pass, and similarity δ reflects semantic closeness. For instance, x2 is closer
+in meaning to x4 but more distinct from x3 , and their embeddings capture these relationships.
+
+3.2   H AMILTONIAN C URIOSITY DATA R EORDER
+
+Definition 2 (Order Space). Given a dataset X = {xi }ni=1 with embeddings {ei }ni=1 , and let the
+                                         ⟨e ,e ⟩
+semantic similarity matrix be Mij = ∥eii∥∥ejj ∥ . Interpret M as the adjacency matrix of a complete
+weighted graph G = (X , E, δ), where E = {(xi , xj ) : xi , xj ∈ X } and δ(xi , xj ) = Mij . The order
+space H(X ) is the set of all possible sequences of the samples in X , i.e.,
+                          n                                                           o
+               H(X ) = P = (xτ1 , . . . , xτn ) : τ is a permutation of {1, . . . , n} ,
+where each sequence P corresponds to a path in G that visits every node exactly once.
+Example 2. In Figure 1, with five samples set Xeg = {x1 , x2 , x3 , x4 , x5 }, the order space H(Xeg )
+contains 5! = 120 possible sequences. The figure illustrates four representative orders P1 , P2 , P3 ,
+P4 ∈ H(Xeg ) . In P1 , RL training proceeds in the order x1 → x2 → x5 → x4 → x3 .
+
+While the order space H(X ) contains n! paths, we select a single path, called the Hamiltonian
+Curiosity Order.
+Definition 3 (Hamiltonian Curiosity Order).    Given a path P ∈ H(X ), its cumulative similarity is
+                    Pn−1                 
+defined as w(P) = k=1 δ ePk , ePk+1 . The Hamiltonian Curiosity Order is the Hamiltonian path
+π ∗ that minimizes this cumulative similarity P ∗ = arg minP∈H(X ) w(P).
+
+Equivalently, P ∗ corresponds to a Hamiltonian cycle of minimum weight in G (Definition 2), which
+intentionally prioritizes traversals across semantically dissimilar samples.
+Example 3. In Figure 1, like Example 1, we consider samples {x1 , x2 , x3 , x4 , x5 }, which are
+embedded into {e1 , e2 , e3 , e4 , e5 }. The similarity matrix
+                                               0.5 −0.4 0.7 0.8
+                                                                     
+                                       1.0
+                                    0.5       1.0 −0.8 0.9 0.3 
+                                   −0.4 −0.8 1.0 0.2 −0.3
+                                                                     
+                                    0.7       0.9     0.2 1.0 0.4 
+                                       0.8     0.3 −0.3 0.4 1.0
+
+represents the weighted complete graph. Among the 5! = 120 possible orders, the path P2 , i.e.,
+x2 → x3 → x5 → x4 → x1 , yields the minimum cumulative similarity w2 = −0.4 − 0.8 + 0.3 + 0.4 =
+−0.5, defining P ∗ = P2 . This Hamiltonian Curiosity Order ensures that the traversal moves across
+semantically diverse regions, thereby maximizing the diversity measure µDCS (Equation 1).
+
+To obtain the Hamiltonian Curiosity Order over the semantic similarity matrix via dynamic or integer
+programming is intractable for large datasets, being NP-hard (Labbé et al., 2004). Instead, we propose
+an η-greedy heuristic search (η-GHS) to efficiently approximate the minimum semantic similarity
+cycle, as detailed in Algorithm 1. The algorithm maintains a global best path P ∗ and its cumulative
+semantic similarity w∗ (line 3). Concretely, η-GHS performs multiple random restarts to explore
+diverse candidate paths ( lines 4–11), where each restart begins with a randomly selected starting
+node as the starting path P = {x0 } and an initialized visited set V = {x0 } (line 5). After restarting,
+the next node x∗ is chosen from the top-η least similar unvisited nodes to encourage transitions across
+semantically distant samples. Then the current path and visited set are updated (lines 6–9). Upon
+completing a path P, its total semantic similarity w is computed (line 10) and compared with the
+global best w∗ , updating it if superior (line 11). After all restarts, the algorithm returns the path with
+minimal semantic similarity as the Hamiltonian Curiosity Order (line 12.) Algorithm 1 obtains a
+minimal semantic similarity cycle via greedy search, which is equivalent to early-stage diversity, as
+formalized in Theorem 3 in Section 4. The computation complexity of Algorithm 1 is O(n2 ).
+
+
+                                                    4
+Algorithm 1 Hamiltonian Cycle with Minimum Semantic Similarity
+Require: dataset X = {xi }n                           n
+                             i=1 with embeddings {ei }i=1 , similarity matrix Mn×n , expand factor η.
+Ensure: reordered dataset X ′ with minimum semantic similarity.
+ 1: X ′ ← reorder X by H EURISTIC H AMILTON(M , η)
+ 2: function H EURISTIC H AMILTON(W , η)
+ 3:     P ∗ ← ∅, w∗ ← −∞
+ 4:     for t = 1 to ⌊n/2⌋ do
+ 5:         P ← a random x0 ∈ X , V ← {x0 }
+ 6:         while |P| < n do
+ 7:             x′ ← last element of P
+ 8:             x∗ ← randomly select one of the top-η smallest in {(Mx′ ,z , z) : z ∈ X ∧ z ∈
+                                                                                            / V}
+ 9:             P ← P ∪ {x∗ }, V ← V ∪ {x∗ }
+            w ← n−1
+                  P
+10:                  i=1 MPi ,Pi+1
+11:         if w > w∗ then w∗ ← w, P ∗ ← P
+12:     return P ∗
+
+
+3.3   T RAINING ON H AMILTONIAN C URIOSITY O RDERED DATASET
+
+When trained on the Hamiltonian curiosity ordered dataset, the model greedily converges to a
+tighter generalization bound through subset-based training, achieving faster convergence toward
+the optimal policy than direct training on a shuffled dataset. We provide a theoretical justification
+for this phenomenon in Section 4. While such a greedy training scheme may bring little benefit to
+supervised learning with strong signals, it proves highly effective in the unstable setting of LLM
+reinforcement learning, where supervision is inherently weak. Example 4 further illustrates this idea:
+by greedily introducing diverse samples, HAMMER accelerates convergence and yields smoother
+training dynamics.
+
+4     T HEORETICAL A NALYSIS
+In this chapter, we show that training on diverse subsets reduces generalization error without losing
+the optimal policy, forming the basis of HAMMER’s early diverse training, and that finding the
+minimal Hamiltonian cycle aligns with maximizing diversity.
+
+4.1   P RELIMINARY
+
+Definition 4 (Optimal Policy). Let X denote the sample space (e.g., state-action pairs in RL), and Π
+the set of all candidate policies. For π ∈ Π, define a bounded loss function L : Π × X → R. The
+expected risk of a policy π is given by: RX (π) = Ex∼X [L(π, x)], while the empirical risk on a finite
+dataset X is: R̂X (π) = |X1 | x∈X L(π, x). The optimal policy π ∗ is defined as the minimizer of the
+                              P
+
+expected risk π ∗ = arg minπ∈Π RX (π).
+Definition 5 (Induced Policy Subset). Given the dataset X of size
+                                                              n n, let S ⊂ X and γ be a tolerance
+                                                                                            o
+factor. The policy subset induced by S is defined as ΠS = π ∈ Π : R̂S (π) ≤ R̂∗S + γ ⊂ Π,
+where R̂∗S = minπ∈Π R̂S (π) denotes the minimal empirical risk over Π on S.
+Definition 6 (Generalization Error). Given a policy π and the optimal policy π ∗ , the generalization
+error of π is defined as ∆π = |R(π) − R(π ∗ )|.
+Definition 7 (Diversity Metric). Diversity metric µ is a measure from sample space to R. The
+diversity µ(X ) decreases as the sample similarity increases.
+In this work, we adopt two recent diversity metrics: DCScore (Zhu et al., 2025) and n-gram
+based distinct-n method (Song et al., 2024b). For a dataset X = {x1 , . . . , xn } with embeddings
+{e1 , . . . , en }, let M ∈ Rn×n be the semantic cosine similarity matrix with Mij = ⟨ei , ej ⟩. The
+DCScore is defined as                                       "              !   #
+                                                                  eMij
+                        µDCS (X ) = tr (sofmax(Mn×n )) = tr   Pn       Mij
+                                                                                  ,               (1)
+                                                                 j=1 e            n×n
+where softmax is applied row-wise and tr is the matrix trace. The m-gram metric measures lexical
+diversity by counting distinct m-grams across X , let Gm (x) be the multiset of m-grams in a sample
+
+
+                                                      5
+x. The m-gram diversity is defined as
+                                            |{ g : g ∈ Gm (x), x ∈ X }|
+                              µNGM (X ) =          P                    .                             (2)
+                                                     x∈X |Gm (x)|
+
+Both µ_DCS and µ_NGM may decay with increasing sample size (Zhu et al., 2025), so an adjustment
+is µ(X ) = |X |p · µ(X ), where p is a constant; following (Zhu et al., 2025), we set p = 0.5.
+
+4.2   K EY T HEOREMS
+
+All proofs of the following theorems are detailed in Appendix B. By the VC inequality (Devroye
+et al., 1996) (formally defined in Lemma 1), with probability at least 1 − δ, for a policy class Π with
+VC dimension d and n i.i.d. samples S, the following inequality holds
+                                   r
+                                     d log(n/d) + log(1/δ)
+        sup R̂S (π) − R(π) ≤ C                              , where C > 0 is some constant. (3)
+        π∈Π                                    n
+                          q
+For short, denote ρ = C d log(n/d)+log(1/δ)
+                                     n       , where d is the VC-dimension and n the sample size.
+Theorem 1. Given a subset S ⊂ X of n samples, let π ∗ be the optimal policy on X . There exists
+some γ (i.e., γ = 2ρ) such that π ∗ ∈ ΠS .
+
+By Theorem 1, selecting a subset S from X that satisfies the γ-condition ensures that the optimal
+policy π ∗ is preserved, thereby guaranteeing the optimality of the subset selection approach.
+Theorem 2. For a subset S of n samples, when γ = 2ρ,
+                                          r                        !
+                                             d log(n/d) + log(1/δ)
+                     ∀π ∈ ΠS , ∆π ≤ O                                .
+                                                       n
+
+                                          p
+The generalization error bound ρ ∝ O( log n/n), which decreases slowly; hence, the benefit of
+additional samples diminishes as n grows, especially in unstable LLM reinforcement learning. To
+this end, Theorems 1 and 2 demonstrate that, without sacrificing the optimal policy, optimizing over
+a subset can also effectively reduce the generalization error.
+Thus, a more diverse subset S enables the empirical risk R̂S to better approximate the true risk
+R, and still enhancing generalization. We therefore partition X into S and X \ S, selecting S to
+maximize diversity, and adopt a two-stage training scheme. In LLM reinforcement learning, such
+early reduction of the generalization gap promotes convergence under high variance, since it can
+quickly decrease the generation error bound. This idea naturally generalizes to multi-stage: dividing
+X into k subsets S1 ⊂ X , S2 ⊂ X /S1 , . . . , Sk ⊂ X / ∪k−1
+                                                          i=1 Si , each maximizing diversity µ(Si ), and
+training sequentially in k stages. As k grows large, this process converges to our proposed HAMMER.
+Example 4. In Figure 6, HAMMER leverages diverse subsets (e.g., S ⊂ X ) to rapidly reduce
+generalization error, while ensuring that the candidate policy set ΠS still retains the optimal policy
+π ∗ . Unlike training on the full dataset X , where the generalization risk closely follows the true risk
+surface (green curve), training on a subset S yields a sparser trajectory: the subset risk does not
+exactly match the original risk, nor does it directly converge to the global minimum. By greedily
+introducing diverse samples, HAMMER accelerates convergence in LLM reinforcement learning and
+leads to smoother training dynamics.
+
+Example 4 shows how HAMMER, via Theorem 2 and early diversity training, quickly tightens the
+generalization bound and stabilizes RL. Diverse samples align empirical with true risk and reduce
+generalization error, enabling more efficient optimization.
+Theorem 3. Given a dataset X = {xi }ni=1 with embeddings {ei }ni=1 , let S ⊂ X and |S| = m,
+M (S) ∈ Rm×m be the semantic cosine similarity matrix of S with Mij (S) = ⟨ei , ej ⟩, then we have
+                                                           m X
+                                                           X m
+                     max      µDCS (S) ⇐⇒         min                I(i ̸= j) · Mij (S).
+                 S⊂X ,|S|=m                   S⊂X ,|S|=m
+                                                           i=1 j=1
+
+
+                                                   6
+Table 1: Main results comparing baseline (B) and HAMMER (H), with k = 100 for AIME 2024/2025
+and AMC 2023, k = 32 for Olympiad, and Diff = AvgH − AvgB .
+                                      pass@1       pass@10            pass@k         cons@k               Avg.
+    Method            Dataset                                                                                        Diff.
+                                     B      H      B          H      B      H       B      H          B          H
+                      AIME 2024     36.3   39.3   61.0       64.7   69.0   74.3    43.3   43.3    52.4       55.4    +3.0
+                      AIME 2025     25.3   31.0   39.7       48.7   56.3   59.7    30.0   30.0    37.8       42.3    +4.5
+    Qwen3-1.7B-DAPO
+                      AMC 2023      64.2   68.9   83.3       85.1   90.3   91.3    74.7   77.1    78.1       80.6    +2.5
+                      Olympiad      51.7   53.5   64.0       65.3   67.3   68.3    56.6   56.6    59.9       60.9    +1.0
+                      AIME 2024     36.3   40.0   59.3       63.6   70.0   73.3    43.3   43.3    52.4       55.1    +2.7
+                      AIME 2025     24.7   26.3   40.3       44.3   50.7   59.7    30.0   30.0    36.4       40.1    +3.7
+    Qwen3-1.7B-GRPO
+                      AMC 2023      63.1   68.5   83.0       84.7   88.5   91.2    74.7   77.1    77.4       80.4    +3.0
+                      Olympiad      53.3   54.0   65.6       65.4   68.8   68.4    56.7   56.6    61.1       61.1     0.0
+                      AIME 2024     52.3   54.7   72.0       75.7   79.7   83.3    60.0   63.3    66.0       69.3    +3.3
+                      AIME 2025     39.7   43.7   51.7       60.7   63.0   63.3    46.7   53.3    50.3       55.3    +5.0
+    Qwen3-4B-DAPO
+                      AMC 2023      75.5   78.6   87.9       88.3   91.6   91.6    83.1   81.3    84.5       85.4    +0.9
+                      Olympiad      62.4   63.1   72.8       74.2   75.5   76.6    62.5   64.3    68.3       69.6    +1.3
+                      AIME 2024     48.9   49.7   67.6       71.3   73.1   83.0    60.0   56.7    62.4       65.2    +2.8
+                      AIME 2025     40.0   43.7   54.7       60.3   60.0   66.3    53.3   50.0    52.0       55.8    +3.8
+    Qwen3-4B-GRPO
+                      AMC 2023      76.0   77.7   88.5       91.2   92.0   94.7    86.7   86.8    85.8       87.6    +1.8
+                      Olympiad      62.5   63.7   72.5       74.0   75.4   76.5    62.7   64.3    68.3       69.6    +1.3
+
+
+
+Example 5. Let X = {x1 , . . . , x5 } and M (X ) be the semantic-similarity matrix given in Example 3.
+We compare Hamiltonian Curiosity Order P ∗ and another order P1 of the samples:
+                 P ∗ = P2 = (x2 , x3 , x5 , x4 , x1 )        and    P1 = (x1 , x2 , x5 , x4 , x3 ).
+                                                                                           
+As defined in Equation 1, for each prefix of size n we compute µDCS = tr softmax(M ) · np with
+p = 1. As shown in Table 3, we observe that for every subset (n < 5), the Hamiltonian curiosity
+order P ∗ attains a strictly larger µDCS than P1 , while both orders coincide on the full set (n = 5).
+Hence P1 maximizes sample diversity in early training stages.
+
+5     E VALUATION
+5.1 E XPERIMENTAL S ETUP
+Algorithms, data and experimental details are included in supplementary materials. We evaluate
+HAMMER on four mathematical benchmarks: AIME 2024, AIME 2025, AMC 2023, and Olympiad.
+Models are trained on DeepScaleR ordered by Algorithm 1. We compare against DAPO and
+GRPO trained on randomly shuffled data. For AIME 2024/2025 and AMC 2023, we report average
+pass@1, pass@10, pass@100 and cons@100, where pass@k measures solution accuracy and
+cons@k (frequency that at least one out of k attempts passes verification) (frequency that the majority-
+answer among k attempts passes verification) measures majority-vote consistency (DeepSeek-AI
+et al., 2025). For larger Olympiad, we report pass@1, pass@10, pass@32, and cons@32. See
+Appendix A for details.
+
+5.2 M AIN E XPERIMENT
+Main experiment is trained on the DeepScaleR using Qwen3-1.7B and Qwen3-4B as backbone
+models with DAPO and GRPO. The baseline adopts randomly shuffled training data, while HAMMER
+leverages the Hamiltonian Curiosity Order. After convergence, we evaluate the models with pass@1,
+pass@10, pass@100 and cons@100. As shown in Table 1, HAMMER achieves an average accuracy
+improvement of 3–4 % over the baseline. The models not only improve pass rates but also enhance
+answer consistency. As model size increases, the performance gains of HAMMER remain stable,
+demonstrating that HAMMER effectively leverages semantic similarity to optimize training efficiency
+without diminishing with larger models.
+
+5.3    T RAINING DYNAMIC
+Figure 2 and Figure 3 present the pass@k evaluation of Qwen3-1.7B trained on DeepScaleR across
+AIME 2024, AIME 2025, AMC 2023, and Olympiad (k = 8 for AIME 2024, AIME 2025, AMC
+2023, and k = 1 for Olympiad). HAMMER consistently outperforms baselines at the same step. For
+GRPO on Olympiad, the gains are smaller but become evident in later stages.
+
+
+                                                         7
+            Figure 2: Validation of pass@k over steps on Qwen3-1.7B DAPO (8192 context).
+
+
+
+
+            Figure 3: Validation of pass@k over steps on Qwen3-1.7B GRPO (8192 context).
+
+
+5.4   A BLATION S TUDY AND T HEORETICAL VALIDATION
+Zero-shot Performance Table 2 reports the zero-shot reasoning performance of the backbone
+models Qwen3-1.7B and Qwen3-4B on AIME 2024, AIME 2025, AMC 2023, and Olympiad.
+Combined with Table 1, while RLVR yields about a 10% improvement over the backbone models,
+HAMMER achieves a 3–4% gain solely through sample reordering.
+Maximal Semantic Sample Order While minimal similarity ordering benefits RL, we also test
+maximal similarity ordering. On AIME 2024 with Qwen3-1.7B, we validate pass@8 using maximal
+semantic Hamiltonian ordering ((1)M = −M ; (2) Algorithm 1), akin to neighbor-based training
+(Prashant & Easwaran, 2025). As shown in Figure 4(a), HAMMER remains superior.
+Difficulty-based Training Many LLM curriculum RL approaches Parashar et al. (2025); Qiu et al.
+(2025) use easy-to-hard (E2H) ordering. To compare, we train DAPO on AIME 2024 with different
+orders. As Figure 4(b) shows, hard-to-easy (H2E) can match HAMMER at its peak but later unstable,
+while E2H converges slower. HAMMER achieves stable gains without costly difficulty estimation,
+requiring only a forward propagation of the backbone LLM (Section 3.1).
+Varying batch size Training batch size is crucial in RLVR (Zheng et al., 2025). We vary batch size
+(16,32,64) with train and mini-batch sizes set equal. As shown in Figure 4(c), larger batches improve
+performance. HAMMER benefits similarly and consistently outperforms baselines by leveraging
+more diverse samples with bigger batch size.
+Metric Distribution To examine how HAMMER reshaping affects pass@1, pass@10, pass@100,
+and cons@100, we evaluated three versions of the Qwen3-1.7B model across AIME 2024, AIME
+2025, and AMC 2023: the base model, the DAPO-enhanced model, and DAPO further augmented
+with HAMMER. As shown in Figure 5, at the same pass@1 level, HAMMER consistently improves
+pass@k for k ≥ 1, shifting overall accuracy toward the upper-right.
+Theory Validation To validate Theorem 3 and explaination in Example 4, we compute µDCS
+and µNGM on DeepScaleR under varying subset ratios. As shown in Figure 7 show that HAMMER
+prioritizes the most diverse samples with the same subset scale;
+
+Table 2: Zero-shot performance for AIME 2024, AIME 2025, and AMC 2023; k = 32 for Olympiad).
+                                  Qwen3-1.7B                                          Qwen3-4B
+  Dataset
+                 pass@1   pass@10    pass@k    cons@k       Avg.   pass@1   pass@10     pass@k   cons@k   Avg.
+  AIME 2024       15.7     39.3       58.7      20.0        33.4    26.3     42.7        55.3     40.0    41.1
+  AIME 2025       18.7     26.7       28.7      35.3        23.3    17.0     28.7        35.3     23.3    26.1
+  AMC 2023        47.7     62.5       72.4      50.6        58.3    52.8     67.6        76.3     60.2    64.2
+  Olympiad        42.1     53.3       55.7      43.6        48.6    45.5     55.3        58.3     46.5    51.4
+
+
+
+                                                        8
+(a) Maximum Hamiltonian similarity ablation study.             (b) Difficulty-based ablation study.
+
+
+
+
+         (c) Validation of pass@k over steps on Qwen3-1.7B DAPO varing batch size ∈ {16, 32, 64}.
+
+Figure 4: Data order and batch size ablation study, where DAPO-MAX denote max semantic similarity
+data order, DAPO-E2H and DAPO-H2E denote “easy-to-hard” and “hard-to-easy” data order.
+
+
+
+
+                                   Figure 5: Distribution of metrics.
+
+6    C ONCLUSION
+We present HAMMER, a novel schema that integrates semantic diversity into reinforcement for LLMs.
+By leveraging a minimum-semantic Hamiltonian path to define a curriculum sequence, HAMMER
+stimulates early-stage model “curiosity”, accelerates convergence, and improves training stability.
+Theoretically, we show that HAMMER preserves the optimal policy while tightening generalization
+bounds through diverse sample, and that minimizing semantic similarity aligns with maximizing
+the dataset diversity measure µDCS . Empirically, HAMMER consistently enhances sample efficiency
+across multiple benchmarks, yielding 3%–4% average accuracy gains, demonstrating the effectiveness
+and generality of diversity-driven curriculum learning in LLM reinforcement training.
+
+
+
+                                                     9
+R EPRODUCIBILITY S TATEMENT
+
+Algorithms, data and experimental details are included in the anonymous repository https://
+anonymous.4open.science/r/HAMMER-B17F and provided as supplementary material.
+
+E THICS S TATEMENT
+
+All datasets used are publicly available with appropriate licenses. Our method is designed to improve
+LLM training efficiency, and should be used responsibly. We do not expect our work to produce
+harmful content, and encourage ethical deployment in line with the ICLR Code of Ethics.
+
+T HE U SE OF L ARGE L ANGUAGE M ODELS (LLM S )
+
+Although the paper proposes a method to improve the training efficiency of LLMs. LLMs were used
+only to aid and polish the writing. No part of the research, method, or experiments relied on LLMs.
+The authors take full responsibility for the paper.
+
+R EFERENCES
+Sanghwan Bae, Jiwoo Hong, Min Young Lee, Hanbyul Kim, JeongYeon Nam, and Donghyun
+  Kwak. Online difficulty filtering for reasoning oriented reinforcement learning, 2025. URL
+  https://arxiv.org/abs/2504.03380.
+Parishad BehnamGhader, Vaibhav Adlakha, Marius Mosbach, Dzmitry Bahdanau, Nicolas Chapados,
+  and Siva Reddy. Llm2vec: Large language models are secretly powerful text encoders, 2024. URL
+  https://arxiv.org/abs/2404.05961.
+Yoshua Bengio, Jérôme Louradour, Ronan Collobert, and Jason Weston. Curriculum learning. In Inter-
+  national Conference on Machine Learning, 2009. URL https://api.semanticscholar.
+  org/CorpusID:873046.
+Zhipeng Chen, Yingqian Min, Beichen Zhang, Jie Chen, Jinhao Jiang, Daixuan Cheng, Wayne Xin
+  Zhao, Zheng Liu, Xu Miao, Yang Lu, Lei Fang, Zhongyuan Wang, and Ji-Rong Wen. An
+  empirical study on eliciting and improving r1-like reasoning models, 2025a. URL https:
+  //arxiv.org/abs/2503.04548.
+Zhipeng Chen, Xiaobo Qin, Youbin Wu, Yue Ling, Qinghao Ye, Wayne Xin Zhao, and Guang Shi.
+  Pass@k training for adaptively balancing exploration and exploitation of large reasoning models,
+  2025b. URL https://arxiv.org/abs/2508.10751.
+DeepSeek-AI, Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Ruoyu Zhang, Runxin Xu,
+  Qihao Zhu, Shirong Ma, Peiyi Wang, Xiao Bi, Xiaokang Zhang, Xingkai Yu, Yu Wu, Z. F. Wu,
+  Zhibin Gou, Zhihong Shao, Zhuoshu Li, Ziyi Gao, Aixin Liu, Bing Xue, Bingxuan Wang, Bochao
+ Wu, Bei Feng, Chengda Lu, Chenggang Zhao, Chengqi Deng, Chenyu Zhang, Chong Ruan,
+  Damai Dai, Deli Chen, Dongjie Ji, Erhang Li, Fangyun Lin, Fucong Dai, Fuli Luo, Guangbo Hao,
+  Guanting Chen, Guowei Li, H. Zhang, Han Bao, Hanwei Xu, Haocheng Wang, Honghui Ding,
+  Huajian Xin, Huazuo Gao, Hui Qu, Hui Li, Jianzhong Guo, Jiashi Li, Jiawei Wang, Jingchang
+  Chen, Jingyang Yuan, Junjie Qiu, Junlong Li, J. L. Cai, Jiaqi Ni, Jian Liang, Jin Chen, Kai Dong,
+  Kai Hu, Kaige Gao, Kang Guan, Kexin Huang, Kuai Yu, Lean Wang, Lecong Zhang, Liang Zhao,
+  Litong Wang, Liyue Zhang, Lei Xu, Leyi Xia, Mingchuan Zhang, Minghua Zhang, Minghui Tang,
+  Meng Li, Miaojun Wang, Mingming Li, Ning Tian, Panpan Huang, Peng Zhang, Qiancheng Wang,
+  Qinyu Chen, Qiushi Du, Ruiqi Ge, Ruisong Zhang, Ruizhe Pan, Runji Wang, R. J. Chen, R. L.
+  Jin, Ruyi Chen, Shanghao Lu, Shangyan Zhou, Shanhuang Chen, Shengfeng Ye, Shiyu Wang,
+  Shuiping Yu, Shunfeng Zhou, Shuting Pan, S. S. Li, Shuang Zhou, Shaoqing Wu, Shengfeng
+ Ye, Tao Yun, Tian Pei, Tianyu Sun, T. Wang, Wangding Zeng, Wanjia Zhao, Wen Liu, Wenfeng
+  Liang, Wenjun Gao, Wenqin Yu, Wentao Zhang, W. L. Xiao, Wei An, Xiaodong Liu, Xiaohan
+ Wang, Xiaokang Chen, Xiaotao Nie, Xin Cheng, Xin Liu, Xin Xie, Xingchao Liu, Xinyu Yang,
+  Xinyuan Li, Xuecheng Su, Xuheng Lin, X. Q. Li, Xiangyue Jin, Xiaojin Shen, Xiaosha Chen,
+
+
+                                                 10
+  Xiaowen Sun, Xiaoxiang Wang, Xinnan Song, Xinyi Zhou, Xianzu Wang, Xinxia Shan, Y. K. Li,
+  Y. Q. Wang, Y. X. Wei, Yang Zhang, Yanhong Xu, Yao Li, Yao Zhao, Yaofeng Sun, Yaohui Wang,
+  Yi Yu, Yichao Zhang, Yifan Shi, Yiliang Xiong, Ying He, Yishi Piao, Yisong Wang, Yixuan Tan,
+  Yiyang Ma, Yiyuan Liu, Yongqiang Guo, Yuan Ou, Yuduan Wang, Yue Gong, Yuheng Zou, Yujia
+  He, Yunfan Xiong, Yuxiang Luo, Yuxiang You, Yuxuan Liu, Yuyang Zhou, Y. X. Zhu, Yanhong
+  Xu, Yanping Huang, Yaohui Li, Yi Zheng, Yuchen Zhu, Yunxian Ma, Ying Tang, Yukun Zha,
+  Yuting Yan, Z. Z. Ren, Zehui Ren, Zhangli Sha, Zhe Fu, Zhean Xu, Zhenda Xie, Zhengyan Zhang,
+  Zhewen Hao, Zhicheng Ma, Zhigang Yan, Zhiyu Wu, Zihui Gu, Zijia Zhu, Zijun Liu, Zilin Li,
+  Ziwei Xie, Ziyang Song, Zizheng Pan, Zhen Huang, Zhipeng Xu, Zhongyu Zhang, and Zhen
+  Zhang. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning, 2025.
+  URL https://arxiv.org/abs/2501.12948.
+Luc Devroye, László Györfi, and Gábor Lugosi. A probabilistic theory of pattern recog-
+  nition. In Stochastic Modelling and Applied Probability, 1996. URL https://api.
+  semanticscholar.org/CorpusID:116929976.
+Wenchao Du and Alan W Black. Boosting dialog response generation. In Anna Korhonen, David
+ Traum, and Lluís Màrquez (eds.), Proceedings of the 57th Annual Meeting of the Association
+ for Computational Linguistics, pp. 38–43, Florence, Italy, July 2019. Association for Compu-
+ tational Linguistics. doi: 10.18653/v1/P19-1005. URL https://aclanthology.org/
+ P19-1005/.
+Dan Feldman and Michael Langberg. A unified framework for approximating and clustering data,
+  2016. URL https://arxiv.org/abs/1106.1379.
+Dan Friedman and Adji Bousso Dieng. The vendi score: A diversity evaluation metric for machine
+  learning, 2023. URL https://arxiv.org/abs/2210.02410.
+Dong Guo, Faming Wu, Feida Zhu, Fuxing Leng, Guang Shi, Haobin Chen, Haoqi Fan, Jian Wang,
+  Jianyu Jiang, Jiawei Wang, Jingji Chen, Jingjia Huang, Kang Lei, Liping Yuan, Lishu Luo, Pengfei
+  Liu, Qinghao Ye, Rui Qian, Shen Yan, Shixiong Zhao, Shuai Peng, Shuangye Li, Sihang Yuan, Sijin
+ Wu, Tianheng Cheng, Weiwei Liu, Wenqian Wang, Xianhan Zeng, Xiao Liu, Xiaobo Qin, Xiaohan
+  Ding, Xiaojun Xiao, Xiaoying Zhang, Xuanwei Zhang, Xuehan Xiong, Yanghua Peng, Yangrui
+  Chen, Yanwei Li, Yanxu Hu, Yi Lin, Yiyuan Hu, Yiyuan Zhang, Youbin Wu, Yu Li, Yudong
+  Liu, Yue Ling, Yujia Qin, Zanbo Wang, Zhiwu He, Aoxue Zhang, Bairen Yi, Bencheng Liao,
+  Can Huang, Can Zhang, Chaorui Deng, Chaoyi Deng, Cheng Lin, Cheng Yuan, Chenggang Li,
+  Chenhui Gou, Chenwei Lou, Chengzhi Wei, Chundian Liu, Chunyuan Li, Deyao Zhu, Donghong
+  Zhong, Feng Li, Feng Zhang, Gang Wu, Guodong Li, Guohong Xiao, Haibin Lin, Haihua Yang,
+  Haoming Wang, Heng Ji, Hongxiang Hao, Hui Shen, Huixia Li, Jiahao Li, Jialong Wu, Jianhua
+  Zhu, Jianpeng Jiao, Jiashi Feng, Jiaze Chen, Jianhui Duan, Jihao Liu, Jin Zeng, Jingqun Tang,
+  Jingyu Sun, Joya Chen, Jun Long, Junda Feng, Junfeng Zhan, Junjie Fang, Junting Lu, Kai Hua,
+  Kai Liu, Kai Shen, Kaiyuan Zhang, Ke Shen, Ke Wang, Keyu Pan, Kun Zhang, Kunchang Li,
+  Lanxin Li, Lei Li, Lei Shi, Li Han, Liang Xiang, Liangqiang Chen, Lin Chen, Lin Li, Lin Yan,
+  Liying Chi, Longxiang Liu, Mengfei Du, Mingxuan Wang, Ningxin Pan, Peibin Chen, Pengfei
+  Chen, Pengfei Wu, Qingqing Yuan, Qingyao Shuai, Qiuyan Tao, Renjie Zheng, Renrui Zhang,
+  Ru Zhang, Rui Wang, Rui Yang, Rui Zhao, Shaoqiang Xu, Shihao Liang, Shipeng Yan, Shu Zhong,
+  Shuaishuai Cao, Shuangzhi Wu, Shufan Liu, Shuhan Chang, Songhua Cai, Tenglong Ao, Tianhao
+ Yang, Tingting Zhang, Wanjun Zhong, Wei Jia, Wei Weng, Weihao Yu, Wenhao Huang, Wenjia
+  Zhu, Wenli Yang, Wenzhi Wang, Xiang Long, XiangRui Yin, Xiao Li, Xiaolei Zhu, Xiaoying Jia,
+ Xijin Zhang, Xin Liu, Xinchen Zhang, Xinyu Yang, Xiongcai Luo, Xiuli Chen, Xuantong Zhong,
+ Xuefeng Xiao, Xujing Li, Yan Wu, Yawei Wen, Yifan Du, Yihao Zhang, Yining Ye, Yonghui Wu,
+ Yu Liu, Yu Yue, Yufeng Zhou, Yufeng Yuan, Yuhang Xu, Yuhong Yang, Yun Zhang, Yunhao Fang,
+ Yuntao Li, Yurui Ren, Yuwen Xiong, Zehua Hong, Zehua Wang, Zewei Sun, Zeyu Wang, Zhao Cai,
+  Zhaoyue Zha, Zhecheng An, Zhehui Zhao, Zhengzhuo Xu, Zhipeng Chen, Zhiyong Wu, Zhuofan
+  Zheng, Zihao Wang, Zilong Huang, Ziyu Zhu, and Zuquan Song. Seed1.5-vl technical report,
+  2025. URL https://arxiv.org/abs/2505.07062.
+Martin Heusel, Hubert Ramsauer, Thomas Unterthiner, Bernhard Nessler, Günter Klambauer, and
+ Sepp Hochreiter. Gans trained by a two time-scale update rule converge to a nash equilibrium.
+ ArXiv, abs/1706.08500, 2017. URL https://api.semanticscholar.org/CorpusID:
+ 231697514.
+
+
+                                               11
+Aaron Jaech, Adam Kalai, Adam Lerer, Adam Richardson, Ahmed El-Kishky, Aiden Low, Alec
+  Helyar, Aleksander Madry, Alex Beutel, Alex Carney, Alex Iftimie, Alex Karpenko, Alex Tachard
+  Passos, Alexander Neitz, Alexander Prokofiev, Alexander Wei, Allison Tam, Ally Bennett,
+  Ananya Kumar, Andre Saraiva, Andrea Vallone, Andrew Duberstein, Andrew Kondrich, An-
+  drey Mishchenko, Andy Applebaum, Angela Jiang, Ashvin Nair, Barret Zoph, Behrooz Ghor-
+  bani, Ben Rossen, Benjamin Sokolowsky, Boaz Barak, Bob McGrew, Borys Minaiev, Botao
+  Hao, Bowen Baker, Brandon Houghton, Brandon McKinzie, Brydon Eastman, Camillo Lu-
+  garesi, Cary Bassin, Cary Hudson, Chak Ming Li, Charles de Bourcy, Chelsea Voss, Chen Shen,
+  Chong Zhang, Chris Koch, Chris Orsinger, Christopher Hesse, Claudia Fischer, Clive Chan, Dan
+  Roberts, Daniel Kappler, Daniel Levy, Daniel Selsam, David Dohan, David Farhi, David Mely,
+  David Robinson, Dimitris Tsipras, Doug Li, Dragos Oprica, Eben Freeman, Eddie Zhang, Ed-
+  mund Wong, Elizabeth Proehl, Enoch Cheung, Eric Mitchell, Eric Wallace, Erik Ritter, Evan
+  Mays, Fan Wang, Felipe Petroski Such, Filippo Raso, Florencia Leoni, Foivos Tsimpourlas, Fran-
+  cis Song, Fred von Lohmann, Freddie Sulit, Geoff Salmon, Giambattista Parascandolo, Gildas
+  Chabot, Grace Zhao, Greg Brockman, Guillaume Leclerc, Hadi Salman, Haiming Bao, Hao
+  Sheng, Hart Andrin, Hessam Bagherinezhad, Hongyu Ren, Hunter Lightman, Hyung Won Chung,
+  Ian Kivlichan, Ian O’Connell, Ian Osband, Ignasi Clavera Gilaberte, and Ilge Akkaya. Ope-
+  nai o1 system card. CoRR, abs/2412.16720, 2024. doi: 10.48550/ARXIV.2412.16720. URL
+  https://doi.org/10.48550/arXiv.2412.16720.
+Mohammad Jalali, Cheuk Ting Li, and Farzan Farnia.       An information-theoretic evalu-
+ ation of generative models in learning multi-modal distributions. In A. Oh, T. Nau-
+ mann, A. Globerson, K. Saenko, M. Hardt, and S. Levine (eds.), Advances in Neu-
+ ral Information Processing Systems, volume 36, pp. 9931–9943. Curran Associates, Inc.,
+ 2023.    URL https://proceedings.neurips.cc/paper_files/paper/2023/
+ file/1f5c5cd01b864d53cc5fa0a3472e152e-Paper-Conference.pdf.
+Pang Wei Koh and Percy Liang. Understanding black-box predictions via influence functions. In Inter-
+  national Conference on Machine Learning, 2017. URL https://api.semanticscholar.
+  org/CorpusID:13193974.
+Martine Labbé, Gilbert Laporte, Inmaculada Rodríguez Martín, and Juan José SALAZAR-
+ GONZÁLEZ. The ring star problem: Polyhedral analysis and exact algorithm. Networks, 43, 2004.
+ URL https://api.semanticscholar.org/CorpusID:9797048.
+Nathan Lambert, Jacob Morrison, Valentina Pyatkin, Shengyi Huang, Hamish Ivison, Faeze Brahman,
+  Lester James V. Miranda, Alisa Liu, Nouha Dziri, Shane Lyu, Yuling Gu, Saumya Malik, Victoria
+  Graf, Jena D. Hwang, Jiangjiang Yang, Ronan Le Bras, Oyvind Tafjord, Chris Wilhelm, Luca
+  Soldaini, Noah A. Smith, Yizhong Wang, Pradeep Dasigi, and Hannaneh Hajishirzi. Tulu 3:
+  Pushing frontiers in open language model post-training, 2025. URL https://arxiv.org/
+  abs/2411.15124.
+David D. Lewis and Jason Catlett. Heterogeneous uncertainty sampling for supervised learn-
+  ing. In International Conference on Machine Learning, 1994. URL https://api.
+  semanticscholar.org/CorpusID:5319590.
+Zhong-Zhi Li, Duzhen Zhang, Ming-Liang Zhang, Jiaxin Zhang, Zengyan Liu, Yuxuan Yao, Haotian
+  Xu, Junhao Zheng, Pei-Jie Wang, Xiuyi Chen, Yingying Zhang, Fei Yin, Jiahua Dong, Zhiwei Li,
+  Bao-Long Bi, Ling-Rui Mei, Junfeng Fang, Xiao Liang, Zhijiang Guo, Le Song, and Cheng-Lin
+  Liu. From system 1 to system 2: A survey of reasoning large language models, 2025. URL
+  https://arxiv.org/abs/2502.17419.
+Chin-Yew Lin. ROUGE: A package for automatic evaluation of summaries. In Text Summarization
+  Branches Out, pp. 74–81, Barcelona, Spain, July 2004. Association for Computational Linguistics.
+  URL https://aclanthology.org/W04-1013/.
+Trung Quoc Luong, Xinbo Zhang, Zhanming Jie, Peng Sun, Xiaoran Jin, and Hang Li. Reft:
+  Reasoning with reinforced fine-tuning. ArXiv, abs/2401.08967, 2024. URL https://api.
+  semanticscholar.org/CorpusID:267027728.
+Akshay Mehra, Trisha Mittal, Subhadra Gopalakrishnan, and Joshua Kimball. Coreset selection via
+  llm-based concept bottlenecks, 2025. URL https://arxiv.org/abs/2502.16733.
+
+
+                                                12
+Brando Miranda, Alycia Lee, Sudharsan Sundar, Allison Casasola, Rylan Schaeffer, Elyas Obbad,
+  and Sanmi Koyejo. Beyond scale: The diversity coefficient as a data quality metric for variability
+  in natural language data, 2025. URL https://arxiv.org/abs/2306.13840.
+
+Swaroop Mishra, Anjana Arunkumar, Bhavdeep Sachdeva, Chris Bryan, and Chitta Baral. Dqi:
+  Measuring data quality in nlp, 2020. URL https://arxiv.org/abs/2005.00816.
+
+Sanmit Narvekar, Bei Peng, Matteo Leonetti, Jivko Sinapov, Matthew E. Taylor, and Peter Stone.
+  Curriculum learning for reinforcement learning domains: A framework and survey, 2020. URL
+  https://arxiv.org/abs/2003.04960.
+
+Azim Ospanov, Jingwei Zhang, Mohammad Jalali, Xuenan Cao, Andrej Bogdanov, and Farzan
+  Farnia. Towards a scalable reference-free evaluation of generative models, 2024. URL https:
+ //arxiv.org/abs/2407.02961.
+
+Vishakh Padmakumar and He He. Does writing with language models reduce content diversity?,
+  2024. URL https://arxiv.org/abs/2309.05196.
+
+Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu. Bleu: a method for automatic
+  evaluation of machine translation. In Pierre Isabelle, Eugene Charniak, and Dekang Lin (eds.),
+  Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics, pp.
+  311–318, Philadelphia, Pennsylvania, USA, July 2002. Association for Computational Linguistics.
+  doi: 10.3115/1073083.1073135. URL https://aclanthology.org/P02-1040/.
+
+Shubham Parashar, Shurui Gui, Xiner Li, Hongyi Ling, Sushil Vemuri, Blake Olson, Eric Li,
+  Yu Zhang, James Caverlee, Dileep Kalathil, and Shuiwang Ji. Curriculum reinforcement learning
+  from easy to hard tasks improves LLM reasoning. CoRR, abs/2506.06632, 2025. doi: 10.48550/
+  ARXIV.2506.06632. URL https://doi.org/10.48550/arXiv.2506.06632.
+
+Krishna Pillutla, Swabha Swayamdipta, Rowan Zellers, John Thickstun, Sean Welleck, Yejin Choi,
+  and Zaid Harchaoui. Mauve: Measuring the gap between neural text and human text using
+  divergence frontiers, 2021. URL https://arxiv.org/abs/2102.01454.
+
+Mohit Prashant and Arvind Easwaran. Improving reinforcement learning sample-efficiency using
+ local approximation, 2025. URL https://arxiv.org/abs/2507.12383.
+
+Chenhao Qiu, Qianglong Chen, Jintang Li, Caiyu Wang, Runsen Hua, Minghui Li, Shengshan Hu,
+  and Yechao Zhang. WISDOM: Progressive curriculum synthesis makes LLMs better mathematical
+  reasoner, 2025. URL https://openreview.net/forum?id=hFFAg5Dmw9.
+
+Rafael Rafailov, Archit Sharma, Eric Mitchell, Christopher D. Manning, Stefano Ermon, and Chelsea
+  Finn. Direct preference optimization: Your language model is secretly a reward model. In
+  Alice Oh, Tristan Naumann, Amir Globerson, Kate Saenko, Moritz Hardt, and Sergey Levine
+  (eds.), Advances in Neural Information Processing Systems 36: Annual Conference on Neural
+  Information Processing Systems 2023, NeurIPS 2023, New Orleans, LA, USA, December 10 -
+  16, 2023, 2023. URL http://papers.nips.cc/paper_files/paper/2023/hash/
+  a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html.
+
+Stephen E. Robertson. Understanding inverse document frequency: on theoretical arguments for
+  idf. J. Documentation, 60:503–520, 2004. URL https://api.semanticscholar.org/
+  CorpusID:8864928.
+
+Andrea Schioppa, Polina Zablotskaia, David Vilar, and Artem Sokolov. Scaling up influence functions,
+  2021. URL https://arxiv.org/abs/2112.03052.
+
+John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy
+  optimization algorithms, 2017. URL https://arxiv.org/abs/1707.06347.
+
+Ozan Sener and Silvio Savarese. Active learning for convolutional neural networks: A core-set
+  approach. arXiv: Machine Learning, 2017. URL https://api.semanticscholar.org/
+  CorpusID:3383786.
+
+
+                                                13
+Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang,
+  Mingchuan Zhang, Y. K. Li, Y. Wu, and Daya Guo. Deepseekmath: Pushing the limits of
+  mathematical reasoning in open language models, 2024. URL https://arxiv.org/abs/
+  2402.03300.
+
+Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng,
+  Haibin Lin, and Chuan Wu. Hybridflow: A flexible and efficient rlhf framework. arXiv preprint
+  arXiv: 2409.19256, 2024.
+
+Raphael Shu, Hideki Nakayama, and Kyunghyun Cho. Generating diverse translations with sentence
+  codes. In Anna Korhonen, David Traum, and Lluís Màrquez (eds.), Proceedings of the 57th
+  Annual Meeting of the Association for Computational Linguistics, pp. 1823–1827, Florence,
+  Italy, July 2019. Association for Computational Linguistics. doi: 10.18653/v1/P19-1177. URL
+  https://aclanthology.org/P19-1177/.
+
+Feifan Song, Bowen Yu, Hao Lang, Haiyang Yu, Fei Huang, Houfeng Wang, and Yongbin Li.
+  Scaling data diversity for fine-tuning language models in human alignment, 2024a. URL https:
+  //arxiv.org/abs/2403.11124.
+
+Feifan Song, Bowen Yu, Hao Lang, Haiyang Yu, Fei Huang, Houfeng Wang, and Yongbin Li. Scaling
+  data diversity for fine-tuning language models in human alignment. In Nicoletta Calzolari, Min-Yen
+  Kan, Véronique Hoste, Alessandro Lenci, Sakriani Sakti, and Nianwen Xue (eds.), Proceedings of
+  the 2024 Joint International Conference on Computational Linguistics, Language Resources and
+  Evaluation, LREC/COLING 2024, 20-25 May, 2024, Torino, Italy, pp. 14358–14369. ELRA and
+  ICCL, 2024b. URL https://aclanthology.org/2024.lrec-main.1251.
+
+Ben Sorscher, Robert Geirhos, Shashank Shekhar, Surya Ganguli, and Ari S. Morcos. Beyond neural
+  scaling laws: beating power law scaling via data pruning, 2023. URL https://arxiv.org/
+  abs/2206.14486.
+
+Kimi Team, Angang Du, Bofei Gao, Bowei Xing, Changjiu Jiang, Cheng Chen, Cheng Li, Chenjun
+  Xiao, Chenzhuang Du, Chonghua Liao, Chuning Tang, Congcong Wang, Dehao Zhang, Enming
+  Yuan, Enzhe Lu, Fengxiang Tang, Flood Sung, Guangda Wei, Guokun Lai, Haiqing Guo, Han
+  Zhu, Hao Ding, Hao Hu, Hao Yang, Hao Zhang, Haotian Yao, Haotian Zhao, Haoyu Lu, Haoze
+  Li, Haozhen Yu, Hongcheng Gao, Huabin Zheng, Huan Yuan, Jia Chen, Jianhang Guo, Jianlin
+  Su, Jianzhou Wang, Jie Zhao, Jin Zhang, Jingyuan Liu, Junjie Yan, Junyan Wu, Lidong Shi,
+  Ling Ye, Longhui Yu, Mengnan Dong, Neo Zhang, Ningchen Ma, Qiwei Pan, Qucheng Gong,
+  Shaowei Liu, Shengling Ma, Shupeng Wei, Sihan Cao, Siying Huang, Tao Jiang, Weihao Gao,
+  Weimin Xiong, Weiran He, Weixiao Huang, Weixin Xu, Wenhao Wu, Wenyang He, Xianghui
+  Wei, Xianqing Jia, Xingzhe Wu, Xinran Xu, Xinxing Zu, Xinyu Zhou, Xuehai Pan, Y. Charles,
+  Yang Li, Yangyang Hu, Yangyang Liu, Yanru Chen, Yejie Wang, Yibo Liu, Yidao Qin, Yifeng Liu,
+  Ying Yang, Yiping Bao, Yulun Du, Yuxin Wu, Yuzhi Wang, Zaida Zhou, Zhaoji Wang, Zhaowei
+  Li, Zhen Zhu, Zheng Zhang, Zhexu Wang, Zhilin Yang, Zhiqi Huang, Zihao Huang, Ziyao Xu,
+  Zonghan Yang, and Zongyu Lin. Kimi k1.5: Scaling reinforcement learning with llms, 2025. URL
+  https://arxiv.org/abs/2501.12599.
+
+Qwen Team. Qwq-32b: Embracing the power of reinforcement learning, March 2025. URL
+ https://qwenlm.github.io/blog/qwq-32b/.
+
+Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and
+  Hannaneh Hajishirzi. Self-instruct: Aligning language models with self-generated instructions. In
+  Anna Rogers, Jordan Boyd-Graber, and Naoaki Okazaki (eds.), Proceedings of the 61st Annual
+  Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 13484–
+  13508, Toronto, Canada, July 2023. Association for Computational Linguistics. doi: 10.18653/v1/
+  2023.acl-long.754. URL https://aclanthology.org/2023.acl-long.754/.
+
+Tian Xie, Zitian Gao, Qingnan Ren, Haoming Luo, Yuqian Hong, Bryan Dai, Joey Zhou, Kai Qiu,
+  Zhirong Wu, and Chong Luo. Logic-rl: Unleashing LLM reasoning with rule-based reinforcement
+  learning. CoRR, abs/2502.14768, 2025. doi: 10.48550/ARXIV.2502.14768. URL https:
+  //doi.org/10.48550/arXiv.2502.14768.
+
+
+                                                14
+Jianhao Yan, Yafu Li, Zican Hu, Zhi Wang, Ganqu Cui, Xiaoye Qu, Yu Cheng, and Yue Zhang.
+   Learning to reason under off-policy guidance, 2025. URL https://arxiv.org/abs/2504.
+   14945.
+An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang
+  Gao, Chengen Huang, Chenxu Lv, Chujie Zheng, Dayiheng Liu, Fan Zhou, Fei Huang, Feng Hu,
+  Hao Ge, Haoran Wei, Huan Lin, Jialong Tang, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin
+ Yang, Jiaxi Yang, Jing Zhou, Jingren Zhou, Junyang Lin, Kai Dang, Keqin Bao, Kexin Yang,
+  Le Yu, Lianghao Deng, Mei Li, Mingfeng Xue, Mingze Li, Pei Zhang, Peng Wang, Qin Zhu, Rui
+  Men, Ruize Gao, Shixuan Liu, Shuang Luo, Tianhao Li, Tianyi Tang, Wenbiao Yin, Xingzhang
+  Ren, Xinyu Wang, Xinyu Zhang, Xuancheng Ren, Yang Fan, Yang Su, Yichang Zhang, Yinger
+  Zhang, Yu Wan, Yuqiong Liu, Zekun Wang, Zeyu Cui, Zhenru Zhang, Zhipeng Zhou, and Zihan
+  Qiu. Qwen3 technical report, 2025. URL https://arxiv.org/abs/2505.09388.
+Qiying Yu, Zheng Zhang, Ruofei Zhu, Yufeng Yuan, Xiaochen Zuo, Yu Yue, Weinan Dai, Tiantian
+  Fan, Gaohong Liu, Lingjun Liu, Xin Liu, Haibin Lin, Zhiqi Lin, Bole Ma, Guangming Sheng,
+  Yuxuan Tong, Chi Zhang, Mofan Zhang, Wang Zhang, Hang Zhu, Jinhua Zhu, Jiaze Chen, Jiangjie
+  Chen, Chengyi Wang, Hongli Yu, Yuxuan Song, Xiangpeng Wei, Hao Zhou, Jingjing Liu, Wei-
+  Ying Ma, Ya-Qin Zhang, Lin Yan, Mu Qiao, Yonghui Wu, and Mingxuan Wang. Dapo: An
+  open-source llm reinforcement learning system at scale, 2025. URL https://arxiv.org/
+  abs/2503.14476.
+Weihao Zeng, Yuzhen Huang, Qian Liu, Wei Liu, Keqing He, Zejun Ma, and Junxian He. Simplerl-
+ zoo: Investigating and taming zero reinforcement learning for open base models in the wild, 2025.
+ URL https://arxiv.org/abs/2503.18892.
+Xiaoyu Zhang, Juan Zhai, Shiqing Ma, Chao Shen, Tianlin Li, Weipeng Jiang, and Yang Liu.
+  Speculative coreset selection for task-specific fine-tuning, 2024a. URL https://arxiv.org/
+  abs/2410.01296.
+Yuxiang Zhang, Yuqi Yang, Jiangming Shu, Yuhang Wang, Jinlin Xiao, and Jitao Sang. Openrft:
+  Adapting reasoning foundation model for domain-specific tasks with reinforcement fine-tuning,
+  2024b. URL https://arxiv.org/abs/2412.16849.
+Chujie Zheng, Shixuan Liu, Mingze Li, Xiong-Hui Chen, Bowen Yu, Chang Gao, Kai Dang, Yuqiong
+  Liu, Rui Men, An Yang, Jingren Zhou, and Junyang Lin. Group sequence policy optimization,
+  2025. URL https://arxiv.org/abs/2507.18071.
+Yuchang Zhu, Huizhe Zhang, Bingzhe Wu, Jintang Li, Zibin Zheng, Peilin Zhao, Liang Chen, and
+  Yatao Bian. Measuring diversity in synthetic datasets. CoRR, abs/2502.08512, 2025. doi: 10.
+  48550/ARXIV.2502.08512. URL https://doi.org/10.48550/arXiv.2502.08512.
+
+
+
+
+                                               15
+A    E XPERIMENTAL S ETUP
+Datasets All datasets are detailed in Table 4 in Appendix E. We evaluate our method on four
+benchmark datasets for mathematical problem solving. AIME 2024 (30 problems), AIME 2025
+(30 problems), AMC (83 problems) and Olympiad (675 problems). All models are trained on the
+DeepScaleR (40,315 problems), which provides high-quality synthetic reasoning traces designed
+to enhance step-by-step mathematical reasoning. In HAMMER, DeepScaleR is ordered by minimal
+similarity using Algorithm 1. The embedding of X is computed by mean pooling. Our experiments
+show that varying η has little impact on overall performance, so we fix η = 3.
+
+Baselines For the main experiments, we use DAPO and GRPO trained on randomly shuffled samples
+as baselines, while HAMMER differs in the sample ordering. As shown in Table 1, the baselines
+include Qwen3-1.7B-DAPO, Qwen3-1.7B-GRPO, Qwen3-4B-DAPO, and Qwen3-4B-GRPO.
+
+Training In our experiment, we adapt Qwen3-1.7B and Qwen3-4B (Yang et al., 2025) as the
+backbone model, and train on verl (Sheng et al., 2024) through GRPO and DAPO. Models for main
+experiment were trained with a batch size of 16 (including mini-batch size). The maximum prompt
+length is set to 1024 tokens, and the maximum response length is 8192 tokens. For the training
+hyper-parameters, learning rate is fixed at 1 × 10−6 without warmup step. For GRPO we adopt
+KL regularization (coefficient β = 0.001). For DAPO, we set εlow = 0.2 and εhigh = 0.28 and
+token-level policy gradient loss, and dynamically filter samples by accuracy during training. Each
+training step generates 16 rollouts, while validation (in dynamic experiments) uses 8 rollouts. The
+rollout temperature is 1.2, and the validation temperature is 0.6. For the reward, if the i-th rollout
+passes verification, it is assigned a positive reward ri = 1; otherwise, it receives ri = 0.
+
+Evaluation To evaluate LLM performance, we set temperature to 1.2, with top-p = 0.95 and top-
+k = 20 with 8192 context length. For AIME 2024, AIME 2025, and AMC 2023, we sample 1, 10,
+and 100 responses 10 times and report average pass@k (k ∈ 1, 10, 100) and cons@100, measuring
+solution accuracy and response consistency (DeepSeek-AI et al., 2025). For Olympiad, due to its
+larger size, we evaluate only pass@1, pass@10, pass@32, and cons@32, which are sufficient for
+reliable estimation.
+
+B    P ROOF OF S ECTION 4
+Lemma 1 (Vapnik-Chervonenkis Inequality). For a policy class Π with VC dimension d and n i.i.d.
+samples S, the following inequality holds
+                                                             en d     2
+                       +
+                ∀ε ∈ R , P sup R̂S (π) − R(π) ≥ ε ≤ 2                 e−nε /2 .
+                                π∈Π                              d
+Setting P to δ and solving for ε yields the generalization bound.
+                                  r
+                                     d log(n/d) + log(1/δ)
+      sup R̂S (π) − R(π) ≤ C                                 , where C > 0 is some constant.
+      π∈Π                                       n
+
+                                                          q(Devroye et al., 1996). Setting P to δ
+Proof. The proof of Lemma 1 relies on Hoeffding’s inequality
+                                                                    d log(n/d)+log(1/δ)
+and solving for ε yields the generalization bound (shorten C                 n          as ρ)
+
+Theorem 1. Given a subset S ⊂ X of n samples, let π ∗ be the optimal policy on X . There exists
+some γ (i.e., γ = 2ρ) such that π ∗ ∈ ΠS .
+
+Proof. Let γ = 2ρ. From Inequality 3, we have the uniform bound
+
+                                   ∀π ∈ Π, R̂S (π) − R(π) ≤ ρ.                                     (4)
+
+Particularly, the optimal policy π ∗ yields
+                                        R̂S (π ∗ ) ≤ R(π ∗ ) + ρ.                                  (5)
+
+
+                                                   16
+Moreover, applying the uniform bound to all policies and taking the minimum
+              R̂∗S = min R̂S (π) ≥ min[R(π) − ρ] = min R(π) − ρ = R(π ∗ ) − ρ.                     (6)
+                      π∈Π            π∈Π                 π∈Π
+
+
+Combining Inequality 5 and 6, we obtain
+                       R̂S (π ∗ ) − R̂∗S ≤ (R(π ∗ ) + ρ) − (R(π ∗ ) − ρ) = 2ρ.
+
+Thus, R̂S (π ∗ ) ≤ R̂∗S + γ, which by Definition 5 implies π ∗ ∈ ΠS .
+
+Theorem 2. For a subset S of n samples, when γ = 2ρ,
+                                          r                        !
+                                             d log(n/d) + log(1/δ)
+                     ∀π ∈ ΠS , ∆π ≤ O                                .
+                                                       n
+
+Proof. ∀π ∈ ΠS , by Inequality 4 and Definition 5, we have
+                                           
+           R(π) ≤ R̂S (π) + ρ ≤ R̂∗S + γ + ρ = (R̂(π ∗ ) + γ) + ρ = R̂(π ∗ ) + 3ρ
+                                                    q                       
+                                     ∗                   d log(n/d)+log(1/δ)
+Thus, we deduce ∆π = |R(π) − R(π )| ≤ 3ρ = O                      n           .
+
+Theorem 3. Given a dataset X = {xi }ni=1 with embeddings {ei }ni=1 , let S ⊂ X and |S| = m,
+M (S) ∈ Rm×m be the semantic cosine similarity matrix of S with Mij (S) = ⟨ei , ej ⟩, then we have
+                                                           m X
+                                                           X m
+                    max       µDCS (S) ⇐⇒        min                 I(i ̸= j) · Mij (S).
+                 S⊂X ,|S|=m                   S⊂X ,|S|=m
+                                                           i=1 j=1
+
+
+Proof. First, clarify the softmax convention: let softmax denote the row-wise softmax applied to
+matrix Mn×n , i.e.
+                                       eMij (S)
+                         Pij (S) = Pm M (S)             for i, j = 1, . . . , m.
+                                      k=1 e
+                                              ik
+                                      Pm
+By definition µDCS (S) = tr(P(S)) = P   i=1 Pii (S). Using the fact that each row of P(S) sums to 1,
+we have for any fixed S Pii (S) = 1 − j̸=i Pij (S), and therefore
+                                       m
+                                       X                      m X
+                                                              X
+                          µDCS (S) =         Pii (S) = m −               Pij (S).
+                                       i=1                    i=1 j̸=i
+
+Hence maximizing µDCS (S) is equivalent to minimizing the total off-diagonal mass of P(S):
+                                                                 m X
+                                                                 X
+                          max       µDCS (S) ⇐⇒        min                  Pij (S).
+                      S⊂X , |S|=m                  S⊂X , |S|=m
+                                                                 i=1 j̸=i
+
+
+Next, relate the off-diagonal entries Pij (S) to the original similarity values Mij (S). For each fixed
+row i, Pij (S) is a strictly increasing function of Mij (S) (holding the other entries in the same row
+fixed). In particular, increasing any off-diagonal similarity Mij (with other row-i entries unchanged)
+                                                                                              P
+strictly increases the corresponding Pij and thus increases the row’s off-diagonal mass j̸=i Pij .
+Consequently, a subset SPthat yields smaller off-diagonal similarity values Mij will also yield smaller
+total off-diagonal mass i̸=j Pij , and hence larger µDCS (S).
+Combining the two steps above, we obtain the stated equivalence at the level of optimization over
+subsets:
+                                                       Xm X m
+                max     µDCS (S) ⇐⇒            min             I(i ̸= j) · Mij (S).
+               S⊂X , |S|=m                      S⊂X , |S|=m
+                                                              i=1 j=1
+
+
+
+
+                                                  17
+C    S UPPLEMENTARY TABLES AND F IGURES
+
+         Table 3: Comparison of µDCS values for different prefix subsets under two orders.
+                Prefix Subset     {x1 }    {x1 , x2 }      {xi }3i=1   {xi }4i=1   {xi }5i=1
+                  µDCS of P ∗      1.00        3.43          5.59        6.78        8.35
+                  µDCS of P1       1.00        2.49          3.96        5.24        8.35
+
+
+
+
+           Figure 6: Illustration of the benefits of introducing diversity early in training.
+
+
+
+
+    (a) µDCS on DeepScaleR varying |S|/|X |.          (b) µNGM on DeepScaleR varying |S|/|X |.
+
+                 Figure 7: µ on DeepScaleR with different subset ratios |S|/|X |.
+
+
+
+
+                                                      18
+D    R ELATED W ORKS
+RL for LLM Reasoning Reinforcement Learning (RL) plays a critical role in LLM post-training.
+Traditional methods such as Reinforcement Learning from Human Feedback (RLHF) train a reward
+model to compare response preferences and optimize policy via algorithms like Proximal Policy
+Optimization (PPO) (Schulman et al., 2017). To simplify, Direct Preference Optimization (DPO)
+(Rafailov et al., 2023) was proposed, which directly optimizes policy using pairwise preference
+data without reward model. A key development is Reinforcement Learning with Verifiable Rewards
+(RLVR), which offer feedback based on outcome correctness or verifiable reward, significantly
+enhancing LLMs’ reasoning in mathematics and programming (Li et al., 2025). OpenAI’s o1 (Jaech
+et al., 2024) advanced reasoning, while DeepSeek-R1 (DeepSeek-AI et al., 2025)introduced zero-RL
+by eliciting model’s slow-thinking capability. These advances spurred Large Reasoning Models
+(LRMs) like Kimi 1.5 (Team et al., 2025) and QwQ (Team, 2025). A key RLVR algorithm, Group
+Relative Policy Optimization (GRPO), extends PPO by sampling multiple responses to compute
+group-relative advantage, yielding major gains (Shao et al., 2024). It inspired variants like DAPO
+(Yu et al., 2025) , VAPO (Yan et al., 2025) and GSPO (Zheng et al., 2025).
+
+Curriculum RL Curriculum Learning (CL) draws inspiration from human education by structuring
+learning from simple to complex concepts (Narvekar et al., 2020). Recent studies have explored
+curriculum-based reinforcement learning to improve reasoning and generalization in large language
+models (Bae et al., 2025; Zeng et al., 2025). Some approaches assign difficulty levels to Chain-
+of-Thought (CoT) annotations (Qiu et al., 2025; Parashar et al., 2025), filter out over-simple or
+over-challenging examples, or maintain a balanced distribution of task difficulties. Other methods
+use manually designed curricula that transition from easy to hard tasks after fixed training intervals
+(Xie et al., 2025; Team et al., 2025). However, setting courses according to the difficulty relies on the
+based model and requires evaluating based model’s pass@k performance. In this paper, rather than
+simply categorizing tasks by difficulty, we design the curriculum from diversity.
+
+Coreset Selection Coreset selection (CS) accelerates training by selecting a compact, representative
+subset of samples (Koh & Liang, 2017; Schioppa et al., 2021; Sener & Savarese, 2017; Sorscher et al.,
+2023; Feldman & Langberg, 2016; Lewis & Catlett, 1994; Zhang et al., 2024a). While effective for
+pruning redundancy, CS inherently faces performance bottlenecks (Mehra et al., 2025). In contrast,
+our Hamiltonian ordering adopts a curriculum learning view: it leverages semantic diversity to
+structure training, exposing the model to varied samples early on to promote more curious and
+stable learning. Unlike CS’s focus on reduction, our approach complements it by emphasizing
+diversity-driven guidance.
+
+Data Diversity The evaluation of text diversity can be categorized into three approaches. (1)
+N -gram based methods (Mishra et al., 2020) utilize lexical statistics through metrics like distinct-n
+(Song et al., 2024a), self-BLEU (Shu et al., 2019), and ROUGE-L (Wang et al., 2023; Padmakumar
+& He, 2024) to efficiently quantify surface-level variation. (2) Reference-based methods (Heusel
+et al., 2017) such as MAUVE (Pillutla et al., 2021) quantify diversity by measuring the distributional
+divergence between generated texts and a high-quality reference dataset; (3) Transformation-based
+methods (Miranda et al., 2025) employ learned representations (e.g., from language models) to
+capture multi-faceted diversity (semantic, syntactic, and stylistic) and summarize it via techniques
+like clustering (Du & Black, 2019) or eigenvalue computation for VendiScore (Friedman & Dieng,
+2023) and its extensions RKE (Jalali et al., 2023) and FKEA (Ospanov et al., 2024), which offer
+superior flexibility and comprehensiveness but suffer from higher computational complexity.
+
+
+
+
+                                                  19
+E   DATASET D ETAILS
+
+Dataset      Size      URL                                 Description
+
+AIME 2024     30       https://huggingface.co/             The dataset consists of 30 problems
+                       datasets/HuggingFaceH4/             from the 2024 AIME I&II tests.
+                       aime_2024
+AIME 2025     30       https://huggingface.co/             This dataset contains problems from the
+                       datasets/opencompass/               American Invitational Mathematics Ex-
+                       AIME2025                            amination (AIME) 2025-I&II.
+AMC 2023      83       https://huggingface.co/             All 83 problems come from AMC 2023
+                       datasets/math-ai/amc23              competition.
+Olympiad     675       https://huggingface.                A challenging benchmark for promoting
+                       co/datasets/math-ai/                AGI with olympiad-level problems.
+                       olympiadbench
+DeepScaleR   40315     https://huggingface.co/             The dataset consists of approximately
+                       datasets/agentica-org/              40000 unique mathematics problem-
+                       DeepScaleR-Preview-Dataset          answer pairs compiled from: AIME
+                                                           (American Invitational Mathematics Ex-
+                                                           amination) problems (1984-2023) and
+                                                           AMC (American Mathematics Compe-
+                                                           tition) problems (prior to 2023).
+
+
+                   Table 4: Summary of datasets with URLs and descriptions.
+
+
+
+
+                                              20
+
