@@ -194,3 +194,4 @@ Zhang, Chang, Danescu-Niculescu-Mizil et al., "Conversations Gone Awry", ACL 201
 
 ## DeMarraisBoxKite (2026-12-16)
 de Marrais box-kite series, 8 arXiv papers (42 Assessors ... Voyage by Catamaran), for the first-principles box-kite engine (built-against). Files and hashes: `DeMarraisBoxKite/SOURCES.md`; mirror `ValaQuenta/references/demarrais_boxkite/`. Title pages checked.
+| Yang, Li, Ma, Shi, Du, Cheng, Zheng (2025), HAMMER: Hamiltonian Curiosity Augmented Large Language Model Reinforcement, arXiv:2509.25240v1 | VAPMIP (Guide Path as a node path; the order of a walk through nodes) | `references/hammer_2025/Yang_et_al_2025_HAMMER_Hamiltonian_curiosity_LLM_RL_arXiv_2509.25240.pdf` (+ `paper.txt`) | none | 2026-12-17 | downloaded, title page checked; arXiv non-exclusive distribution licence, so the PDF stays LOCAL (not committed); read for the minimum-similarity Hamiltonian path (Definition 3, η-greedy Algorithm 1, Theorem 3, Table 1) |

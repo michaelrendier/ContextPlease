@@ -298,3 +298,8 @@ QUEUED | A. Wyler (1969) ; G. M. Dixon (1994) ; C. Furey (2014-2022)   [verify e
 # --- ValaQuenta: De Marrais box-kite engine (2026-12-16) ---
 BUILT-AGAINST | de Marrais series, 8 arXiv papers: math/0011260, math/0207003, math/0403113, math/0603281, math/0703745, 0704.0026, 0704.0112, 0804.3416
   copies: ContextPlease/claude/references/DeMarraisBoxKite/ (mirror ValaQuenta/references/demarrais_boxkite/)
+
+# --- VAPMIP: Euler top / Hamiltonian reading of the three faces; Guide Path as a node path (2026-12-17) ---
+BUILT-AGAINST | Yang et al. (2025) HAMMER, arXiv:2509.25240 (minimum-similarity Hamiltonian path over samples; eta-greedy search; read, local copy only)
+  copy: ContextPlease/claude/references/hammer_2025/ (PDF not committed: arXiv non-exclusive licence)
+QUEUED | Zoo Labs ZIP-0418 / Worring blog (Hamiltonian LLMs, 2024-25, company draft, claims unverified); Lu et al. arXiv:2605.25344 (MixT, abstract read only)
