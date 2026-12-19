@@ -77,3 +77,9 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 **Design direction (Cody):** usage statistics per semantic basin (topic × register), updated online, ARE the word-choice model; SD thresholds cut a labelled-exclusion speakable list; Sterling-map attractors / Lorenz lobes are candidates to test against random controls, not assumed. SEP-derived counts stay local (personal-use licence).
 
 **Open for you:** coupling-free d*_RG map + Lyapunov test; real conversational corpus; Steiner chain reel (never discussed); decide d* renames with Cody.
+
+## 2026-12-18 · Yoga pushed Clean House of RiemannHypothesisProof (Carbon unreachable, so this note)
+- RiemannHypothesisProof main 80e6f31..4fed78c: loader fix for the ValaQuenta `engines/<category>/<engine>/` layout (three 0_RB tests had skipped silently), tautological test fixed, new `tests/test_paper_s3_s5.py`, CI `.github/workflows/tests.yml` (green: 174 pass, 0 skip), `CLEAN_HOUSE_LEDGER.md` C1–C17.
+- ContextPlease: ACA-029 in the register, `aca_repo_page.py` entry. Pull ff-only.
+- michaelrendier.github.io main 0c05fe7..251c0e4: new `gallery/RiemannHypothesisProof.html` + `_data.js` (Cody proofread it before the push).
+- For ValaQuenta Clean House: any repo that loads engines by the old `modules/<engine>/` path skips or fails silently; RHP's `rhp/zerorb.py` was one. Sweep for `modules/archimedes_screw`, `modules/h_rb_hat` and similar.
