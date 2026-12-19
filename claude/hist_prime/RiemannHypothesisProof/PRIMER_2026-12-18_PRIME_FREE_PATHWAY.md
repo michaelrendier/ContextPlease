@@ -5,3 +5,6 @@ Cody's questions answered: (1) prime-free geodesic = L = x (x-space, his own L/L
 Results: Gram (n=1 term) one zero per interval to t=280 (first failure k=125, g=280.8); integers-only Z(t)+C0 matches 119/119 zeros <270 (null max 0.756 over 64 seeds, cap 0.70 missed); L=x + zero sum rebuilds ψ(x), r=0.993 (jitter ≤0.13); off-line scaling slopes −0.081/−0.184/−0.352/−0.513 at σ=.5/.6/.75/.9 (held); T1 sign/slope missed (near-cancellation); T3a registered form missed (196 vs 2 at p=1409).
 NOT built: one continuous curve through all factors (paper P2/P5/Zipper); σ<½ side; the long-run Gram fraction (0.872 to t=3600, still falling); fermionic gas; a blind t-sample for wiki 162.
 Open for Cody: first handler family (Ingest Handlers primer); whether to push (needs his OK + credscan + Carbon note).
+
+## Final state (end of session, 2026-12-18)
+Cody asked for primer then push. Pushed after credscan + full RHP suite (see git log). Carbon unreachable -> Bleeding-Edge.md note appended. Cody's complaint: context filled again after ~5 questions: cause = my own long tool outputs (full file reads, 112 s run printouts, repeated wiki/clauderc greps) and a ~25k-token inherited startup (MEMORY.md index + clauderc map + skills list). Next session: read narrow (grep -n + sed ranges), print summaries not tables, keep chase outputs in files.
