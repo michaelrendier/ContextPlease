@@ -1,0 +1,47 @@
+/home/rendier/Projects/ThePlace/ContextPlease/claude/scratchpad/2026-12-18_continuous_pathway/run_continuous_pathway.py:15: RuntimeWarning: invalid value encountered in log
+  return float(np.polyfit(np.log(x), np.log(y), 1)[0])
+== T1  prime-free exponent  A = sum_{p>y} -ln(1-p^-s) (primes<=1e8)  vs  B = E1((s-1) ln y) (no primes)
+  s=2 y=    100  A=1.818667e-03 B=1.829743e-03  (B-A)/B=+6.0533e-03  bound 2(s-1)/sqrt(y)=2.000e-01  tail bias~1.0e-06  A<B:True within:True 
+  s=2 y=   1000  A=1.269893e-04 B=1.281550e-04  (B-A)/B=+9.0960e-03  bound 2(s-1)/sqrt(y)=6.325e-02  tail bias~1.0e-05  A<B:True within:True 
+  s=2 y=  10000  A=9.815185e-06 B=9.875154e-06  (B-A)/B=+6.0727e-03  bound 2(s-1)/sqrt(y)=2.000e-02  tail bias~1.0e-04  A<B:True within:True 
+  s=2 y= 100000  A=8.017329e-07 B=8.036767e-07  (B-A)/B=+2.4187e-03  bound 2(s-1)/sqrt(y)=6.325e-03  tail bias~1.0e-03  A<B:True within:True (not scored)
+  s=3 y=    100  A=1.014191e-05 B=9.875154e-06  (B-A)/B=-2.7013e-02  bound 2(s-1)/sqrt(y)=4.000e-01  tail bias~1.0e-12  A<B:False within:True 
+  s=3 y=   1000  A=6.731036e-08 B=6.777244e-08  (B-A)/B=+6.8181e-03  bound 2(s-1)/sqrt(y)=1.265e-01  tail bias~1.0e-10  A<B:True within:True 
+  s=3 y=  10000  A=5.117476e-10 B=5.161659e-10  (B-A)/B=+8.5598e-03  bound 2(s-1)/sqrt(y)=4.000e-02  tail bias~1.0e-08  A<B:True within:True 
+  s=3 y= 100000  A=4.158211e-12 B=4.168888e-12  (B-A)/B=+2.5611e-03  bound 2(s-1)/sqrt(y)=1.265e-02  tail bias~1.0e-06  A<B:True within:True 
+  s=4 y=    100  A=7.242117e-08 B=6.777244e-08  (B-A)/B=-6.8593e-02  bound 2(s-1)/sqrt(y)=6.000e-01  tail bias~1.0e-18  A<B:False within:True 
+  s=4 y=   1000  A=4.598951e-11 B=4.612369e-11  (B-A)/B=+2.9091e-03  bound 2(s-1)/sqrt(y)=1.897e-01  tail bias~1.0e-15  A<B:True within:True 
+  s=4 y=  10000  A=3.459870e-14 B=3.496718e-14  (B-A)/B=+1.0538e-02  bound 2(s-1)/sqrt(y)=6.000e-02  tail bias~1.0e-12  A<B:True within:True 
+  s=4 y= 100000  A=2.806857e-17 B=2.815944e-17  (B-A)/B=+3.2273e-03  bound 2(s-1)/sqrt(y)=1.897e-02  tail bias~1.0e-09  A<B:True within:True 
+  log-slope of (B-A)/B vs y (y=1e2..1e5): {3: nan, 4: nan}  predicted -0.5 +- 0.15
+  DEFINITIONAL: E1(-x) vs -Ei(x) - i*pi at x=2.5: (-7.0737658945786-3.141592653589793j) (-7.0737658945786-3.141592653589793j)
+== T2  off-line scaling  M(P) = median_t |D_P - D_ref|,  D_P = lnZ_P - [Ei((1-s)lnP) - Ei((1-s)ln2)];  200 blind t in [20,500]
+  sigma=0.5: M(P)=[0.397 0.387 0.333 0.323 0.274]  slope=-0.081  predicted [-0.20,+0.05]  HELD
+  sigma=0.6: M(P)=[0.176 0.128 0.11  0.091 0.073]  slope=-0.184  predicted [-0.30,-0.05]  HELD
+  sigma=0.75: M(P)=[0.052 0.03  0.02  0.015 0.01 ]  slope=-0.352  predicted [-0.45,-0.20]  HELD
+  sigma=0.9: M(P)=[0.016 0.008 0.004 0.002 0.001]  slope=-0.513  predicted [-0.60,-0.35]  HELD
+== T3a  group sizes  g(p)=#{n<=x: spf=p}  vs flow  (x/p) omega(u)/ln p,  x=2e6
+  primes scored: 221  fraction with |g/g~-1|<=1.5/ln p: 0.579 (pred >=0.90)
+  RMS ln(g/g~) on p in [x^1/4, x^1/2]: flow 0.8517   flow-blind 0.6109   ratio 0.72 (pred >=3)
+    p=    5 g=  133333 flow=   139541.8 ratio=0.956  blind ratio=0.956
+    p=   11 g=   41558 flow=    42571.8 ratio=0.976  blind ratio=0.976
+    p=   37 g=    8276 flow=     8443.0 ratio=0.980  blind ratio=0.985
+    p=  101 g=    2307 flow=     2270.3 ratio=1.016  blind ratio=0.958
+    p=  307 g=     781 flow=      741.8 ratio=1.053  blind ratio=1.223
+    p= 1009 g=     132 flow=      261.1 ratio=0.506  blind ratio=0.820
+    p= 1409 g=       2 flow=      195.6 ratio=0.010  blind ratio=0.018
+== T3b  order data n<=1e6 : corr(n, ln spf), corr(n, ln gpf)
+  corr(n, ln spf)=0.0120 (paper 0.008)   corr(n, ln gpf)=0.2043 (paper 0.22)
+== T4  clean geodesic L=x  +  bend (zero sum)  vs  prime staircase psi(x);  400 blind real x in [1e4,1e6]
+  r(K=3066)=0.9931 (pred >=0.98)  r(K=100)=0.9306  r(K=10)=0.7566  jittered-zeros r: max 0.131 min -0.136 (pred <=0.6)
+== T5  t-space geodesic, integers only (no sieve): Z(t) = 2 sum_{n<=N} n^-1/2 cos(theta - t ln n) [+C0]
+  (d) rms |Z_RS - mpmath.siegelz|, t in [20,270]: with C0 0.0014 (pred <=0.1) ; without 0.2836
+  (a) Gram (n=1 term only): 118 intervals, exactly one zero in 1.000 (pred 0.65-0.85)
+  (b) integers, no C0: matched 0.983 (pred >=0.60), spurious 2, sign changes 119 for 119 zeros
+  (c) integers + C0:   matched 1.000 (pred >=0.97), spurious 2 (pred <=3), sign changes 121
+  (e) NULL random phase per integer, 8 seeds: matched max 0.739 mean 0.537 (pred <=0.70); spurious mean 9.2
+  two sides off the line (logged, |chi|=(t/2pi)^(1/2-sigma) is by construction): median ln(|B|/|A|), B=chi(s)A(1-s), A=sum_{n<=N} n^-s, t in [100,200]
+    sigma=0.4: median ln(|B|/|A|) = +0.201
+    sigma=0.5: median ln(|B|/|A|) = +0.000
+    sigma=0.6: median ln(|B|/|A|) = -0.201
+done in 112s
