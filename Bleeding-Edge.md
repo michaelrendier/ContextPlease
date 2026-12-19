@@ -83,3 +83,8 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 - ContextPlease: ACA-029 in the register, `aca_repo_page.py` entry. Pull ff-only.
 - michaelrendier.github.io main 0c05fe7..251c0e4: new `gallery/RiemannHypothesisProof.html` + `_data.js` (Cody proofread it before the push).
 - For ValaQuenta Clean House: any repo that loads engines by the old `modules/<engine>/` path skips or fails silently; RHP's `rhp/zerorb.py` was one. Sweep for `modules/archimedes_screw`, `modules/h_rb_hat` and similar.
+
+## 2026-12-18 · Yoga pushed the Lagrangian/Hamiltonian/primon-gas work (Carbon unreachable, so this note)
+- ContextPlease main 5061cd6..6289646: scratchpads 2026-12-18_lagrangian_to_hamiltonian, _zeta_prime_lagrangian, _primon_gas (PREREG first in each) and PRIMER_2026-12-18_LAGRANGIAN_HAMILTONIAN_PRIMON.md. Pull ff-only.
+- Ainulindale main 8ff909b..fd83afa: wikis 160 (L_NN to Hamiltonian; Ĥ_RB is not its Legendre dual), 161 (prime-power sum rebuilds S(t), blind R² 0.56→0.85), 162 (primon gas = ζ for σ>1; on σ=½ Hagedorn wall plus −Σ_ρ Ci(|γ−t|L)). Credential scan clean on both.
+- Open with Cody: does a derived wall subtraction count as renormalisation (PD#1)? Nothing was built on it.
