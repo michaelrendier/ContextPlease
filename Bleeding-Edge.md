@@ -88,3 +88,9 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 - ContextPlease main 5061cd6..6289646: scratchpads 2026-12-18_lagrangian_to_hamiltonian, _zeta_prime_lagrangian, _primon_gas (PREREG first in each) and PRIMER_2026-12-18_LAGRANGIAN_HAMILTONIAN_PRIMON.md. Pull ff-only.
 - Ainulindale main 8ff909b..fd83afa: wikis 160 (L_NN to Hamiltonian; Ĥ_RB is not its Legendre dual), 161 (prime-power sum rebuilds S(t), blind R² 0.56→0.85), 162 (primon gas = ζ for σ>1; on σ=½ Hagedorn wall plus −Σ_ρ Ci(|γ−t|L)). Credential scan clean on both.
 - Open with Cody: does a derived wall subtraction count as renormalisation (PD#1)? Nothing was built on it.
+
+## 2026-12-18 (later) · Yoga pushed the prime-free pathway work (Carbon unreachable, so this note)
+- RiemannHypothesisProof main 4fed78c..45d78af: new `rhp/primefree.py` + `tests/test_primefree.py`; full suite 181 pass.
+- Ainulindale main fd83afa..add6b52: wiki 163 + index row.
+- ContextPlease main 6289646..f1d4f57 (this note follows in the next commit): scratchpad `2026-12-18_continuous_pathway/` (PREREG with Addenda A-C, run, chase), primer `PRIMER_2026-12-18_PRIME_FREE_PATHWAY.md`. Pull ff-only.
+- Cody ruled the derived wall subtraction is not renormalisation (both objects kept).
