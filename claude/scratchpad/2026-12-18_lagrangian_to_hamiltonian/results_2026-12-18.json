@@ -1,0 +1,182 @@
+{
+ "P1_L_NN_as_coded": {
+  "args": {
+   "L_kinetic": [
+    "A",
+    "g",
+    "algebra"
+   ],
+   "L_matter": [
+    "psi",
+    "A",
+    "g",
+    "hbar_nn",
+    "algebra"
+   ],
+   "L_bias": [
+    "beta",
+    "mu_sq",
+    "lam"
+   ],
+   "L_coupling": [
+    "psi",
+    "beta",
+    "g"
+   ],
+   "polar_lagrangian": [
+    "state",
+    "total_layers",
+    "n_theta"
+   ]
+  },
+  "FieldState_fields": [
+   "psi",
+   "A",
+   "beta",
+   "algebra",
+   "layer",
+   "hbar_nn",
+   "g_coup",
+   "mu_sq",
+   "lam",
+   "vev"
+  ],
+  "velocity_like_arguments": [],
+  "verdict": "SINGULAR: no velocity argument anywhere, velocity Hessian rank 0, p = dL/dqdot = 0"
+ },
+ "P1_rank": {
+  "rank": 0,
+  "n": 2,
+  "COMPUTED": "sympy rank of the velocity Hessian of an L with no velocity dependence"
+ },
+ "P2_L_NN_plus_kinetic": {
+  "rank": 2,
+  "H": "0.618033988749895*b1*g + 0.154508497187474*lam*(b1**2 + b2**2)**2 + 0.309016994374947*mu*(b1**2 + b2**2) + p1**2/2 + p2**2/2",
+  "diff_from_p2half_plus_V": "0",
+  "sympy_V_vs_code_V_maxdiff": 2.7755575615628914e-17,
+  "INPUT": "kinetic term 1/2|beta_dot|^2 restored from the L_bias docstring, mine"
+ },
+ "P3_L_SM": {
+  "rank": 2,
+  "H": "lam_s*(b1**2 + b2**2)**2/4 - mu2*(b1**2 + b2**2)/2 + p1**2/2 + p2**2/2",
+  "diff": "0",
+  "CITED": "witches_hat.maths.lagrangian_sm: V = -mu^2 h^2/2 + lam h^4/4"
+ },
+ "P4_L_dynamic_proxy_u0.6": {
+  "dH_final": 0.05146470231828501,
+  "max_dH": 0.28835219601805206,
+  "identity": 2.19360640763e-12,
+  "h_drift": 2.193523140903153e-12
+ },
+ "P4_L_dynamic_proxy_u1.2": {
+  "dH_final": 1.3836329268778087,
+  "max_dH": 2.4321314480234926,
+  "identity": 3.2174263253637037e-12,
+  "h_drift": 3.218814104144485e-12
+ },
+ "P4_static_control_u0": {
+  "dH_final": 2.1316282072803006e-14,
+  "max_dH": 4.0206726836800044e-13,
+  "identity": 4.0206726836800044e-13,
+  "h_drift": 4.0206726836800044e-13
+ },
+ "P4_verdict": {
+  "H_not_conserved": true,
+  "identity_ok": true,
+  "h_comoving_conserved": true,
+  "NOTE": "proxy only: the J_red dJ_blue/dt term of L_dynamic is NOT in code (wiki 52); this is mechanics in a moving background, wiki 51 'established home'"
+ },
+ "P5_L_IO": {
+  "rank": 1,
+  "n": 2,
+  "canonical_H": "0",
+  "abs_p": "c",
+  "verdict": "SINGULAR (rank n-1): H = 0, constraint |p| = c = e^-E"
+ },
+ "P6_W_vs_jacobi": {
+  "rows": [
+   {
+    "aim": 0.0,
+    "W_code": 0.4275307106711243,
+    "W_jacobi_quadrature": 0.4309584434481934,
+    "rel_diff": 0.008017512406742302
+   },
+   {
+    "aim": 0.1,
+    "W_code": 0.4279741521250852,
+    "W_jacobi_quadrature": 0.4309914924034456,
+    "rel_diff": 0.0070502862459751615
+   },
+   {
+    "aim": 0.2,
+    "W_code": 0.42726101392558796,
+    "W_jacobi_quadrature": 0.42981853372062756,
+    "rel_diff": 0.005985848724042528
+   },
+   {
+    "aim": 0.4,
+    "W_code": 0.41875727364801224,
+    "W_jacobi_quadrature": 0.42048220606413544,
+    "rel_diff": 0.004119170041146799
+   }
+  ],
+  "COMPUTED": "trace_plane leapfrog int v.v dt  vs  int sqrt(2(E-V)) |dq| trapezoid along the same points"
+ },
+ "P7_H_RB_channels": {
+  "code_vs_sympy_wp_maxdiff": 0.0,
+  "blue_Hessian_pp_rank": 1,
+  "red_Hessian_pp_rank": 0,
+  "L_blue": "-g2**2*x**6/1200 - g2*x**2/20 - g3*x**4/28 + xd**2/2 - 1/x**2",
+  "red_verdict": "SINGULAR (H linear in p): xdot = x independent of p; first-order form L = p(xdot - x)"
+ },
+ "P7b_sigma_RB_one_prime": {
+  "rank": 1,
+  "L": "-G*g2**2*x**6/1200 - G*g2*x**2/20 - G*g3*x**4/28 + G*x**2/2 - G/x**2 - x*xd + xd**2/(2*G)",
+  "diff_from_prediction": "0"
+ },
+ "P7b_G_total_sigma_half_20primes": {
+  "G": 4.989633250806095,
+  "CITED": "h_rb_hat.geometric_coupling"
+ },
+ "P8_potential_native_units": {
+  "max_abs_diff": 25.013001058333078,
+  "V_vap_at_r0p2": -0.01100100499974813,
+  "wp_at_r0p2": 25.00200005333333,
+  "V_vap_range": [
+   -0.3002409117346989,
+   3.4949822063806555
+  ],
+  "wp_range": [
+   0.4967132110826408,
+   25.00200005333333
+  ],
+  "units": "native, no rescaling"
+ },
+ "P8_symmetry": {
+  "SO2_deviation_hat_g0": 4.163336342344337e-16,
+  "SO2_deviation_hat_g0p01": 0.008329566003780528,
+  "wp_dimension": 1
+ },
+ "P8_critical_points": {
+  "hat_radial_g0": [
+   "r=0 (origin, maximum: V''<0)",
+   1.414214
+  ],
+  "wp_x": [
+   1.87504
+  ],
+  "wp_second_derivative_at_crit": [
+   0.8944275934341661
+  ]
+ },
+ "P8_scale_invariance": {
+  "xp_dev": 0.0,
+  "H_hat_dev": 0.47855812207240817,
+  "H_wp_dev": 2.297796341360545
+ },
+ "P9_control": {
+  "self_vs_self": 0.0,
+  "wp_vs_wp_plus_0p5": 0.5000000000000001,
+  "note": "the comparison returns 0 for identical and non-zero for shifted: it can say no"
+ }
+}
