@@ -1,0 +1,13 @@
+check Re Ei(ix): 0.10051470700889778 0.10051470700889778
+check Re Ei(ix): -0.16550595855892727 -0.16550595855892725
+check Re Ei(ix): -0.04256651820665818 -0.04256651820665818
+t= 17.578  r(D,wall)= 1.000  rms|D|= 2.768  rms(D-wall)= 0.045  rms(D-wall+zeros)= 0.005  factor= 8.55  | control best factor= 0.81
+t= 23.016  r(D,wall)= 0.999  rms|D|= 2.157  rms(D-wall)= 0.073  rms(D-wall+zeros)= 0.005  factor=13.29  | control best factor= 1.01
+t= 27.718  r(D,wall)= 0.999  rms|D|= 1.505  rms(D-wall)= 0.053  rms(D-wall+zeros)= 0.009  factor= 5.70  | control best factor= 0.79
+t= 31.680  r(D,wall)= 0.998  rms|D|= 1.696  rms(D-wall)= 0.103  rms(D-wall+zeros)= 0.004  factor=22.94  | control best factor= 0.94
+t= 35.261  r(D,wall)= 0.999  rms|D|= 1.368  rms(D-wall)= 0.065  rms(D-wall+zeros)= 0.007  factor= 8.83  | control best factor= 1.28
+t= 39.252  r(D,wall)= 0.998  rms|D|= 1.622  rms(D-wall)= 0.093  rms(D-wall+zeros)= 0.007  factor=14.21  | control best factor= 1.28
+t= 42.123  r(D,wall)= 0.995  rms|D|= 1.090  rms(D-wall)= 0.113  rms(D-wall+zeros)= 0.009  factor=12.46  | control best factor= 1.07
+t= 45.666  r(D,wall)= 0.998  rms|D|= 1.126  rms(D-wall)= 0.069  rms(D-wall+zeros)= 0.006  factor=11.49  | control best factor= 1.14
+t= 48.889  r(D,wall)= 0.990  rms|D|= 1.011  rms(D-wall)= 0.145  rms(D-wall+zeros)= 0.007  factor=21.26  | control best factor= 1.61
+t= 51.372  r(D,wall)= 0.996  rms|D|= 1.054  rms(D-wall)= 0.102  rms(D-wall+zeros)= 0.007  factor=14.34  | control best factor= 0.99
