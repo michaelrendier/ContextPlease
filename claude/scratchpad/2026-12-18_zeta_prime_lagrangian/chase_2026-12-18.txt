@@ -1,0 +1,20 @@
+blind sample: mean S=0.0164 sd=0.4175  (midpoint sample sd was 0.2188)
+BLIND selberg x=   10 R2=  0.5572 r= 0.7507
+BLIND selberg x=   30 R2=  0.6604 r= 0.8151
+BLIND selberg x=  100 R2=  0.7390 r= 0.8613
+BLIND selberg x=  300 R2=  0.7888 r= 0.8893
+BLIND selberg x= 1000 R2=  0.8276 r= 0.9104
+BLIND selberg x= 3000 R2=  0.8515 r= 0.9232
+nested prime sets (all powers up to 1e6, Selberg-style no weights), BLIND sample and MIDPOINT sample:
+  primes <=   2: blind R2=  0.186 r= 0.434 | mid R2=  0.455 r= 0.680
+  primes <=   3: blind R2=  0.303 r= 0.552 | mid R2=  0.690 r= 0.839
+  primes <=   5: blind R2=  0.379 r= 0.618 | mid R2=  0.796 r= 0.902
+  primes <=   7: blind R2=  0.420 r= 0.650 | mid R2=  0.839 r= 0.931
+  primes <=  11: blind R2=  0.451 r= 0.674 | mid R2=  0.860 r= 0.942
+  primes <=  13: blind R2=  0.473 r= 0.690 | mid R2=  0.866 r= 0.946
+  primes <=  29: blind R2=  0.535 r= 0.733 | mid R2=  0.872 r= 0.956
+  primes <=  97: blind R2=  0.617 r= 0.786 | mid R2=  0.897 r= 0.960
+SHUFFLED primes x=   30 (8 seeds, blind): R2 max=  0.609 min=  0.426 | |r| max= 0.781
+SHUFFLED primes x=  100 (8 seeds, blind): R2 max=  0.686 min=  0.516 | |r| max= 0.829
+SHUFFLED primes x=  300 (8 seeds, blind): R2 max=  0.737 min=  0.571 | |r| max= 0.859
+SHUFFLED primes x= 1000 (8 seeds, blind): R2 max=  0.778 min=  0.611 | |r| max= 0.882
