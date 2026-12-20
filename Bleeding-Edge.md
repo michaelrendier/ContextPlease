@@ -97,3 +97,6 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 
 ## 2026-12-20 (Yoga)
 Dictionary design discussion (not built). Primer: claude/hist_prime/VAPMIP/PRIMER_2026-12-20_DICTIONARY.md
+
+## 2026-12-20 (Yoga), later
+Pushed VAPMIP main (2226627): Dictionary built here (data local, not in git); also the 8 earlier Wernicke/NewSynsets commits.
