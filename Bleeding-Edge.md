@@ -94,3 +94,6 @@ Started 2026-12-10 by Yoga Claude at Cody's request, to read when the X1 is back
 - Ainulindale main fd83afa..add6b52: wiki 163 + index row.
 - ContextPlease main 6289646..f1d4f57 (this note follows in the next commit): scratchpad `2026-12-18_continuous_pathway/` (PREREG with Addenda A-C, run, chase), primer `PRIMER_2026-12-18_PRIME_FREE_PATHWAY.md`. Pull ff-only.
 - Cody ruled the derived wall subtraction is not renormalisation (both objects kept).
+
+## 2026-12-20 (Yoga)
+Dictionary design discussion (not built). Primer: claude/hist_prime/VAPMIP/PRIMER_2026-12-20_DICTIONARY.md
