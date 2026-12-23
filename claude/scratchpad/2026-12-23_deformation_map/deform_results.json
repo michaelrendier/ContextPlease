@@ -1,0 +1,837 @@
+{
+ "D2": {
+  "class_edges_up": 2551,
+  "max_abs_error_closed_form_vs_engine": 3.3306690738754696e-16
+ },
+ "D3": [
+  {
+   "relation": "hypernyms",
+   "delta": 4.290459441148391,
+   "w_up": 0.024357417709834246,
+   "w_down": -0.025604748835308232
+  },
+  {
+   "relation": "instance_hypernyms",
+   "delta": 4.3694478524670215,
+   "w_up": 0.024794725147548085,
+   "w_down": -0.02608843636599645
+  },
+  {
+   "relation": "hyponyms",
+   "delta": 4.418840607796598,
+   "w_up": 0.02506798153658401,
+   "w_down": -0.02639112605809182
+  },
+  {
+   "relation": "instance_hyponyms",
+   "delta": 4.48863636973214,
+   "w_up": 0.02545385284820136,
+   "w_down": -0.0268191544710394
+  },
+  {
+   "relation": "member_holonyms",
+   "delta": 4.574710978503383,
+   "w_up": 0.025929302617757204,
+   "w_down": -0.027347506143003002
+  },
+  {
+   "relation": "substance_holonyms",
+   "delta": 4.61512051684126,
+   "w_up": 0.026152352543643554,
+   "w_down": -0.027595739563160235
+  },
+  {
+   "relation": "part_holonyms",
+   "delta": 4.634728988229636,
+   "w_up": 0.026260549294741167,
+   "w_down": -0.02771623648362715
+  },
+  {
+   "relation": "member_meronyms",
+   "delta": 4.672828834461906,
+   "w_up": 0.026470710091891114,
+   "w_down": -0.027950446420144263
+  },
+  {
+   "relation": "substance_meronyms",
+   "delta": 4.6913478822291435,
+   "w_up": 0.02657282939318139,
+   "w_down": -0.028064326514172684
+  },
+  {
+   "relation": "part_meronyms",
+   "delta": 4.727387818712341,
+   "w_up": 0.02677150245940489,
+   "w_down": -0.02828602102212615
+  },
+  {
+   "relation": "attributes",
+   "delta": 4.844187086458591,
+   "w_up": 0.027414810952485665,
+   "w_down": -0.02900515249720336
+  },
+  {
+   "relation": "entailments",
+   "delta": 4.875197323201151,
+   "w_up": 0.027585466680808593,
+   "w_down": -0.029196251104927597
+  },
+  {
+   "relation": "causes",
+   "delta": 4.919980925828125,
+   "w_up": 0.027831814413390558,
+   "w_down": -0.02947235250381497
+  },
+  {
+   "relation": "also_sees",
+   "delta": 4.9344739331306915,
+   "w_up": 0.027911511493817695,
+   "w_down": -0.02956173701898281
+  },
+  {
+   "relation": "verb_groups",
+   "delta": 5.003946305945459,
+   "w_up": 0.02829335886027772,
+   "w_down": -0.02999041818863968
+  },
+  {
+   "relation": "similar_tos",
+   "delta": 5.017279836814924,
+   "w_up": 0.02836661085716277,
+   "w_down": -0.03007273393929682
+  },
+  {
+   "relation": "topic_domains",
+   "delta": 5.056245805348308,
+   "w_up": 0.02858061952606698,
+   "w_down": -0.030313369273590286
+  },
+  {
+   "relation": "region_domains",
+   "delta": 5.093750200806762,
+   "w_up": 0.02878651193478013,
+   "w_down": -0.03054508483296624
+  },
+  {
+   "relation": "usage_domains",
+   "delta": 5.117993812416755,
+   "w_up": 0.02891955857939102,
+   "w_down": -0.03069492600051495
+  }
+ ],
+ "real_w_range": [
+  -0.904887035369782,
+  -0.11859018384083939
+ ],
+ "D4": {
+  "bases": [
+   -0.8107290762805192,
+   -0.6475817953037319,
+   -0.5248123387415851,
+   -0.42166679300946336,
+   -0.25383433135425837,
+   0.0,
+   0.5
+  ],
+  "table": {
+   "-0.811": {
+    "min_dw": 0.07831512490763193,
+    "max_dw": 0.09264750081453299,
+    "min_gap_between_relations": 0.00022951040077034968
+   },
+   "-0.648": {
+    "min_dw": 0.06509211286424288,
+    "max_dw": 0.07705972945073614,
+    "min_gap_between_relations": 0.0001917444176819938
+   },
+   "-0.525": {
+    "min_dw": 0.055917481769826916,
+    "max_dw": 0.06623423722757937,
+    "min_gap_between_relations": 0.00016536104551467812
+   },
+   "-0.422": {
+    "min_dw": 0.048729181757194984,
+    "max_dw": 0.05774619335901676,
+    "min_gap_between_relations": 0.00014457746005119843
+   },
+   "-0.254": {
+    "min_dw": 0.038057012353911346,
+    "max_dw": 0.04513314106843663,
+    "min_gap_between_relations": 0.00011352094662164802
+   },
+   "0.0": {
+    "min_dw": 0.02435741770983423,
+    "max_dw": 0.028919558579390978,
+    "min_gap_between_relations": 7.325199688510212e-05
+   },
+   "0.5": {
+    "min_dw": 0.006164429216138578,
+    "max_dw": 0.00733596609546483,
+    "min_gap_between_relations": 1.8843041508342928e-05
+   }
+  },
+  "min_gap_between_relations": {},
+  "weight_spread": {
+   "min": 4.290459441148391,
+   "max": 5.117993812416755,
+   "ratio": 1.1928777984315044
+  }
+ },
+ "semcor_real": {
+  "label": "SemCor gold, consecutive tagged words",
+  "transitions": 188425,
+  "relations_changed_share": {
+   "0": 0.0609101764627836,
+   "1": 0.20699482552739817,
+   "2": 0.2926044845429216,
+   "3": 0.21040732386891337,
+   "4": 0.13605413294414223,
+   "5": 0.09302905665384105
+  },
+  "stations_touched_share": {
+   "0": 0.0609101764627836,
+   "1": 0.24050948653310336,
+   "2": 0.32211224625182433,
+   "3": 0.2347724558843041,
+   "4": 0.10813851665118747,
+   "5": 0.031062757065145285,
+   "6": 0.002494361151651851
+  },
+  "median_abs_dw": 0.16995242476112893,
+  "mean_abs_dw": 0.20537679617808266,
+  "median_L1": 4.0,
+  "range_per_relation": {
+   "hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 142841
+   },
+   "instance_hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 11337
+   },
+   "verb_groups": {
+    "min": -3,
+    "max": 3,
+    "count": 32448
+   },
+   "hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 96215
+   },
+   "instance_hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 2991
+   },
+   "part_holonyms": {
+    "min": -5,
+    "max": 5,
+    "count": 17175
+   },
+   "part_meronyms": {
+    "min": -6,
+    "max": 6,
+    "count": 31653
+   },
+   "similar_tos": {
+    "min": -6,
+    "max": 6,
+    "count": 45650
+   },
+   "member_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 15416
+   },
+   "member_meronyms": {
+    "min": -4,
+    "max": 4,
+    "count": 4634
+   },
+   "topic_domains": {
+    "min": -3,
+    "max": 3,
+    "count": 11212
+   },
+   "attributes": {
+    "min": -3,
+    "max": 3,
+    "count": 18269
+   },
+   "entailments": {
+    "min": -2,
+    "max": 2,
+    "count": 6145
+   },
+   "also_sees": {
+    "min": -3,
+    "max": 3,
+    "count": 16571
+   },
+   "usage_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 4906
+   },
+   "causes": {
+    "min": -2,
+    "max": 2,
+    "count": 3603
+   },
+   "region_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 513
+   },
+   "substance_meronyms": {
+    "min": -3,
+    "max": 3,
+    "count": 2322
+   },
+   "substance_holonyms": {
+    "min": -3,
+    "max": 3,
+    "count": 1294
+   }
+  }
+ },
+ "semcor_control": {
+  "label": "SemCor, senses shuffled within each document",
+  "transitions": 188425,
+  "relations_changed_share": {
+   "0": 0.057842642961390474,
+   "1": 0.2056998805890938,
+   "2": 0.2955552607138119,
+   "3": 0.21440360886294282,
+   "4": 0.13383574366458803,
+   "5": 0.09266286320817302
+  },
+  "stations_touched_share": {
+   "0": 0.057842642961390474,
+   "1": 0.24188403874220513,
+   "2": 0.3209605944009553,
+   "3": 0.23504842775640175,
+   "4": 0.11165185086904604,
+   "5": 0.030627570651452832,
+   "6": 0.0019848746185484943
+  },
+  "median_abs_dw": 0.1713733194376419,
+  "mean_abs_dw": 0.20896167603028828,
+  "median_L1": 4.0,
+  "range_per_relation": {
+   "hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 142694
+   },
+   "hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 97000
+   },
+   "attributes": {
+    "min": -3,
+    "max": 3,
+    "count": 17746
+   },
+   "also_sees": {
+    "min": -3,
+    "max": 3,
+    "count": 15933
+   },
+   "similar_tos": {
+    "min": -6,
+    "max": 6,
+    "count": 43525
+   },
+   "topic_domains": {
+    "min": -3,
+    "max": 3,
+    "count": 11447
+   },
+   "verb_groups": {
+    "min": -3,
+    "max": 3,
+    "count": 31664
+   },
+   "member_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 16702
+   },
+   "part_meronyms": {
+    "min": -6,
+    "max": 6,
+    "count": 33075
+   },
+   "member_meronyms": {
+    "min": -4,
+    "max": 4,
+    "count": 4835
+   },
+   "entailments": {
+    "min": -2,
+    "max": 2,
+    "count": 5984
+   },
+   "instance_hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 3436
+   },
+   "part_holonyms": {
+    "min": -5,
+    "max": 5,
+    "count": 18249
+   },
+   "instance_hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 11762
+   },
+   "usage_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 4878
+   },
+   "causes": {
+    "min": -2,
+    "max": 2,
+    "count": 3581
+   },
+   "substance_meronyms": {
+    "min": -3,
+    "max": 3,
+    "count": 2332
+   },
+   "region_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 519
+   },
+   "substance_holonyms": {
+    "min": -3,
+    "max": 3,
+    "count": 1318
+   }
+  }
+ },
+ "dsm_real": {
+  "label": "DSM-5 tagged (mono or confidence >= 0.30), consecutive",
+  "transitions": 99711,
+  "relations_changed_share": {
+   "0": 0.058468975338728926,
+   "1": 0.1832295333513855,
+   "2": 0.2581861579966102,
+   "3": 0.23852934982098264,
+   "4": 0.13333533913008594,
+   "5": 0.1282506443622068
+  },
+  "stations_touched_share": {
+   "0": 0.058468975338728926,
+   "1": 0.2446269719489324,
+   "2": 0.2838804143976091,
+   "3": 0.2729187351445678,
+   "4": 0.10180421417897724,
+   "5": 0.03744822537132313,
+   "6": 0.0008524636198613994
+  },
+  "median_abs_dw": 0.17219807302629686,
+  "mean_abs_dw": 0.20086838559487122,
+  "median_L1": 5.0,
+  "range_per_relation": {
+   "hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 76267
+   },
+   "part_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 8272
+   },
+   "instance_hyponyms": {
+    "min": -8,
+    "max": 8,
+    "count": 1993
+   },
+   "member_meronyms": {
+    "min": -4,
+    "max": 4,
+    "count": 897
+   },
+   "part_meronyms": {
+    "min": -6,
+    "max": 6,
+    "count": 12003
+   },
+   "hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 52995
+   },
+   "instance_hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 417
+   },
+   "member_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 5760
+   },
+   "attributes": {
+    "min": -3,
+    "max": 3,
+    "count": 19942
+   },
+   "also_sees": {
+    "min": -3,
+    "max": 3,
+    "count": 18916
+   },
+   "similar_tos": {
+    "min": -7,
+    "max": 7,
+    "count": 43111
+   },
+   "verb_groups": {
+    "min": -3,
+    "max": 3,
+    "count": 8135
+   },
+   "topic_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 9638
+   },
+   "region_domains": {
+    "min": -1,
+    "max": 1,
+    "count": 55
+   },
+   "substance_meronyms": {
+    "min": -2,
+    "max": 2,
+    "count": 504
+   },
+   "causes": {
+    "min": -1,
+    "max": 1,
+    "count": 1181
+   },
+   "substance_holonyms": {
+    "min": -3,
+    "max": 3,
+    "count": 789
+   },
+   "entailments": {
+    "min": -2,
+    "max": 2,
+    "count": 1160
+   },
+   "usage_domains": {
+    "min": -1,
+    "max": 1,
+    "count": 1045
+   }
+  }
+ },
+ "dsm_control": {
+  "label": "DSM-5, senses shuffled across the text",
+  "transitions": 99711,
+  "relations_changed_share": {
+   "0": 0.05090712158137016,
+   "1": 0.17728234597988185,
+   "2": 0.2734201843327216,
+   "3": 0.23639317627944761,
+   "4": 0.1382294832064667,
+   "5": 0.12376768862011213
+  },
+  "stations_touched_share": {
+   "0": 0.05090712158137016,
+   "1": 0.24110679864809298,
+   "2": 0.2989840639448005,
+   "3": 0.26775380850658403,
+   "4": 0.1054347063012105,
+   "5": 0.035111472154526584,
+   "6": 0.0007020288634152701
+  },
+  "median_abs_dw": 0.18089182389221853,
+  "mean_abs_dw": 0.2049826878418182,
+  "median_L1": 5.0,
+  "range_per_relation": {
+   "hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 53334
+   },
+   "hyponyms": {
+    "min": -9,
+    "max": 9,
+    "count": 75693
+   },
+   "member_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 6414
+   },
+   "part_meronyms": {
+    "min": -6,
+    "max": 6,
+    "count": 12685
+   },
+   "attributes": {
+    "min": -3,
+    "max": 3,
+    "count": 20068
+   },
+   "also_sees": {
+    "min": -3,
+    "max": 3,
+    "count": 18977
+   },
+   "similar_tos": {
+    "min": -7,
+    "max": 7,
+    "count": 42635
+   },
+   "verb_groups": {
+    "min": -3,
+    "max": 3,
+    "count": 7805
+   },
+   "member_meronyms": {
+    "min": -4,
+    "max": 4,
+    "count": 1025
+   },
+   "part_holonyms": {
+    "min": -2,
+    "max": 2,
+    "count": 8635
+   },
+   "topic_domains": {
+    "min": -2,
+    "max": 2,
+    "count": 9936
+   },
+   "substance_holonyms": {
+    "min": -3,
+    "max": 3,
+    "count": 870
+   },
+   "causes": {
+    "min": -1,
+    "max": 1,
+    "count": 1110
+   },
+   "substance_meronyms": {
+    "min": -2,
+    "max": 2,
+    "count": 514
+   },
+   "usage_domains": {
+    "min": -1,
+    "max": 1,
+    "count": 1017
+   },
+   "instance_hyponyms": {
+    "min": -8,
+    "max": 8,
+    "count": 2119
+   },
+   "instance_hypernyms": {
+    "min": -2,
+    "max": 2,
+    "count": 645
+   },
+   "entailments": {
+    "min": -2,
+    "max": 2,
+    "count": 1130
+   },
+   "region_domains": {
+    "min": -1,
+    "max": 1,
+    "count": 69
+   }
+  }
+ },
+ "class_graph_range": {
+  "hypernyms": {
+   "edges": 194,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.3141211367097268
+   ],
+   "dw_min": 0.04457573077987864,
+   "dw_max": 0.08647717630426899
+  },
+  "instance_hypernyms": {
+   "edges": 31,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.3979001256737689
+   ],
+   "dw_min": 0.05151481375709155,
+   "dw_max": 0.087995697320839
+  },
+  "hyponyms": {
+   "edges": 487,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.19565888110309218
+   ],
+   "dw_min": 0.037924587641982394,
+   "dw_max": 0.0889439654041364
+  },
+  "instance_hyponyms": {
+   "edges": 165,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.1594503772111088
+   ],
+   "dw_min": 0.03620850389198338,
+   "dw_max": 0.09028225477516927
+  },
+  "member_holonyms": {
+   "edges": 178,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.2676966203205076
+   ],
+   "dw_min": 0.04427305458557451,
+   "dw_max": 0.09192996684963317
+  },
+  "substance_holonyms": {
+   "edges": 53,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.36647867654726746
+   ],
+   "dw_min": 0.05205497529200637,
+   "dw_max": 0.09270248826537464
+  },
+  "part_holonyms": {
+   "edges": 230,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.29899837418014735
+   ],
+   "dw_min": 0.047159100727306724,
+   "dw_max": 0.09307711217480574
+  },
+  "member_meronyms": {
+   "edges": 140,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.25383433135425837
+   ],
+   "dw_min": 0.044254890483609644,
+   "dw_max": 0.09380457495430639
+  },
+  "substance_meronyms": {
+   "edges": 89,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.2622555876440563
+   ],
+   "dw_min": 0.045046128151660425,
+   "dw_max": 0.09415795908926283
+  },
+  "part_meronyms": {
+   "edges": 290,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.19251985245047268
+   ],
+   "dw_min": 0.040445905337519295,
+   "dw_max": 0.09484528510238588
+  },
+  "attributes": {
+   "edges": 66,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.31526993571432305
+   ],
+   "dw_min": 0.05064010462987606,
+   "dw_max": 0.09706920977461009
+  },
+  "entailments": {
+   "edges": 43,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.39914465201535304
+   ],
+   "dw_min": 0.05782865709856655,
+   "dw_max": 0.09765874459144208
+  },
+  "causes": {
+   "edges": 32,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.35550288358984156
+   ],
+   "dw_min": 0.05472553595714885,
+   "dw_max": 0.09850944624459657
+  },
+  "also_sees": {
+   "edges": 52,
+   "w_from_to_min_max": [
+    -0.893266825978223,
+    -0.31526993571432305
+   ],
+   "dw_min": 0.05162098747337468,
+   "dw_max": 0.09761392416923398
+  },
+  "verb_groups": {
+   "edges": 68,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.40436239822595754
+   ],
+   "dw_min": 0.05987420917516545,
+   "dw_max": 0.10010228166477564
+  },
+  "similar_tos": {
+   "edges": 76,
+   "w_from_to_min_max": [
+    -0.893266825978223,
+    -0.31526993571432305
+   ],
+   "dw_min": 0.05252183614754735,
+   "dw_max": 0.09916619389758763
+  },
+  "topic_domains": {
+   "edges": 235,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.15502723712435748
+   ],
+   "dw_min": 0.0406316439787347,
+   "dw_max": 0.10109299176382391
+  },
+  "region_domains": {
+   "edges": 71,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.40726195465145515
+   ],
+   "dw_min": 0.061253043487699554,
+   "dw_max": 0.10180276862611493
+  },
+  "usage_domains": {
+   "edges": 51,
+   "w_from_to_min_max": [
+    -0.904887035369782,
+    -0.42048331445671183
+   ],
+   "dw_min": 0.06274522223852536,
+   "dw_max": 0.10226128580146776
+  }
+ }
+}

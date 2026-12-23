@@ -1,0 +1,9 @@
+graph (117659, 117659) 285946
+SemCor sentences 37176
+tokens 24696  monosemous 4120 (16.7%)  polysemous 20576
+polysemous accuracy: PPR 42.9%   random 22.2%   (time 289s)
+  most confident 10% of polysemous tokens: accuracy 55.6%  (confidence >= 0.550)
+  most confident 25% of polysemous tokens: accuracy 54.7%  (confidence >= 0.386)
+  most confident 50% of polysemous tokens: accuracy 49.8%  (confidence >= 0.209)
+  most confident 75% of polysemous tokens: accuracy 45.7%  (confidence >= 0.077)
+  most confident 100% of polysemous tokens: accuracy 42.9%  (confidence >= 0.000)
