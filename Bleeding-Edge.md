@@ -100,3 +100,9 @@ Dictionary design discussion (not built). Primer: claude/hist_prime/VAPMIP/PRIME
 
 ## 2026-12-20 (Yoga), later
 Pushed VAPMIP main (2226627): Dictionary built here (data local, not in git); also the 8 earlier Wernicke/NewSynsets commits.
+
+## 2026-12-22 (Yoga) · scalar_boxkite engine and local gallery (Carbon reachable by bridge; this note is the durable copy)
+- ValaQuenta local commits (not pushed): 5560d56 engine scalar_boxkite 0.1 (parts 0-2, 35 tests, full suite 366 pass; shared-file footprint = 2 lines in __main__.py only), plus the gallery commit on top (gallery/scalar_boxkite/, new dir only). Patch (git format-patch) follows Cody's approval of the local gallery; Carbon applies it with git am and regenerates the shared generated files once, last.
+- ContextPlease local: 37eddb4 PREREG, f244481 protocol part 9 (Clean House) added here per Cody via Carbon.
+- Findings: bench blackjack_pencil.py uses x^3+x+1 but the sign-free group of the standard table is the x^3+x^2+1 group (overlap 3); sign-free group is 21 for all 128 unit+partner flips and runs through the 8 conjugates (16 each), 3 or 1 when a lower unit is flipped alone; the pivot/axes/shadows 1+3+3 split also holds for the full order-24 stabiliser. Where the 19 WordNet relations sit on the kite is NOT designed anywhere (OPEN); Phi_w unbuilt.
+- AbrikosovTree untouched; locked until Carbon reports unlock.
