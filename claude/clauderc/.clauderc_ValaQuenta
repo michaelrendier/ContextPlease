@@ -35,7 +35,7 @@
 #   these to a single tier -- see _crosscutting block, item 2.
 #
 # ============================================================================
-# FULL ENGINE PROTOCOL  (amended 2026-12-16 by Cody -- EIGHT parts; GALLERY added, order fixed)
+# FULL ENGINE PROTOCOL  (amended 2026-12-16 by Cody -- EIGHT parts; GALLERY added, order fixed; PART 9 CLEAN HOUSE added 2026-12-22)
 # ============================================================================
 # An engine is not "done" until every part exists. Do them IN THIS ORDER: the
 # visuals come before the wiki pages, because the wiki is the last documentation
@@ -71,6 +71,11 @@
 #   7. .clauderc_ValaQuenta ENTRY  export CTX_<NAME>="..." + VALAQUENTA_ENGINE_INDEX.
 #   8. TOOLBOX         ValaQuenta/wiki/toolbox/NN_<name>.md + row, index repass,
 #                      generated from the registry.
+#   9. CLEAN HOUSE     (added 2026-12-22 by Cody, relayed by Carbon) once parts 0-8 exist, run
+#                      Clean House (the `clean-house` skill) on every NEW engine: claim census,
+#                      a ledger row per finding in CLEAN_HOUSE_LEDGER.md, the ACA watchdog sweep
+#                      (Step 5b), anomalies chased to source. Applies to every engine built from
+#                      now on; the engine is not "done" until part 9 is.
 #
 # ALWAYS: rerun an engine whenever it is revisited and update what depends on it;
 # anything called twice becomes its own function; dPrint protocol for live output;
