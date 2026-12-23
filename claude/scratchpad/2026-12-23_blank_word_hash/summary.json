@@ -1,0 +1,244 @@
+{
+ "rows": 206941,
+ "E1": {
+  "distinct_addresses": 178130,
+  "rows": 206941,
+  "rows_in_collision": 47207,
+  "collision_groups": 18396,
+  "by_category_groups": {
+   "same lemma, same class (different senses)": 16852,
+   "different spellings of the same letters (case, underscore, hyphen, apostrophe)": 1544
+  },
+  "by_category_rows": {
+   "same lemma, same class (different senses)": 43212,
+   "different spellings of the same letters (case, underscore, hyphen, apostrophe)": 3995
+  },
+  "largest_groups": [
+   [
+    124,
+    "0",
+    2
+   ],
+   [
+    71,
+    "4th",
+    2
+   ],
+   [
+    46,
+    "78",
+    1
+   ],
+   [
+    40,
+    "atomic_number_95",
+    1
+   ],
+   [
+    28,
+    "break",
+    1
+   ],
+   [
+    25,
+    "s",
+    1
+   ],
+   [
+    25,
+    "cut",
+    1
+   ],
+   [
+    23,
+    "heavy",
+    2
+   ],
+   [
+    23,
+    "atomic_number_4",
+    78
+   ],
+   [
+    20,
+    "light",
+    2
+   ],
+   [
+    20,
+    "lift",
+    1
+   ],
+   [
+    19,
+    "good",
+    2
+   ],
+   [
+    18,
+    "set",
+    1
+   ],
+   [
+    18,
+    "hold",
+    1
+   ],
+   [
+    18,
+    "dip",
+    1
+   ],
+   [
+    17,
+    "snap",
+    1
+   ],
+   [
+    17,
+    "slip",
+    1
+   ],
+   [
+    17,
+    "make",
+    1
+   ],
+   [
+    17,
+    "head",
+    1
+   ],
+   [
+    16,
+    "run",
+    1
+   ],
+   [
+    15,
+    "point",
+    1
+   ],
+   [
+    15,
+    "place",
+    1
+   ],
+   [
+    15,
+    "pickup",
+    1
+   ],
+   [
+    15,
+    "open",
+    2
+   ],
+   [
+    15,
+    "element",
+    1
+   ]
+  ],
+  "rows_beyond_first": 28811
+ },
+ "E2": {
+  "context_exponents_not_recovered": 0,
+  "spelling_not_recovered_over_20_letters": 4908,
+  "spelling_not_recovered_other": 0,
+  "other_examples": [],
+  "rows_whose_lemma_loses_characters_in_the_hash": 74454,
+  "delta_max": 8431,
+  "delta_median": 139,
+  "lemmas_over_20_letters_rows": 4908,
+  "empty_spelling_rows": 180,
+  "empty_spelling_examples": [
+   ".22",
+   "0",
+   "1",
+   "10",
+   "100",
+   "1000",
+   "10000",
+   "100000",
+   "1000000",
+   "1000000000",
+   "1000000000000",
+   "101",
+   "105",
+   "11",
+   "110",
+   "115",
+   "12",
+   "120",
+   "125",
+   "13",
+   "130",
+   "135",
+   "14",
+   "140",
+   "144",
+   "145",
+   "15",
+   "150",
+   "155",
+   "16",
+   "160",
+   "165",
+   "17",
+   "170",
+   "1728",
+   "175",
+   "18",
+   "180",
+   "19",
+   "190"
+  ],
+  "max_address_digits": 899,
+  "max_address_lemma": "blood-oxygenation_level_dependent_functional_magnetic_resonance_imaging"
+ },
+ "E3": {
+  "distinct_full_codes": 178130,
+  "ln_min": 4.290459441148391,
+  "ln_max": 2068.39143211581,
+  "gap_min": 2.7261717401743312e-08,
+  "gap_p01": 3.033020245739818e-05,
+  "gap_median": 0.0022255778465276287,
+  "gap_p99": 0.07180146018497975,
+  "below": {
+   "0.001": 49661,
+   "1e-06": 48,
+   "1e-09": 0,
+   "1e-12": 0,
+   "1e-15": 0,
+   "1e-20": 0
+  },
+  "real_nearest": {
+   "K": 2000,
+   "same_class": 0.118,
+   "same_pos": 0.525,
+   "same_first_letter": 0.062
+  },
+  "real_all_adjacent_same_class": 0.13034373964935525,
+  "control": {
+   "distinct_full_codes": 190224,
+   "gap_min": 6.477738260775764e-11,
+   "gap_median": 0.002041145387601656,
+   "below": {
+    "0.001": 56541,
+    "1e-06": 87,
+    "1e-09": 2,
+    "1e-12": 0,
+    "1e-15": 0,
+    "1e-20": 0
+   },
+   "nearest": {
+    "K": 2000,
+    "same_class": 0.1085,
+    "same_pos": 0.5205,
+    "same_first_letter": 0.0555
+   },
+   "all_adjacent_same_class": 0.12463792496175541
+  }
+ }
+}
