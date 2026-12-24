@@ -3,7 +3,7 @@
 Data: the paper's WordNet 3.0 sense map (117,659 synsets, 1,276 classes), SemCor (gold senses, 188,425 consecutive-word transitions), and the DSM-5 text tagged by the unsupervised tagger (99,711 transitions from unambiguous or confident tags). Pre-registration: PREREG.md (addendum). Scripts: wsd.py, eval_semcor.py, tag_text.py, deform_study.py. Numbers: deform_results.json, response_curves.json.
 
 ## The tagger and its measured accuracy (SemCor, gold lemma and part of speech)
-Unsupervised personalised PageRank over the graph of the 19 relations, window +-4 sentences, ties broken at random (WordNet's sense order is SemCor's own frequency order and is not used). Ambiguous words: 42.9% (random: 22.2%); most confident 10%: 55.6%; 25%: 54.7%; 50%: 49.8%. Unambiguous words are 16.7% of tokens. DSM-5: 18,774 sentences, 511,829 tokens, 243,555 content tokens with senses (39,729 unambiguous).
+Unsupervised personalised PageRank over the graph of the 19 relations, window +-4 sentences, ties broken at random (WordNet's sense order is SemCor's own frequency order and is not used). Ambiguous words: 42.9% (random: 22.2%); most confident 10%: 55.6%; 25%: 54.7%; 50%: 49.8%. Unambiguous words are 16.7% of tokens. DSM-5 (after the soft-hyphen fix): 18,774 sentences, 503,327 tokens, 248,695 content tokens with senses (40,912 unambiguous). The first run, before the fix, had 511,829 tokens because split words were counted as fragments.
 
 ## Definition
 One deformation = one relation's compressed exponent changes by +1 or -1. It moves the log-code by delta_i = +-ln p_i (4.290 for hypernyms ... 5.118 for usage_domains).
