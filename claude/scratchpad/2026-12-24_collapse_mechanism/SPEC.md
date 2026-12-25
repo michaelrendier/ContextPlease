@@ -21,3 +21,13 @@ Also: his kite-string picture (Tuning-the-Engine phase 40): "windspeed varies; t
 7. SELECTION AND LIVE SCALAR: select a relation, a sail or a strut and read its scalar live. 3D, rotatable.
 ## Not his words, not to be asserted
 The exact sail-tilt family (uniform kappa = 1/sqrt(c), 24/24 relations) is my computation, not his model; it may be shown as a reference, labelled so.
+
+## PATH TRACE, VERIFIED 2026-12-24 (engine: demarrais_boxkite; script trace_path.py; asked by Cody: "trace the actual pathway and connection points", not how it is imagined)
+GEOMETRY (all 7 kites checked, not sampled):
+1. The anchor is the complex plane {e0, e8}: every kite omits e0, e8, e_s, e_(s+8). The 7 triples {e8, e_s, e_(s+8)} are the 7 LINES THROUGH THE POINT e8 in PG(3,2): that is the pencil (a SET of 7 pathways from one point, not a chain).
+2. Each line gives a quaternion H_s = span(e0, e_s, e8, e_(s+8)): closed under the product (7/7). The seven H_s meet pairwise in exactly {e0, e8}: a pencil of seven quaternions through one complex plane.
+3. Kite s hands its products to H_s: every product of the two ends of its struts has support only on {e_s, e8} (7/7). A station of the string, cos(phi) e_s + sin(phi) e_(s+8), is an element of that same H_s: station s lives in the quaternion where kite s's struts meet.
+4. The station generators e_s and e_(s+8) (left and right) send all 12 diagonals of kite s to diagonals of the SAME kite (7/7); e_s sends A to F and B to E: it swaps the two ends of each strut.
+5. Between kites (the pathway jumps, de Marrais twists): the twists of each kite reach ALL six other kites, exactly 2 edges each (12 = 6 x 2). Each strut of kite s corresponds to one Fano line through s: its twists land on the other two points of that line (21/21 struts). The three kites of one line {s, a, a^s} are the three rays of ONE plane of PG(3,2) through the anchor (7 planes, closed under XOR): the Fano plane at the anchor.
+6. The chain order (station 1, 2, ..., 7) is only the firing order of the algebraic product Pi = Re(...) = H; the geometry has no order.
+READING (mine, not verified as his): "the string becomes hyper-complex after a length" = the string runs up the doubling tower; the kites exist only at the last doubling (the sedenions, the e8 step). Lines through the pivot of each doubling: 1 (quaternion level), 3 (octonion), 7 (sedenion): the pencil widens as doublings are added.
